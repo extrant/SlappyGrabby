@@ -41,7 +41,7 @@ public sealed partial class Plugin {
 
     private void CnPacksStart() {
         var root = Interface.GetPluginConfigDirectory();
-        cnPacks = new CnPackStore(Path.Combine(root, "packs"), CnPackList.Address, CnPackList.Mirrors, new[] {
+        cnPacks = new CnPackStore(Path.Combine(root, "packs"), CnPackList.Address, CnPackList.Mirrors, CnPackList.MirrorList, new[] {
             new CnPackEntry(CnPackList.Sounds, Path.Combine(root, "packs", "sounds")),
             new CnPackEntry(CnPackList.RpProps, Path.Combine(root, "rpprops")),   // 上游解压道具包的地方
         }, said => Log.Warning($"[packs] {said}"));
@@ -163,11 +163,13 @@ public sealed partial class Plugin {
                     ImGui.TextColored(T.Teal, "已装好");
                     break;
                 case CnPackState.Waiting:
+                case CnPackState.Probing:
                 case CnPackState.Downloading:
                     var (got, speed) = (entry.Got, entry.Speed);
                     ImGui.ProgressBar(CnShare(entry), bar, entry.State == CnPackState.Waiting ? "排队中" : $"{CnMb(got)} / {CnMb(pack.Size)}");
                     ImGui.SameLine();
                     if(ImGui.Button("暂停", new Vector2(button, 0))) Store.Halt(entry);
+                    if(entry.State == CnPackState.Probing) ImGui.TextColored(T.Muted, "正在测速，挑最快的线路…");
                     if(entry.State == CnPackState.Downloading)
                         ImGui.TextColored(T.Muted, speed > 0 ? $"{entry.From}　{speed / 1e6:0.00} MB/s　约剩 {Left((pack.Size - got) / speed)}" : $"{entry.From}　正在连接…");
                     break;
@@ -195,7 +197,7 @@ public sealed partial class Plugin {
 
         private void Slow(CnPackEntry[] left) {
             var choices = Store.Choices;
-            ImGui.TextWrapped("默认会依次尝试各条线路，中断后从断点继续。也可以指定一条，暂停后再继续即可生效。");
+            ImGui.TextWrapped("默认会先测速，从最快的线路开始下载，中断后从断点继续。也可以指定一条，暂停后再继续即可生效。");
             ImGui.SetNextItemWidth(220 * T.Scale);
             if(ImGui.BeginCombo("下载线路", choices.Source.Length == 0 ? "自动" : choices.Source)) {
                 if(ImGui.Selectable("自动", choices.Source.Length == 0)) { choices.Source = string.Empty; Store.Save(); }

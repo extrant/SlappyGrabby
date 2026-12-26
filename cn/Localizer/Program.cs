@@ -38,7 +38,7 @@ SyntaxTree Parse(string f) {
 // 上游仓库不带音效、牵绳模型、道具包：从同版本的官方包（latest.zip）里取出来，放回 csproj 要的位置
 if(args[0] == "assets") return Assets.Take(args[1], args[2]);
 // 音效和 RP 道具单独打包，本体里去掉
-if(args[0] == "packs") return Packs.Make(args[1], args[2], args[3]);
+if(args[0] == "packs") return Packs.Make(args[1], args[2], args[3], args[4]);
 
 if(args[0] == "skipped") {
     foreach(var f in files) foreach(var u in Units.In(Parse(f).GetRoot()))

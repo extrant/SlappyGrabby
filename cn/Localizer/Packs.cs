@@ -7,18 +7,18 @@ using System.Text.RegularExpressions;
 // 分包：把音效和 RP 道具从插件本体里拿出来，各打成一个包，并写出 CnPackList.cs（文件名、大小、校验值）。
 static class Packs {
     record Pack(string Id, string Name, string About);
-    record Mirror(string Name, string Prefix);
-    record Config(string Address, Mirror[] Mirrors, Pack[] Packs);
+    record Config(string Address, string MirrorList, Pack[] Packs);
 
-    /// <summary>stage：生成的源码；config：分包.json；to：分包放哪。</summary>
-    public static int Make(string stage, string config, string to) {
+    /// <summary>stage：生成的源码；config：分包.json；mirrors：镜像列表；to：分包放哪。</summary>
+    public static int Make(string stage, string config, string mirrors, string to) {
         var c = JsonSerializer.Deserialize<Config>(File.ReadAllText(config), new JsonSerializerOptions { PropertyNameCaseInsensitive = true })!;
         Directory.CreateDirectory(to);
         foreach(var old in Directory.GetFiles(to, "GrabbySlappy.*.zip")) File.Delete(old);
         static string Quote(string s) => JsonSerializer.Serialize(s, new JsonSerializerOptions { Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping });
         var code = new StringBuilder("// 构建时生成（cn/Localizer/Packs.cs）\nnamespace GrabbySlappy;\n\ninternal static class CnPackList {\n");
         code.Append($"    public const string Address = {Quote(c.Address)};\n");
-        code.Append($"    public static readonly (string Name, string Prefix)[] Mirrors = {{ {string.Join(", ", c.Mirrors.Select(m => $"({Quote(m.Name)}, {Quote(m.Prefix)})"))} }};\n");
+        code.Append($"    public const string MirrorList = {Quote(c.MirrorList)};\n");
+        code.Append($"    public static readonly string[] Mirrors = {{ {string.Join(", ", JsonSerializer.Deserialize<string[]>(File.ReadAllText(mirrors))!.Select(Quote))} }};\n");
         foreach(var pack in c.Packs) {
             var bytes = pack.Id switch {
                 "Sounds" => Zip(Path.Combine(stage, "Sounds")),

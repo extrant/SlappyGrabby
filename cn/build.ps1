@@ -34,7 +34,7 @@ if(-not (Test-Path $stamp) -or (Get-Content $stamp -Raw).Trim() -ne $hash) {
 
 # 音效和 RP 道具不进安装包，各打成一个分包，进游戏后再下载
 Copy-Item "$PSScriptRoot\分包\*.cs" $stage -Force
-Invoke-Checked { & $tool packs $stage "$PSScriptRoot\分包\分包.json" $packs }
+Invoke-Checked { & $tool packs $stage "$PSScriptRoot\分包\分包.json" "$PSScriptRoot\mirrors.json" $packs }
 if(Test-Path "$Out\GrabbySlappy.RpProps.zip") { Remove-Item "$Out\GrabbySlappy.RpProps.zip" }   # 分包之前的版本留下的
 
 $env:DALAMUD_HOME = $Dalamud
