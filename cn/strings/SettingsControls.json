@@ -1,0 +1,99 @@
+[
+  {
+    "en": "{0}arrow",
+    "zh": null,
+    "holes": [
+      "id"
+    ],
+    "where": [
+      "PanelFold | call:ImGui.InvisibleButton"
+    ]
+  },
+  {
+    "en": "Save",
+    "zh": "保存",
+    "where": [
+      "PresetSaveWidth | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Personal{0}",
+    "zh": null,
+    "holes": [
+      "option.Id"
+    ],
+    "where": [
+      "Switch | set:key"
+    ]
+  },
+  {
+    "en": "Allow",
+    "zh": "允许",
+    "where": [
+      "Switch | set:label"
+    ]
+  },
+  {
+    "en": "Deny",
+    "zh": "拒绝",
+    "where": [
+      "Switch | set:label"
+    ]
+  },
+  {
+    "en": "Ask",
+    "zh": "询问",
+    "where": [
+      "Switch | set:label"
+    ]
+  },
+  {
+    "en": "Right-click: back to the default.",
+    "zh": "右键：恢复默认。",
+    "where": [
+      "ControlFor | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Clear shortcut",
+    "zh": "清除快捷键",
+    "where": [
+      "ControlFor | call:IconButton"
+    ]
+  },
+  {
+    "en": "Default permissions",
+    "zh": "默认权限",
+    "where": [
+      "Consent | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Individual permissions take priority.",
+    "zh": "单独设置的权限优先。",
+    "where": [
+      "Consent | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Requests",
+    "zh": "请求",
+    "where": [
+      "Consent | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Request sound",
+    "zh": "请求提示音",
+    "where": [
+      "Consent | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Plays as a request comes in.\nThe game's chat sounds, <se.1> to <se.16>. Picking one plays it.",
+    "zh": "收到请求时播放。\n使用游戏的聊天提示音 <se.1> 到 <se.16>，选择后会试听。",
+    "where": [
+      "Consent | call:PluginTip.Text"
+    ]
+  }
+]

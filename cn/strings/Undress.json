@@ -1,0 +1,306 @@
+[
+  {
+    "en": "headwear",
+    "zh": "头饰",
+    "where": [
+      "UndressSlots | tuple"
+    ]
+  },
+  {
+    "en": "top",
+    "zh": "上衣",
+    "where": [
+      "UndressSlots | tuple"
+    ]
+  },
+  {
+    "en": "gloves",
+    "zh": "手套",
+    "where": [
+      "UndressSlots | tuple"
+    ]
+  },
+  {
+    "en": "legwear",
+    "zh": "裤子",
+    "where": [
+      "UndressSlots | tuple"
+    ]
+  },
+  {
+    "en": "shoes",
+    "zh": "鞋子",
+    "where": [
+      "UndressSlots | tuple"
+    ]
+  },
+  {
+    "en": "clothes",
+    "zh": "衣服",
+    "where": [
+      "UndressName | return"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] put a hand where the clothes should come off first.",
+    "zh": "[Slappy & Grabby] 请先把手放在要脱衣的部位上。",
+    "where": [
+      "UpdateUndressKey | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] still finding the piece under your hand - a moment.",
+    "zh": "[Slappy & Grabby] 正在识别你手下的装备，请稍等。",
+    "where": [
+      "UpdateUndressKey | call:Say"
+    ]
+  },
+  {
+    "en": "you",
+    "zh": "你",
+    "where": [
+      "UpdateUndressKey | call:TakeOff"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] only yourself and your pairs can be undressed.",
+    "zh": "[Slappy & Grabby] 只能脱下自己和配对玩家的衣服。",
+    "where": [
+      "UpdateUndressKey | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] asked {0} to take off their {1}.",
+    "zh": "[Slappy & Grabby] 已请求 {0} 脱下{1}。",
+    "holes": [
+      "NameOf(who)",
+      "UndressName(slot)"
+    ],
+    "where": [
+      "UpdateUndressKey | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] target the pair to dress again first.",
+    "zh": "[Slappy & Grabby] 请先选中要重新穿衣的配对玩家。",
+    "where": [
+      "RedressTargetCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] only yourself and your pairs can be dressed again.",
+    "zh": "[Slappy & Grabby] 只能让自己和配对玩家重新穿衣。",
+    "where": [
+      "RedressTargetCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] asked {0} to get dressed again.",
+    "zh": "[Slappy & Grabby] 已请求 {0} 重新穿好衣服。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "RedressTargetCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] nothing is set to come off with your {0} (the cog's Undress tab).",
+    "zh": "[Slappy & Grabby] 没有设置会随{0}一起脱下的装备（见齿轮设置的“脱衣”页）。",
+    "holes": [
+      "UndressName(slot)"
+    ],
+    "where": [
+      "TakeOff | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your {0} came off down to your underwear ({1}) - /slappy redress puts everything back.",
+    "zh": "[Slappy & Grabby] 你的{0}已脱到只剩内衣（{1}），使用 /slappy redress 可全部穿回。",
+    "holes": [
+      "UndressName(slot)",
+      "by"
+    ],
+    "where": [
+      "TakeOff | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your {0} came off ({1}) - /slappy redress puts everything back.",
+    "zh": "[Slappy & Grabby] 你的{0}已脱下（{1}），使用 /slappy redress 可全部穿回。",
+    "holes": [
+      "UndressName(slot)",
+      "by"
+    ],
+    "where": [
+      "TakeOff | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Glamourer couldn't take your {0} off (code {1}).",
+    "zh": "[Slappy & Grabby] Glamourer 无法脱下你的{0}（代码 {1}）。",
+    "holes": [
+      "UndressName(slot)",
+      "result"
+    ],
+    "where": [
+      "TakeOff | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] undressing needs Glamourer - it isn't there (or is too old).",
+    "zh": "[Slappy & Grabby] 脱衣需要 Glamourer，但未检测到（或版本太旧）。",
+    "where": [
+      "TakeOff | call:Say"
+    ]
+  },
+  {
+    "en": "Head",
+    "zh": null,
+    "where": [
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Body",
+    "zh": null,
+    "where": [
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": null,
+    "where": [
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Legs",
+    "zh": null,
+    "where": [
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Feet",
+    "zh": null,
+    "where": [
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Ears",
+    "zh": null,
+    "where": [
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Neck",
+    "zh": null,
+    "where": [
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Wrists",
+    "zh": null,
+    "where": [
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "RFinger",
+    "zh": null,
+    "where": [
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "LFinger",
+    "zh": null,
+    "where": [
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] dressed again.",
+    "zh": "[Slappy & Grabby] 已重新穿好。",
+    "where": [
+      "RedressCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] nothing was taken off - nothing to put back.",
+    "zh": "[Slappy & Grabby] 没有脱下过任何装备，不需要穿回。",
+    "where": [
+      "RedressCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Glamourer couldn't put it back (code {0}) - its own revert does.",
+    "zh": "[Slappy & Grabby] Glamourer 无法穿回（代码 {0}），请使用 Glamourer 自带的还原功能。",
+    "holes": [
+      "result"
+    ],
+    "where": [
+      "RedressCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] redressing needs Glamourer - it isn't there.",
+    "zh": "[Slappy & Grabby] 穿回需要 Glamourer，但未检测到。",
+    "where": [
+      "RedressCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} said no{1}",
+    "zh": "[Slappy & Grabby] {0} 拒绝了{1}",
+    "holes": [
+      "NameOf(remote.Owner)",
+      "(undressSlot == UndressRedress ? \".\" : $\" to taking off their {UndressName(undressSlot)}.\")"
+    ],
+    "where": [
+      "ReceiveUndress | call:Say"
+    ]
+  },
+  {
+    "en": " to taking off their {0}.",
+    "zh": "脱下{0}的请求。",
+    "holes": [
+      "UndressName(undressSlot)"
+    ],
+    "where": [
+      "ReceiveUndress | hole"
+    ]
+  },
+  {
+    "en": "wants to put your clothes back on.",
+    "zh": "想帮你把衣服穿回去。",
+    "where": [
+      "DrawUndressPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants to take off PART OF your {0}.",
+    "zh": "想脱下你{0}的一部分。",
+    "holes": [
+      "UndressName(part.Slot)"
+    ],
+    "where": [
+      "DrawUndressPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants to take off your {0}.",
+    "zh": "想脱下你的{0}。",
+    "holes": [
+      "UndressName(asking.Slot)"
+    ],
+    "where": [
+      "DrawUndressPrompt | set:message"
+    ]
+  }
+]

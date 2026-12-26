@@ -1,0 +1,50 @@
+[
+  {
+    "en": " ({0} mg)",
+    "zh": "（{0} mg）",
+    "holes": [
+      "caffeine.Mg:0"
+    ],
+    "where": [
+      "CaffeineFeels | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} - /slappy caffeine 300 (milligrams; a coffee is about 100), or off",
+    "zh": "[Slappy & Grabby] {0} - /slappy caffeine 300（毫克，一杯咖啡约 100），或 off",
+    "holes": [
+      "CaffeineFeels()"
+    ],
+    "where": [
+      "CaffeineCommand | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "Caffeine screen",
+    "zh": "咖啡因画面",
+    "where": [
+      "CaffeineSettings | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "off",
+    "zh": "关闭",
+    "where": [
+      "CaffeineSettings | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Your own screen only. Too much coffee. With drink in you as well, you see less of that.",
+    "zh": "只影响你自己的画面。咖啡喝多了就会出现。如果同时喝了酒，效果会减弱。",
+    "where": [
+      "CaffeineSettings | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "What it looks like",
+    "zh": "画面效果",
+    "where": [
+      "CaffeineSettings | call:ImGui.Selectable"
+    ]
+  }
+]

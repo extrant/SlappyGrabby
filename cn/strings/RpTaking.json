@@ -1,0 +1,24 @@
+[
+  {
+    "en": "put back",
+    "zh": null,
+    "where": [
+      "RunTakeFrom | return"
+    ]
+  },
+  {
+    "en": "burnt out",
+    "zh": null,
+    "where": [
+      "RunKindle | return"
+    ]
+  },
+  {
+    "en": "lost mouth contact",
+    "zh": "离开了嘴边",
+    "where": [
+      "RunDraw | return",
+      "RunTaste | return"
+    ]
+  }
+]

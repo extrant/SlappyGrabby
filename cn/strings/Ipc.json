@@ -1,0 +1,23 @@
+[
+  {
+    "en": "is enabled",
+    "zh": null,
+    "where": [
+      "RegisterIpc | call:IpcTry"
+    ]
+  },
+  {
+    "en": "is on",
+    "zh": null,
+    "where": [
+      "RegisterIpc | call:IpcTry"
+    ]
+  },
+  {
+    "en": "turn on",
+    "zh": null,
+    "where": [
+      "RegisterIpc | call:IpcTry"
+    ]
+  }
+]

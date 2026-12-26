@@ -1,0 +1,214 @@
+[
+  {
+    "en": "One hand",
+    "zh": "单手",
+    "where": [
+      "SignGroups | tuple"
+    ]
+  },
+  {
+    "en": "Two hands",
+    "zh": "双手",
+    "where": [
+      "SignGroups | tuple"
+    ]
+  },
+  {
+    "en": "Suggestive",
+    "zh": "挑逗",
+    "where": [
+      "SignGroups | tuple"
+    ]
+  },
+  {
+    "en": "Everyday",
+    "zh": "日常",
+    "where": [
+      "SignGroups | tuple",
+      "PickFaceList | switch"
+    ]
+  },
+  {
+    "en": "Expressive",
+    "zh": "表达",
+    "where": [
+      "SignGroups | tuple"
+    ]
+  },
+  {
+    "en": "Poses",
+    "zh": "姿势",
+    "where": [
+      "SignGroups | tuple"
+    ]
+  },
+  {
+    "en": "Animate",
+    "zh": "动态",
+    "where": [
+      "SignOptions | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "Matching face",
+    "zh": "搭配表情",
+    "where": [
+      "SignOptions | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "Wear the expression that comes with each sign.",
+    "zh": "使用每个手势自带的表情。",
+    "where": [
+      "SignOptions | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Tongue",
+    "zh": "舌头",
+    "where": [
+      "SignOptions | call:PhoneButton",
+      "FaceTuning | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "Reset hand position",
+    "zh": "重置手部位置",
+    "where": [
+      "SignOptions | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "Search...",
+    "zh": "搜索…",
+    "where": [
+      "PickSearch | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "No sign",
+    "zh": "无手势",
+    "where": [
+      "PickSignList | call:PickRow"
+    ]
+  },
+  {
+    "en": "Favorites",
+    "zh": "收藏",
+    "where": [
+      "PickFaceList | switch"
+    ]
+  },
+  {
+    "en": "Expressions",
+    "zh": "表情",
+    "where": [
+      "PickFaceList | switch"
+    ]
+  },
+  {
+    "en": "More expressions",
+    "zh": "更多表情",
+    "where": [
+      "PickFaceList | switch"
+    ]
+  },
+  {
+    "en": "Set the upper face, mouth and cheeks apart.",
+    "zh": "分别设置上半脸、嘴和脸颊。",
+    "where": [
+      "FaceTuning | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "One strength for the whole face.",
+    "zh": "整张脸使用同一强度。",
+    "where": [
+      "FaceTuning | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Face",
+    "zh": "整张脸",
+    "where": [
+      "FaceTuning | call:Percent"
+    ]
+  },
+  {
+    "en": "Upper face",
+    "zh": "上半脸",
+    "where": [
+      "FaceTuning | call:Percent"
+    ]
+  },
+  {
+    "en": "Mouth",
+    "zh": "嘴",
+    "where": [
+      "FaceTuning | call:Percent"
+    ]
+  },
+  {
+    "en": "Cheeks",
+    "zh": "脸颊",
+    "where": [
+      "FaceTuning | call:Percent"
+    ]
+  },
+  {
+    "en": "Drool",
+    "zh": "口水",
+    "where": [
+      "FaceTuning | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "Tongue tilt",
+    "zh": "舌头俯仰",
+    "where": [
+      "FaceTuning | call:Slider"
+    ]
+  },
+  {
+    "en": "Tongue side",
+    "zh": "舌头左右",
+    "where": [
+      "FaceTuning | call:Slider"
+    ]
+  },
+  {
+    "en": "Cancel",
+    "zh": "取消",
+    "where": [
+      "FaceTuning | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "Pick drool spot (tongue)",
+    "zh": "选取口水位置（舌头）",
+    "where": [
+      "FaceTuning | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "Pick drool spot (lip)",
+    "zh": "选取口水位置（嘴唇）",
+    "where": [
+      "FaceTuning | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "Then click on the face where it should drip from.",
+    "zh": "然后点击脸上要滴下口水的位置。",
+    "where": [
+      "FaceTuning | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Back to the usual spot.",
+    "zh": "恢复到平常的位置。",
+    "where": [
+      "FaceTuning | call:PluginTip.Text"
+    ]
+  }
+]

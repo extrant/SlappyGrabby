@@ -1,0 +1,22 @@
+[
+  {
+    "en": "where they stand ({0})",
+    "zh": "对方站立的位置（{0}）",
+    "holes": [
+      "dot:0.00"
+    ],
+    "where": [
+      "CumFloor | set:why"
+    ]
+  },
+  {
+    "en": "no dot - the world's floor ({0})",
+    "zh": "没有站立点，使用场景地面（{0}）",
+    "holes": [
+      "found:0.00"
+    ],
+    "where": [
+      "CumFloor | set:why"
+    ]
+  }
+]

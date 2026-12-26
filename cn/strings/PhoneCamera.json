@@ -1,0 +1,72 @@
+[
+  {
+    "en": "Hyur",
+    "zh": null,
+    "where": [
+      "RaceNames | set:RaceNames"
+    ]
+  },
+  {
+    "en": "Elezen",
+    "zh": null,
+    "where": [
+      "RaceNames | set:RaceNames"
+    ]
+  },
+  {
+    "en": "Lalafell",
+    "zh": null,
+    "where": [
+      "RaceNames | set:RaceNames"
+    ]
+  },
+  {
+    "en": "Miqo'te",
+    "zh": null,
+    "where": [
+      "RaceNames | set:RaceNames"
+    ]
+  },
+  {
+    "en": "Roegadyn",
+    "zh": null,
+    "where": [
+      "RaceNames | set:RaceNames"
+    ]
+  },
+  {
+    "en": "Au Ra",
+    "zh": null,
+    "where": [
+      "RaceNames | set:RaceNames"
+    ]
+  },
+  {
+    "en": "Hrothgar",
+    "zh": null,
+    "where": [
+      "RaceNames | set:RaceNames"
+    ]
+  },
+  {
+    "en": "Viera",
+    "zh": null,
+    "where": [
+      "RaceNames | set:RaceNames"
+    ]
+  },
+  {
+    "en": "F",
+    "zh": null,
+    "where": [
+      "DrawnRaceKey | hole"
+    ]
+  },
+  {
+    "en": "M",
+    "zh": null,
+    "where": [
+      "DrawnRaceKey | hole"
+    ]
+  }
+]

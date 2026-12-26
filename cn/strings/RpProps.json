@@ -1,0 +1,64 @@
+[
+  {
+    "en": "Too far away. Step closer.",
+    "zh": "太远了，走近些。",
+    "where": [
+      "RpSceneNow | set:rpSaid"
+    ]
+  },
+  {
+    "en": "{0} didn't say yes.",
+    "zh": "{0} 没有答应。",
+    "holes": [
+      "RpFirstName((nint)r.Interviewee)"
+    ],
+    "where": [
+      "RpSceneNow | set:rpSaid"
+    ]
+  },
+  {
+    "en": "The props couldn't be loaded.",
+    "zh": "道具加载失败。",
+    "where": [
+      "RpEquip | set:why"
+    ]
+  },
+  {
+    "en": "Still loading.",
+    "zh": "还在加载。",
+    "where": [
+      "RpEquip | set:why"
+    ]
+  },
+  {
+    "en": "{0} props at once at most.",
+    "zh": "最多同时放 {0} 个道具。",
+    "holes": [
+      "RpMost"
+    ],
+    "where": [
+      "RpEquip | set:why"
+    ]
+  },
+  {
+    "en": "Your character isn't ready.",
+    "zh": "你的角色还没准备好。",
+    "where": [
+      "RpEquip | set:why"
+    ]
+  },
+  {
+    "en": "Too many props around.",
+    "zh": "周围的道具太多了。",
+    "where": [
+      "RpEquip | set:why"
+    ]
+  },
+  {
+    "en": "Something went wrong. See /xllog.",
+    "zh": "出错了，详见 /xllog。",
+    "where": [
+      "PoseRpProps | set:rpSaid"
+    ]
+  }
+]

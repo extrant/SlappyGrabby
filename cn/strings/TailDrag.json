@@ -1,0 +1,252 @@
+[
+  {
+    "en": "let go of their tail.",
+    "zh": "已松开对方的尾巴。",
+    "where": [
+      "TailDragCommand | call:TailDragStop",
+      "TailDragClicked | call:TailDragStop",
+      "UpdateTailDrag | call:TailDragStop"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] dragging {0} by the tail{1}. /slappy tail on them: let go.",
+    "zh": "[Slappy & Grabby] 正拽着 {0} 的尾巴{1}。再次对其使用 /slappy tail：松开。",
+    "holes": [
+      "dragging.Name",
+      "(dragging.Pair && !dragging.WasOn ? \" (asked - waiting for them to accept)\" : string.Empty)"
+    ],
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": " (asked - waiting for them to accept)",
+    "zh": "（已发出请求，等待对方接受）",
+    "where": [
+      "TailDragCommand | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] you aren't dragging anyone by the tail - target who to drag first.",
+    "zh": "[Slappy & Grabby] 你没有拽着任何人的尾巴，请先选中要拽的目标。",
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] you're dragging {0} by the tail already - let go of them first (/slappy tail on them).",
+    "zh": "[Slappy & Grabby] 你已经拽着 {0} 的尾巴了，请先松开（对其使用 /slappy tail）。",
+    "holes": [
+      "tailDrag.Name"
+    ],
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] the plugin is off.",
+    "zh": "[Slappy & Grabby] 插件已关闭。",
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] no dragging by the tail in a duty, PvP or GPose.",
+    "zh": "[Slappy & Grabby] 副本、PvP 和集体动作中不能拽尾巴。",
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] not from a mount.",
+    "zh": "[Slappy & Grabby] 骑乘坐骑时不能这样做。",
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] not while you carry someone (or have asked to) - put them down first.",
+    "zh": "[Slappy & Grabby] 抱着人（或已请求抱起）时不能这样做，请先放下对方。",
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] not while you're carried.",
+    "zh": "[Slappy & Grabby] 被抱着时不能这样做。",
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} is on your leash - take it off first.",
+    "zh": "[Slappy & Grabby] {0} 正系着你的牵绳，请先解下。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] you're on {0}'s leash.",
+    "zh": "[Slappy & Grabby] 你正系着 {0} 的牵绳。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] only someone with a body like yours can be dragged by the tail.",
+    "zh": "[Slappy & Grabby] 只能拽与你体型骨架相同的角色的尾巴。",
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] other players: only your pairs can be dragged by the tail.",
+    "zh": "[Slappy & Grabby] 对于其他玩家，只能拽你的配对玩家的尾巴。",
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} has Touch off for you - no hand of yours lands on them.",
+    "zh": "[Slappy & Grabby] {0} 对你关闭了“触碰”权限，你的手无法碰到对方。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] can't see {0}'s tail yet - try again in a moment.",
+    "zh": "[Slappy & Grabby] 还看不到 {0} 的尾巴，请稍后再试。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} has no tail to grab.",
+    "zh": "[Slappy & Grabby] {0} 没有可以抓的尾巴。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] too far away - stand right by them to take their tail.",
+    "zh": "[Slappy & Grabby] 太远了，请站到对方身边再抓尾巴。",
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] both your hands are busy - let go of something first.",
+    "zh": "[Slappy & Grabby] 你的双手都没空，请先松开一样东西。",
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] asked {0} - once they accept, walking off drags them along by the tail. /slappy tail on them again: never mind.",
+    "zh": "[Slappy & Grabby] 已向 {0} 发出请求，对方接受后，你走开时就会拽着对方的尾巴走。再次对其使用 /slappy tail：取消。",
+    "holes": [
+      "tailDrag.Name"
+    ],
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] you have {0} by the tail - walk off and they're dragged along behind you. /slappy tail on them again: let go.",
+    "zh": "[Slappy & Grabby] 你抓住了 {0} 的尾巴，走开时就会拽着对方跟在身后。再次对其使用 /slappy tail：松开。",
+    "holes": [
+      "tailDrag.Name"
+    ],
+    "where": [
+      "TailDragCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}: {1}",
+    "zh": "[Slappy & Grabby] {0}：{1}",
+    "holes": [
+      "drag.Name",
+      "why"
+    ],
+    "where": [
+      "TailDragStop | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}: not dragged by the tail any more.",
+    "zh": "[Slappy & Grabby] {0}：不再被拽着尾巴。",
+    "holes": [
+      "drag.Name"
+    ],
+    "where": [
+      "UpdateTailDrag | call:Say"
+    ]
+  },
+  {
+    "en": "you carry someone now - you let go of their tail.",
+    "zh": "你现在抱着人，松开了对方的尾巴。",
+    "where": [
+      "UpdateTailDrag | call:TailDragStop"
+    ]
+  },
+  {
+    "en": "too far apart - you let go of their tail.",
+    "zh": "距离太远，你松开了对方的尾巴。",
+    "where": [
+      "UpdateTailDrag | call:TailDragStop"
+    ]
+  },
+  {
+    "en": "gone - you let go of their tail.",
+    "zh": "对方不在了，你松开了对方的尾巴。",
+    "where": [
+      "UpdateTailDrag | call:TailDragStop"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} said yes - walk off and they're dragged along by the tail.",
+    "zh": "[Slappy & Grabby] {0} 同意了，走开时就会拽着对方的尾巴走。",
+    "holes": [
+      "drag.Name"
+    ],
+    "where": [
+      "UpdateTailDrag | call:Say"
+    ]
+  },
+  {
+    "en": "pulled free - you let go of their tail.",
+    "zh": "对方挣脱了，你松开了对方的尾巴。",
+    "where": [
+      "UpdateTailDrag | call:TailDragStop"
+    ]
+  },
+  {
+    "en": "said no - you let go of their tail.",
+    "zh": "对方拒绝了，你松开了对方的尾巴。",
+    "where": [
+      "UpdateTailDrag | call:TailDragStop"
+    ]
+  },
+  {
+    "en": "didn't answer - you let go of their tail.",
+    "zh": "对方没有回应，你松开了对方的尾巴。",
+    "where": [
+      "UpdateTailDrag | call:TailDragStop"
+    ]
+  }
+]

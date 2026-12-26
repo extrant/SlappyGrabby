@@ -1,0 +1,79 @@
+[
+  {
+    "en": "Knee",
+    "zh": "膝盖",
+    "where": [
+      "ElbowHandle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "The foot stays.",
+    "zh": "脚保持不动。",
+    "where": [
+      "ElbowHandle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Swing",
+    "zh": "摆动",
+    "where": [
+      "ElbowHandle | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "ElbowHandle | tuple"
+    ]
+  },
+  {
+    "en": "Back to automatic",
+    "zh": "恢复自动",
+    "where": [
+      "ElbowHandle | tuple"
+    ]
+  },
+  {
+    "en": "Double-click",
+    "zh": "双击",
+    "where": [
+      "ElbowHandle | tuple"
+    ]
+  },
+  {
+    "en": "Mirror other leg",
+    "zh": "镜像到另一条腿",
+    "where": [
+      "ElbowHandle | tuple"
+    ]
+  },
+  {
+    "en": "Ctrl",
+    "zh": null,
+    "where": [
+      "ElbowHandle | tuple"
+    ]
+  },
+  {
+    "en": "Elbow",
+    "zh": "手肘",
+    "where": [
+      "ElbowHandle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "The hand stays.",
+    "zh": "手保持不动。",
+    "where": [
+      "ElbowHandle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Mirror other elbow",
+    "zh": "镜像到另一侧手肘",
+    "where": [
+      "ElbowHandle | tuple"
+    ]
+  }
+]

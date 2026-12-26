@@ -1,0 +1,120 @@
+[
+  {
+    "en": "Too far away.",
+    "zh": "太远了。",
+    "where": [
+      "RpTossAims | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Not that way.",
+    "zh": "不能朝那个方向。",
+    "where": [
+      "RpTossAims | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Toss it there",
+    "zh": "丢到那里",
+    "where": [
+      "RpTossAims | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "RpTossAims | tuple"
+    ]
+  },
+  {
+    "en": "Never mind",
+    "zh": "算了",
+    "where": [
+      "RpTossAims | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "RpTossAims | tuple"
+    ]
+  },
+  {
+    "en": "Burns for",
+    "zh": "燃烧时长",
+    "where": [
+      "RpBurnSettings | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "{0} min",
+    "zh": "{0} 分钟",
+    "holes": [
+      "minutes:0.#"
+    ],
+    "where": [
+      "RpBurnSettings | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "A cigarette that's left to itself. Drags make it quicker, a cigar lasts three and a half times as long.",
+    "zh": "一支香烟放着不抽能烧多久。抽吸会烧得更快，雪茄能烧三倍半的时间。",
+    "where": [
+      "RpBurnSettings | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Stays for",
+    "zh": "留存时间",
+    "where": [
+      "RpBurnSettings | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "{0} s",
+    "zh": "{0} 秒",
+    "holes": [
+      "stays:0"
+    ],
+    "where": [
+      "RpBurnSettings | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "How long a tossed one lies there before it's gone.",
+    "zh": "丢掉的烟在地上留多久才消失。",
+    "where": [
+      "RpBurnSettings | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Toss when done",
+    "zh": "抽完就丢",
+    "where": [
+      "RpBurnSettings | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Burnt all the way down, it's tossed by itself.",
+    "zh": "烧到底时自动丢掉。",
+    "where": [
+      "RpBurnSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "In my packs",
+    "zh": "烟盒取出的也会",
+    "where": [
+      "RpBurnSettings | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "What you take out of a pack or a cigar box burns down too.",
+    "zh": "从烟盒或雪茄盒里拿出来的也会逐渐燃尽。",
+    "where": [
+      "RpBurnSettings | call:PluginTip.Text"
+    ]
+  }
+]

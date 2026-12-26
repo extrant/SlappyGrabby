@@ -1,0 +1,206 @@
+[
+  {
+    "en": "DPS###GrabbySlappyDpsWindow",
+    "zh": null,
+    "where": [
+      "DpsWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Configure Holes###GrabbySlappyDpsConfig",
+    "zh": "穴设置###GrabbySlappyDpsConfig",
+    "where": [
+      "DpsConfigWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Test Toy",
+    "zh": "测试玩具",
+    "where": [
+      "Draw | set:toyLabel"
+    ]
+  },
+  {
+    "en": "See-through",
+    "zh": "半透明",
+    "where": [
+      "Draw | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Your character drawn see-through to place the spots - on your screen only, while this window's open",
+    "zh": "半透明显示你的角色，方便设置位置。仅在你的屏幕上、且此窗口打开时有效",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "holetoy",
+    "zh": null,
+    "where": [
+      "Draw | call:SettingsWindow.ToyButton"
+    ]
+  },
+  {
+    "en": "Put the test toy away",
+    "zh": "收起测试玩具",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "A pink toy of your own, on your screen only, going in and out by itself - you react to it as to a pair's",
+    "zh": "你自己的粉色玩具，仅在你的屏幕上显示，会自动进出；你对它的反应与对配对玩家时相同",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Test Toy###holetoysettings",
+    "zh": "测试玩具###holetoysettings",
+    "where": [
+      "Draw | call:SettingsWindow.DpsHazardHeader"
+    ]
+  },
+  {
+    "en": "Back / forward",
+    "zh": "前后",
+    "where": [
+      "DrawAlignDrawer | call:ImGui.CalcTextSize",
+      "DrawAlignDrawer | call:Row"
+    ]
+  },
+  {
+    "en": "Align nudge",
+    "zh": "对位微调",
+    "where": [
+      "DrawAlignDrawer | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Moves and turns the actor whose settings are shown (none picked: you) - on top of where auto align put it, if it did.",
+    "zh": "移动和旋转当前显示其设置的角色（未选择时为你自己），在自动对位的位置（如有）基础上调整。",
+    "where": [
+      "DrawAlignDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Moves and turns you a little - on top of where auto align put you, if it did.",
+    "zh": "稍微移动和旋转你自己，在自动对位的位置（如有）基础上调整。",
+    "where": [
+      "DrawAlignDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "For while you're in a DPS.",
+    "zh": "在你进行 DPS 时使用。",
+    "where": [
+      "DrawAlignDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Reset",
+    "zh": "重置",
+    "where": [
+      "DrawAlignDrawer | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Reset##alignnudge",
+    "zh": "重置##alignnudge",
+    "where": [
+      "DrawAlignDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Drag left or right to adjust.",
+    "zh": "左右拖动以调整。",
+    "where": [
+      "Row | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Faster",
+    "zh": "更快",
+    "where": [
+      "Row | tuple"
+    ]
+  },
+  {
+    "en": "Shift + Drag",
+    "zh": "Shift + 拖动",
+    "where": [
+      "Row | tuple"
+    ]
+  },
+  {
+    "en": "Finer",
+    "zh": "更精细",
+    "where": [
+      "Row | tuple"
+    ]
+  },
+  {
+    "en": "Alt + Drag",
+    "zh": "Alt + 拖动",
+    "where": [
+      "Row | tuple"
+    ]
+  },
+  {
+    "en": "Type a number",
+    "zh": "输入数值",
+    "where": [
+      "Row | tuple"
+    ]
+  },
+  {
+    "en": "Ctrl + LMB",
+    "zh": "Ctrl + 左键",
+    "where": [
+      "Row | tuple"
+    ]
+  },
+  {
+    "en": "Down / up",
+    "zh": "上下",
+    "where": [
+      "DrawAlignDrawer | call:Row"
+    ]
+  },
+  {
+    "en": "Left / right",
+    "zh": "左右",
+    "where": [
+      "DrawAlignDrawer | call:Row"
+    ]
+  },
+  {
+    "en": "Turn",
+    "zh": "水平旋转",
+    "where": [
+      "DrawAlignDrawer | call:Row"
+    ]
+  },
+  {
+    "en": "%.1f deg",
+    "zh": "%.1f°",
+    "where": [
+      "DrawAlignDrawer | call:Row"
+    ]
+  },
+  {
+    "en": "Put the align nudge away",
+    "zh": "收起对位微调",
+    "where": [
+      "DrawAlignDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Align nudge: move or turn yourself a little in a DPS",
+    "zh": "对位微调：在 DPS 中稍微移动或旋转你自己",
+    "where": [
+      "DrawAlignDrawer | call:PluginTip.Text"
+    ]
+  }
+]

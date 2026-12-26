@@ -1,0 +1,187 @@
+[
+  {
+    "en": "Settings",
+    "zh": "设置",
+    "where": [
+      "DrawPhoneToolbar | call:ImGui.CalcTextSize",
+      "DrawPhoneToolbar | call:PhoneLabelled"
+    ]
+  },
+  {
+    "en": "R",
+    "zh": "右",
+    "where": [
+      "DrawPhoneToolbar | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "L",
+    "zh": "左",
+    "where": [
+      "DrawPhoneToolbar | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "Switch the hand holding the phone.",
+    "zh": "更换拿手机的手。",
+    "where": [
+      "DrawPhoneToolbar | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Your other hand is holding someone. Let go to switch hands.",
+    "zh": "你的另一只手正抓着别人。松开后才能换手。",
+    "where": [
+      "DrawPhoneToolbar | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Selfie",
+    "zh": "自拍",
+    "where": [
+      "DrawPhoneToolbar | switch"
+    ]
+  },
+  {
+    "en": "Back",
+    "zh": "后置",
+    "where": [
+      "DrawPhoneToolbar | switch"
+    ]
+  },
+  {
+    "en": "Me",
+    "zh": "自己",
+    "where": [
+      "DrawPhoneToolbar | switch"
+    ]
+  },
+  {
+    "en": "Drag to orbit. Scroll to bring the phone closer or further - on the stick, to change its length.{0}",
+    "zh": "拖动可环绕。滚动滚轮让手机靠近或远离；使用自拍杆时则改变杆长。{0}",
+    "holes": [
+      "(config.PhoneAimKey == 0 ? \"\" : $\"\\nHold {ComboLabel(config.PhoneAimKey)} to aim or tap to center.\")"
+    ],
+    "where": [
+      "DrawPhoneToolbar | switch"
+    ]
+  },
+  {
+    "en": "\nHold {0} to aim or tap to center.",
+    "zh": "\n按住 {0} 瞄准，轻按则回正。",
+    "holes": [
+      "ComboLabel(config.PhoneAimKey)"
+    ],
+    "where": [
+      "DrawPhoneToolbar | switch"
+    ]
+  },
+  {
+    "en": "Look through the rear lens. Scroll to zoom.",
+    "zh": "通过后置镜头取景。滚动滚轮缩放。",
+    "where": [
+      "DrawPhoneToolbar | switch"
+    ]
+  },
+  {
+    "en": "See yourself holding the phone.",
+    "zh": "看到自己拿着手机的样子。",
+    "where": [
+      "DrawPhoneToolbar | switch"
+    ]
+  },
+  {
+    "en": "Next camera",
+    "zh": "下一个镜头",
+    "where": [
+      "DrawPhoneToolbar | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawPhoneToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Last camera",
+    "zh": "上一个镜头",
+    "where": [
+      "DrawPhoneToolbar | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DrawPhoneToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Group",
+    "zh": "合照",
+    "where": [
+      "DrawPhoneToolbar | call:PhoneLabelled"
+    ]
+  },
+  {
+    "en": "People around: have them look at the camera. Only you see it.",
+    "zh": "周围的人：让他们看向镜头。只有你自己能看到。",
+    "where": [
+      "DrawPhoneToolbar | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Reset",
+    "zh": "重置",
+    "where": [
+      "DrawPhoneToolbar | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "Reset the camera: its angle, distance, zoom and framing.",
+    "zh": "重置镜头：角度、距离、缩放和构图。",
+    "where": [
+      "DrawPhoneToolbar | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Grid",
+    "zh": "网格",
+    "where": [
+      "DrawPhoneToolbar | call:PhoneLabelled"
+    ]
+  },
+  {
+    "en": "Put the phone away",
+    "zh": "收起手机",
+    "where": [
+      "DrawPhoneToolbar | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "%.1fx",
+    "zh": null,
+    "where": [
+      "DrawPhoneZoom | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Zoom. Right-click for 1x.",
+    "zh": "缩放。右键恢复为 1x。",
+    "where": [
+      "DrawPhoneZoom | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "{0}x",
+    "zh": null,
+    "holes": [
+      "mark:0"
+    ],
+    "where": [
+      "DrawPhoneZoom | set:text"
+    ]
+  }
+]

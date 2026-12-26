@@ -1,0 +1,150 @@
+[
+  {
+    "en": "Hand lock",
+    "zh": "手部锁定",
+    "where": [
+      "LockNote | new:"
+    ]
+  },
+  {
+    "en": "Hand lock on",
+    "zh": "手部锁定已开启",
+    "where": [
+      "LockNote | new:"
+    ]
+  },
+  {
+    "en": "to let go",
+    "zh": "松开",
+    "where": [
+      "LockNote | new:"
+    ]
+  },
+  {
+    "en": "Your hands keep holding.\nPress [{{0}}] to let go.",
+    "zh": "你的双手会一直抓着。\n按 [{{0}}] 松开。",
+    "where": [
+      "LockNote | new:"
+    ]
+  },
+  {
+    "en": "Hand lock off",
+    "zh": "手部锁定已关闭",
+    "where": [
+      "LockNote | new:"
+    ]
+  },
+  {
+    "en": "Your hands let go.\nPress [{{0}}] to lock them again.",
+    "zh": "你的双手已松开。\n按 [{{0}}] 重新锁定。",
+    "where": [
+      "LockNote | new:"
+    ]
+  },
+  {
+    "en": "Mirror hands",
+    "zh": "双手镜像",
+    "where": [
+      "MirrorNote | new:"
+    ]
+  },
+  {
+    "en": "Mirror hands on",
+    "zh": "双手镜像已开启",
+    "where": [
+      "MirrorNote | new:"
+    ]
+  },
+  {
+    "en": "to turn off",
+    "zh": "关闭",
+    "where": [
+      "MirrorNote | new:"
+    ]
+  },
+  {
+    "en": "Group grabs: one side up, one down.\nPress [{{0}}] to turn it off.",
+    "zh": "双侧抓握：一侧向上，一侧向下。\n按 [{{0}}] 关闭。",
+    "where": [
+      "MirrorNote | new:"
+    ]
+  },
+  {
+    "en": "Mirror hands off",
+    "zh": "双手镜像已关闭",
+    "where": [
+      "MirrorNote | new:"
+    ]
+  },
+  {
+    "en": "Group grabs: both sides the same way.\nPress [{{0}}] to turn it on.",
+    "zh": "双侧抓握：两侧方向相同。\n按 [{{0}}] 开启。",
+    "where": [
+      "MirrorNote | new:"
+    ]
+  },
+  {
+    "en": "Drag the preview to move the notes",
+    "zh": "拖动预览即可移动提示",
+    "where": [
+      "MoveNotes | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Done",
+    "zh": "完成",
+    "where": [
+      "MoveNotes | call:SettingsWindow.ActionTile"
+    ]
+  },
+  {
+    "en": "Reset position",
+    "zh": "重置位置",
+    "where": [
+      "MoveNotes | call:SettingsWindow.ActionTile"
+    ]
+  },
+  {
+    "en": "The width of this text will decide the width",
+    "zh": null,
+    "where": [
+      "ToastWidthText | set:ToastWidthText"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby: {0}",
+    "zh": "Slappy & Grabby：{0}",
+    "holes": [
+      "note.Name"
+    ],
+    "where": [
+      "SetNoteBar | call:DtrBar.Get"
+    ]
+  },
+  {
+    "en": "{0}: {1}. Click to turn {2}.",
+    "zh": "{0}：{1}。点击{2}。",
+    "holes": [
+      "note.Name",
+      "(on ? \"on\" : \"off\")",
+      "(on ? \"off\" : \"on\")"
+    ],
+    "where": [
+      "SetNoteBar | set:tip"
+    ]
+  },
+  {
+    "en": "on",
+    "zh": "开启",
+    "where": [
+      "SetNoteBar | hole"
+    ]
+  },
+  {
+    "en": "off",
+    "zh": "关闭",
+    "where": [
+      "SetNoteBar | hole"
+    ]
+  }
+]

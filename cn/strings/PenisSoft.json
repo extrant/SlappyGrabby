@@ -1,0 +1,44 @@
+[
+  {
+    "en": "Natural",
+    "zh": null,
+    "where": [
+      "SwingProfiles | new:"
+    ]
+  },
+  {
+    "en": "Heavy",
+    "zh": null,
+    "where": [
+      "SwingProfiles | new:"
+    ]
+  },
+  {
+    "en": "Bouncy",
+    "zh": null,
+    "where": [
+      "SwingProfiles | new:"
+    ]
+  },
+  {
+    "en": "Tight",
+    "zh": null,
+    "where": [
+      "SwingProfiles | new:"
+    ]
+  },
+  {
+    "en": "Floppy",
+    "zh": null,
+    "where": [
+      "SwingProfiles | new:"
+    ]
+  },
+  {
+    "en": "Old (floaty)",
+    "zh": null,
+    "where": [
+      "SwingProfiles | new:"
+    ]
+  }
+]

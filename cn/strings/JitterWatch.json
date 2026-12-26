@@ -1,0 +1,52 @@
+[
+  {
+    "en": " | {0}: hips {1},{2},{3} q {4},{5},{6},{7}{8} kosi q {9},{10},{11},{12}{13} knee {14},{15},{16}{17} ankle {18},{19},{20}{21} kneeR {22},{23},{24} ankleR {25},{26},{27} handL {28},{29},{30} handR {31},{32},{33}",
+    "zh": null,
+    "holes": [
+      "stage",
+      "hAt.X:0.000",
+      "hAt.Y:0.000",
+      "hAt.Z:0.000",
+      "hTurn.X:0.000",
+      "hTurn.Y:0.000",
+      "hTurn.Z:0.000",
+      "hTurn.W:0.000",
+      "Kept(hara)",
+      "kTurn.X:0.000",
+      "kTurn.Y:0.000",
+      "kTurn.Z:0.000",
+      "kTurn.W:0.000",
+      "Kept(kosi)",
+      "kAt.X:0.000",
+      "kAt.Y:0.000",
+      "kAt.Z:0.000",
+      "Kept(knee)",
+      "aAt.X:0.000",
+      "aAt.Y:0.000",
+      "aAt.Z:0.000",
+      "Kept(ankle)",
+      "krAt.X:0.000",
+      "krAt.Y:0.000",
+      "krAt.Z:0.000",
+      "arAt.X:0.000",
+      "arAt.Y:0.000",
+      "arAt.Z:0.000",
+      "hlAt.X:0.000",
+      "hlAt.Y:0.000",
+      "hlAt.Z:0.000",
+      "hrAt.X:0.000",
+      "hrAt.Y:0.000",
+      "hrAt.Z:0.000"
+    ],
+    "where": [
+      "LegTrace | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "C+ ",
+    "zh": null,
+    "where": [
+      "WatchLegs | set:track.Posed"
+    ]
+  }
+]

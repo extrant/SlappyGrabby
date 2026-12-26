@@ -1,0 +1,516 @@
+[
+  {
+    "en": "Adjust value",
+    "zh": "调整数值",
+    "where": [
+      "PanelSlider | tuple",
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "PanelSlider | tuple",
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Reset to default",
+    "zh": "恢复默认",
+    "where": [
+      "PanelSlider | tuple",
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "PanelSlider | tuple",
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Reset",
+    "zh": "重置",
+    "where": [
+      "PanelReset | call:OptionsWindow.ToolButton",
+      "ColourRow | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Left",
+    "zh": "左",
+    "where": [
+      "SideNames | set:SideNames"
+    ]
+  },
+  {
+    "en": "Right",
+    "zh": "右",
+    "where": [
+      "SideNames | set:SideNames"
+    ]
+  },
+  {
+    "en": "{0}: empty",
+    "zh": "{0}：空",
+    "holes": [
+      "side"
+    ],
+    "where": [
+      "HandLabels | set:all[0]"
+    ]
+  },
+  {
+    "en": "Toys (Experimental)###GrabbySlappyToybox",
+    "zh": "玩具（实验性）###GrabbySlappyToybox",
+    "where": [
+      "ToyboxWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Not for Lalafell.",
+    "zh": "拉拉菲尔族不可用。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Turn DPS on to use toys.",
+    "zh": "开启 DPS 后才能使用玩具。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Right: Hitachi Wand",
+    "zh": "右：Hitachi 按摩棒",
+    "where": [
+      "DrawBody | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Pick a toy for it below.",
+    "zh": "在下方为这只手选一个玩具。",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Select hand",
+    "zh": "选择这只手",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Drag the hand to move it.\nPush the toy in by hand, or start Motion.",
+    "zh": "拖动手来移动它。\n用手推入玩具，或启动“抽动”。",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Put down",
+    "zh": "放下",
+    "where": [
+      "DrawBody | tuple",
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Toys",
+    "zh": "玩具",
+    "where": [
+      "DrawBody | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Hold in left hand",
+    "zh": "用左手拿",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Hold in right hand",
+    "zh": "用右手拿",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Put down from the other hand",
+    "zh": "从另一只手放下",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Hold in the other hand",
+    "zh": "用另一只手拿",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "L R",
+    "zh": "左 右",
+    "where": [
+      "DrawBody | set:label"
+    ]
+  },
+  {
+    "en": "L",
+    "zh": "左",
+    "where": [
+      "DrawBody | set:label"
+    ]
+  },
+  {
+    "en": "R",
+    "zh": "右",
+    "where": [
+      "DrawBody | set:label"
+    ]
+  },
+  {
+    "en": "Colour",
+    "zh": "颜色",
+    "where": [
+      "DrawBody | call:PanelLabel"
+    ]
+  },
+  {
+    "en": "Body",
+    "zh": "主体",
+    "where": [
+      "DrawBody | call:Swatch"
+    ]
+  },
+  {
+    "en": "Size",
+    "zh": "大小",
+    "where": [
+      "DrawBody | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Vibration",
+    "zh": "振动",
+    "where": [
+      "DrawBody | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Off",
+    "zh": "关闭",
+    "where": [
+      "DrawBody | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "How hard it buzzes.",
+    "zh": "振动的强度。",
+    "where": [
+      "DrawBody | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Body tremble",
+    "zh": "身体颤抖",
+    "where": [
+      "DrawBody | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "How much your body trembles with a toy on it.\nShared with the toy remote.",
+    "zh": "玩具作用在你身上时，身体颤抖的程度。\n与玩具遥控器共用此设置。",
+    "where": [
+      "DrawBody | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Length",
+    "zh": "长度",
+    "where": [
+      "DrawBody | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Width",
+    "zh": "宽度",
+    "where": [
+      "DrawBody | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Motion",
+    "zh": "抽动",
+    "where": [
+      "DrawBody | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Stop",
+    "zh": "停止",
+    "where": [
+      "DrawBody | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Start",
+    "zh": "开始",
+    "where": [
+      "DrawBody | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Strokes into the nearest spot in reach: yours, a pair's who allows it, or an NPC's.\nDrag the hand to change the angle and depth. Rotate it to bend the toy.",
+    "zh": "对可触及范围内最近的部位抽动：你自己的、允许你这样做的配对玩家的，或 NPC 的。\n拖动手可改变角度和深度。旋转手可弯曲玩具。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "The wand has no strokes. Hold it against someone.",
+    "zh": "按摩棒没有抽动动作。把它贴在某人身上即可。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Hold a toy first.",
+    "zh": "请先拿起一个玩具。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Key: Toggle",
+    "zh": "按键：切换",
+    "where": [
+      "DrawBody | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Key: Hold",
+    "zh": "按键：按住",
+    "where": [
+      "DrawBody | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Hold: on while the key's held.\nToggle: press once on, once off.",
+    "zh": "按住：按住按键期间生效。\n切换：按一次开启，再按一次关闭。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Shortcut",
+    "zh": "快捷键",
+    "where": [
+      "DrawBody | call:PanelLabel"
+    ]
+  },
+  {
+    "en": "Clear shortcut",
+    "zh": "清除快捷键",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Pattern",
+    "zh": "模式",
+    "where": [
+      "DrawBody | call:PanelLabel"
+    ]
+  },
+  {
+    "en": "Speed",
+    "zh": "速度",
+    "where": [
+      "DrawBody | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "%.0f / min",
+    "zh": "%.0f 次/分",
+    "where": [
+      "DrawBody | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Depth",
+    "zh": "深度",
+    "where": [
+      "DrawBody | call:PanelLabel",
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Min %.2f",
+    "zh": "最小 %.2f",
+    "where": [
+      "DrawBody | call:ImGui.DragFloatRange2"
+    ]
+  },
+  {
+    "en": "Max %.2f",
+    "zh": "最大 %.2f",
+    "where": [
+      "DrawBody | call:ImGui.DragFloatRange2"
+    ]
+  },
+  {
+    "en": "How far out and how far in each stroke goes.\nDragging the hand closer or further moves both.",
+    "zh": "每次抽动退出和插入的程度。\n把手拉近或推远会同时改变两者。",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Reset position",
+    "zh": "重置位置",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Put the left hand back where it comes.",
+    "zh": "把左手放回原来的位置。",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Put the right hand back where it comes.",
+    "zh": "把右手放回原来的位置。",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Put down what's in both hands.",
+    "zh": "放下双手拿着的东西。",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Change colour",
+    "zh": "更改颜色",
+    "where": [
+      "Swatch | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Pale",
+    "zh": "苍白",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Fair",
+    "zh": "白皙",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Tan",
+    "zh": "小麦色",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Brown",
+    "zh": "棕色",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Dark",
+    "zh": "深色",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Light pink",
+    "zh": "淡粉",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Hot pink",
+    "zh": "艳粉",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Purple",
+    "zh": "紫色",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "White",
+    "zh": "白色",
+    "where": [
+      "Presets | tuple"
+    ]
+  },
+  {
+    "en": "Custom colour",
+    "zh": "自定义颜色",
+    "where": [
+      "ColourRow | call:ImGuiComponents.ColorPickerWithPalette"
+    ]
+  },
+  {
+    "en": "Reset colour",
+    "zh": "重置颜色",
+    "where": [
+      "ColourRow | call:OptionsWindow.ToolButton"
+    ]
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "en": "Drag it where you want it. Right-click for its height.",
+    "zh": "拖到你想放的位置。右键可调整高度。",
+    "where": [
+      "RpSetUp | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Drag it where you want it. Near a wall it hangs itself up.",
+    "zh": "拖到你想放的位置。靠近墙壁会自动挂上。",
+    "where": [
+      "RpSetUp | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Take my darts out",
+    "zh": "取下我的飞镖",
+    "where": [
+      "RpStandMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Colours",
+    "zh": "配色",
+    "where": [
+      "RpStandMenu | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "Pass to {0}",
+    "zh": "传给 {0}",
+    "holes": [
+      "RpFirstName(goal.Who)"
+    ],
+    "where": [
+      "RpPlayTip | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "RpPlayTip | tuple"
+    ]
+  },
+  {
+    "en": "Never mind",
+    "zh": "算了",
+    "where": [
+      "RpPlayTip | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "RpPlayTip | tuple"
+    ]
+  },
+  {
+    "en": "At them",
+    "zh": "砸向对方",
+    "where": [
+      "RpPlayTip | tuple"
+    ]
+  },
+  {
+    "en": "Shift + LMB",
+    "zh": "Shift + 左键",
+    "where": [
+      "RpPlayTip | tuple"
+    ]
+  },
+  {
+    "en": "Shoot",
+    "zh": "投篮",
+    "where": [
+      "RpPlayTip | tuple"
+    ]
+  },
+  {
+    "en": "Throw",
+    "zh": "投掷",
+    "where": [
+      "RpPlayTip | tuple"
+    ]
+  },
+  {
+    "en": "{0} at {1}",
+    "zh": "把{0}扔向 {1}",
+    "holes": [
+      "name",
+      "RpFirstName(them)"
+    ],
+    "where": [
+      "RpPlayTip | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Dunk!",
+    "zh": "扣篮！",
+    "where": [
+      "RpScored | call:RpShoutAt"
+    ]
+  },
+  {
+    "en": "Swish! ",
+    "zh": "空心！",
+    "where": [
+      "RpScored | call:RpShoutAt"
+    ]
+  },
+  {
+    "en": "3 points",
+    "zh": "3 分",
+    "where": [
+      "RpScored | call:RpShoutAt"
+    ]
+  },
+  {
+    "en": "2 points",
+    "zh": "2 分",
+    "where": [
+      "RpScored | call:RpShoutAt"
+    ]
+  },
+  {
+    "en": "{0} in a row",
+    "zh": "连进 {0} 球",
+    "holes": [
+      "rpRow"
+    ],
+    "where": [
+      "RpScored | call:RpShoutAt"
+    ]
+  },
+  {
+    "en": "Total {0}",
+    "zh": "合计 {0}",
+    "holes": [
+      "round.Points.Sum()"
+    ],
+    "where": [
+      "RpRound | call:RpShoutAt"
+    ]
+  },
+  {
+    "en": "Missed",
+    "zh": "没中",
+    "where": [
+      "RpDartIn | call:RpShoutAt"
+    ]
+  },
+  {
+    "en": "That was three. Click the board for the next ones.",
+    "zh": "三镖投完了。点击镖盘再来一轮。",
+    "where": [
+      "RpDartNext | tuple"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "en": "nothing worn follows it",
+    "zh": null,
+    "where": [
+      "BulgeBoneWorn | set:why"
+    ]
+  },
+  {
+    "en": "{0} spots follow it, {1} of them by clothes that don't, {2} by skin that doesn't",
+    "zh": null,
+    "holes": [
+      "spots",
+      "covered",
+      "torn"
+    ],
+    "where": [
+      "BulgeBoneWorn | set:why"
+    ]
+  }
+]

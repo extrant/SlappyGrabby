@@ -1,0 +1,37 @@
+[
+  {
+    "en": "Hold to aim. Drag while holding to turn the camera.",
+    "zh": "按住以瞄准。按住并拖动可转动镜头。",
+    "where": [
+      "DrawPhoneStick | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Aim selfie",
+    "zh": "自拍瞄准",
+    "where": [
+      "DrawAimNote | set:title"
+    ]
+  },
+  {
+    "en": "Press keys... (Esc: cancel)",
+    "zh": "请按键…（Esc：取消）",
+    "where": [
+      "DrawAimNote | set:key"
+    ]
+  },
+  {
+    "en": "None",
+    "zh": "无",
+    "where": [
+      "DrawAimNote | set:key"
+    ]
+  },
+  {
+    "en": "Click to set the key.",
+    "zh": "点击设置按键。",
+    "where": [
+      "DrawAimNote | call:PluginTip.Text"
+    ]
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "en": "At your side",
+    "zh": "垂在身侧",
+    "where": [
+      "RpBookPoses | set:RpBookPoses",
+      "RpBookPoses | set:RpSoapPoses"
+    ]
+  },
+  {
+    "en": "Against your chest",
+    "zh": "抱在胸前",
+    "where": [
+      "RpBookPoses | set:RpBookPoses"
+    ]
+  },
+  {
+    "en": "Open",
+    "zh": "翻开",
+    "where": [
+      "RpBookPoses | set:RpBookPoses"
+    ]
+  },
+  {
+    "en": "In your hand",
+    "zh": "拿在手里",
+    "where": [
+      "RpBookPoses | set:RpSoapPoses"
+    ]
+  },
+  {
+    "en": "Shut, held by its spine.",
+    "zh": "合上，握着书脊。",
+    "where": [
+      "RpBookTips | set:RpBookTips"
+    ]
+  },
+  {
+    "en": "Shut, held close.",
+    "zh": "合上，紧抱着。",
+    "where": [
+      "RpBookTips | set:RpBookTips"
+    ]
+  },
+  {
+    "en": "On your hand, your thumb in the fold.",
+    "zh": "托在手上，拇指压着书缝。",
+    "where": [
+      "RpBookTips | set:RpBookTips"
+    ]
+  },
+  {
+    "en": "In front of you.",
+    "zh": "举在身前。",
+    "where": [
+      "RpBookTips | set:RpSoapTips"
+    ]
+  },
+  {
+    "en": "Hanging down.",
+    "zh": "手臂自然垂下。",
+    "where": [
+      "RpBookTips | set:RpSoapTips"
+    ]
+  },
+  {
+    "en": "Cover",
+    "zh": "封面",
+    "where": [
+      "RpBookDyes | set:RpBookDyes"
+    ]
+  },
+  {
+    "en": "Lettering",
+    "zh": "文字",
+    "where": [
+      "RpBookDyes | set:RpBookDyes",
+      "RpBookDyes | set:RpSoapDyes"
+    ]
+  },
+  {
+    "en": "Inside and ribbon",
+    "zh": "内页与书签带",
+    "where": [
+      "RpBookDyes | set:RpBookDyes"
+    ]
+  },
+  {
+    "en": "Page edges",
+    "zh": "书口",
+    "where": [
+      "RpBookDyes | set:RpBookDyes"
+    ]
+  },
+  {
+    "en": "Bottle",
+    "zh": "瓶身",
+    "where": [
+      "RpBookDyes | set:RpSoapDyes"
+    ]
+  },
+  {
+    "en": "Lid and wand",
+    "zh": "瓶盖与泡泡棒",
+    "where": [
+      "RpBookDyes | set:RpSoapDyes"
+    ]
+  },
+  {
+    "en": "Label",
+    "zh": "标签",
+    "where": [
+      "RpBookDyes | set:RpSoapDyes"
+    ]
+  },
+  {
+    "en": "Night blue",
+    "zh": "夜蓝",
+    "where": [
+      "RpNovelSets | tuple"
+    ]
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "RpNovelSets | tuple",
+      "RpLettersSets | tuple"
+    ]
+  },
+  {
+    "en": "Forest",
+    "zh": "森林绿",
+    "where": [
+      "RpNovelSets | tuple"
+    ]
+  },
+  {
+    "en": "Black and gold",
+    "zh": "黑金",
+    "where": [
+      "RpNovelSets | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "RpNovelSets | tuple",
+      "RpSoapSets | tuple",
+      "RpLollySets | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "RpNovelSets | tuple",
+      "RpLettersSets | tuple",
+      "RpSoapSets | tuple"
+    ]
+  },
+  {
+    "en": "Cream",
+    "zh": "米白",
+    "where": [
+      "RpNovelSets | tuple"
+    ]
+  },
+  {
+    "en": "Mint",
+    "zh": "薄荷绿",
+    "where": [
+      "RpNovelSets | tuple",
+      "RpSoapSets | tuple"
+    ]
+  },
+  {
+    "en": "Leather",
+    "zh": "皮革棕",
+    "where": [
+      "RpTomeSets | tuple"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "RpTomeSets | tuple",
+      "RpLettersSets | tuple",
+      "RpSoapSets | tuple"
+    ]
+  },
+  {
+    "en": "Moss",
+    "zh": "苔绿",
+    "where": [
+      "RpTomeSets | tuple"
+    ]
+  },
+  {
+    "en": "Night",
+    "zh": "夜色",
+    "where": [
+      "RpTomeSets | tuple"
+    ]
+  },
+  {
+    "en": "Blood",
+    "zh": "血红",
+    "where": [
+      "RpTomeSets | tuple"
+    ]
+  },
+  {
+    "en": "Bone",
+    "zh": "骨白",
+    "where": [
+      "RpTomeSets | tuple"
+    ]
+  },
+  {
+    "en": "Violet",
+    "zh": "紫罗兰",
+    "where": [
+      "RpTomeSets | tuple"
+    ]
+  },
+  {
+    "en": "Rose",
+    "zh": "玫瑰红",
+    "where": [
+      "RpLettersSets | tuple"
+    ]
+  },
+  {
+    "en": "Snow",
+    "zh": "雪白",
+    "where": [
+      "RpLettersSets | tuple"
+    ]
+  },
+  {
+    "en": "Winter blue",
+    "zh": "冬日蓝",
+    "where": [
+      "RpLettersSets | tuple"
+    ]
+  },
+  {
+    "en": "Peach",
+    "zh": "蜜桃",
+    "where": [
+      "RpLettersSets | tuple"
+    ]
+  },
+  {
+    "en": "Blue and pink",
+    "zh": "蓝粉",
+    "where": [
+      "RpSoapSets | tuple"
+    ]
+  },
+  {
+    "en": "Lemon",
+    "zh": "柠檬",
+    "where": [
+      "RpSoapSets | tuple",
+      "RpLollySets | tuple"
+    ]
+  },
+  {
+    "en": "Green",
+    "zh": "绿色",
+    "where": [
+      "RpSoapSets | tuple"
+    ]
+  },
+  {
+    "en": "Lollipop",
+    "zh": "糖球",
+    "where": [
+      "RpLollyDyes | set:RpLollyDyes"
+    ]
+  },
+  {
+    "en": "Stick",
+    "zh": "棒子",
+    "where": [
+      "RpLollyDyes | set:RpLollyDyes"
+    ]
+  },
+  {
+    "en": "Cherry",
+    "zh": "樱桃",
+    "where": [
+      "RpLollySets | tuple"
+    ]
+  },
+  {
+    "en": "Orange",
+    "zh": "香橙",
+    "where": [
+      "RpLollySets | tuple"
+    ]
+  },
+  {
+    "en": "Apple",
+    "zh": "苹果",
+    "where": [
+      "RpLollySets | tuple"
+    ]
+  },
+  {
+    "en": "Blueberry",
+    "zh": "蓝莓",
+    "where": [
+      "RpLollySets | tuple"
+    ]
+  },
+  {
+    "en": "Grape",
+    "zh": "葡萄",
+    "where": [
+      "RpLollySets | tuple"
+    ]
+  },
+  {
+    "en": "Cola",
+    "zh": "可乐",
+    "where": [
+      "RpLollySets | tuple"
+    ]
+  },
+  {
+    "en": "Milk",
+    "zh": "牛奶",
+    "where": [
+      "RpLollySets | tuple"
+    ]
+  }
+]

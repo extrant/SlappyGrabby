@@ -1,0 +1,167 @@
+[
+  {
+    "en": "Type a message.",
+    "zh": "请输入文字。",
+    "where": [
+      "Made | tuple"
+    ]
+  },
+  {
+    "en": "It has a character Honorific doesn't take.",
+    "zh": "含有 Honorific 不接受的字符。",
+    "where": [
+      "Made | tuple"
+    ]
+  },
+  {
+    "en": "{0} characters. Honorific takes up to {1}.",
+    "zh": "{0} 个字符。Honorific 最多允许 {1} 个。",
+    "holes": [
+      "title.Length",
+      "Longest"
+    ],
+    "where": [
+      "Made | tuple"
+    ]
+  },
+  {
+    "en": "Pride Rainbow",
+    "zh": "骄傲彩虹",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Transgender",
+    "zh": "跨性别",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Lesbian",
+    "zh": "女同性恋",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Bisexual",
+    "zh": "双性恋",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Black & White",
+    "zh": "黑白",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Black & Red",
+    "zh": "黑红",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Black & Blue",
+    "zh": "黑蓝",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Black & Yellow",
+    "zh": "黑黄",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Black & Green",
+    "zh": "黑绿",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Black & Pink",
+    "zh": "黑粉",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Black & Cyan",
+    "zh": "黑青",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Cherry Blossom",
+    "zh": "樱花",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Golden",
+    "zh": "金色",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Pastel Rainbow",
+    "zh": "淡彩彩虹",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Dark Rainbow",
+    "zh": "暗色彩虹",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Non-binary",
+    "zh": "非二元性别",
+    "where": [
+      "Gradients | tuple"
+    ]
+  },
+  {
+    "en": "Two colours",
+    "zh": "双色",
+    "where": [
+      "GradientNames | set:GradientNames"
+    ]
+  },
+  {
+    "en": "Pulse",
+    "zh": "脉动",
+    "where": [
+      "Motions | set:Motions"
+    ]
+  },
+  {
+    "en": "Wave",
+    "zh": "波浪",
+    "where": [
+      "Motions | set:Motions"
+    ]
+  },
+  {
+    "en": "Static",
+    "zh": "静态",
+    "where": [
+      "Motions | set:Motions"
+    ]
+  }
+]

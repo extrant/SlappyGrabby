@@ -1,0 +1,9 @@
+[
+  {
+    "en": "[Slappy & Grabby] set up that hole first (Configure Holes)",
+    "zh": "[Slappy & Grabby] 请先设置那个穴的位置（穴设置）",
+    "where": [
+      "GposeActorPushOut | call:Say"
+    ]
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "en": "Have this first",
+    "zh": "先把递到嘴边的这份用完",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Too far away",
+    "zh": "太远了",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Unavailable action",
+    "zh": "无法进行这个动作",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Finish the current gesture first",
+    "zh": "先完成当前动作",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Choose another open glass with space",
+    "zh": "换一个没装满的敞口杯",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "They pour their own",
+    "zh": "对方要自己倒",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Guest pour not permitted",
+    "zh": "对方不允许别人倒",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Too high up. Have it put down first.",
+    "zh": "太高了，请对方先放下杯子。",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Hold the mirror in the other hand",
+    "zh": "另一只手要拿着镜子",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Hold a lighter in the other hand",
+    "zh": "另一只手要拿着打火机",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Hold a pack in the other hand",
+    "zh": "另一只手要拿着烟盒",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Nothing to take it out of",
+    "zh": "没有可以取出的容器",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Hold a cutter in the other hand",
+    "zh": "另一只手要拿着雪茄剪",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Hold a matchbox in the other hand",
+    "zh": "另一只手要拿着火柴盒",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "No ashtray in reach",
+    "zh": "附近没有够得着的烟灰缸",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Hold a blowtorch in the other hand",
+    "zh": "另一只手要拿着喷枪",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "No hookah in reach",
+    "zh": "附近没有够得着的水烟壶",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Nothing to stir",
+    "zh": "没有可以搅拌的东西",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Nothing to stir it with",
+    "zh": "没有用来搅拌的东西",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Your other hand is full",
+    "zh": "你的另一只手拿着东西",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Too far away. Step closer.",
+    "zh": "太远了，走近些。",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Unexpected target",
+    "zh": "目标不对",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "You need your other hand for the wand",
+    "zh": "另一只手要空着，用来拿泡泡棒",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "There's one in your lips already",
+    "zh": "你嘴上已经叼着一支了",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "You've got one on already",
+    "zh": "你身上已经搭着一件了",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "That hand is full",
+    "zh": "那只手已经拿着东西",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "Interview unavailable",
+    "zh": "无法采访",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "lost mouth contact",
+    "zh": "离开了嘴边",
+    "where": [
+      "Run | return"
+    ]
+  },
+  {
+    "en": "gesture unavailable",
+    "zh": null,
+    "where": [
+      "Run | return"
+    ]
+  }
+]

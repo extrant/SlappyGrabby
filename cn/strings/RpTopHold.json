@@ -1,0 +1,44 @@
+[
+  {
+    "en": "Normal",
+    "zh": "普通",
+    "where": [
+      "RpTopNames_ | set:RpTopNames_"
+    ]
+  },
+  {
+    "en": "From the top",
+    "zh": "从上方拿",
+    "where": [
+      "RpTopNames_ | set:RpTopNames_"
+    ]
+  },
+  {
+    "en": "At your side",
+    "zh": "垂在身侧",
+    "where": [
+      "RpTopNames_ | set:RpTopNames_"
+    ]
+  },
+  {
+    "en": "The hand round it.",
+    "zh": "手握着杯身。",
+    "where": [
+      "RpTopTips | set:RpTopTips"
+    ]
+  },
+  {
+    "en": "By its rim, from over it.",
+    "zh": "从上方捏着杯沿。",
+    "where": [
+      "RpTopTips | set:RpTopTips"
+    ]
+  },
+  {
+    "en": "By its rim, the arm hanging down.",
+    "zh": "捏着杯沿，手臂自然垂下。",
+    "where": [
+      "RpTopTips | set:RpTopTips"
+    ]
+  }
+]

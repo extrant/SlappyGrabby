@@ -1,0 +1,85 @@
+[
+  {
+    "en": "Heart",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Horns",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Peace",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "OK",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Middle",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "L",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Crossed",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Flex",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "No \"signs\" in it.",
+    "zh": null,
+    "where": [
+      "LoadSignShapes | return"
+    ]
+  },
+  {
+    "en": "{0} sign(s) loaded.",
+    "zh": null,
+    "holes": [
+      "count"
+    ],
+    "where": [
+      "LoadSignShapes | return"
+    ]
+  },
+  {
+    "en": "Couldn't read it: {0}",
+    "zh": null,
+    "holes": [
+      "e.Message"
+    ],
+    "where": [
+      "LoadSignShapes | return"
+    ]
+  }
+]

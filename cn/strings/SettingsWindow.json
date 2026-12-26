@@ -1,0 +1,2481 @@
+[
+  {
+    "en": "Slappy & Grabby {0}###GrabbySlappy",
+    "zh": null,
+    "holes": [
+      "BuildVersion"
+    ],
+    "where": [
+      "SettingsWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": "手部",
+    "in": {
+      "TogetherTiles": "牵手"
+    },
+    "where": [
+      "TogetherTiles | tuple",
+      "DrawKeys | call:Group"
+    ]
+  },
+  {
+    "en": "Your target's hand taken (within 5 m) - their hand again: let go. Nobody targeted: let go of everyone.  (/slappy hold)",
+    "zh": "牵起目标的手（5 m 内）；再次使用则松开。没有目标时：松开所有人。（/slappy hold）",
+    "where": [
+      "TogetherTiles | tuple"
+    ]
+  },
+  {
+    "en": "Carry",
+    "zh": "抱起",
+    "where": [
+      "TogetherTiles | tuple",
+      "DrawRightNow | call:NowRow",
+      "DrawKeys | call:KeyRow",
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "Pick up your target (stand right by them) - a pair, who's asked first, or an NPC. Up to four at once.\nOn someone you carry: puts them down. Nobody targeted: the list of who you carry.  (/slappy carry)",
+    "zh": "抱起你的目标（需站在旁边）：配对玩家（会先询问）或 NPC，最多同时四人。\n对正抱着的人使用：放下。没有目标时：显示你抱着的人的列表。（/slappy carry）",
+    "where": [
+      "TogetherTiles | tuple"
+    ]
+  },
+  {
+    "en": "Kiss",
+    "zh": "亲吻",
+    "where": [
+      "TogetherTiles | tuple",
+      "DrawRightNow | call:NowRow",
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "A short kiss on your target, right by you - a pair is asked first, unless they always allow you.  (/slappy kiss target)",
+    "zh": "短暂亲吻身旁的目标。会先询问配对玩家，除非对方始终允许你。（/slappy kiss target）",
+    "where": [
+      "TogetherTiles | tuple"
+    ]
+  },
+  {
+    "en": "Hug",
+    "zh": "拥抱",
+    "where": [
+      "TogetherTiles | tuple",
+      "DrawRightNow | call:NowRow",
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Your arms round your target, from wherever you stand by them - again: let go.  (/slappy hug)",
+    "zh": "从你站立的位置抱住目标；再次使用则松开。（/slappy hug）",
+    "where": [
+      "TogetherTiles | tuple"
+    ]
+  },
+  {
+    "en": "Leash",
+    "zh": "牵绳",
+    "where": [
+      "TogetherTiles | tuple",
+      "DrawRightNow | call:NowRow",
+      "DrawKeys | call:KeyRow",
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "Pick a leash and take it in your hands, then hold Ctrl or Alt and click someone close to clip it on.  (/slappy leash)",
+    "zh": "选一条牵绳拿在手里，然后按住 Ctrl 或 Alt 点击附近的人将其扣上。（/slappy leash）",
+    "where": [
+      "TogetherTiles | tuple"
+    ]
+  },
+  {
+    "en": "Fight",
+    "zh": "打架",
+    "where": [
+      "FunTiles | tuple",
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "A fight with your target - or the fight's menu.  (/slappy fight)",
+    "zh": "与你的目标打架，或打开打架菜单。（/slappy fight）",
+    "where": [
+      "FunTiles | tuple"
+    ]
+  },
+  {
+    "en": "Phone",
+    "zh": "手机",
+    "where": [
+      "FunTiles | tuple",
+      "DrawRightNow | call:NowRow",
+      "DrawKeys | call:Group"
+    ]
+  },
+  {
+    "en": "A phone in your hand - selfies, the back camera, or watch yourself hold it.  (/slappy phone)",
+    "zh": "手里拿着手机：自拍、使用后置镜头，或看着自己拿手机。（/slappy phone）",
+    "where": [
+      "FunTiles | tuple"
+    ]
+  },
+  {
+    "en": "Dangle",
+    "zh": "垂软",
+    "where": [
+      "FunTiles | tuple",
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "Which of your limbs hang loose.  (/slappy dangle)",
+    "zh": "选择哪些肢体垂软。（/slappy dangle）",
+    "where": [
+      "FunTiles | tuple"
+    ]
+  },
+  {
+    "en": "Balloon",
+    "zh": "气球",
+    "where": [
+      "FunTiles | tuple",
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "Your target on a string, floating above your hand like a balloon - an NPC or a pair. Nobody targeted: the Balloons window.  (/slappy balloon)",
+    "zh": "把目标系在绳子上，像气球一样飘在你手上方，可以是 NPC 或配对玩家。没有目标时：打开气球窗口。（/slappy balloon）",
+    "where": [
+      "FunTiles | tuple"
+    ]
+  },
+  {
+    "en": "Face",
+    "zh": "表情",
+    "where": [
+      "CharacterTiles | tuple"
+    ]
+  },
+  {
+    "en": "Pick an idle face - worn out of a DPS. Pairs near you see it too.  (/slappy faces - or /slappy face <name>)",
+    "zh": "选择待机表情，在 DPS 之外显示。附近的配对玩家也能看到。（/slappy faces 或 /slappy face <name>）",
+    "where": [
+      "CharacterTiles | tuple"
+    ]
+  },
+  {
+    "en": "Signs",
+    "zh": "手势",
+    "where": [
+      "CharacterTiles | tuple"
+    ]
+  },
+  {
+    "en": "Raise either hand or both and make a sign.  (/slappy signs - or /slappy sign <name>)",
+    "zh": "举起一只手或双手做手势。（/slappy signs 或 /slappy sign <name>）",
+    "where": [
+      "CharacterTiles | tuple"
+    ]
+  },
+  {
+    "en": "RP Props",
+    "zh": "RP 道具",
+    "where": [
+      "CharacterTiles | tuple"
+    ]
+  },
+  {
+    "en": "Drinks, smokes, a news camera: hold them and use them.  (/slappy props)",
+    "zh": "饮料、香烟、新闻摄像机：拿在手里并使用。（/slappy props）",
+    "where": [
+      "CharacterTiles | tuple"
+    ]
+  },
+  {
+    "en": "Status",
+    "zh": "状态",
+    "where": [
+      "CharacterTiles | tuple"
+    ]
+  },
+  {
+    "en": "Show a status over your name: AFK, Chilling and more. Pairs near you see it too.  (/slappy status - or /slappy status <name>)",
+    "zh": "在你的名字上方显示状态：离开、放松中等。附近的配对玩家也能看到。（/slappy status 或 /slappy status <name>）",
+    "where": [
+      "CharacterTiles | tuple"
+    ]
+  },
+  {
+    "en": "Grabbing is off",
+    "zh": "抓握已关闭",
+    "where": [
+      "Draw | call:ExpressionNotice"
+    ]
+  },
+  {
+    "en": "CHARACTER",
+    "zh": "角色",
+    "where": [
+      "DrawCharacter | call:TileRow",
+      "ActionLead | call:RowLead"
+    ]
+  },
+  {
+    "en": "TOGETHER",
+    "zh": "双人",
+    "where": [
+      "DrawActions | call:TileRow",
+      "ActionLead | call:RowLead"
+    ]
+  },
+  {
+    "en": "FUN",
+    "zh": "娱乐",
+    "where": [
+      "DrawActions | call:TileRow"
+    ]
+  },
+  {
+    "en": "STOP ALL",
+    "zh": "全部停止",
+    "where": [
+      "DrawRightNow | call:ImGui.CalcTextSize",
+      "StopButton | call:draw.AddText"
+    ]
+  },
+  {
+    "en": "Waiting for {0}",
+    "zh": "等待回应：{0}",
+    "holes": [
+      "plugin.NameOf(plugin.kissTimedOn)"
+    ],
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "Carrying",
+    "zh": "抱着",
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "Waiting for ",
+    "zh": "等待回应：",
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "on {0}",
+    "zh": "牵着 {0}",
+    "holes": [
+      "plugin.NameOf(l.Actor)"
+    ],
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "in your hands",
+    "zh": "拿在手里",
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "you're in one",
+    "zh": "正在进行",
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "in your hand",
+    "zh": "拿在手里",
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "Props",
+    "zh": "道具",
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "Toys",
+    "zh": "玩具",
+    "where": [
+      "DrawRightNow | call:NowRow",
+      "DrawKeys | call:Group",
+      "DpsWindowBody | call:ImGui.CalcTextSize",
+      "DpsWindowBody | call:ToyButton"
+    ]
+  },
+  {
+    "en": "in both hands",
+    "zh": "双手都拿着",
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "Toy remote",
+    "zh": "玩具遥控器",
+    "where": [
+      "DrawRightNow | call:NowRow",
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "your limbs hang loose",
+    "zh": "你的肢体垂软着",
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "DPS active",
+    "zh": "DPS 进行中",
+    "where": [
+      "DrawRightNow | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "No active interactions",
+    "zh": "没有进行中的互动",
+    "where": [
+      "DrawRightNow | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Animation",
+    "zh": "动画",
+    "where": [
+      "DrawRightNow | call:NowRow"
+    ]
+  },
+  {
+    "en": "Stop all",
+    "zh": "全部停止",
+    "where": [
+      "DrawRightNow | call:PluginTip.Show",
+      "DrawRightNow | tuple"
+    ]
+  },
+  {
+    "en": "End current interactions, including DPS, leashes and fights. /slappy stop",
+    "zh": "结束当前的所有互动，包括 DPS、牵绳和打架。/slappy stop",
+    "where": [
+      "DrawRightNow | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawRightNow | tuple",
+      "CompactToolbar | tuple",
+      "TileRow | tuple",
+      "DpsRow | tuple"
+    ]
+  },
+  {
+    "en": "Plugin Interface Scale",
+    "zh": "插件界面缩放",
+    "where": [
+      "DrawScaleNotice | set:title"
+    ]
+  },
+  {
+    "en": "settings button",
+    "zh": null,
+    "where": [
+      "StopAll | call:plugin.LetGoOfEverything"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] stopped everything.",
+    "zh": "[Slappy & Grabby] 已全部停止。",
+    "where": [
+      "StopAll | call:Say"
+    ]
+  },
+  {
+    "en": "P",
+    "zh": "穴",
+    "where": [
+      "CompactSpots | tuple"
+    ]
+  },
+  {
+    "en": "Pussy",
+    "zh": "小穴",
+    "where": [
+      "CompactSpots | tuple",
+      "DpsWindowSpots | set:DpsWindowSpots",
+      "DpsShortSpots | set:DpsShortSpots"
+    ]
+  },
+  {
+    "en": "A",
+    "zh": "后",
+    "where": [
+      "CompactSpots | tuple"
+    ]
+  },
+  {
+    "en": "Anus",
+    "zh": "后穴",
+    "where": [
+      "CompactSpots | tuple",
+      "DpsWindowSpots | set:DpsWindowSpots",
+      "DpsShortSpots | set:DpsShortSpots"
+    ]
+  },
+  {
+    "en": "O",
+    "zh": "口",
+    "where": [
+      "CompactSpots | tuple"
+    ]
+  },
+  {
+    "en": "Oral",
+    "zh": "口交",
+    "where": [
+      "CompactSpots | tuple",
+      "DpsWindowSpots | set:DpsWindowSpots",
+      "DpsShortSpots | set:DpsShortSpots"
+    ]
+  },
+  {
+    "en": "T",
+    "zh": "乳",
+    "where": [
+      "CompactSpots | tuple"
+    ]
+  },
+  {
+    "en": "Titjob",
+    "zh": "乳交",
+    "where": [
+      "CompactSpots | tuple",
+      "DpsWindowSpots | set:DpsWindowSpots"
+    ]
+  },
+  {
+    "en": "L",
+    "zh": "左",
+    "where": [
+      "CompactSpots | tuple"
+    ]
+  },
+  {
+    "en": "Left hand",
+    "zh": "左手",
+    "where": [
+      "CompactSpots | tuple",
+      "NowHands | call:NowRow",
+      "DpsWindowSpots | set:DpsWindowSpots",
+      "DpsWindowBody | hole"
+    ]
+  },
+  {
+    "en": "R",
+    "zh": "右",
+    "where": [
+      "CompactSpots | tuple"
+    ]
+  },
+  {
+    "en": "Right hand",
+    "zh": "右手",
+    "where": [
+      "CompactSpots | tuple",
+      "NowHands | call:NowRow",
+      "DpsWindowSpots | set:DpsWindowSpots",
+      "DpsWindowBody | hole",
+      "DpsWindowBody | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "The whole plugin on or off.  (version {0})",
+    "zh": "开启或关闭整个插件。（版本 {0}）",
+    "holes": [
+      "BuildVersion"
+    ],
+    "where": [
+      "OnOffSwitch | call:Tip"
+    ]
+  },
+  {
+    "en": "ON",
+    "zh": "开",
+    "where": [
+      "OnOffSwitch | set:word"
+    ]
+  },
+  {
+    "en": "OFF",
+    "zh": "关",
+    "where": [
+      "OnOffSwitch | set:word"
+    ]
+  },
+  {
+    "en": "Right Now",
+    "zh": "当前互动",
+    "where": [
+      "GripOffset | call:ImGui.CalcTextSize",
+      "EditHandle | tuple"
+    ]
+  },
+  {
+    "en": "Edit layout",
+    "zh": "编辑布局",
+    "where": [
+      "EditBar | call:ImGui.CalcTextSize",
+      "EditBar | call:draw.AddText",
+      "CompactToolbar | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Cancel",
+    "zh": "取消",
+    "where": [
+      "EditBar | call:ImGui.CalcTextSize",
+      "EditBar | call:ActionTile"
+    ]
+  },
+  {
+    "en": "Drag sections to reorder",
+    "zh": "拖动各部分以调整顺序",
+    "where": [
+      "EditBar | set:hint"
+    ]
+  },
+  {
+    "en": "layoutReset",
+    "zh": null,
+    "where": [
+      "EditBar | call:ActionTile"
+    ]
+  },
+  {
+    "en": "Reset",
+    "zh": "重置",
+    "where": [
+      "EditBar | call:ActionTile"
+    ]
+  },
+  {
+    "en": "Restore default order",
+    "zh": "恢复默认顺序",
+    "where": [
+      "EditBar | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "layoutCancel",
+    "zh": null,
+    "where": [
+      "EditBar | call:ActionTile"
+    ]
+  },
+  {
+    "en": "Discard changes",
+    "zh": "放弃更改",
+    "where": [
+      "EditBar | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "layoutSave",
+    "zh": null,
+    "where": [
+      "EditBar | call:ActionTile"
+    ]
+  },
+  {
+    "en": "Save",
+    "zh": "保存",
+    "where": [
+      "EditBar | call:ActionTile"
+    ]
+  },
+  {
+    "en": "Save layout",
+    "zh": "保存布局",
+    "where": [
+      "EditBar | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Toolbar",
+    "zh": "工具栏",
+    "where": [
+      "EditHandle | tuple"
+    ]
+  },
+  {
+    "en": "Together",
+    "zh": "双人",
+    "where": [
+      "EditHandle | tuple",
+      "DrawKeys | call:Group"
+    ]
+  },
+  {
+    "en": "Fun",
+    "zh": "娱乐",
+    "where": [
+      "EditHandle | tuple"
+    ]
+  },
+  {
+    "en": "DPS",
+    "zh": null,
+    "where": [
+      "EditHandle | tuple",
+      "DrawKeys | call:Group"
+    ]
+  },
+  {
+    "en": "Sync",
+    "zh": "同步",
+    "where": [
+      "EditHandle | tuple"
+    ]
+  },
+  {
+    "en": "Discord",
+    "zh": null,
+    "where": [
+      "CompactToolbar | call:ImGui.CalcTextSize",
+      "SplitLinks | call:Half"
+    ]
+  },
+  {
+    "en": "Ko-Fi",
+    "zh": null,
+    "where": [
+      "CompactToolbar | call:ImGui.CalcTextSize",
+      "SplitLinks | call:Half"
+    ]
+  },
+  {
+    "en": "Dev tools",
+    "zh": "开发工具",
+    "where": [
+      "CompactToolbar | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Hide the Quick Bar",
+    "zh": "隐藏快捷栏",
+    "where": [
+      "CompactToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Show the Quick Bar",
+    "zh": "显示快捷栏",
+    "where": [
+      "CompactToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Quick Bar settings",
+    "zh": "快捷栏设置",
+    "where": [
+      "CompactToolbar | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "CompactToolbar | tuple",
+      "TileRow | tuple",
+      "DpsRow | tuple",
+      "DpsSpeedSlider | tuple",
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "Your stats",
+    "zh": "你的统计",
+    "where": [
+      "CompactToolbar | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Keybinds",
+    "zh": "键位",
+    "where": [
+      "CompactToolbar | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Settings",
+    "zh": "设置",
+    "where": [
+      "CompactToolbar | call:PluginTip.Action",
+      "DpsWindowBody | set:word"
+    ]
+  },
+  {
+    "en": "The heart: away again (/slappy climax)",
+    "zh": "收起爱心（/slappy climax）",
+    "where": [
+      "HeartRound | call:Tip"
+    ]
+  },
+  {
+    "en": "The heart, with its buttons - Cum, Clean up (/slappy climax)",
+    "zh": "显示爱心及其按钮：射精、清理（/slappy climax）",
+    "where": [
+      "HeartRound | call:Tip"
+    ]
+  },
+  {
+    "en": "{0} - Target: {1}",
+    "zh": "{0} - 目标：{1}",
+    "holes": [
+      "t.Label",
+      "target.Name.TextValue"
+    ],
+    "where": [
+      "TileRow | set:heading"
+    ]
+  },
+  {
+    "en": "Waiting for a response.\n{0}",
+    "zh": "正在等待回应。\n{0}",
+    "holes": [
+      "t.Tip"
+    ],
+    "where": [
+      "TileRow | set:detail"
+    ]
+  },
+  {
+    "en": "Select a target first.\n{0}",
+    "zh": "请先选中目标。\n{0}",
+    "holes": [
+      "t.Tip"
+    ],
+    "where": [
+      "TileRow | set:detail"
+    ]
+  },
+  {
+    "en": "Command",
+    "zh": "命令",
+    "where": [
+      "TileRow | set:menu",
+      "DpsRow | tuple"
+    ]
+  },
+  {
+    "en": "Keybind and command",
+    "zh": "键位和命令",
+    "where": [
+      "TileRow | set:menu"
+    ]
+  },
+  {
+    "en": "Keybind",
+    "zh": "键位",
+    "where": [
+      "TileRow | tuple",
+      "HeartBindPopup | call:KeyRow",
+      "BindPopup | call:KeyRow"
+    ]
+  },
+  {
+    "en": "DPS (18+)",
+    "zh": null,
+    "where": [
+      "ActionLead | call:RowLead",
+      "DpsRow | call:RowBegin"
+    ]
+  },
+  {
+    "en": "TOP",
+    "zh": "攻方",
+    "where": [
+      "RoleWidth | call:ImGui.CalcTextSize",
+      "CompactRoleSwitch | set:text"
+    ]
+  },
+  {
+    "en": "BOT",
+    "zh": "受方",
+    "where": [
+      "RoleWidth | call:ImGui.CalcTextSize",
+      "CompactRoleSwitch | set:text"
+    ]
+  },
+  {
+    "en": "Receive from target",
+    "zh": "接受目标的给予",
+    "where": [
+      "CompactRoleSwitch | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Give to target",
+    "zh": "给予目标",
+    "where": [
+      "CompactRoleSwitch | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Hide heart controls",
+    "zh": "隐藏爱心控件",
+    "where": [
+      "DpsRow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Show heart controls",
+    "zh": "显示爱心控件",
+    "where": [
+      "DpsRow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "bot",
+    "zh": null,
+    "where": [
+      "DpsRow | hole",
+      "DpsCommandText | hole"
+    ]
+  },
+  {
+    "en": "top",
+    "zh": null,
+    "where": [
+      "DpsRow | hole",
+      "DpsCommandText | hole"
+    ]
+  },
+  {
+    "en": "Receive",
+    "zh": "接受",
+    "where": [
+      "DpsRow | tuple",
+      "DpsRoleSwitch | set:word"
+    ]
+  },
+  {
+    "en": "Give",
+    "zh": "给予",
+    "where": [
+      "DpsRow | tuple",
+      "DpsRoleSwitch | set:word"
+    ]
+  },
+  {
+    "en": "Plappy",
+    "zh": null,
+    "where": [
+      "DpsRow | call:PluginTip.Show",
+      "DpsRow | tuple",
+      "DpsRow | call:BindPopup"
+    ]
+  },
+  {
+    "en": "Plappy's library: pick a partner animation and play it with your pairs - again: away.  (/plappy)",
+    "zh": "Plappy 的动画库：选择双人动画并与配对玩家一起播放；再次点击则收起。（/plappy）",
+    "where": [
+      "DpsRow | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "DPS Settings",
+    "zh": "DPS 设置",
+    "where": [
+      "DpsRow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Connected",
+    "zh": "已连接",
+    "where": [
+      "connectedLabel | set:connectedLabel"
+    ]
+  },
+  {
+    "en": "SYNC ({0})",
+    "zh": "同步 ({0})",
+    "holes": [
+      "near"
+    ],
+    "where": [
+      "CompactSync | call:CompactRowBegin"
+    ]
+  },
+  {
+    "en": "Slappy is off",
+    "zh": "Slappy 已关闭",
+    "where": [
+      "CompactSync | set:state"
+    ]
+  },
+  {
+    "en": "Offline",
+    "zh": "离线",
+    "where": [
+      "CompactSync | set:state"
+    ]
+  },
+  {
+    "en": "Connected  ·  {0}",
+    "zh": "已连接  ·  {0}",
+    "holes": [
+      "count"
+    ],
+    "where": [
+      "CompactSync | set:connectedLabel"
+    ]
+  },
+  {
+    "en": "Connecting.",
+    "zh": "正在连接.",
+    "where": [
+      "CompactSync | switch"
+    ]
+  },
+  {
+    "en": "Connecting..",
+    "zh": "正在连接..",
+    "where": [
+      "CompactSync | switch"
+    ]
+  },
+  {
+    "en": "Signing in.",
+    "zh": "正在登录.",
+    "where": [
+      "CompactSync | switch"
+    ]
+  },
+  {
+    "en": "Signing in..",
+    "zh": "正在登录..",
+    "where": [
+      "CompactSync | switch"
+    ]
+  },
+  {
+    "en": "/slappy hold",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy carry",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy tail",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy kiss target",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy hug",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy leash",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy fight",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy phone",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy dangle",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy balloon",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy faces",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy signs",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy props",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "/slappy status",
+    "zh": null,
+    "where": [
+      "TileCommand | switch"
+    ]
+  },
+  {
+    "en": "Cum",
+    "zh": "射精",
+    "where": [
+      "HeartBindPopup | tuple",
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "/slappy cum",
+    "zh": null,
+    "where": [
+      "HeartBindPopup | tuple"
+    ]
+  },
+  {
+    "en": "Aimed cum",
+    "zh": "瞄准射精",
+    "where": [
+      "HeartBindPopup | tuple",
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "/slappy cum aim",
+    "zh": null,
+    "where": [
+      "HeartBindPopup | tuple"
+    ]
+  },
+  {
+    "en": "Climax",
+    "zh": "高潮",
+    "where": [
+      "HeartBindPopup | tuple",
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "/slappy dps climax",
+    "zh": null,
+    "where": [
+      "HeartBindPopup | tuple"
+    ]
+  },
+  {
+    "en": "what",
+    "zh": null,
+    "where": [
+      "HeartBindPopup | call:ImGui.TableSetupColumn",
+      "BindPopup | call:ImGui.TableSetupColumn",
+      "Group | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "key",
+    "zh": null,
+    "where": [
+      "HeartBindPopup | call:ImGui.TableSetupColumn",
+      "BindPopup | call:ImGui.TableSetupColumn",
+      "Group | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "mode",
+    "zh": null,
+    "where": [
+      "HeartBindPopup | call:ImGui.TableSetupColumn",
+      "BindPopup | call:ImGui.TableSetupColumn",
+      "Group | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "clear",
+    "zh": null,
+    "where": [
+      "HeartBindPopup | call:ImGui.TableSetupColumn",
+      "BindPopup | call:ImGui.TableSetupColumn",
+      "Group | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "Just you come.",
+    "zh": "只有你高潮。",
+    "where": [
+      "HeartBindPopup | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Then click where it goes.",
+    "zh": "然后点击射向的位置。",
+    "where": [
+      "HeartBindPopup | call:KeyRow"
+    ]
+  },
+  {
+    "en": "In a DPS: the climax for everyone in it with you - otherwise you come.",
+    "zh": "在 DPS 中：与你一起的所有人都高潮；否则只有你高潮。",
+    "where": [
+      "HeartBindPopup | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Command:",
+    "zh": "命令：",
+    "where": [
+      "HeartBindPopup | call:ImGui.TextColored",
+      "BindPopup | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Copy##heartbindcopy",
+    "zh": "复制##heartbindcopy",
+    "where": [
+      "HeartBindPopup | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Tits",
+    "zh": "乳房",
+    "where": [
+      "DpsPartPicker | call:ImGui.TextDisabled",
+      "DpsShortSpots | set:DpsShortSpots"
+    ]
+  },
+  {
+    "en": "Grab Tits##titsgrab",
+    "zh": "抓握乳房##titsgrab",
+    "where": [
+      "DpsPartPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Let go.",
+    "zh": "松开。",
+    "where": [
+      "DpsPartPicker | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Both your hands on your target's breasts - nobody targeted: your own -\nsqueezing, rolling, pulling and lifting them.",
+    "zh": "用双手抓握目标的乳房；没有目标时则为你自己的。\n揉捏、画圈、拉扯和托起。",
+    "where": [
+      "DpsPartPicker | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Titjob##titsjob",
+    "zh": "乳交##titsjob",
+    "where": [
+      "DpsPartPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Mouth on",
+    "zh": "嘴的部位",
+    "where": [
+      "DpsPartPicker | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Left hand on",
+    "zh": "左手的部位",
+    "where": [
+      "DpsPartPicker | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Right hand on",
+    "zh": "右手的部位",
+    "where": [
+      "DpsPartPicker | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Tapping##parttap",
+    "zh": "轻拍##parttap",
+    "where": [
+      "DpsPartPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Tapped with the hand instead of stroked.",
+    "zh": "用手轻拍，而不是撸动。",
+    "where": [
+      "DpsPartPicker | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Butthole##partback",
+    "zh": "后穴##partback",
+    "where": [
+      "DpsPartPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Stop##partstop",
+    "zh": "停止##partstop",
+    "where": [
+      "DpsPartPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Your target: their hand taken - again: let go.",
+    "zh": "牵起目标的手；再按一次松开。",
+    "where": [
+      "BindPopup | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Your target: picked up - or put down.",
+    "zh": "抱起或放下你的目标。",
+    "where": [
+      "BindPopup | call:KeyRow",
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Your target: dragged along by the tail - or let go.",
+    "zh": "拽着目标的尾巴走，或松开。",
+    "where": [
+      "BindPopup | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Hold it: you kiss your target on the lips. Let go: the kiss ends.\nToggle: press once to kiss, again to end it.",
+    "zh": "按住：亲吻目标的嘴唇，松开则结束。\n切换：按一次开始亲吻，再按一次结束。",
+    "where": [
+      "BindPopup | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Your arms round your target - again: let go.",
+    "zh": "抱住你的目标；再按一次松开。",
+    "where": [
+      "BindPopup | call:KeyRow"
+    ]
+  },
+  {
+    "en": "The leash menu.",
+    "zh": "打开牵绳菜单。",
+    "where": [
+      "BindPopup | call:KeyRow",
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Anywhere",
+    "zh": "任意部位",
+    "where": [
+      "BindPopup | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Hold it and hold the left mouse button on someone's skin: your lips go there (on their mouth: a kiss on the lips).\nThe middle button slides them; the hand lock keeps them there.\nToggle: the kiss stays after you let go of the mouse - press the key again to end it.",
+    "zh": "按住此键，并在对方的皮肤上按住鼠标左键：你的嘴唇会贴上去（在嘴上则为吻唇）。\n鼠标中键可滑动嘴唇，手部锁定可使其停留。\n切换：松开鼠标后亲吻会继续，再按一次此键结束。",
+    "where": [
+      "BindPopup | call:KeyRow"
+    ]
+  },
+  {
+    "en": "No keybind for this one.",
+    "zh": "此项没有键位。",
+    "where": [
+      "BindPopup | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Copy##bindcopy{0}",
+    "zh": "复制##bindcopy{0}",
+    "holes": [
+      "id"
+    ],
+    "where": [
+      "BindPopup | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Kiss sound:",
+    "zh": "亲吻声：",
+    "where": [
+      "BindPopup | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "butthole",
+    "zh": "后穴",
+    "where": [
+      "NowHands | set:part",
+      "NowRow | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "vagina",
+    "zh": "小穴",
+    "where": [
+      "NowHands | set:part"
+    ]
+  },
+  {
+    "en": "on {0}'s leash",
+    "zh": "握着 {0} 的牵绳",
+    "holes": [
+      "who"
+    ],
+    "where": [
+      "NowHands | set:what"
+    ]
+  },
+  {
+    "en": "holding {0}'s hand",
+    "zh": "牵着 {0} 的手",
+    "holes": [
+      "who"
+    ],
+    "where": [
+      "NowHands | set:what"
+    ]
+  },
+  {
+    "en": "on {0}'s {1}",
+    "zh": "放在 {0} 的{1}上",
+    "holes": [
+      "who",
+      "part"
+    ],
+    "where": [
+      "NowHands | set:what"
+    ]
+  },
+  {
+    "en": "Asks you",
+    "zh": "向你请求",
+    "where": [
+      "NowAnimation | call:NowRow"
+    ]
+  },
+  {
+    "en": "Say no",
+    "zh": "拒绝",
+    "where": [
+      "NowAnimation | call:NowRow"
+    ]
+  },
+  {
+    "en": "End this one",
+    "zh": "结束此项",
+    "where": [
+      "NowRow | default:endTip",
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "Switch to another spot - right away, as you are now",
+    "zh": "切换到其他部位，保持现状立即切换",
+    "where": [
+      "NowRow | call:Tip",
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "{0} cm deep",
+    "zh": "深 {0} cm",
+    "holes": [
+      "inside * 100f:0.0"
+    ],
+    "where": [
+      "NowRow | call:draw.AddText"
+    ]
+  },
+  {
+    "en": "Min: {0} cm",
+    "zh": "最小：{0} cm",
+    "holes": [
+      "least * 100f:0.0"
+    ],
+    "where": [
+      "DepthMarks | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Max: {0} cm",
+    "zh": "最大：{0} cm",
+    "holes": [
+      "most * 100f:0.0"
+    ],
+    "where": [
+      "DepthMarks | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Speed",
+    "zh": "速度",
+    "where": [
+      "DpsSpeedSlider | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Speed##dpsspeed",
+    "zh": "速度##dpsspeed",
+    "where": [
+      "DpsSpeedSlider | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Adjust by 5%",
+    "zh": "每次调整 5%",
+    "where": [
+      "DpsSpeedSlider | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "DpsSpeedSlider | tuple",
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "Reset to 100%",
+    "zh": "重置为 100%",
+    "where": [
+      "DpsSpeedSlider | tuple",
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "The plugin is free but making it takes time and running a server isn't free so please consider supporting",
+    "zh": "插件是免费的，但制作需要时间，运行服务器也需要费用，欢迎考虑赞助支持",
+    "where": [
+      "KofiTip | set:KofiTip"
+    ]
+  },
+  {
+    "en": "Join the Discord (opens in your browser)",
+    "zh": "加入 Discord（在浏览器中打开）",
+    "where": [
+      "SplitLinks | call:Half"
+    ]
+  },
+  {
+    "en": "Right Hand (Grab/Slap)",
+    "zh": "右手（抓握/拍打）",
+    "where": [
+      "KeyLabelWidth | call:ImGui.CalcTextSize",
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Press keys... (Esc: cancel)",
+    "zh": "请按键…（Esc：取消）",
+    "where": [
+      "BindingButton | set:shown"
+    ]
+  },
+  {
+    "en": "Show keybind status",
+    "zh": "显示键位状态",
+    "where": [
+      "DrawKeys | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "On screen",
+    "zh": "屏幕上",
+    "where": [
+      "DrawKeys | call:Way"
+    ]
+  },
+  {
+    "en": "The mode that's on and its key, over the game. Drag it where you want it.",
+    "zh": "在游戏画面上显示已开启的模式及其按键，可拖动到任意位置。",
+    "where": [
+      "DrawKeys | call:Way"
+    ]
+  },
+  {
+    "en": "Toast",
+    "zh": "通知",
+    "where": [
+      "DrawKeys | call:Way"
+    ]
+  },
+  {
+    "en": "A Dalamud notification. With only Toast ticked, it stays until the mode ends.",
+    "zh": "Dalamud 通知。仅勾选“通知”时，会一直显示到模式结束。",
+    "where": [
+      "DrawKeys | call:Way"
+    ]
+  },
+  {
+    "en": "Server info bar",
+    "zh": "服务器信息栏",
+    "where": [
+      "DrawKeys | call:Way"
+    ]
+  },
+  {
+    "en": "L and M in the server info bar - click one to switch that mode. Grey: off.",
+    "zh": "在服务器信息栏中显示 L 和 M，点击可切换对应模式。灰色：关闭。",
+    "where": [
+      "DrawKeys | call:Way"
+    ]
+  },
+  {
+    "en": "Lock position##noteslocked",
+    "zh": "锁定位置##noteslocked",
+    "where": [
+      "DrawKeys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Keep the on-screen notes where they are. Off: drag them anywhere.",
+    "zh": "固定屏幕提示的位置。关闭时：可拖动到任意位置。",
+    "where": [
+      "DrawKeys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Hide UI",
+    "zh": "隐藏提示",
+    "where": [
+      "Group | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Left Hand (Grab/Slap)",
+    "zh": "左手（抓握/拍打）",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "With the grab key held: your left hand.",
+    "zh": "按住抓握键时：使用你的左手。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "With the grab key held: your right hand.",
+    "zh": "按住抓握键时：使用你的右手。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Slide (Hands/Mouth)",
+    "zh": "滑动（手/嘴）",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Held: the hand on a body - or your mouth - follows the mouse over the skin.",
+    "zh": "按住时：放在身体上的手或你的嘴会随鼠标沿皮肤移动。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Grab / slap",
+    "zh": "抓握/拍打",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Hold it and click a body: a quick click slaps, holding grabs and pulls.\nHolding: middle mouse slides the hand; the other hand's button, held and dragged, moves your elbow.\nA hand that stays there: drag its elbow with this key held.",
+    "zh": "按住并点击身体：快速点击为拍打，按住为抓握和拉扯。\n抓握时：鼠标中键滑动手；按住另一只手的按键并拖动可移动手肘。\n手停留在原处时：按住此键可拖动其手肘。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Group grab",
+    "zh": "双侧抓握",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Hold it instead of the grab key: both sides at once (both cheeks, both breasts).",
+    "zh": "代替抓握键按住：同时抓握两侧（两侧臀瓣、两侧胸部）。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Hand lock",
+    "zh": "手部锁定",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Press: your hands keep holding after you let go of the mouse.\nPress again: the grabs let go (hand holding and leashes stay - \"Let go of all\" ends those).",
+    "zh": "按下：松开鼠标后，你的手会继续抓握。\n再按一次：松开抓握（牵手和牵绳会保留，用“全部松开”结束）。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Mirror hands",
+    "zh": "双手镜像",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Press: group grabs move one side up, the other down.\nPress again: both sides move the same way.",
+    "zh": "按下：双侧抓握时一侧向上，另一侧向下。\n再按一次：两侧同向移动。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Let go of all",
+    "zh": "全部松开",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Everything lets go: your hands, your leashes (back in your hands), walking with anyone -\nand you slip off a pair's leash. Also: /slappy stop",
+    "zh": "松开一切：你的手、你的牵绳（收回手中）、与任何人的同行；\n你也会从配对玩家的牵绳上脱离。也可使用 /slappy stop",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Body",
+    "zh": "身体",
+    "where": [
+      "DrawKeys | call:Group"
+    ]
+  },
+  {
+    "en": "Hold it and hold the left mouse button on someone's skin: your lips go there (on their mouth: a kiss on the lips).\nThe middle button slides them; the hand lock keeps them there. Kissing mode on or not.\nToggle: the kiss stays after you let go of the mouse - press the key again to end it.",
+    "zh": "按住此键，并在对方的皮肤上按住鼠标左键：你的嘴唇会贴上去（在嘴上则为吻唇）。\n鼠标中键可滑动嘴唇，手部锁定可使其停留。无论是否开启亲吻模式都有效。\n切换：松开鼠标后亲吻会继续，再按一次此键结束。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Target lip kiss",
+    "zh": "吻唇目标",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Hold it: you kiss your target on the lips - no click (nobody targeted: whoever's nearest). Let go: the kiss ends.\nToggle: press once to kiss, again to end it. Kissing mode on or not.",
+    "zh": "按住：无需点击即可亲吻目标的嘴唇（没有目标时为最近的人），松开则结束。\n切换：按一次开始亲吻，再按一次结束。无论是否开启亲吻模式都有效。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Your arms round your target, from wherever you stand by them. Press again: let go.  (/slappy hug)",
+    "zh": "从你站立的位置抱住目标；再按一次松开。（/slappy hug）",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Crouch",
+    "zh": "蹲下",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Hold it and turn the mouse wheel: down you go, a notch at a time - and back up.",
+    "zh": "按住并滚动滚轮：逐格蹲下，反向滚动则起身。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Undress",
+    "zh": "脱衣",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "With a hand on someone: what they wear where your last-placed hand is comes off\n(head, top, gloves, legs, shoes) - through Glamourer; what it becomes is in the cog's Undress tab. A pair is asked first, and it's their game that does it.\nYourself: at once. /slappy redress puts everything back.",
+    "zh": "手放在对方身上时：脱下最后放上的那只手所在部位的衣物\n（头部、上衣、手套、腿部、鞋子），通过 Glamourer 实现；脱下后的外观在齿轮设置的“脱衣”页中。会先询问配对玩家，操作由对方的游戏执行。\n对自己：立即生效。/slappy redress 可全部穿回。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Hold hands",
+    "zh": "牵手",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Your target (within 5 m): their hand taken. On someone whose hand you hold: let go.\nCarrying a leash: clips it on them instead.",
+    "zh": "牵起目标的手（5 m 内）。对已牵着手的人使用：松开。\n手里拿着牵绳时：改为给对方扣上牵绳。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Drag by tail",
+    "zh": "拽尾巴",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Your target: a hand takes their tail and, walking off, you drag them along by it - or let go.  (/slappy tail)",
+    "zh": "对目标使用：用一只手抓住对方的尾巴，走动时拽着对方走；再次使用则松开。（/slappy tail）",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "As the climax heart: in a DPS, the climax for everyone in it with you - otherwise you come.  (/slappy dps climax)",
+    "zh": "等同于高潮爱心：在 DPS 中，与你一起的所有人都高潮；否则只有你高潮。（/slappy dps climax）",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "As the heart's Cum: just you come.  (/slappy cum)",
+    "zh": "等同于爱心的“射精”：只有你高潮。（/slappy cum）",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "As the heart's Aimed cum: then click where it goes.  (/slappy cum aim)",
+    "zh": "等同于爱心的“瞄准射精”：然后点击射向的位置。（/slappy cum aim）",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Milk",
+    "zh": "乳汁",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Hold it with a hand on a breast - yours or someone else's: it's squeezed and milk comes out of it, for as long as you hold.\nOnly the breasts held, and only if their owner has milk on (Liquids).",
+    "zh": "手放在胸部（你自己或别人的）上时按住：揉捏胸部并挤出乳汁，按住多久就持续多久。\n仅对握住的胸部有效，且其主人需开启乳汁（“液体”）。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Aim (Selfie)",
+    "zh": "瞄准（自拍）",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Selfie: hold it and turn the camera - the phone stays where it's held and only its view turns\n(tip it down to look over your body). Let go: the view stays turned. A quick tap: back on your face.",
+    "zh": "自拍：按住并转动镜头，手机保持原位，只有画面转动\n（向下倾斜可看到你的身体）。松开：画面保持当前方向。快速轻按：重新对准你的脸。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Stop all toys",
+    "zh": "停止所有玩具",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Every toy stops at once, and toys are turned off (the cog's Toys tab).\nWorks whatever job, HUD layout or weapon the other keys are kept to - but not while you're typing in a text box (chat too).\nThe Stop button in the Toys tab and /slappy toys stop always work.",
+    "zh": "所有玩具立即停止并关闭（齿轮设置的“玩具”页）。\n不受其他按键的职业、界面设置或武器条件限制，但在文本框（包括聊天）中输入时无效。\n“玩具”页中的“停止”按钮和 /slappy toys stop 始终有效。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Grab",
+    "zh": "抓握",
+    "where": [
+      "KeyRow | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Target",
+    "zh": "目标",
+    "where": [
+      "KeyRow | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Scroll Wheel",
+    "zh": "滚轮",
+    "where": [
+      "KeyRow | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Toggle",
+    "zh": "切换",
+    "where": [
+      "KeyRow | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Hold",
+    "zh": "按住",
+    "where": [
+      "KeyRow | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Hold: the kiss ends as you let go of the mouse. Toggle: it stays - press the key again to end it. Click to switch.",
+    "zh": "按住：松开鼠标时亲吻结束。切换：亲吻会继续，再按一次此键结束。点击可更改方式。",
+    "where": [
+      "KeyRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Hold: on while the key's held. Toggle: press once on, once off. Click to switch.",
+    "zh": "按住：按住按键期间生效。切换：按一次开启，再按一次关闭。点击可更改方式。",
+    "where": [
+      "KeyRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Clear##clear{0}",
+    "zh": "清除##clear{0}",
+    "holes": [
+      "which"
+    ],
+    "where": [
+      "KeyRow | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Reset##reset{0}",
+    "zh": "重置##reset{0}",
+    "holes": [
+      "which"
+    ],
+    "where": [
+      "KeyRow | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Hide UI##hidenote{0}",
+    "zh": "隐藏提示##hidenote{0}",
+    "holes": [
+      "which"
+    ],
+    "where": [
+      "HideNoteTick | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Don't show this mode's status note",
+    "zh": "不显示此模式的状态提示",
+    "where": [
+      "HideNoteTick | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "L Hand",
+    "zh": "左手",
+    "where": [
+      "DpsShortSpots | set:DpsShortSpots"
+    ]
+  },
+  {
+    "en": "R Hand",
+    "zh": "右手",
+    "where": [
+      "DpsShortSpots | set:DpsShortSpots"
+    ]
+  },
+  {
+    "en": "Give (top): yours into your target's - /slappy top <spot>",
+    "zh": "给予（攻方）：你的进入目标的部位 - /slappy top <spot>",
+    "where": [
+      "DpsRoleSwitch | call:Tip"
+    ]
+  },
+  {
+    "en": "Receive (bottom): your target's into yours - /slappy bot <spot>",
+    "zh": "接受（受方）：目标的进入你的部位 - /slappy bot <spot>",
+    "where": [
+      "DpsRoleSwitch | call:Tip"
+    ]
+  },
+  {
+    "en": "The dynamic penetration system isn't available to Lalafell.",
+    "zh": "动态插入系统不适用于拉拉菲尔族。",
+    "where": [
+      "DpsWindowBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "{0}, on themselves",
+    "zh": "{0}（对自己）",
+    "holes": [
+      "plugin.ShownNameOf(from)"
+    ],
+    "where": [
+      "DpsWindowBody | set:who"
+    ]
+  },
+  {
+    "en": "You, on yourself",
+    "zh": "你（对自己）",
+    "where": [
+      "DpsWindowBody | set:who"
+    ]
+  },
+  {
+    "en": "You  →  {0}",
+    "zh": "你  →  {0}",
+    "holes": [
+      "plugin.ShownNameOf(other)"
+    ],
+    "where": [
+      "DpsWindowBody | set:who"
+    ]
+  },
+  {
+    "en": "{0}  →  You",
+    "zh": "{0}  →  你",
+    "holes": [
+      "plugin.ShownNameOf(other)"
+    ],
+    "where": [
+      "DpsWindowBody | set:who"
+    ]
+  },
+  {
+    "en": "fingering {0} / min",
+    "zh": "指交 {0} 次/分",
+    "holes": [
+      "speed:0"
+    ],
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "fingering",
+    "zh": "指交",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "{0} / min",
+    "zh": "{0} 次/分",
+    "holes": [
+      "speed:0"
+    ],
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "stroking",
+    "zh": "撸动",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "fingering ",
+    "zh": "指交 ",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "licking",
+    "zh": "舔舐",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "licking ",
+    "zh": "舔舐 ",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "Test Toy  →  You",
+    "zh": "测试玩具  →  你",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "You  →  Test Toy",
+    "zh": "你  →  测试玩具",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "both hands",
+    "zh": "双手",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "Grab Tits",
+    "zh": "抓握乳房",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "Carried one: moved",
+    "zh": "被抱起的一方：移动",
+    "where": [
+      "DpsWindowBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Left / right##scx",
+    "zh": "左右##scx",
+    "where": [
+      "DpsWindowBody | call:Slide"
+    ]
+  },
+  {
+    "en": "Up / down##scy",
+    "zh": "上下##scy",
+    "where": [
+      "DpsWindowBody | call:Slide"
+    ]
+  },
+  {
+    "en": "Forward / back##scz",
+    "zh": "前后##scz",
+    "where": [
+      "DpsWindowBody | call:Slide"
+    ]
+  },
+  {
+    "en": "Turned",
+    "zh": "旋转",
+    "where": [
+      "DpsWindowBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Tip fwd / back##scrx",
+    "zh": "前后倾斜##scrx",
+    "where": [
+      "DpsWindowBody | call:Slide"
+    ]
+  },
+  {
+    "en": "Turn##scry",
+    "zh": "水平旋转##scry",
+    "where": [
+      "DpsWindowBody | call:Slide"
+    ]
+  },
+  {
+    "en": "Roll##scrz",
+    "zh": "翻滚##scrz",
+    "where": [
+      "DpsWindowBody | call:Slide"
+    ]
+  },
+  {
+    "en": "Reset##screset",
+    "zh": "重置##screset",
+    "where": [
+      "DpsWindowBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Hand hold",
+    "zh": "牵手",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "String length##plen",
+    "zh": "绳子长度##plen",
+    "where": [
+      "DpsWindowBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Chain length##plen",
+    "zh": "锁链长度##plen",
+    "where": [
+      "DpsWindowBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Switch hands",
+    "zh": "换手",
+    "where": [
+      "DpsWindowBody | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Look##plook",
+    "zh": "外观##plook",
+    "where": [
+      "DpsWindowBody | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "Clip back##pclip",
+    "zh": "扣回原位##pclip",
+    "where": [
+      "DpsWindowBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "String scale##pscale",
+    "zh": "绳子缩放##pscale",
+    "where": [
+      "DpsWindowBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Chain scale##pscale",
+    "zh": "锁链缩放##pscale",
+    "where": [
+      "DpsWindowBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Keeps off the body##pclear",
+    "zh": "与身体的间距##pclear",
+    "where": [
+      "DpsWindowBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "%d cm",
+    "zh": null,
+    "where": [
+      "DpsWindowBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Ctrl + click / drag on the leashed one: where it's clipped on.",
+    "zh": "在被牵方身上 Ctrl + 点击/拖动：更改扣上的位置。",
+    "where": [
+      "DpsWindowBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Settings for this one",
+    "zh": "此项的设置",
+    "where": [
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "What the hands do - Cycle: each in turn",
+    "zh": "双手的动作；“循环”：依次轮换",
+    "where": [
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "Speed 300%",
+    "zh": "速度 300%",
+    "where": [
+      "DpsWindowBody | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Speed %.0f%%",
+    "zh": "速度 %.0f%%",
+    "where": [
+      "DpsWindowBody | set:speedFormat"
+    ]
+  },
+  {
+    "en": "Hand speed",
+    "zh": "手部速度",
+    "where": [
+      "DpsWindowBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "{0} cm",
+    "zh": null,
+    "holes": [
+      "bobbed * 100f:0.0"
+    ],
+    "where": [
+      "DpsWindowBody | set:label"
+    ]
+  },
+  {
+    "en": "{0}000 / min",
+    "zh": "{0}000 次/分",
+    "holes": [
+      "word"
+    ],
+    "where": [
+      "DpsWindowBody | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "{0}%.0f / min",
+    "zh": "{0}%.0f 次/分",
+    "holes": [
+      "word"
+    ],
+    "where": [
+      "DpsWindowBody | set:format"
+    ]
+  },
+  {
+    "en": "000 / min",
+    "zh": "000 次/分",
+    "where": [
+      "DpsWindowBody | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "%.0f / min",
+    "zh": "%.0f 次/分",
+    "where": [
+      "DpsWindowBody | set:format"
+    ]
+  },
+  {
+    "en": "Both partners can adjust the speed.",
+    "zh": "双方都可以调整速度。",
+    "where": [
+      "DpsWindowBody | set:note"
+    ]
+  },
+  {
+    "en": "Adjust speed",
+    "zh": "调整速度",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "Restore default",
+    "zh": "恢复默认",
+    "where": [
+      "DpsWindowBody | tuple"
+    ]
+  },
+  {
+    "en": "Align",
+    "zh": "对齐",
+    "where": [
+      "DpsWindowBody | call:DpsSwitch",
+      "DpsWindowBody | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Lined up on your partner before it starts - SimpleHeels moves you; animations synced with them.",
+    "zh": "开始前与对方对齐：由 SimpleHeels 移动你，并同步双方的动画。",
+    "where": [
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "dpstoybox",
+    "zh": null,
+    "where": [
+      "DpsWindowBody | call:ToyButton"
+    ]
+  },
+  {
+    "en": "Toys to hold in either hand",
+    "zh": "可拿在任意一只手中的玩具",
+    "where": [
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "STOP",
+    "zh": "停止",
+    "where": [
+      "DpsWindowBody | call:ImGui.CalcTextSize",
+      "DpsWindowBody | call:DpsPill"
+    ]
+  },
+  {
+    "en": "Ends every one going on with you - yours, and anyone's",
+    "zh": "结束与你有关的所有互动，无论由谁发起",
+    "where": [
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "r",
+    "zh": null,
+    "where": [
+      "DpsWindowBody | hole"
+    ]
+  },
+  {
+    "en": "g",
+    "zh": null,
+    "where": [
+      "DpsWindowBody | hole"
+    ]
+  },
+  {
+    "en": "How fast you and your partner go",
+    "zh": "你和对方的速度",
+    "where": [
+      "DpsWindowBody | call:DpsSpeedSlider"
+    ]
+  },
+  {
+    "en": "Auto open",
+    "zh": "自动打开",
+    "where": [
+      "DpsWindowBody | call:DpsSwitch",
+      "DpsWindowBody | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Open this window when a DPS starts",
+    "zh": "DPS 开始时打开此窗口",
+    "where": [
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "Sync Animations",
+    "zh": "同步动画",
+    "where": [
+      "DpsWindowBody | set:syncLabel"
+    ]
+  },
+  {
+    "en": "Start everyone's DPS animations around you over together - on your screen",
+    "zh": "让你周围所有人的 DPS 动画一起重新开始，仅在你的屏幕上生效",
+    "where": [
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "Configure Holes",
+    "zh": "穴设置",
+    "where": [
+      "DpsWindowBody | set:setupLabel"
+    ]
+  },
+  {
+    "en": "Test Toy",
+    "zh": "测试玩具",
+    "where": [
+      "DpsWindowBody | set:toyLabel"
+    ]
+  },
+  {
+    "en": "Where your spots are and how they're entered",
+    "zh": "你的各部位位置以及插入方式",
+    "where": [
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "dpstoy",
+    "zh": null,
+    "where": [
+      "DpsWindowBody | call:ToyButton"
+    ]
+  },
+  {
+    "en": "Put the test toy away",
+    "zh": "收起测试玩具",
+    "where": [
+      "DpsWindowBody | call:Tip"
+    ]
+  },
+  {
+    "en": "A pink toy of your own, on your screen only, going in and out by itself - you react to it as to a pair's",
+    "zh": "你自己的粉色玩具，仅在你的屏幕上显示，会自动进出；你对它的反应与对配对玩家时相同",
+    "where": [
+      "DpsWindowBody | call:Tip"
+    ]
+  }
+]

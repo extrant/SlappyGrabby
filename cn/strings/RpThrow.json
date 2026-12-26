@@ -1,0 +1,90 @@
+[
+  {
+    "en": "Finish this first.",
+    "zh": "先完成这一步。",
+    "where": [
+      "RpAimThrow | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Not that one.",
+    "zh": "那个不行。",
+    "where": [
+      "RpAimThrow | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Too close.",
+    "zh": "太近了。",
+    "where": [
+      "RpThrowAims | set:why"
+    ]
+  },
+  {
+    "en": "Nothing there to hit.",
+    "zh": "那里没有可以砸的东西。",
+    "where": [
+      "RpThrowAims | set:why"
+    ]
+  },
+  {
+    "en": "That's behind you.",
+    "zh": "那里在你身后。",
+    "where": [
+      "RpThrowAims | set:why"
+    ]
+  },
+  {
+    "en": "{0} at {1}",
+    "zh": "把{0}扔向 {1}",
+    "holes": [
+      "RpName(p.Type)",
+      "RpFirstName(them.Who)"
+    ],
+    "where": [
+      "RpThrowAims | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Throw",
+    "zh": "投掷",
+    "where": [
+      "RpThrowAims | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "RpThrowAims | tuple"
+    ]
+  },
+  {
+    "en": "Throw, take another",
+    "zh": "投掷，再拿一个",
+    "where": [
+      "RpThrowAims | tuple"
+    ]
+  },
+  {
+    "en": "Shift + LMB",
+    "zh": "Shift + 左键",
+    "where": [
+      "RpThrowAims | tuple"
+    ]
+  },
+  {
+    "en": "Never mind",
+    "zh": "算了",
+    "where": [
+      "RpThrowAims | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "RpThrowAims | tuple"
+    ]
+  }
+]

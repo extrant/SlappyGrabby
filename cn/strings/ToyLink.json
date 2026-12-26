@@ -1,0 +1,84 @@
+[
+  {
+    "en": "Not connected - is Intiface Central running with its server started?",
+    "zh": "未连接，Intiface Central 是否已运行并启动了服务器？",
+    "where": [
+      "NotRunning | set:NotRunning"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby",
+    "zh": null,
+    "where": [
+      "ClientName | set:ClientName"
+    ]
+  },
+  {
+    "en": "Connecting...",
+    "zh": "正在连接…",
+    "where": [
+      "Status | set:Status",
+      "Loop | set:Status"
+    ]
+  },
+  {
+    "en": "Not connected - the address should look like ws://127.0.0.1:12345",
+    "zh": "未连接，地址格式应类似 ws://127.0.0.1:12345",
+    "where": [
+      "Loop | set:Status"
+    ]
+  },
+  {
+    "en": "Connected",
+    "zh": "已连接",
+    "where": [
+      "Loop | set:Status"
+    ]
+  },
+  {
+    "en": "stop all",
+    "zh": null,
+    "where": [
+      "Loop | call:Bounded"
+    ]
+  },
+  {
+    "en": "stop scanning",
+    "zh": null,
+    "where": [
+      "Loop | call:Bounded"
+    ]
+  },
+  {
+    "en": "Connected - {0} toy{1}",
+    "zh": "已连接，{0} 个玩具",
+    "holes": [
+      "Devices.Length",
+      "(Devices.Length == 1 ? \"\" : \"s\")"
+    ],
+    "where": [
+      "Loop | set:Status"
+    ]
+  },
+  {
+    "en": "s",
+    "zh": null,
+    "where": [
+      "Loop | hole"
+    ]
+  },
+  {
+    "en": "Intiface Central answered but wouldn't connect - it may need updating.",
+    "zh": "Intiface Central 有响应但无法连接，可能需要更新。",
+    "where": [
+      "Loop | call:Problem"
+    ]
+  },
+  {
+    "en": "Off",
+    "zh": "关闭",
+    "where": [
+      "Loop | set:Status"
+    ]
+  }
+]

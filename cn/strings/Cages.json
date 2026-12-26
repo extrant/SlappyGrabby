@@ -1,0 +1,314 @@
+[
+  {
+    "en": "Head",
+    "zh": "头部",
+    "where": [
+      "CageSlots | tuple"
+    ]
+  },
+  {
+    "en": "Body",
+    "zh": "身体",
+    "where": [
+      "CageSlots | tuple"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": "手臂",
+    "where": [
+      "CageSlots | tuple"
+    ]
+  },
+  {
+    "en": "Legs",
+    "zh": "腿部",
+    "where": [
+      "CageSlots | tuple"
+    ]
+  },
+  {
+    "en": "Feet",
+    "zh": "脚部",
+    "where": [
+      "CageSlots | tuple"
+    ]
+  },
+  {
+    "en": "Ears",
+    "zh": "耳朵",
+    "where": [
+      "CageSlots | tuple"
+    ]
+  },
+  {
+    "en": "Neck",
+    "zh": "颈部",
+    "where": [
+      "CageSlots | tuple"
+    ]
+  },
+  {
+    "en": "Wrists",
+    "zh": "手腕",
+    "where": [
+      "CageSlots | tuple"
+    ]
+  },
+  {
+    "en": "Right Ring",
+    "zh": "右指",
+    "where": [
+      "CageSlots | tuple"
+    ]
+  },
+  {
+    "en": "Left Ring",
+    "zh": "左指",
+    "where": [
+      "CageSlots | tuple"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby - Cages###GrabbySlappyCages",
+    "zh": "Slappy & Grabby - 贞操锁###GrabbySlappyCages",
+    "where": [
+      "CageWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "A gear piece worn as a chastity cage: counted as a flaccid penis -\nthe cum and drips come out of its hole.",
+    "zh": "把一件装备当作贞操锁：穿戴时视为疲软的阴茎，\n精液和滴落的液体从它的开口流出。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "On: counted as a cage when worn.",
+    "zh": "开：穿戴时视为贞操锁。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Off: kept, but not counted as a cage.",
+    "zh": "关：保留设置，但不视为贞操锁。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "  (worn now)",
+    "zh": "（穿戴中）",
+    "where": [
+      "DrawBody | hole"
+    ]
+  },
+  {
+    "en": "None yet.",
+    "zh": "暂无。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Add cage##cageadd",
+    "zh": "添加贞操锁##cageadd",
+    "where": [
+      "DrawBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Remove##cageremove",
+    "zh": "移除##cageremove",
+    "where": [
+      "DrawBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Body part##cageslot",
+    "zh": "部位##cageslot",
+    "where": [
+      "DrawBody | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "Pick the piece...",
+    "zh": "选择装备…",
+    "where": [
+      "DrawBody | set:shown"
+    ]
+  },
+  {
+    "en": "Piece##cageitem",
+    "zh": "装备##cageitem",
+    "where": [
+      "DrawBody | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "Search...",
+    "zh": "搜索…",
+    "where": [
+      "DrawBody | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "... more - type to narrow it down",
+    "zh": "…还有更多，输入文字可缩小范围",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Use what I'm wearing there##cageworn",
+    "zh": "使用该部位当前的装备##cageworn",
+    "where": [
+      "DrawBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Takes the piece you have on that body part now.",
+    "zh": "选用你现在穿在该部位的装备。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "That piece has no model of its own - pick another.",
+    "zh": "这件装备没有自己的模型，请另选一件。",
+    "where": [
+      "DrawBody | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "That piece is invisible - it can't be a cage. Pick another.",
+    "zh": "这件装备是隐形的，不能当作贞操锁，请另选一件。",
+    "where": [
+      "DrawBody | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Hole (off the hips)",
+    "zh": "开口（相对髋部）",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Left / right##cagehx",
+    "zh": "左右##cagehx",
+    "where": [
+      "DrawBody | call:Cm"
+    ]
+  },
+  {
+    "en": "Toward your left (+) or your right (-).",
+    "zh": "向你的左侧（+）或右侧（-）。",
+    "where": [
+      "DrawBody | call:Cm"
+    ]
+  },
+  {
+    "en": "Up / down##cagehy",
+    "zh": "上下##cagehy",
+    "where": [
+      "DrawBody | call:Cm"
+    ]
+  },
+  {
+    "en": "Forward / back##cagehz",
+    "zh": "前后##cagehz",
+    "where": [
+      "DrawBody | call:Cm"
+    ]
+  },
+  {
+    "en": "Aim down / up##cagepitch",
+    "zh": "瞄准上下##cagepitch",
+    "where": [
+      "DrawBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Down from straight ahead (+) or up (-).",
+    "zh": "以正前方为准，向下（+）或向上（-）。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Aim left / right##cageyaw",
+    "zh": "瞄准左右##cageyaw",
+    "where": [
+      "DrawBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Drip point (off the hole)",
+    "zh": "滴落点（相对开口）",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Left / right##cagedx",
+    "zh": "左右##cagedx",
+    "where": [
+      "DrawBody | call:Cm"
+    ]
+  },
+  {
+    "en": "Up / down##cagedy",
+    "zh": "上下##cagedy",
+    "where": [
+      "DrawBody | call:Cm"
+    ]
+  },
+  {
+    "en": "Forward / back##cagedz",
+    "zh": "前后##cagedz",
+    "where": [
+      "DrawBody | call:Cm"
+    ]
+  },
+  {
+    "en": "Not worn now - the points are shown where they'd be.",
+    "zh": "当前未穿戴，显示的是穿戴时的位置。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "%.1f cm",
+    "zh": null,
+    "where": [
+      "Cm | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "(no piece picked)",
+    "zh": "（未选择装备）",
+    "where": [
+      "CageName | return"
+    ]
+  },
+  {
+    "en": "Nothing worn there",
+    "zh": "该部位没有装备",
+    "where": [
+      "CagePickWorn | set:cage.Name"
+    ]
+  },
+  {
+    "en": "Worn piece ({0}-{1})",
+    "zh": "穿戴的装备（{0}-{1}）",
+    "holes": [
+      "worn.Id",
+      "worn.Variant"
+    ],
+    "where": [
+      "CagePickWorn | set:cage.Name"
+    ]
+  }
+]

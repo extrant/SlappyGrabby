@@ -1,0 +1,9 @@
+[
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "Action | default:key"
+    ]
+  }
+]

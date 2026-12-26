@@ -1,0 +1,355 @@
+[
+  {
+    "en": "Connected",
+    "zh": "已连接",
+    "files": [
+      "ServerInfoBar",
+      "SettingsOverview",
+      "SettingsWindow"
+    ],
+    "from": [
+      "Sync",
+      "SettingsWindow"
+    ],
+    "why": "同步状态：Sync 给出的文字，别处直接拿来比较"
+  },
+  {
+    "en": "Connecting...",
+    "zh": "正在连接…",
+    "files": [
+      "SettingsOverview",
+      "SettingsWindow"
+    ],
+    "from": [
+      "Sync"
+    ],
+    "why": "同步状态：Sync 给出的文字，别处直接拿来比较"
+  },
+  {
+    "en": "Signing in...",
+    "zh": "正在登录…",
+    "files": [
+      "SettingsOverview",
+      "SettingsWindow"
+    ],
+    "from": [
+      "Sync"
+    ],
+    "why": "同步状态：Sync 给出的文字，别处直接拿来比较"
+  },
+  {
+    "en": "Waiting for your character",
+    "zh": "正在等待你的角色",
+    "files": [
+      "SettingsOverview"
+    ],
+    "from": [
+      "Sync"
+    ],
+    "why": "同步状态：Sync 给出的文字，别处直接拿来比较"
+  },
+  {
+    "en": "Invalid sync server",
+    "zh": "同步服务器无效",
+    "files": [
+      "SettingsOverview"
+    ],
+    "from": [
+      "Sync"
+    ],
+    "why": "同步状态：Sync 给出的文字，别处直接拿来比较"
+  },
+  {
+    "en": "Off",
+    "zh": "关闭",
+    "files": [
+      "SettingsOverview",
+      "SettingsWindow"
+    ],
+    "from": [
+      "Sync"
+    ],
+    "why": "同步状态：Sync 给出的文字，别处直接拿来比较"
+  },
+  {
+    "en": "Offline",
+    "zh": "离线",
+    "files": [
+      "SettingsOverview",
+      "SettingsWindow"
+    ],
+    "from": [
+      "SettingsOverview",
+      "SettingsWindow"
+    ],
+    "why": "同步状态：Sync 给出的文字，别处直接拿来比较"
+  },
+  {
+    "en": "Slappy is off",
+    "zh": "Slappy 已关闭",
+    "files": [
+      "SettingsOverview",
+      "SettingsWindow"
+    ],
+    "from": [
+      "SettingsOverview",
+      "SettingsWindow"
+    ],
+    "why": "同步状态：Sync 给出的文字，别处直接拿来比较"
+  },
+  {
+    "en": "General",
+    "zh": "通用",
+    "files": [
+      "SettingsBrowser"
+    ],
+    "from": [
+      "SettingsCatalog"
+    ],
+    "why": "设置页的分组名，用来选图标"
+  },
+  {
+    "en": "Interactions",
+    "zh": "互动",
+    "files": [
+      "SettingsBrowser"
+    ],
+    "from": [
+      "SettingsCatalog"
+    ],
+    "why": "设置页的分组名，用来选图标"
+  },
+  {
+    "en": "Advanced",
+    "zh": "高级",
+    "files": [
+      "SettingsBrowser"
+    ],
+    "from": [
+      "SettingsCatalog"
+    ],
+    "why": "设置页的分组名，用来选图标"
+  },
+  {
+    "en": "Favorites",
+    "zh": "收藏",
+    "files": [
+      "SettingsBrowser"
+    ],
+    "from": [
+      "SettingsCatalog"
+    ],
+    "why": "“收藏”页不缩进"
+  },
+  {
+    "en": "Floaty",
+    "zh": "漂浮",
+    "files": [
+      "Balloon"
+    ],
+    "from": [
+      "Dangle"
+    ],
+    "why": "气球按名字取这个垂软样式"
+  },
+  {
+    "en": "Tongue side",
+    "zh": "舌头左右",
+    "files": [
+      "IdleFace"
+    ],
+    "from": [
+      "IdleFace"
+    ],
+    "why": "按滑块名选提示"
+  },
+  {
+    "en": "Climax",
+    "zh": "高潮",
+    "files": [
+      "StatsWindow"
+    ],
+    "from": [
+      "StatsWindow"
+    ],
+    "why": "这一行多画一朵火焰"
+  },
+  {
+    "en": "About to come",
+    "zh": "快要射精",
+    "files": [
+      "Moans",
+      "TimelineSequence"
+    ],
+    "from": [
+      "TimelineSequence"
+    ],
+    "why": "测试流程的阶段名"
+  },
+  {
+    "en": "Rest",
+    "zh": "休息",
+    "files": [
+      "TimelineSequence"
+    ],
+    "from": [
+      "TimelineSequence"
+    ],
+    "why": "测试流程的阶段名"
+  },
+  {
+    "en": "Back at it",
+    "zh": "再次开始",
+    "files": [
+      "TimelineSequence"
+    ],
+    "from": [
+      "TimelineSequence"
+    ],
+    "why": "测试流程的阶段名"
+  },
+  {
+    "en": "on",
+    "zh": null,
+    "why": "命令参数，玩家仍输入英文"
+  },
+  {
+    "en": "off",
+    "zh": null,
+    "why": "命令参数，玩家仍输入英文"
+  },
+  {
+    "en": "none",
+    "zh": null,
+    "why": "命令参数，玩家仍输入英文"
+  },
+  {
+    "en": "dps",
+    "zh": null,
+    "why": "命令参数，玩家仍输入英文"
+  },
+  {
+    "en": "anus",
+    "zh": null,
+    "why": "命令参数，玩家仍输入英文"
+  },
+  {
+    "en": "leash",
+    "zh": null,
+    "why": "按钮或设置项的编号，不是显示文字"
+  },
+  {
+    "en": "balloon",
+    "zh": null,
+    "why": "按钮或设置项的编号，不是显示文字"
+  },
+  {
+    "en": "Layers",
+    "zh": null,
+    "why": "按钮或设置项的编号，不是显示文字"
+  },
+  {
+    "en": "Devices",
+    "zh": null,
+    "why": "按钮或设置项的编号，不是显示文字"
+  },
+  {
+    "en": "Effects",
+    "zh": null,
+    "why": "按钮或设置项的编号，不是显示文字"
+  },
+  {
+    "en": "Setup",
+    "zh": null,
+    "why": "按钮或设置项的编号，不是显示文字"
+  },
+  {
+    "en": "Dependencies",
+    "zh": null,
+    "why": "按钮或设置项的编号，不是显示文字"
+  },
+  {
+    "en": "top",
+    "zh": null,
+    "why": "骨骼、贴图、模型或配置里的名字"
+  },
+  {
+    "en": "lip",
+    "zh": null,
+    "why": "骨骼、贴图、模型或配置里的名字"
+  },
+  {
+    "en": "tongue",
+    "zh": null,
+    "why": "骨骼、贴图、模型或配置里的名字"
+  },
+  {
+    "en": "middle",
+    "zh": null,
+    "why": "骨骼、贴图、模型或配置里的名字"
+  },
+  {
+    "en": "Hand",
+    "zh": null,
+    "why": "C# 类型名"
+  },
+  {
+    "en": "Pucker Up",
+    "zh": null,
+    "why": "国际服表情名，国服靠同一处的 /puckerup、/straightface 认出"
+  },
+  {
+    "en": "Straight Face",
+    "zh": null,
+    "why": "国际服表情名，国服靠同一处的 /puckerup、/straightface 认出"
+  },
+  {
+    "en": "Hands",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": "Leash",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": "Carry",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": "Kiss",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": "Undress",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": "Pair Emotes",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": "Animation Sync",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": "Touch",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": " online",
+    "zh": " 人在线",
+    "files": [
+      "SettingsOverview"
+    ],
+    "from": [],
+    "why": "OnlineCount 的“{0} online”按结尾认，译文结尾必须相同"
+  }
+]

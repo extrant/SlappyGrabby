@@ -1,0 +1,58 @@
+[
+  {
+    "en": "Reactive faces##faceson",
+    "zh": "反应表情##faceson",
+    "where": [
+      "DrawFaces | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Giver",
+    "zh": "给予方",
+    "where": [
+      "DrawFaces | call:DrawFaceRole"
+    ]
+  },
+  {
+    "en": "Receiver",
+    "zh": "接受方",
+    "where": [
+      "DrawFaces | call:DrawFaceRole"
+    ]
+  },
+  {
+    "en": "Tongue up / down##facetonguelift",
+    "zh": "舌头上下##facetonguelift",
+    "where": [
+      "DrawFaces | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Tongue left / right##facetongueside",
+    "zh": "舌头左右##facetongueside",
+    "where": [
+      "DrawFaces | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Drool##reactive",
+    "zh": "口水##reactive",
+    "where": [
+      "DrawFaces | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Automatic",
+    "zh": "自动",
+    "where": [
+      "DrawFaceRole | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "Tongue##reactive",
+    "zh": "舌头##reactive",
+    "where": [
+      "DrawFaceRole | call:UiToggle"
+    ]
+  }
+]

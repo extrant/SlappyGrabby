@@ -1,0 +1,9 @@
+[
+  {
+    "en": "Too far away. Step closer.",
+    "zh": "太远了，走近些。",
+    "where": [
+      "RpPlaceClick | set:rpSaid"
+    ]
+  }
+]

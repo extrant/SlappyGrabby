@@ -1,0 +1,107 @@
+[
+  {
+    "en": "no answer",
+    "zh": null,
+    "where": [
+      "NoAnswer | set:NoAnswer"
+    ]
+  },
+  {
+    "en": "Hold it in a hand",
+    "zh": "要拿在手里",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "Light it first",
+    "zh": "先点燃",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "There's nothing in it",
+    "zh": "里面什么都没有",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "Not that",
+    "zh": "这个不行",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "Nobody there",
+    "zh": "那里没有人",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "Finish the current gesture first",
+    "zh": "先完成当前动作",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "Finish making it first",
+    "zh": "先调制完",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "They don't want that",
+    "zh": "对方不想要",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "They're busy",
+    "zh": "对方正忙",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "They've one in their lips already",
+    "zh": "对方嘴上已经叼着一支了",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "Too far away. Step closer.",
+    "zh": "太远了，走近些。",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "Too high up. Have them sit down.",
+    "zh": "太高了，请对方坐下。",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "They're turned away from you",
+    "zh": "对方背对着你",
+    "where": [
+      "Feed | call:Reject"
+    ]
+  },
+  {
+    "en": "It isn't held out any more",
+    "zh": "对方已经不再递出了",
+    "where": [
+      "TakesIt | call:Reject"
+    ]
+  }
+]

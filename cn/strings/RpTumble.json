@@ -1,0 +1,30 @@
+[
+  {
+    "en": "[Slappy & Grabby] Nothing in your hands to throw.",
+    "zh": "[Slappy & Grabby] 你手里没有可以投掷的东西。",
+    "where": [
+      "RpThrowNow | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Too far away.",
+    "zh": "[Slappy & Grabby] 太远了。",
+    "where": [
+      "RpThrowNow | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Turn to them first.",
+    "zh": "[Slappy & Grabby] 先转身面向对方。",
+    "where": [
+      "RpThrowNow | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "bde",
+    "zh": null,
+    "where": [
+      "RpFeet | hole"
+    ]
+  }
+]

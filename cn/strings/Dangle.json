@@ -1,0 +1,264 @@
+[
+  {
+    "en": "Floaty",
+    "zh": "漂浮",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Slow drifting, as if underwater.",
+    "zh": "缓慢飘荡，如在水下。",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Classic",
+    "zh": "经典",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "As loose limbs first were.",
+    "zh": "肢体垂软最初的样子。",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Ragdoll",
+    "zh": "布偶",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Heavy and floppy - swings wide and slumps hard.",
+    "zh": "沉重而松垮，摆幅大，瘫得重。",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Heavy",
+    "zh": "沉重",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Sags fast and barely bounces.",
+    "zh": "下坠快，几乎不回弹。",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Bouncy",
+    "zh": "弹性",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Springy - keeps swinging after you stop.",
+    "zh": "富有弹性，停下后仍会继续摆动。",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Subtle",
+    "zh": "轻微",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Small, stiff movement - barely off the animation.",
+    "zh": "幅度小而僵硬，几乎不偏离原动画。",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Jelly",
+    "zh": "果冻",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Very wobbly, the short parts most of all.",
+    "zh": "非常晃荡，短的部位尤其明显。",
+    "where": [
+      "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": "Style",
+    "zh": "样式",
+    "where": [
+      "DrawDangleParts | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Head",
+    "zh": "头部",
+    "where": [
+      "DrawDangleParts | call:Part"
+    ]
+  },
+  {
+    "en": "Torso",
+    "zh": "躯干",
+    "where": [
+      "DrawDangleParts | call:Part"
+    ]
+  },
+  {
+    "en": "Hips",
+    "zh": "髋部",
+    "where": [
+      "DrawDangleParts | call:Part"
+    ]
+  },
+  {
+    "en": "Arms",
+    "zh": "手臂",
+    "where": [
+      "DrawDangleParts | call:Part"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": "手部",
+    "where": [
+      "DrawDangleParts | call:Part"
+    ]
+  },
+  {
+    "en": "Fingers",
+    "zh": "手指",
+    "where": [
+      "DrawDangleParts | call:Part"
+    ]
+  },
+  {
+    "en": "Legs",
+    "zh": "腿部",
+    "where": [
+      "DrawDangleParts | call:Part"
+    ]
+  },
+  {
+    "en": "Feet",
+    "zh": "脚部",
+    "where": [
+      "DrawDangleParts | call:Part"
+    ]
+  },
+  {
+    "en": "Tail",
+    "zh": "尾巴",
+    "where": [
+      "DrawDangleParts | call:Part"
+    ]
+  },
+  {
+    "en": "Penis",
+    "zh": "阴茎",
+    "where": [
+      "DrawDangleParts | call:Part"
+    ]
+  },
+  {
+    "en": "DangleStrength[{0}]",
+    "zh": null,
+    "holes": [
+      "slot"
+    ],
+    "where": [
+      "Part | call:ResetIcon"
+    ]
+  },
+  {
+    "en": "L",
+    "zh": "左",
+    "where": [
+      "Part | hole"
+    ]
+  },
+  {
+    "en": "R",
+    "zh": "右",
+    "where": [
+      "Part | hole"
+    ]
+  },
+  {
+    "en": "Left",
+    "zh": "左",
+    "where": [
+      "Part | hole"
+    ]
+  },
+  {
+    "en": "Right",
+    "zh": "右",
+    "where": [
+      "Part | hole"
+    ]
+  },
+  {
+    "en": "loose",
+    "zh": "垂软",
+    "where": [
+      "Part | hole"
+    ]
+  },
+  {
+    "en": "left as it is",
+    "zh": "保持原样",
+    "where": [
+      "Part | hole"
+    ]
+  },
+  {
+    "en": "Loose Limbs###GrabbySlappyDangle",
+    "zh": "肢体垂软###GrabbySlappyDangle",
+    "where": [
+      "DangleWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Perma Dangle##permadangle",
+    "zh": "始终垂软##permadangle",
+    "where": [
+      "DrawBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Your loose limbs stay on: STOP ALL and /slappy stop leave them be.",
+    "zh": "你的肢体会一直垂软，“全部停止”和 /slappy stop 都不会影响。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Enable for NPCs (Cutscenes too)##danglenpcs",
+    "zh": "对 NPC 生效（包括过场动画）##danglenpcs",
+    "where": [
+      "DrawBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "The same loose limbs on the NPCs close to the camera - in a cutscene, everyone in it. Only on your screen.",
+    "zh": "镜头附近的 NPC 也会同样肢体垂软，过场动画中则是其中的所有人。仅在你的屏幕上显示。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  }
+]

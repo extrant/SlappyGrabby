@@ -1,0 +1,44 @@
+[
+  {
+    "en": "held by the fingers",
+    "zh": "牵着手指",
+    "where": [
+      "HoldKinds | set:Name"
+    ]
+  },
+  {
+    "en": "arms round each other",
+    "zh": "互相搂着",
+    "where": [
+      "HoldKinds | set:Name"
+    ]
+  },
+  {
+    "en": "by the neck",
+    "zh": "搭着后颈",
+    "where": [
+      "HoldKinds | set:Name"
+    ]
+  },
+  {
+    "en": "hands on the shoulders",
+    "zh": "双手搭肩",
+    "where": [
+      "HoldKinds | set:Name"
+    ]
+  },
+  {
+    "en": "arms round the neck",
+    "zh": "双臂环颈",
+    "where": [
+      "HoldKinds | set:Name"
+    ]
+  },
+  {
+    "en": "arms round the neck, held close",
+    "zh": "双臂环颈，紧贴",
+    "where": [
+      "HoldKinds | set:Name"
+    ]
+  }
+]

@@ -1,0 +1,209 @@
+[
+  {
+    "en": "Body",
+    "zh": "机身",
+    "where": [
+      "RpPodParts | set:RpPodParts",
+      "RpPodParts | set:RpPenParts"
+    ]
+  },
+  {
+    "en": "Panel",
+    "zh": "面板",
+    "where": [
+      "RpPodParts | set:RpPodParts"
+    ]
+  },
+  {
+    "en": "Metal",
+    "zh": "金属",
+    "where": [
+      "RpPodParts | set:RpPodParts",
+      "RpPodParts | set:RpPenParts"
+    ]
+  },
+  {
+    "en": "Liquid",
+    "zh": "烟油",
+    "where": [
+      "RpPodParts | set:RpPodParts",
+      "RpPodParts | set:RpPenParts"
+    ]
+  },
+  {
+    "en": "Mouthpiece",
+    "zh": "吸嘴",
+    "where": [
+      "RpPodParts | set:RpPenParts"
+    ]
+  },
+  {
+    "en": "Glass",
+    "zh": "玻璃",
+    "where": [
+      "RpPodParts | set:RpPipeParts"
+    ]
+  },
+  {
+    "en": "Rims",
+    "zh": "镶边",
+    "where": [
+      "RpPodParts | set:RpPipeParts"
+    ]
+  },
+  {
+    "en": "Pipe and bowl",
+    "zh": "烟管与烟锅",
+    "where": [
+      "RpPodParts | set:RpPipeParts"
+    ]
+  },
+  {
+    "en": "Water",
+    "zh": "水",
+    "where": [
+      "RpPodParts | set:RpPipeParts"
+    ]
+  },
+  {
+    "en": "Black and pink",
+    "zh": "黑粉",
+    "where": [
+      "RpPodSets | tuple"
+    ]
+  },
+  {
+    "en": "All black",
+    "zh": "全黑",
+    "where": [
+      "RpPodSets | tuple",
+      "RpPenSets | tuple"
+    ]
+  },
+  {
+    "en": "White and gold",
+    "zh": "白金",
+    "where": [
+      "RpPodSets | tuple",
+      "RpPenSets | tuple"
+    ]
+  },
+  {
+    "en": "Baby pink",
+    "zh": "浅粉",
+    "where": [
+      "RpPodSets | tuple",
+      "RpPenSets | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "RpPodSets | tuple",
+      "RpPenSets | tuple"
+    ]
+  },
+  {
+    "en": "Mint",
+    "zh": "薄荷绿",
+    "where": [
+      "RpPodSets | tuple",
+      "RpPenSets | tuple"
+    ]
+  },
+  {
+    "en": "Sky",
+    "zh": "天蓝",
+    "where": [
+      "RpPodSets | tuple"
+    ]
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "RpPodSets | tuple",
+      "RpPenSets | tuple"
+    ]
+  },
+  {
+    "en": "Lime",
+    "zh": "青柠",
+    "where": [
+      "RpPodSets | tuple",
+      "RpPenSets | tuple"
+    ]
+  },
+  {
+    "en": "Sunset",
+    "zh": "日落",
+    "where": [
+      "RpPodSets | tuple"
+    ]
+  },
+  {
+    "en": "Midnight",
+    "zh": "午夜",
+    "where": [
+      "RpPenSets | tuple"
+    ]
+  },
+  {
+    "en": "Purple",
+    "zh": "紫色",
+    "where": [
+      "RpPenSets | tuple",
+      "RpPipeSets | tuple"
+    ]
+  },
+  {
+    "en": "Clear",
+    "zh": "透明",
+    "where": [
+      "RpPipeSets | tuple"
+    ]
+  },
+  {
+    "en": "Ice blue",
+    "zh": "冰蓝",
+    "where": [
+      "RpPipeSets | tuple"
+    ]
+  },
+  {
+    "en": "Green",
+    "zh": "绿色",
+    "where": [
+      "RpPipeSets | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "RpPipeSets | tuple"
+    ]
+  },
+  {
+    "en": "Amber",
+    "zh": "琥珀",
+    "where": [
+      "RpPipeSets | tuple"
+    ]
+  },
+  {
+    "en": "Black rims",
+    "zh": "黑色镶边",
+    "where": [
+      "RpPipeSets | tuple"
+    ]
+  },
+  {
+    "en": "Smoked",
+    "zh": "烟熏",
+    "where": [
+      "RpPipeSets | tuple"
+    ]
+  }
+]

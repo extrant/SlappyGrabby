@@ -1,0 +1,132 @@
+[
+  {
+    "en": "(let be: kissing)",
+    "zh": null,
+    "where": [
+      "ApplyOral | set:run.Note"
+    ]
+  },
+  {
+    "en": "(let be: the mouth's on another this frame)",
+    "zh": null,
+    "where": [
+      "ApplyOral | set:run.Note"
+    ]
+  },
+  {
+    "en": "(let be)",
+    "zh": null,
+    "where": [
+      "ApplyOral | set:run.Note"
+    ]
+  },
+  {
+    "en": "the lean failed: {0}",
+    "zh": null,
+    "holes": [
+      "kissLeanMiss"
+    ],
+    "where": [
+      "ApplyOral | call:OralBobLog"
+    ]
+  },
+  {
+    "en": "the shaft not measured yet",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "the shaft's owner not posed",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "no shaft base",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "no mouth spot",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "no lips",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "the mouth spot not finite",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "the mouth's owner not posed",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "knelt to it no longer (crouched, sat, or they're lying down)",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "too far off to kneel to: {0} cm, {1} at most",
+    "zh": null,
+    "holes": [
+      "off * 100f:0",
+      "OralBobKneelReach * themScale.Y * 100f:0"
+    ],
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "too far off to kneel to",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "out of reach: the mouth {0} cm from the shaft's base, {1} at most",
+    "zh": null,
+    "holes": [
+      "far * 100f:0",
+      "2.2f * length * 100f:0"
+    ],
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "out of reach",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "the goal not finite",
+    "zh": null,
+    "where": [
+      "OralBobGoal | set:oralBobMiss"
+    ]
+  }
+]

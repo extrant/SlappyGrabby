@@ -1,0 +1,1700 @@
+[
+  {
+    "en": "Penis",
+    "zh": "阴茎",
+    "where": [
+      "MakeIpcProfileFields | set:group",
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "iHavePenis",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:IpcFlag<Settings>"
+    ]
+  },
+  {
+    "en": "It has a penis",
+    "zh": "有阴茎",
+    "where": [
+      "MakeIpcProfileFields | call:IpcFlag<Settings>"
+    ]
+  },
+  {
+    "en": "Dynamic penis",
+    "zh": "动态阴茎",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Perma soft",
+    "zh": "始终疲软",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Penis physics",
+    "zh": "阴茎物理",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Goes soft after cumming",
+    "zh": "射精后疲软",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "penisSoftAfterCums",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | new:"
+    ]
+  },
+  {
+    "en": "Goes soft after this many times",
+    "zh": "射精多少次后疲软",
+    "where": [
+      "MakeIpcProfileFields | new:"
+    ]
+  },
+  {
+    "en": "Stays hard for (minutes)",
+    "zh": "保持勃起时长（分钟）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Swings toward the tummy (degrees)",
+    "zh": "向腹部摆动（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Swings toward the legs (degrees)",
+    "zh": "向腿部摆动（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Swings left / right (degrees)",
+    "zh": "左右摆动（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Soft: offset out / in (cm)",
+    "zh": "疲软：进出偏移（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Soft: offset up / down (cm)",
+    "zh": "疲软：上下偏移（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Ball physics",
+    "zh": "睾丸物理",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Balls: droop (%)",
+    "zh": "睾丸：下垂（%）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Balls: droop limit (degrees)",
+    "zh": "睾丸：下垂上限（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Balls: hang lower when soft (cm)",
+    "zh": "睾丸：疲软时下垂更低（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Balls draw in after cumming",
+    "zh": "射精后睾丸收缩",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Squirt in cages",
+    "zh": "佩戴贞操锁时潮吹",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Squirt in cages: as a",
+    "zh": "佩戴贞操锁时潮吹：形式",
+    "where": [
+      "MakeIpcProfileFields | call:Choice"
+    ]
+  },
+  {
+    "en": "Cum's start: along (cm)",
+    "zh": "射精起点：沿茎身（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Cum's start: down / up (cm)",
+    "zh": "射精起点：上下（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Cum's start: left / right (cm)",
+    "zh": "射精起点：左右（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Cum's aim: down / up (degrees)",
+    "zh": "射精方向：上下（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Cum's aim: left / right (degrees)",
+    "zh": "射精方向：左右（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Flaccid, cum's start: along (cm)",
+    "zh": "疲软时射精起点：沿茎身（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Flaccid, cum's start: down / up (cm)",
+    "zh": "疲软时射精起点：上下（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Flaccid, cum's start: left / right (cm)",
+    "zh": "疲软时射精起点：左右（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Flaccid, cum's aim: down / up (degrees)",
+    "zh": "疲软时射精方向：上下（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Flaccid, cum's aim: left / right (degrees)",
+    "zh": "疲软时射精方向：左右（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Drip after: along (cm)",
+    "zh": "事后滴落：沿茎身（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Drip after: down / up (cm)",
+    "zh": "事后滴落：上下（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Drip after: left / right (cm)",
+    "zh": "事后滴落：左右（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Knot",
+    "zh": "结",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Knot: from the base (cm)",
+    "zh": "结：距根部（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Knot: pops in after (cm)",
+    "zh": "结：超过多少后滑入（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Pussy and anus",
+    "zh": "小穴与后穴",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "iHavePussy",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:IpcFlag<Settings>"
+    ]
+  },
+  {
+    "en": "It has a pussy",
+    "zh": "有小穴",
+    "where": [
+      "MakeIpcProfileFields | call:IpcFlag<Settings>"
+    ]
+  },
+  {
+    "en": "Pussy opens",
+    "zh": "小穴扩张",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Pussy opens: how much",
+    "zh": "小穴扩张：幅度",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Pussy stays open after",
+    "zh": "小穴事后保持扩张",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Anus opens",
+    "zh": "后穴扩张",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Anus opens: how much",
+    "zh": "后穴扩张：幅度",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Anus stays open after",
+    "zh": "后穴事后保持扩张",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Spots",
+    "zh": "位置",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "Pussy",
+    "zh": "小穴",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Anus",
+    "zh": "后穴",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Mouth",
+    "zh": "嘴",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "further in / out (m)",
+    "zh": "更进 / 更出（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "start left / right (m)",
+    "zh": "起点左右（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "start up / down (m)",
+    "zh": "起点上下（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "start forward / back (m)",
+    "zh": "起点前后（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "middle point, how far along",
+    "zh": "中间点所处位置",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "middle point left / right (m)",
+    "zh": "中间点左右（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "middle point up / down (m)",
+    "zh": "中间点上下（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "middle point forward / back (m)",
+    "zh": "中间点前后（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "inside point left / right (m)",
+    "zh": "内部点左右（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "inside point up / down (m)",
+    "zh": "内部点上下（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "inside point forward / back (m)",
+    "zh": "内部点前后（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Spot"
+    ]
+  },
+  {
+    "en": "Blowjob",
+    "zh": "口交",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "Head bobs",
+    "zh": "头部起伏",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Bobs a minute",
+    "zh": "每分钟起伏次数",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Bobs from (share of the shaft)",
+    "zh": "起伏起点（占茎身比例）",
+    "where": [
+      "MakeIpcProfileFields | call:Range"
+    ]
+  },
+  {
+    "en": "Bobs to (share of the shaft)",
+    "zh": "起伏终点（占茎身比例）",
+    "where": [
+      "MakeIpcProfileFields | call:Range"
+    ]
+  },
+  {
+    "en": "Mouth opens",
+    "zh": "嘴张开",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Mouth opens: jaw (degrees)",
+    "zh": "嘴张开：下颌（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Throat bulge",
+    "zh": "喉部隆起",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Throat bulge: strength",
+    "zh": "喉部隆起：强度",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Throat bulge: from this deep (m)",
+    "zh": "喉部隆起：起始深度（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Range"
+    ]
+  },
+  {
+    "en": "Throat bulge: to this deep (m)",
+    "zh": "喉部隆起：最大深度（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Range"
+    ]
+  },
+  {
+    "en": "Sucking sounds",
+    "zh": "启用吮吸声",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Sucking sound",
+    "zh": "吮吸音效",
+    "where": [
+      "MakeIpcProfileFields | call:Choice"
+    ]
+  },
+  {
+    "en": "Sucking volume",
+    "zh": "吮吸音量",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Gagging sounds",
+    "zh": "启用干呕声",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Gagging sound",
+    "zh": "干呕音效",
+    "where": [
+      "MakeIpcProfileFields | call:Choice"
+    ]
+  },
+  {
+    "en": "Gagging volume",
+    "zh": "干呕音量",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Licking",
+    "zh": "舔舐",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "Licks",
+    "zh": "舔舐动作",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Licks a minute",
+    "zh": "每分钟舔舐次数",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Lick length (m)",
+    "zh": "舔舐长度（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Tongue out",
+    "zh": "伸出舌头",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Lick volume",
+    "zh": "舔舐音量",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Distance, pussy (cm)",
+    "zh": "距离，小穴（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Distance, anus (cm)",
+    "zh": "距离，后穴（cm）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Titjob",
+    "zh": "乳交",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "Breast movement",
+    "zh": "胸部动作",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Mirror tits",
+    "zh": "双乳镜像",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Body bob",
+    "zh": "身体起伏",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Titjob depth (m)",
+    "zh": "乳交深度（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Left",
+    "zh": "左",
+    "in": {
+      "MakeIpcProfileFields | call:Hand": null
+    },
+    "where": [
+      "MakeIpcProfileFields | set:hand",
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "Right",
+    "zh": "右",
+    "where": [
+      "MakeIpcProfileFields | set:hand"
+    ]
+  },
+  {
+    "en": "{0} hand",
+    "zh": "{0}手",
+    "holes": [
+      "hand"
+    ],
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "{0}Hand{1}",
+    "zh": null,
+    "holes": [
+      "(side == 0 ? \"left\" : \"right\")",
+      "part"
+    ],
+    "where": [
+      "Hand | call:IpcNumber<Settings>",
+      "HandChoice | call:IpcChoice<Settings>"
+    ]
+  },
+  {
+    "en": "{0} hand: {1}",
+    "zh": "{0}手：{1}",
+    "holes": [
+      "hand",
+      "label"
+    ],
+    "where": [
+      "Hand | call:IpcNumber<Settings>",
+      "HandChoice | call:IpcChoice<Settings>"
+    ]
+  },
+  {
+    "en": "Speed",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "strokes a minute",
+    "zh": "每分钟撸动次数",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "Amount",
+    "zh": "幅度",
+    "in": {
+      "MakeIpcProfileFields | call:Hand": null
+    },
+    "where": [
+      "MakeIpcProfileFields | call:Hand",
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "how much of it",
+    "zh": "撸动幅度",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "Motion",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:HandChoice"
+    ]
+  },
+  {
+    "en": "on a penis",
+    "zh": "对阴茎的动作",
+    "where": [
+      "MakeIpcProfileFields | call:HandChoice"
+    ]
+  },
+  {
+    "en": "From",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:HandChoice"
+    ]
+  },
+  {
+    "en": "grip from",
+    "zh": "握持方向",
+    "where": [
+      "MakeIpcProfileFields | call:HandChoice"
+    ]
+  },
+  {
+    "en": "Thumb",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:HandChoice"
+    ]
+  },
+  {
+    "en": "thumb toward",
+    "zh": "拇指朝向",
+    "where": [
+      "MakeIpcProfileFields | call:HandChoice"
+    ]
+  },
+  {
+    "en": "stroking, left / right (m)",
+    "zh": "撸动，左右（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "Up",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "stroking, up / down (m)",
+    "zh": "撸动，上下（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "Thick",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "stroking, thickness (m)",
+    "zh": "撸动，粗细（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "fingering, left / right (m)",
+    "zh": "指交，左右（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "fingering, up / down (m)",
+    "zh": "指交，上下（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "fingering, forward / back (m)",
+    "zh": "指交，前后（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "taps a minute",
+    "zh": "每分钟轻拍次数",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "tapping, how hard",
+    "zh": "轻拍，力度",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "tapping, left / right (m)",
+    "zh": "轻拍，左右（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "tapping, up / down (m)",
+    "zh": "轻拍，上下（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "tapping, forward / back (m)",
+    "zh": "轻拍，前后（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "tapping, turn (degrees)",
+    "zh": "轻拍，水平旋转（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "tapping, tilt (degrees)",
+    "zh": "轻拍，俯仰（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "tapping, roll (degrees)",
+    "zh": "轻拍，翻滚（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Hand"
+    ]
+  },
+  {
+    "en": "Faces",
+    "zh": "表情",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "Reactive faces",
+    "zh": "反应表情",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Faces: strength",
+    "zh": "表情：强度",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Giving: face",
+    "zh": "给予时：表情",
+    "where": [
+      "MakeIpcProfileFields | call:Face"
+    ]
+  },
+  {
+    "en": "Giving: tongue",
+    "zh": "给予时：伸舌",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Receiving: face",
+    "zh": "接受时：表情",
+    "where": [
+      "MakeIpcProfileFields | call:Face"
+    ]
+  },
+  {
+    "en": "Receiving: tongue",
+    "zh": "接受时：伸舌",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Tongue up / down (degrees)",
+    "zh": "舌头上下（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Tongue left / right (degrees)",
+    "zh": "舌头左右（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Drool",
+    "zh": "口水",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Moans",
+    "zh": "呻吟",
+    "where": [
+      "MakeIpcProfileFields | set:group",
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Voice",
+    "zh": "嗓音",
+    "where": [
+      "MakeIpcProfileFields | call:Choice"
+    ]
+  },
+  {
+    "en": "Female voice",
+    "zh": "女声",
+    "where": [
+      "MakeIpcProfileFields | call:Choice"
+    ]
+  },
+  {
+    "en": "Male voice",
+    "zh": "男声",
+    "where": [
+      "MakeIpcProfileFields | call:Choice"
+    ]
+  },
+  {
+    "en": "Moan volume",
+    "zh": "呻吟音量",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Moans: how often",
+    "zh": "呻吟：频率",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Impacts",
+    "zh": "撞击声",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "Plaps",
+    "zh": "启用撞击声",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Plap sound",
+    "zh": "撞击音效",
+    "where": [
+      "MakeIpcProfileFields | call:Choice"
+    ]
+  },
+  {
+    "en": "Plap volume",
+    "zh": "撞击音量",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Room echo",
+    "zh": "房间回声",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Body reacts to impacts",
+    "zh": "身体对撞击产生反应",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Body reacts: strength",
+    "zh": "身体反应：强度",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Jiggle",
+    "zh": "晃动",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "Breasts Butt Thighs Belly",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | set:key"
+    ]
+  },
+  {
+    "en": "{0} jiggle",
+    "zh": "{0}晃动",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcFlag<Settings>"
+    ]
+  },
+  {
+    "en": "jiggle{0}Strength",
+    "zh": null,
+    "holes": [
+      "key"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcNumber<Settings>"
+    ]
+  },
+  {
+    "en": "{0} jiggle: strength",
+    "zh": "{0}晃动：强度",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcNumber<Settings>"
+    ]
+  },
+  {
+    "en": "jiggle{0}Style",
+    "zh": null,
+    "holes": [
+      "key"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcChoice<Settings>"
+    ]
+  },
+  {
+    "en": "{0} jiggle: style",
+    "zh": "{0}晃动：样式",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcChoice<Settings>"
+    ]
+  },
+  {
+    "en": "Belly bulge: from this deep (m)",
+    "zh": "腹部隆起：起始深度（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Range"
+    ]
+  },
+  {
+    "en": "Belly bulge: to this deep (m)",
+    "zh": "腹部隆起：最大深度（m）",
+    "where": [
+      "MakeIpcProfileFields | call:Range"
+    ]
+  },
+  {
+    "en": "Loose limbs",
+    "zh": "肢体垂软",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "Loose limbs: style",
+    "zh": "肢体垂软：样式",
+    "where": [
+      "MakeIpcProfileFields | call:Choice"
+    ]
+  },
+  {
+    "en": "Head",
+    "zh": "头部",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Torso",
+    "zh": "躯干",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Hips",
+    "zh": "髋部",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Arms",
+    "zh": "手臂",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": "手部",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Fingers",
+    "zh": "手指",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Legs",
+    "zh": "腿部",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Feet",
+    "zh": "脚部",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Tail",
+    "zh": "尾巴",
+    "where": [
+      "MakeIpcProfileFields | tuple"
+    ]
+  },
+  {
+    "en": "Loose",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | index"
+    ]
+  },
+  {
+    "en": "{0} loose",
+    "zh": "{0}垂软",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcFlag<Settings>"
+    ]
+  },
+  {
+    "en": "dangle{0}Strength",
+    "zh": null,
+    "holes": [
+      "key"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcNumber<Settings>"
+    ]
+  },
+  {
+    "en": "{0} loose: strength",
+    "zh": "{0}垂软：强度",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcNumber<Settings>"
+    ]
+  },
+  {
+    "en": "dangle{0}Left",
+    "zh": null,
+    "holes": [
+      "key"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcFlag<Settings>"
+    ]
+  },
+  {
+    "en": "{0} loose: the left",
+    "zh": "{0}垂软：左侧",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcFlag<Settings>"
+    ]
+  },
+  {
+    "en": "dangle{0}Right",
+    "zh": null,
+    "holes": [
+      "key"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcFlag<Settings>"
+    ]
+  },
+  {
+    "en": "{0} loose: the right",
+    "zh": "{0}垂软：右侧",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "MakeIpcProfileFields | call:IpcFlag<Settings>"
+    ]
+  },
+  {
+    "en": "Cum",
+    "zh": "精液",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "cumColorR",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:IpcNumber<Settings>"
+    ]
+  },
+  {
+    "en": "Colour: red",
+    "zh": "颜色：红",
+    "where": [
+      "MakeIpcProfileFields | call:IpcNumber<Settings>"
+    ]
+  },
+  {
+    "en": "cumColorG",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:IpcNumber<Settings>"
+    ]
+  },
+  {
+    "en": "Colour: green",
+    "zh": "颜色：绿",
+    "where": [
+      "MakeIpcProfileFields | call:IpcNumber<Settings>"
+    ]
+  },
+  {
+    "en": "cumColorB",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:IpcNumber<Settings>"
+    ]
+  },
+  {
+    "en": "Colour: blue",
+    "zh": "颜色：蓝",
+    "where": [
+      "MakeIpcProfileFields | call:IpcNumber<Settings>"
+    ]
+  },
+  {
+    "en": "cumDroplets",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:IpcChoice<Settings>"
+    ]
+  },
+  {
+    "en": "Style",
+    "zh": "样式",
+    "where": [
+      "MakeIpcProfileFields | call:IpcChoice<Settings>"
+    ]
+  },
+  {
+    "en": "cumSplats",
+    "zh": null,
+    "where": [
+      "MakeIpcProfileFields | call:IpcChoice<Settings>"
+    ]
+  },
+  {
+    "en": "Shape",
+    "zh": "形状",
+    "where": [
+      "MakeIpcProfileFields | call:IpcChoice<Settings>"
+    ]
+  },
+  {
+    "en": "Thickness",
+    "zh": "粗细",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Ropes: thinnest",
+    "zh": "精液丝：最细",
+    "where": [
+      "MakeIpcProfileFields | call:Range"
+    ]
+  },
+  {
+    "en": "Ropes: thickest",
+    "zh": "精液丝：最粗",
+    "where": [
+      "MakeIpcProfileFields | call:Range"
+    ]
+  },
+  {
+    "en": "Distance: nearest",
+    "zh": "距离：最近",
+    "where": [
+      "MakeIpcProfileFields | call:Range"
+    ]
+  },
+  {
+    "en": "Distance: furthest",
+    "zh": "距离：最远",
+    "where": [
+      "MakeIpcProfileFields | call:Range"
+    ]
+  },
+  {
+    "en": "Spread",
+    "zh": "散布",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Liquids",
+    "zh": "液体",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "Drip milk during titjob",
+    "zh": "乳交时滴落乳汁",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Drip milk during penetration",
+    "zh": "插入时滴落乳汁",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Breast milk squirt climax",
+    "zh": "高潮时喷射乳汁",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Milk thickness",
+    "zh": "乳汁粗细",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Milk: aim up / down (degrees)",
+    "zh": "乳汁：上下方向（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Milk: aim left / right (degrees)",
+    "zh": "乳汁：左右方向（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Milk: power",
+    "zh": "乳汁：力度",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Pussy drip",
+    "zh": "小穴滴落",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Pussy squirt climax",
+    "zh": "小穴高潮潮吹",
+    "where": [
+      "MakeIpcProfileFields | call:Flag"
+    ]
+  },
+  {
+    "en": "Pussy liquid thickness",
+    "zh": "小穴液体粗细",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Squirt: aim up / down (degrees)",
+    "zh": "潮吹：上下方向（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Squirt: aim left / right (degrees)",
+    "zh": "潮吹：左右方向（度）",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "Squirt: power",
+    "zh": "潮吹：力度",
+    "where": [
+      "MakeIpcProfileFields | call:Number"
+    ]
+  },
+  {
+    "en": "By itself",
+    "zh": "自动",
+    "where": [
+      "HandMotionNames | set:HandMotionNames"
+    ]
+  },
+  {
+    "en": "Always stroked",
+    "zh": "始终撸动",
+    "where": [
+      "HandMotionNames | set:HandMotionNames"
+    ]
+  },
+  {
+    "en": "Always tapped",
+    "zh": "始终轻拍",
+    "where": [
+      "HandMotionNames | set:HandMotionNames"
+    ]
+  },
+  {
+    "en": "Hand hold",
+    "zh": "牵手",
+    "where": [
+      "IpcLinkFields | call:IpcChoice<IpcLink>"
+    ]
+  },
+  {
+    "en": "Way",
+    "zh": "方式",
+    "where": [
+      "IpcLinkFields | call:IpcChoice<IpcLink>",
+      "MakeIpcCarryFields | call:IpcChoice<IpcLink>"
+    ]
+  },
+  {
+    "en": "Carry",
+    "zh": "抱起",
+    "where": [
+      "MakeIpcCarryFields | set:group"
+    ]
+  },
+  {
+    "en": "nudgeLeft",
+    "zh": null,
+    "where": [
+      "MakeIpcCarryFields | call:Slide"
+    ]
+  },
+  {
+    "en": "Left / right (m)",
+    "zh": "左右（m）",
+    "where": [
+      "MakeIpcCarryFields | call:Slide"
+    ]
+  },
+  {
+    "en": "nudgeUp",
+    "zh": null,
+    "where": [
+      "MakeIpcCarryFields | call:Slide"
+    ]
+  },
+  {
+    "en": "Up / down (m)",
+    "zh": "上下（m）",
+    "where": [
+      "MakeIpcCarryFields | call:Slide"
+    ]
+  },
+  {
+    "en": "nudgeForward",
+    "zh": null,
+    "where": [
+      "MakeIpcCarryFields | call:Slide"
+    ]
+  },
+  {
+    "en": "Forward / back (m)",
+    "zh": "前后（m）",
+    "where": [
+      "MakeIpcCarryFields | call:Slide"
+    ]
+  },
+  {
+    "en": "Tip fwd / back (degrees)",
+    "zh": "前后倾斜（度）",
+    "where": [
+      "MakeIpcCarryFields | call:Slide"
+    ]
+  },
+  {
+    "en": "Turn (degrees)",
+    "zh": "水平旋转（度）",
+    "where": [
+      "MakeIpcCarryFields | call:Slide"
+    ]
+  },
+  {
+    "en": "Roll (degrees)",
+    "zh": "翻滚（度）",
+    "where": [
+      "MakeIpcCarryFields | call:Slide"
+    ]
+  },
+  {
+    "en": "Balloon",
+    "zh": "气球",
+    "where": [
+      "MakeIpcLeashFields | set:group"
+    ]
+  },
+  {
+    "en": "Leash",
+    "zh": "牵绳",
+    "where": [
+      "MakeIpcLeashFields | set:group"
+    ]
+  },
+  {
+    "en": "String length",
+    "zh": "绳子长度",
+    "where": [
+      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+    ]
+  },
+  {
+    "en": "Chain length",
+    "zh": "锁链长度",
+    "where": [
+      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+    ]
+  },
+  {
+    "en": "Hand",
+    "zh": "手",
+    "where": [
+      "MakeIpcLeashFields | call:IpcChoice<IpcLink>"
+    ]
+  },
+  {
+    "en": "Left hand",
+    "zh": "左手",
+    "where": [
+      "MakeIpcLeashFields | call:IpcChoice<IpcLink>"
+    ]
+  },
+  {
+    "en": "Right hand",
+    "zh": "右手",
+    "where": [
+      "MakeIpcLeashFields | call:IpcChoice<IpcLink>"
+    ]
+  },
+  {
+    "en": "Look",
+    "zh": "外观",
+    "where": [
+      "MakeIpcLeashFields | call:IpcChoice<IpcLink>"
+    ]
+  },
+  {
+    "en": "clipMoved",
+    "zh": null,
+    "where": [
+      "MakeIpcLeashFields | call:IpcFlag<IpcLink>"
+    ]
+  },
+  {
+    "en": "Clip on the spot picked (off: back)",
+    "zh": "扣在选定的位置（关闭：恢复原位）",
+    "where": [
+      "MakeIpcLeashFields | call:IpcFlag<IpcLink>"
+    ]
+  },
+  {
+    "en": "chainScale",
+    "zh": null,
+    "where": [
+      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+    ]
+  },
+  {
+    "en": "String scale, all of them",
+    "zh": "绳子缩放（全部）",
+    "where": [
+      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+    ]
+  },
+  {
+    "en": "Chain scale, all of them",
+    "zh": "锁链缩放（全部）",
+    "where": [
+      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+    ]
+  },
+  {
+    "en": "Keeps off the body, all of them (m)",
+    "zh": "与身体保持的距离（全部，m）",
+    "where": [
+      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+    ]
+  }
+]

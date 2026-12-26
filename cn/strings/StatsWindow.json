@@ -1,0 +1,195 @@
+[
+  {
+    "en": "Slappy & Grabby - Stats###GrabbySlappyStats",
+    "zh": "Slappy & Grabby - 统计###GrabbySlappyStats",
+    "where": [
+      "StatsWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Slaps",
+    "zh": "拍打",
+    "where": [
+      "sfw | new:"
+    ]
+  },
+  {
+    "en": "given",
+    "zh": "给予",
+    "where": [
+      "sfw | new:",
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "taken",
+    "zh": "受到",
+    "where": [
+      "sfw | new:",
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "Hands held",
+    "zh": "牵手",
+    "where": [
+      "sfw | new:"
+    ]
+  },
+  {
+    "en": "times",
+    "zh": "次",
+    "where": [
+      "sfw | new:",
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "Leashes",
+    "zh": "牵绳",
+    "where": [
+      "sfw | new:"
+    ]
+  },
+  {
+    "en": "clipped on",
+    "zh": "系上",
+    "where": [
+      "sfw | new:"
+    ]
+  },
+  {
+    "en": "times leashed",
+    "zh": "被系上",
+    "where": [
+      "sfw | new:"
+    ]
+  },
+  {
+    "en": "Kisses",
+    "zh": "亲吻",
+    "where": [
+      "sfw | new:"
+    ]
+  },
+  {
+    "en": "received",
+    "zh": "受到",
+    "where": [
+      "sfw | new:",
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "Hugs",
+    "zh": "拥抱",
+    "where": [
+      "sfw | new:"
+    ]
+  },
+  {
+    "en": "Fights",
+    "zh": "打架",
+    "where": [
+      "sfw | new:"
+    ]
+  },
+  {
+    "en": "kills",
+    "zh": "击杀",
+    "where": [
+      "sfw | new:"
+    ]
+  },
+  {
+    "en": "deaths",
+    "zh": "死亡",
+    "where": [
+      "sfw | new:"
+    ]
+  },
+  {
+    "en": "Impacts",
+    "zh": "撞击",
+    "where": [
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "Sucks",
+    "zh": "吮吸",
+    "where": [
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "Strokes",
+    "zh": "撸动",
+    "where": [
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "Undressed",
+    "zh": "脱衣",
+    "where": [
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "Cum",
+    "zh": "精液",
+    "where": [
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "filled",
+    "zh": "被射满",
+    "where": [
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "came",
+    "zh": "射精",
+    "where": [
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "Climax",
+    "zh": "高潮",
+    "where": [
+      "nsfw | new:"
+    ]
+  },
+  {
+    "en": "SFW##statssfw",
+    "zh": null,
+    "where": [
+      "DrawBody | call:ImGui.BeginTabItem"
+    ]
+  },
+  {
+    "en": "NSFW##statsnsfw",
+    "zh": null,
+    "where": [
+      "DrawBody | call:ImGui.BeginTabItem"
+    ]
+  },
+  {
+    "en": "Counted on your own game only. Your Honorific title shows the ones in it.",
+    "zh": "只在你自己的游戏中统计。你的 Honorific 称号会显示其中选用的项目。",
+    "where": [
+      "DrawBody | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Counted on your own game only - never sent anywhere.",
+    "zh": "只在你自己的游戏中统计，不会发送到任何地方。",
+    "where": [
+      "DrawBody | call:ImGui.TextColored"
+    ]
+  }
+]

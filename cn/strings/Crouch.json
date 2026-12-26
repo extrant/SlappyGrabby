@@ -1,0 +1,77 @@
+[
+  {
+    "en": "[crouch] level {0} {1} (drop {2}), heels lift {3} mm",
+    "zh": null,
+    "holes": [
+      "level:0.00",
+      "(legs.Kneel ? \"on the knees\" : \"squatting\")",
+      "legs.Drop:0.000",
+      "HeelsLiftModel(who) * 1000f:0"
+    ],
+    "where": [
+      "CrouchLog | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "on the knees",
+    "zh": null,
+    "where": [
+      "CrouchLog | hole"
+    ]
+  },
+  {
+    "en": "squatting",
+    "zh": null,
+    "where": [
+      "CrouchLog | hole"
+    ]
+  },
+  {
+    "en": ", put right for how it's drawn: down {0} mm (squat {1}, knees {2}; standing the feet are drawn {3})",
+    "zh": null,
+    "holes": [
+      "st.CompShown * 1000f:0.0",
+      "st.CompSquat * 1000f:0.0",
+      "st.CompKneel * 1000f:0.0",
+      "(legStandDrop.TryGetValue(who, out var sd) ? sd * 1000f : float.NaN):0.0"
+    ],
+    "where": [
+      "CrouchLog | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": " | left leg: hip ",
+    "zh": null,
+    "where": [
+      "CrouchLog | call:line.Append"
+    ]
+  },
+  {
+    "en": ", the game's ",
+    "zh": null,
+    "where": [
+      "CrouchLog | call:line.Append(\" | left leg: hip \").Append(Mm(hipAt)).Append(\" knee \").Append(Mm(kneeAt)).Append(\" (wanted \").Append(Mm(kissLegKnee[0])).Append(')')"
+    ]
+  },
+  {
+    "en": " (the game's ",
+    "zh": null,
+    "where": [
+      "CrouchLog | call:line.Append(\" | left leg: hip \").Append(Mm(hipAt)).Append(\" knee \").Append(Mm(kneeAt)).Append(\" (wanted \").Append(Mm(kissLegKnee[0])).Append(')')"
+    ]
+  },
+  {
+    "en": " | last frame, left by us -> drawn: ankle ",
+    "zh": null,
+    "where": [
+      "CrouchLog | call:line.Append"
+    ]
+  },
+  {
+    "en": " | as drawn: not measured yet",
+    "zh": null,
+    "where": [
+      "CrouchLog | call:line.Append"
+    ]
+  }
+]

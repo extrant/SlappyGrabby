@@ -1,0 +1,19 @@
+[
+  {
+    "en": "the one you lead got stuck {0} m+ behind - let go",
+    "zh": null,
+    "holes": [
+      "StuckFar:0.#"
+    ],
+    "where": [
+      "BreakIfStuck | call:CloneSay"
+    ]
+  },
+  {
+    "en": "back by the one who got stuck - holding their hand again",
+    "zh": null,
+    "where": [
+      "RetakeHands | call:CloneSay"
+    ]
+  }
+]

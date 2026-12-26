@@ -1,0 +1,114 @@
+[
+  {
+    "en": "Bag",
+    "zh": "包身",
+    "where": [
+      "RpDyeNames | set:RpDyeNames"
+    ]
+  },
+  {
+    "en": "Trim",
+    "zh": "包边",
+    "where": [
+      "RpDyeNames | set:RpDyeNames"
+    ]
+  },
+  {
+    "en": "Metal",
+    "zh": "金属",
+    "where": [
+      "RpDyeNames | set:RpDyeNames"
+    ]
+  },
+  {
+    "en": "Charms",
+    "zh": "挂饰",
+    "where": [
+      "RpDyeNames | set:RpDyeNames"
+    ]
+  },
+  {
+    "en": "Black and pink",
+    "zh": "黑粉",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "All black",
+    "zh": "全黑",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "Blood red",
+    "zh": "血红",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "Purple night",
+    "zh": "紫夜",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "White and gold",
+    "zh": "白金",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "Baby pink",
+    "zh": "浅粉",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "Cherry",
+    "zh": "樱桃",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "Emerald",
+    "zh": "祖母绿",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "Denim",
+    "zh": "牛仔蓝",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "Mint",
+    "zh": "薄荷绿",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  },
+  {
+    "en": "Chocolate",
+    "zh": "巧克力",
+    "where": [
+      "RpDyeSets | tuple"
+    ]
+  }
+]

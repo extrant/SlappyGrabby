@@ -1,0 +1,51 @@
+[
+  {
+    "en": "Elbow",
+    "zh": "手肘",
+    "where": [
+      "UpdateHoldElbow | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "The hand stays.",
+    "zh": "手保持不动。",
+    "where": [
+      "UpdateHoldElbow | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Swing",
+    "zh": "转动",
+    "where": [
+      "UpdateHoldElbow | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "UpdateHoldElbow | tuple"
+    ]
+  },
+  {
+    "en": "Back to automatic",
+    "zh": "恢复自动",
+    "where": [
+      "UpdateHoldElbow | tuple"
+    ]
+  },
+  {
+    "en": "Double-click",
+    "zh": "双击",
+    "where": [
+      "UpdateHoldElbow | tuple"
+    ]
+  },
+  {
+    "en": "Both arms",
+    "zh": "双臂",
+    "where": [
+      "UpdateHoldElbow | tuple"
+    ]
+  }
+]

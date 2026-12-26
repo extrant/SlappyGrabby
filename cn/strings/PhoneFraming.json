@@ -1,0 +1,183 @@
+[
+  {
+    "en": "Selfie framing",
+    "zh": "自拍构图",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Rear camera",
+    "zh": "后置镜头",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Low",
+    "zh": "低角度",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Down",
+    "zh": "向下",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Level",
+    "zh": "水平",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "High",
+    "zh": "高角度",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Up",
+    "zh": "向上",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Orbit",
+    "zh": "环绕",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.0f deg",
+    "zh": "%.0f°",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Elevation",
+    "zh": "高低角度",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Pitch",
+    "zh": "俯仰",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Stick {0} m",
+    "zh": "自拍杆 {0} m",
+    "holes": [
+      "SelfieStickLength:0.00"
+    ],
+    "where": [
+      "DrawPhoneFraming | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "Arm {0}%%",
+    "zh": "手臂 {0}%%",
+    "holes": [
+      "MathF.Round(distance * 100):0"
+    ],
+    "where": [
+      "DrawPhoneFraming | set:said"
+    ]
+  },
+  {
+    "en": "Distance",
+    "zh": "距离",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Keep distance while orbiting",
+    "zh": "环绕时保持距离",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.Checkbox"
+    ]
+  },
+  {
+    "en": "Look at lens",
+    "zh": "看向镜头",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.Checkbox"
+    ]
+  },
+  {
+    "en": "Eyes",
+    "zh": "眼睛",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.Checkbox"
+    ]
+  },
+  {
+    "en": "Walking shake",
+    "zh": "走路晃动",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.1fx",
+    "zh": null,
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Horizontal",
+    "zh": "水平平移",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.2f m",
+    "zh": null,
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Vertical",
+    "zh": "垂直平移",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "View angle",
+    "zh": "视角",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Reset framing",
+    "zh": "重置构图",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Done",
+    "zh": "完成",
+    "where": [
+      "DrawPhoneFraming | call:ImGui.Button"
+    ]
+  }
+]

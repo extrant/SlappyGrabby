@@ -1,0 +1,37 @@
+[
+  {
+    "en": "cup",
+    "zh": null,
+    "where": [
+      "RpSmashes | hole"
+    ]
+  },
+  {
+    "en": "bottle",
+    "zh": null,
+    "where": [
+      "RpSmashes | hole"
+    ]
+  },
+  {
+    "en": "glass",
+    "zh": null,
+    "where": [
+      "RpSmashes | hole"
+    ]
+  },
+  {
+    "en": "Glass breaks",
+    "zh": "玻璃会碎",
+    "where": [
+      "RpBreakSettings | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Thrown or dropped hard enough. Off: it only bounces.",
+    "zh": "用力投掷或摔落时会碎。关闭后只会弹开。",
+    "where": [
+      "RpBreakSettings | call:PluginTip.Text"
+    ]
+  }
+]

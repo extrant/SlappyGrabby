@@ -1,0 +1,40 @@
+[
+  {
+    "en": "[Slappy & Grabby] holding hands: both hands.",
+    "zh": "[Slappy & Grabby] 牵手：双手相牵。",
+    "where": [
+      "NextHoldPose | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] holding hands: {0}.",
+    "zh": "[Slappy & Grabby] 牵手：{0}。",
+    "holes": [
+      "HoldName(SideKinds[0], false).ToLowerInvariant()"
+    ],
+    "where": [
+      "NextHoldPose | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] holding both hands: there's only the one way for now.",
+    "zh": "[Slappy & Grabby] 双手相牵：目前只有这一种方式。",
+    "where": [
+      "NextHoldPose | call:Say"
+    ]
+  },
+  {
+    "en": "both hands held, the plain way",
+    "zh": "双手相牵，普通方式",
+    "where": [
+      "NextHoldPose | set:name"
+    ]
+  },
+  {
+    "en": "hand in hand",
+    "zh": "手牵手",
+    "where": [
+      "NextHoldPose | set:name"
+    ]
+  }
+]

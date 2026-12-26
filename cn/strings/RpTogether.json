@@ -1,0 +1,124 @@
+[
+  {
+    "en": "out of reach",
+    "zh": "够不着",
+    "where": [
+      "OutOfReach | set:OutOfReach"
+    ]
+  },
+  {
+    "en": "That can't be handed over",
+    "zh": "那个不能递给别人",
+    "where": [
+      "HoldOut | call:Reject"
+    ]
+  },
+  {
+    "en": "Nobody there",
+    "zh": "那里没有人",
+    "where": [
+      "HoldOut | call:Reject",
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "Finish the current gesture first",
+    "zh": "先完成当前动作",
+    "where": [
+      "HoldOut | call:Reject",
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "They don't take things",
+    "zh": "对方不接受别人递东西",
+    "where": [
+      "HoldOut | call:Reject"
+    ]
+  },
+  {
+    "en": "Too far away. Step closer.",
+    "zh": "太远了，走近些。",
+    "where": [
+      "HoldOut | call:Reject",
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "That hand is full",
+    "zh": "那只手已经拿着东西",
+    "where": [
+      "TakeHold | call:Reject"
+    ]
+  },
+  {
+    "en": "It isn't held out any more",
+    "zh": "对方已经不再递出了",
+    "where": [
+      "TakeHold | call:Reject"
+    ]
+  },
+  {
+    "en": "Hold a lighter",
+    "zh": "要拿着打火机",
+    "where": [
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "That one's your own",
+    "zh": "那是你自己的",
+    "where": [
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "That one's burning already",
+    "zh": "那支已经点燃了",
+    "where": [
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "Its end isn't cut off yet",
+    "zh": "那支的头还没剪",
+    "where": [
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "They're busy with it",
+    "zh": "对方正在用它",
+    "where": [
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "Nothing to light",
+    "zh": "没有可以点燃的东西",
+    "where": [
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "They light their own",
+    "zh": "对方要自己点",
+    "where": [
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "They're busy",
+    "zh": "对方正忙",
+    "where": [
+      "LightFor | call:Reject"
+    ]
+  },
+  {
+    "en": "That doesn't burn",
+    "zh": "那个点不着",
+    "where": [
+      "CatchFire | call:Reject"
+    ]
+  }
+]

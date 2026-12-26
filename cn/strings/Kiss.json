@@ -1,0 +1,276 @@
+[
+  {
+    "en": "Regular",
+    "zh": "普通",
+    "where": [
+      "KissPacks | tuple"
+    ]
+  },
+  {
+    "en": "Wet",
+    "zh": "湿润",
+    "where": [
+      "KissPacks | tuple"
+    ]
+  },
+  {
+    "en": "Suckles",
+    "zh": "吮吸",
+    "where": [
+      "KissPacks | tuple"
+    ]
+  },
+  {
+    "en": "Kissing###GrabbySlappyKiss",
+    "zh": "亲吻###GrabbySlappyKiss",
+    "where": [
+      "DrawKissWindow | call:ImGui.Begin"
+    ]
+  },
+  {
+    "en": "Crouch and kneel##kisscrouch",
+    "zh": "蹲下和跪下##kisscrouch",
+    "where": [
+      "DrawKissWindow | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Kiss their lips (hold)##kisslips",
+    "zh": "吻对方的唇（按住）##kisslips",
+    "where": [
+      "DrawKissWindow | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "No sound##kisssounds{0}",
+    "zh": "无声音##kisssounds{0}",
+    "holes": [
+      "id"
+    ],
+    "where": [
+      "KissSoundChoice | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Click your lips...##lipsset{0}",
+    "zh": "点击你的嘴唇…##lipsset{0}",
+    "holes": [
+      "id"
+    ],
+    "where": [
+      "KissLipsButtons | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Set my lips##lipsset{0}",
+    "zh": "设置我的嘴唇##lipsset{0}",
+    "holes": [
+      "id"
+    ],
+    "where": [
+      "KissLipsButtons | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "If kisses miss, select the center of your lips on your character.",
+    "zh": "如果亲吻位置不准，请在你的角色上选择嘴唇的中心。",
+    "where": [
+      "KissLipsButtons | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Set lip position",
+    "zh": "设置嘴唇位置",
+    "where": [
+      "KissLipsButtons | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "KissLipsButtons | tuple"
+    ]
+  },
+  {
+    "en": "Reset##lipsreset{0}",
+    "zh": "重置##lipsreset{0}",
+    "holes": [
+      "id"
+    ],
+    "where": [
+      "KissLipsButtons | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] the plugin's turned off.",
+    "zh": "[Slappy & Grabby] 插件已关闭。",
+    "where": [
+      "KissTargetCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] kissing isn't available for Lalafell.",
+    "zh": "[Slappy & Grabby] 拉拉菲尔族无法使用亲吻。",
+    "where": [
+      "KissTargetCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] target someone right by you to kiss them.",
+    "zh": "[Slappy & Grabby] 请选中身边的目标来亲吻。",
+    "where": [
+      "KissTargetCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] get right by them to kiss them.",
+    "zh": "[Slappy & Grabby] 请走到对方身边再亲吻。",
+    "where": [
+      "KissTargetCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] you can't kiss them - a player needs to be your pair (and not have just said no).",
+    "zh": "[Slappy & Grabby] 你不能亲吻对方：对方若是玩家，必须是你的配对玩家（且没有刚刚拒绝过）。",
+    "where": [
+      "KissTargetCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] no answer to the kiss.",
+    "zh": "[Slappy & Grabby] 亲吻请求没有得到回应。",
+    "where": [
+      "KissTimedHeld | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] asking {0} for a kiss...",
+    "zh": "[Slappy & Grabby] 正在向{0}请求亲吻…",
+    "holes": [
+      "NameOf(kissTimedOn)"
+    ],
+    "where": [
+      "KissTimedHeld | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] kissing on: hold {0} and the left mouse button on someone right by you (the middle button slides; {1} still grabs). /slappy kiss again: off.",
+    "zh": "[Slappy & Grabby] 亲吻已开启：对身边的人按住 {0} 和鼠标左键（中键滑动；{1} 仍为抓握）。再次输入 /slappy kiss 可关闭。",
+    "holes": [
+      "ComboLabel(config.GroupKey)",
+      "ComboLabel(config.Key)"
+    ],
+    "where": [
+      "KissCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] kissing off.",
+    "zh": "[Slappy & Grabby] 亲吻已关闭。",
+    "where": [
+      "KissCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} said no to the kiss.",
+    "zh": "[Slappy & Grabby] {0}拒绝了亲吻。",
+    "holes": [
+      "NameOf(mineNow.Actor)"
+    ],
+    "where": [
+      "UpdateKiss | call:Say"
+    ]
+  },
+  {
+    "en": "wants to kiss you.",
+    "zh": "想亲吻你。",
+    "where": [
+      "DrawKissPrompt | set:message"
+    ]
+  },
+  {
+    "en": "Click the middle of your lips (Esc: cancel)",
+    "zh": "点击你嘴唇的中间（Esc：取消）",
+    "where": [
+      "UpdateLipsPick | set:hint"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your lips are set - kisses go there.",
+    "zh": "[Slappy & Grabby] 你的嘴唇位置已设置，亲吻会落在那里。",
+    "where": [
+      "UpdateLipsPick | call:Say"
+    ]
+  },
+  {
+    "en": "not posed",
+    "zh": null,
+    "where": [
+      "KissLean | set:kissLeanMiss"
+    ]
+  },
+  {
+    "en": "the spot not finite",
+    "zh": null,
+    "where": [
+      "KissLean | set:kissLeanMiss"
+    ]
+  },
+  {
+    "en": "no {0}",
+    "zh": null,
+    "holes": [
+      "KissChain[j]"
+    ],
+    "where": [
+      "KissLean | set:kissLeanMiss"
+    ]
+  },
+  {
+    "en": "bad bone count",
+    "zh": null,
+    "where": [
+      "KissLean | set:kissLeanMiss"
+    ]
+  },
+  {
+    "en": "no body size",
+    "zh": null,
+    "where": [
+      "KissLean | set:kissLeanMiss"
+    ]
+  },
+  {
+    "en": "a bone not readable",
+    "zh": null,
+    "where": [
+      "KissLean | set:kissLeanMiss"
+    ]
+  },
+  {
+    "en": "no mouth",
+    "zh": null,
+    "where": [
+      "KissLean | set:kissLeanMiss"
+    ]
+  },
+  {
+    "en": "too far: {0} of a body away (0.75 at most), legs {1}",
+    "zh": null,
+    "holes": [
+      "Vector3.Distance(from, goal) / unit:0.00",
+      "legs"
+    ],
+    "where": [
+      "KissLean | set:kissLeanMiss"
+    ]
+  },
+  {
+    "en": "too far",
+    "zh": null,
+    "where": [
+      "KissLean | set:kissLeanMiss"
+    ]
+  }
+]

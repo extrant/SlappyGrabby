@@ -1,0 +1,528 @@
+[
+  {
+    "en": "Welcome to Slappy & Grabby###GrabbySlappyIntro",
+    "zh": "欢迎使用 Slappy & Grabby###GrabbySlappyIntro",
+    "where": [
+      "IntroWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Previous",
+    "zh": "上一页",
+    "where": [
+      "Draw | call:T.TextTile"
+    ]
+  },
+  {
+    "en": "Done",
+    "zh": "完成",
+    "where": [
+      "Draw | call:T.TextTile"
+    ]
+  },
+  {
+    "en": "Next",
+    "zh": "下一页",
+    "where": [
+      "Draw | call:T.TextTile"
+    ]
+  },
+  {
+    "en": "Skip ({0})",
+    "zh": "跳过（{0}）",
+    "holes": [
+      "Math.Ceiling(left):0"
+    ],
+    "where": [
+      "Draw | set:skipText"
+    ]
+  },
+  {
+    "en": "Skip",
+    "zh": "跳过",
+    "where": [
+      "Draw | set:skipText"
+    ]
+  },
+  {
+    "en": "What is Slappy & Grabby?",
+    "zh": "什么是 Slappy & Grabby？",
+    "where": [
+      "Titles | set:Titles"
+    ]
+  },
+  {
+    "en": "Consent comes first",
+    "zh": "许可优先",
+    "where": [
+      "Titles | set:Titles"
+    ]
+  },
+  {
+    "en": "Keybinds",
+    "zh": "键位",
+    "where": [
+      "Titles | set:Titles"
+    ]
+  },
+  {
+    "en": "Sound settings",
+    "zh": "音效设置",
+    "where": [
+      "Titles | set:Titles"
+    ]
+  },
+  {
+    "en": "Commands",
+    "zh": "命令",
+    "where": [
+      "Titles | set:Titles"
+    ]
+  },
+  {
+    "en": "Join the Discord",
+    "zh": "加入 Discord",
+    "where": [
+      "Titles | set:Titles"
+    ]
+  },
+  {
+    "en": "A SFW and NSFW plugin that moves your character's bones live - for some silly results.",
+    "zh": "一款 SFW 与 NSFW 兼有的插件，能实时移动角色的骨骼，做出各种搞怪效果。",
+    "where": [
+      "About | call:Body"
+    ]
+  },
+  {
+    "en": "SFW",
+    "zh": null,
+    "where": [
+      "About | call:Heading"
+    ]
+  },
+  {
+    "en": "Grab, slap, hold hands, carry others - and kiss them!",
+    "zh": "抓握、拍打、牵手、抱起别人，还能亲吻对方！",
+    "where": [
+      "About | call:Body"
+    ]
+  },
+  {
+    "en": "NSFW (18+)",
+    "zh": null,
+    "where": [
+      "About | call:Heading"
+    ]
+  },
+  {
+    "en": "Grabs and slaps work on NSFW parts too. And the 18+ DPS system makes existing NSFW animations better: things go into the right holes, with jiggle, sounds, expressions and bulges.",
+    "zh": "抓握和拍打对 NSFW 部位同样有效。18+ 的 DPS 系统还能改善现有的 NSFW 动画：让插入对准正确的穴，并加上晃动、音效、表情和隆起。",
+    "where": [
+      "About | call:Body"
+    ]
+  },
+  {
+    "en": "Let's go through some settings. Whatever you tick here, your pairs can do to you without asking first.",
+    "zh": "来过一遍几项设置。在这里勾选的内容，你的配对玩家无需询问就可以对你做。",
+    "where": [
+      "Consent | call:Body"
+    ]
+  },
+  {
+    "en": "Following",
+    "zh": "跟随",
+    "where": [
+      "Consent | call:Heading"
+    ]
+  },
+  {
+    "en": "Leave these off unless you want every pair to be able to do it.",
+    "zh": "除非你希望每个配对玩家都能这样做，否则请保持关闭。",
+    "where": [
+      "Consent | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Hand hold",
+    "zh": "牵手",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Others take your hand and you follow them",
+    "zh": "别人牵起你的手，你跟着对方走",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Leash",
+    "zh": "牵绳",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Like hand holding - on a leash",
+    "zh": "和牵手类似，只是系着牵绳",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Carry",
+    "zh": "抱起",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Others pick you up and carry you along - or drag you along by your tail",
+    "zh": "别人把你抱起来带着走，或拽着你的尾巴拖着走",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Kiss and touch",
+    "zh": "亲吻和触碰",
+    "where": [
+      "Consent | call:Heading"
+    ]
+  },
+  {
+    "en": "Kiss",
+    "zh": "亲吻",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Others can kiss you",
+    "zh": "别人可以亲吻你",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Touch",
+    "zh": "触碰",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Others can touch you with their hands",
+    "zh": "别人可以用手触碰你",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Undress",
+    "zh": "脱衣",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "People touching you can undress you",
+    "zh": "触碰你的人可以脱下你的衣服",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "DPS",
+    "zh": null,
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Dynamic Penetration System",
+    "zh": "动态插入系统",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Auto deny: their requests get a no right away, without asking you.",
+    "zh": "自动拒绝：对方的请求会立刻被拒绝，不会询问你。",
+    "where": [
+      "Consent | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "You can change these any time in Settings, on the Consent tab.",
+    "zh": "以后随时可以在设置的“许可”页中更改。",
+    "where": [
+      "Consent | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Auto deny##introdeny{0}",
+    "zh": "自动拒绝##introdeny{0}",
+    "holes": [
+      "label"
+    ],
+    "where": [
+      "Row | call:UiToggle"
+    ]
+  },
+  {
+    "en": "A lot of the features can be bound to keys.",
+    "zh": "很多功能都可以绑定按键。",
+    "where": [
+      "Keys | call:Body"
+    ]
+  },
+  {
+    "en": "Slappy has sounds that it plays for slaps, kisses, moving chains and 18+ features - feel free to configure them:",
+    "zh": "Slappy 会为拍打、亲吻、锁链晃动和 18+ 功能播放音效，可以按喜好设置：",
+    "where": [
+      "Sounds | call:Body"
+    ]
+  },
+  {
+    "en": "Opens this menu",
+    "zh": "打开本菜单",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy settings",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Opens the settings",
+    "zh": "打开设置",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy dps",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "18+ DPS settings",
+    "zh": "18+ DPS 设置",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy carry",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Carry your target",
+    "zh": "抱起你的目标",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy handhold",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Hold your target's hand",
+    "zh": "牵起目标的手",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy leash",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Take a leash in your hands",
+    "zh": "把牵绳拿在手里",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy fight",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Fight your target",
+    "zh": "和目标打架",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy gpose",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Slappy's controls in GPose",
+    "zh": "Slappy 在集体动作中的控制面板",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy phone",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Pulls out a silly phone",
+    "zh": "掏出一部搞怪手机",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy cpose",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Switches the pose for hand holding and carrying",
+    "zh": "切换牵手和抱起的姿势",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy kiss",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Kiss mode - your hand kisses wherever it grabs",
+    "zh": "亲吻模式：手抓到哪里就亲到哪里",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy kiss target",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Kisses your target on the lips for a few seconds",
+    "zh": "吻目标的嘴唇几秒钟",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy hug",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Wraps your arms round your target - use it again to let go",
+    "zh": "用双臂抱住目标，再次使用则松开",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy animsync",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Syncs up the animations of everyone in a DPS",
+    "zh": "同步 DPS 中所有人的动画",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "/slappy stop",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Lets go of everything",
+    "zh": "松开一切",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Slappy also has lots of commands:",
+    "zh": "Slappy 还有很多命令：",
+    "where": [
+      "Commands | call:Body"
+    ]
+  },
+  {
+    "en": "Join the Discord for feedback, bug reports and suggestions!",
+    "zh": "欢迎加入 Discord 反馈意见、报告问题和提出建议！",
+    "where": [
+      "Discord | call:Centred"
+    ]
+  },
+  {
+    "en": "Everyone is welcome",
+    "zh": "欢迎所有人",
+    "where": [
+      "Discord | call:Centred"
+    ]
+  },
+  {
+    "en": "Discord",
+    "zh": null,
+    "where": [
+      "Discord | call:ImGui.CalcTextSize",
+      "Discord | call:T.Pill"
+    ]
+  },
+  {
+    "en": "Ko-Fi",
+    "zh": null,
+    "where": [
+      "Discord | call:ImGui.CalcTextSize",
+      "Discord | call:T.Pill"
+    ]
+  }
+]

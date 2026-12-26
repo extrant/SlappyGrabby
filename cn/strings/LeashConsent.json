@@ -1,0 +1,59 @@
+[
+  {
+    "en": "[Slappy & Grabby] {0} accepted your leash.",
+    "zh": "[Slappy & Grabby] {0} 接受了你的牵绳。",
+    "holes": [
+      "NameOf(line.Actor)"
+    ],
+    "where": [
+      "ReceiveLeashConsent | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} said no to your leash.",
+    "zh": "[Slappy & Grabby] {0} 拒绝了你的牵绳。",
+    "holes": [
+      "NameOf(line.Actor)"
+    ],
+    "where": [
+      "ReceiveLeashConsent | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} said no to your leash a moment ago.",
+    "zh": "[Slappy & Grabby] {0} 刚刚拒绝过你的牵绳。",
+    "holes": [
+      "NameOf(line.Actor)"
+    ],
+    "where": [
+      "UpdateLeashConsent | call:Say"
+    ]
+  },
+  {
+    "en": "wants to make you their balloon - floating above their hand on a string, walked along after them.",
+    "zh": "想把你变成气球：用细绳系着，飘在对方手的上方，跟着对方走。",
+    "where": [
+      "DrawLeashPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants to put you on their {0} - on it they walk your character.",
+    "zh": "想用{0}牵着你，系上后你的角色会由对方带着走。",
+    "holes": [
+      "what"
+    ],
+    "where": [
+      "DrawLeashPrompt | set:message"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] asked {0} - waiting for them to accept your leash.",
+    "zh": "[Slappy & Grabby] 已向 {0} 发出请求，等待对方接受你的牵绳。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "SayLeashWaiting | call:Say"
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "en": "Full",
+    "zh": "全屏",
+    "where": [
+      "PhoneShapes | tuple"
+    ]
+  },
+  {
+    "en": "The shot's shape",
+    "zh": "照片的画幅",
+    "where": [
+      "PhoneShapeButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Text",
+    "zh": "文字",
+    "where": [
+      "PhoneTextButton | call:PhoneLabelled"
+    ]
+  },
+  {
+    "en": "Remove the text",
+    "zh": "移除文字",
+    "where": [
+      "PhoneTextButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Add text to the shot",
+    "zh": "给照片添加文字",
+    "where": [
+      "PhoneTextButton | call:PluginTip.Text"
+    ]
+  }
+]

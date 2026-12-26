@@ -1,0 +1,30 @@
+[
+  {
+    "en": "Not set",
+    "zh": "未设置",
+    "where": [
+      "ComboLabel | return"
+    ]
+  },
+  {
+    "en": "Ctrl",
+    "zh": null,
+    "where": [
+      "ComboLabel | call:parts.Add"
+    ]
+  },
+  {
+    "en": "Shift",
+    "zh": null,
+    "where": [
+      "ComboLabel | call:parts.Add"
+    ]
+  },
+  {
+    "en": "Alt",
+    "zh": null,
+    "where": [
+      "ComboLabel | call:parts.Add"
+    ]
+  }
+]

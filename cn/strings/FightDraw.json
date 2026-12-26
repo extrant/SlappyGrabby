@@ -1,0 +1,175 @@
+[
+  {
+    "en": "KO",
+    "zh": "击倒",
+    "where": [
+      "DrawFightBarOver | set:tag"
+    ]
+  },
+  {
+    "en": "Staggered",
+    "zh": "硬直",
+    "where": [
+      "DrawFightBarOver | set:tag"
+    ]
+  },
+  {
+    "en": "Block",
+    "zh": "格挡",
+    "where": [
+      "DrawFightBarOver | set:tag",
+      "FightButton | set:name"
+    ]
+  },
+  {
+    "en": "Fight bar",
+    "zh": "打架栏",
+    "where": [
+      "DrawFightBar | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "DrawFightBar | tuple"
+    ]
+  },
+  {
+    "en": "Drag",
+    "zh": "拖动",
+    "where": [
+      "DrawFightBar | tuple"
+    ]
+  },
+  {
+    "en": "Reset to bottom center",
+    "zh": "重置到底部中央",
+    "where": [
+      "DrawFightBar | tuple"
+    ]
+  },
+  {
+    "en": "Double LMB",
+    "zh": "双击左键",
+    "where": [
+      "DrawFightBar | tuple"
+    ]
+  },
+  {
+    "en": "X##fightleave",
+    "zh": null,
+    "where": [
+      "DrawFightBar | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "you left the fight.",
+    "zh": "你退出了打架。",
+    "where": [
+      "DrawFightBar | call:FightEnd"
+    ]
+  },
+  {
+    "en": "Leave the fight (also: /slappy fight leave).",
+    "zh": "退出打架（也可输入 /slappy fight leave）。",
+    "where": [
+      "DrawFightBar | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Heal [{0}]\n+{1} health - every {2} s.",
+    "zh": "治疗 [{0}]\n恢复 {1} 点体力，每 {2} 秒可用一次。",
+    "holes": [
+      "FightKeyNames[which]",
+      "FightHealBy",
+      "FightHealCooldown:0"
+    ],
+    "where": [
+      "FightButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Block [{0}] - hold it\nHits do much less and can't stagger you. No attacking while you block.",
+    "zh": "格挡 [{0}]：按住\n受到的伤害大幅降低，且不会陷入硬直。格挡时无法攻击。",
+    "holes": [
+      "FightKeyNames[which]"
+    ],
+    "where": [
+      "FightButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "{0} [{1}]\n{2} damage - every {3} s.{4}",
+    "zh": "{0} [{1}]\n{2} 点伤害，每 {3} 秒可用一次。{4}",
+    "holes": [
+      "move.Name",
+      "FightKeyNames[which]",
+      "move.Damage",
+      "move.Cooldown:0.#",
+      "(move.Stagger > 0 ? $\"\\n{move.Stagger * 100:0}% to stagger: no moving or attacking for {FightStaggerTime:0} s.\" : string.Empty)"
+    ],
+    "where": [
+      "FightButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "\n{0}% to stagger: no moving or attacking for {1} s.",
+    "zh": "\n{0}% 几率造成硬直：{1} 秒内无法移动或攻击。",
+    "holes": [
+      "move.Stagger * 100:0",
+      "FightStaggerTime:0"
+    ],
+    "where": [
+      "FightButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "wants to fight you.",
+    "zh": "想和你打架。",
+    "where": [
+      "UpdateFightAsk | set:message"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] you're fighting {0}! Keys 1-5 and F, or the fight bar. /slappy fight leave ends it for you.",
+    "zh": "[Slappy & Grabby] 你正在和{0}打架！使用 1-5 和 F 键，或打架栏。输入 /slappy fight leave 可退出。",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "UpdateFightAsk | call:Say"
+    ]
+  },
+  {
+    "en": "Knocked out!",
+    "zh": "被击倒了！",
+    "where": [
+      "DrawKnockedOut | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Getting up ends the fight for you.",
+    "zh": "起身后，你的打架就结束了。",
+    "where": [
+      "DrawKnockedOut | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Get up ({0})###fightrevive",
+    "zh": "起身（{0}）###fightrevive",
+    "holes": [
+      "Math.Ceiling(wait):0"
+    ],
+    "where": [
+      "DrawKnockedOut | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Get up###fightrevive",
+    "zh": "起身###fightrevive",
+    "where": [
+      "DrawKnockedOut | call:ImGui.Button"
+    ]
+  }
+]

@@ -1,0 +1,199 @@
+[
+  {
+    "en": "Let {0} drink",
+    "zh": "喂 {0} 喝",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "RpFeedWords | return"
+    ]
+  },
+  {
+    "en": "Give {0} a puff",
+    "zh": "让 {0} 吸一口",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "RpFeedWords | return"
+    ]
+  },
+  {
+    "en": "They're not here.",
+    "zh": "对方不在这里。",
+    "where": [
+      "RpFeed | set:rpSaid"
+    ]
+  },
+  {
+    "en": "They're busy.",
+    "zh": "对方正忙。",
+    "where": [
+      "RpFeed | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Asking {0}",
+    "zh": "正在询问 {0}",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BubbleFed | tuple"
+    ]
+  },
+  {
+    "en": "Another sip",
+    "zh": "再喝一口",
+    "where": [
+      "BubbleFed | tuple"
+    ]
+  },
+  {
+    "en": "Another puff",
+    "zh": "再吸一口",
+    "where": [
+      "BubbleFed | tuple",
+      "RpFedHover | tuple"
+    ]
+  },
+  {
+    "en": "Hold: they keep drinking",
+    "zh": "长按：让对方持续喝",
+    "where": [
+      "BubbleFed | tuple"
+    ]
+  },
+  {
+    "en": "Hold: a long one",
+    "zh": "长按：让对方吸久一点",
+    "where": [
+      "BubbleFed | tuple"
+    ]
+  },
+  {
+    "en": "Tip it",
+    "zh": "倾斜杯子",
+    "where": [
+      "RpFedHover | tuple"
+    ]
+  },
+  {
+    "en": "Hold LMB",
+    "zh": "按住左键",
+    "where": [
+      "RpFedHover | tuple"
+    ]
+  },
+  {
+    "en": "Enough",
+    "zh": "够了",
+    "where": [
+      "RpFedHover | tuple",
+      "RpFedAct | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "RpFedHover | tuple",
+      "RpFedAct | tuple"
+    ]
+  },
+  {
+    "en": "Waiting for {0} to say yes.",
+    "zh": "正在等待 {0} 同意。",
+    "holes": [
+      "RpFirstName((nint)fed.To)"
+    ],
+    "where": [
+      "RpFedHover | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Never mind",
+    "zh": "算了",
+    "where": [
+      "RpFedHover | tuple"
+    ]
+  },
+  {
+    "en": "Drink",
+    "zh": "喝",
+    "where": [
+      "RpFedAct | tuple"
+    ]
+  },
+  {
+    "en": "Take a puff",
+    "zh": "吸一口",
+    "where": [
+      "RpFedAct | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "RpFedAct | tuple"
+    ]
+  },
+  {
+    "en": "No, thanks",
+    "zh": "不用了，谢谢",
+    "where": [
+      "RpFedAct | tuple"
+    ]
+  },
+  {
+    "en": "Ask me",
+    "zh": "询问我",
+    "where": [
+      "RpFedNames | tuple"
+    ]
+  },
+  {
+    "en": "A button by what's held to your lips: yes, or no, thanks.",
+    "zh": "送到你嘴边的东西旁会出现按钮：接受，或谢绝。",
+    "where": [
+      "RpFedNames | tuple"
+    ]
+  },
+  {
+    "en": "Just let them",
+    "zh": "直接允许",
+    "where": [
+      "RpFedNames | tuple"
+    ]
+  },
+  {
+    "en": "Any of your pairs can give you a sip or a puff. You stop it with a right click.",
+    "zh": "任何配对玩家都可以喂你喝或让你吸一口。点击右键即可停止。",
+    "where": [
+      "RpFedNames | tuple"
+    ]
+  },
+  {
+    "en": "Never",
+    "zh": "从不",
+    "where": [
+      "RpFedNames | tuple"
+    ]
+  },
+  {
+    "en": "They're told no by themselves.",
+    "zh": "自动谢绝对方。",
+    "where": [
+      "RpFedNames | tuple"
+    ]
+  },
+  {
+    "en": "A sip or a puff from a pair's hand",
+    "zh": "配对玩家喂你喝或让你吸时",
+    "where": [
+      "RpFedChoice | call:ImGui.TextUnformatted"
+    ]
+  }
+]

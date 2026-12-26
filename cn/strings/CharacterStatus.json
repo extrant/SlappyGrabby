@@ -1,0 +1,71 @@
+[
+  {
+    "en": "[Slappy & Grabby] no status called \"{0}\" - /slappy status lists them.",
+    "zh": "[Slappy & Grabby] 没有名为“{0}”的状态，/slappy status 可查看列表。",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "StatusByName | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}: not for Lalafell.",
+    "zh": "[Slappy & Grabby] {0}：拉拉菲尔族不可用。",
+    "holes": [
+      "StatusLine.All[found].Name"
+    ],
+    "where": [
+      "StatusByName | call:Say"
+    ]
+  },
+  {
+    "en": "Status###GrabbySlappyStatus",
+    "zh": "状态###GrabbySlappyStatus",
+    "where": [
+      "StatusWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Enable Slappy to show a status.",
+    "zh": "启用 Slappy 后才能显示状态。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Not for Lalafell.",
+    "zh": "拉拉菲尔族不可用。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Take it off",
+    "zh": "摘下",
+    "where": [
+      "DrawBody | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Show over your name",
+    "zh": "显示在你的名字上方",
+    "where": [
+      "DrawBody | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Clear status",
+    "zh": "清除状态",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Pairs near you see it over your name. You see it too if the game shows your own nameplate.",
+    "zh": "附近的配对玩家会在你的名字上方看到它。如果游戏显示你自己的铭牌，你也能看到。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  }
+]

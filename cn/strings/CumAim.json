@@ -1,0 +1,9 @@
+[
+  {
+    "en": "Click where to aim (Esc: cancel)",
+    "zh": "点击要瞄准的位置（Esc：取消）",
+    "where": [
+      "UpdateCumAim | set:hint"
+    ]
+  }
+]

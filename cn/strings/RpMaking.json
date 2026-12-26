@@ -1,0 +1,43 @@
+[
+  {
+    "en": "Your other hand has to be free: it pours.",
+    "zh": "另一只手要空着，用来倒。",
+    "where": [
+      "RpMakePicked | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Finish what you're doing with it first.",
+    "zh": "先完成手上这个动作。",
+    "where": [
+      "RpMakeIn | set:rpSaid"
+    ]
+  },
+  {
+    "en": "{0}: click where the glass goes.",
+    "zh": "{0}：点击放杯子的位置。",
+    "holes": [
+      "m.R.Name"
+    ],
+    "where": [
+      "RpMakingSays | return"
+    ]
+  },
+  {
+    "en": "Too far from the glass.",
+    "zh": "离杯子太远了。",
+    "where": [
+      "RpMakingOn | set:rpSaid"
+    ]
+  },
+  {
+    "en": "{0}: done.",
+    "zh": "{0}：做好了。",
+    "holes": [
+      "m.R.Name"
+    ],
+    "where": [
+      "RpMakingOn | set:rpSaid"
+    ]
+  }
+]

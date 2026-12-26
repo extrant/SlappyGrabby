@@ -1,0 +1,16 @@
+[
+  {
+    "en": "/cammy freecam",
+    "zh": null,
+    "where": [
+      "FreeCamOffWhileHoldingHands | call:Commands.ProcessCommand"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] free cam off while holding hands",
+    "zh": "[Slappy & Grabby] 牵手期间自由视角已关闭",
+    "where": [
+      "FreeCamOffWhileHoldingHands | call:Say"
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "en": "o",
+    "zh": null,
+    "where": [
+      "Handle | hole"
+    ]
+  },
+  {
+    "en": "Hand",
+    "zh": "手",
+    "where": [
+      "Handle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "The arm follows.",
+    "zh": "手臂会跟随。",
+    "where": [
+      "Handle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Rotate",
+    "zh": "旋转",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "RMB + drag",
+    "zh": "右键拖动",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Roll",
+    "zh": "翻滚",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Shift + RMB",
+    "zh": "Shift + 右键",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Depth",
+    "zh": "深度",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Both hands together",
+    "zh": "双手一起",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Mirror other hand",
+    "zh": "镜像到另一只手",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Ctrl",
+    "zh": null,
+    "where": [
+      "Handle | tuple"
+    ]
+  }
+]

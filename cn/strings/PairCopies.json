@@ -1,0 +1,124 @@
+[
+  {
+    "en": "Penumbra: copy (object {0}) linked to them (object {1}): {2}",
+    "zh": null,
+    "holes": [
+      "copyIndex",
+      "originalIndex",
+      "result"
+    ],
+    "where": [
+      "LinkCopy | call:CloneSay"
+    ]
+  },
+  {
+    "en": "couldn't link the copy to them in Penumbra (Penumbra missing?) - it may show without their mods",
+    "zh": null,
+    "where": [
+      "LinkCopy | call:CloneSay"
+    ]
+  },
+  {
+    "en": "Customize+: no profile on them (code {0})",
+    "zh": null,
+    "holes": [
+      "code"
+    ],
+    "where": [
+      "CopyBodyScale | call:CloneSay"
+    ]
+  },
+  {
+    "en": "Customize+: their profile couldn't be read (code {0})",
+    "zh": null,
+    "holes": [
+      "code2"
+    ],
+    "where": [
+      "CopyBodyScale | call:CloneSay"
+    ]
+  },
+  {
+    "en": "Customize+: their profile on the copy (code {0})",
+    "zh": null,
+    "holes": [
+      "code3"
+    ],
+    "where": [
+      "CopyBodyScale | call:CloneSay"
+    ]
+  },
+  {
+    "en": "Customize+ not reachable ({0}) - the copy has no body scaling",
+    "zh": null,
+    "holes": [
+      "ex.GetType().Name"
+    ],
+    "where": [
+      "CopyBodyScale | call:CloneSay"
+    ]
+  },
+  {
+    "en": "Customize+: their profile back on the real one (code {0})",
+    "zh": null,
+    "holes": [
+      "code"
+    ],
+    "where": [
+      "RestoreBodyScale | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0}: the hidden real one's offset goes {1}",
+    "zh": null,
+    "holes": [
+      "c.Index",
+      "(vote == 1 ? \"in world directions\" : \"with their facing\")"
+    ],
+    "where": [
+      "HideReal | call:CloneSay"
+    ]
+  },
+  {
+    "en": "in world directions",
+    "zh": null,
+    "where": [
+      "HideReal | hole"
+    ]
+  },
+  {
+    "en": "with their facing",
+    "zh": null,
+    "where": [
+      "HideReal | hole"
+    ]
+  },
+  {
+    "en": "copy #{0} now targets {1} (as the real one does)",
+    "zh": null,
+    "holes": [
+      "c.Index",
+      "(targetId == 0 ? \"nobody\" : $\"{targetId:X}\")"
+    ],
+    "where": [
+      "KeepPairCopy | call:CloneSay"
+    ]
+  },
+  {
+    "en": "nobody",
+    "zh": null,
+    "where": [
+      "KeepPairCopy | hole"
+    ]
+  },
+  {
+    "en": "their look changed (Mare?) - the copy made again with it (lifted {0})",
+    "zh": null,
+    "holes": [
+      "c.Lift:0.00"
+    ],
+    "where": [
+      "KeepPairCopy | call:CloneSay"
+    ]
+  }
+]

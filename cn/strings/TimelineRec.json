@@ -1,0 +1,51 @@
+[
+  {
+    "en": "[Slappy & Grabby] nothing's playing to record.",
+    "zh": "[Slappy & Grabby] 当前没有可记录的动画。",
+    "where": [
+      "TimelineRecordStart | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] can't read that animation's frames.",
+    "zh": "[Slappy & Grabby] 无法读取该动画的帧。",
+    "where": [
+      "TimelineRecordStart | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] recording you both (started over together): let it play once all the way through.",
+    "zh": "[Slappy & Grabby] 正在记录你们两人（已一起重新开始）：请让动画完整播放一遍。",
+    "where": [
+      "TimelineRecordStart | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] recording: let it play once all the way through.",
+    "zh": "[Slappy & Grabby] 正在记录：请让动画完整播放一遍。",
+    "where": [
+      "TimelineRecordStart | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] recorded {0} of {1} frames - saved.",
+    "zh": "[Slappy & Grabby] 已记录 {0} / {1} 帧，已保存。",
+    "holes": [
+      "rec.SeenCount",
+      "rec.Frames"
+    ],
+    "where": [
+      "TimelineRecordStop | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] recorded all {0} frames - saved. Put pins on it now.",
+    "zh": "[Slappy & Grabby] 已记录全部 {0} 帧，已保存。现在可以在上面添加标记点了。",
+    "holes": [
+      "rec.Frames"
+    ],
+    "where": [
+      "TimelineRecordFrame | call:Say"
+    ]
+  }
+]

@@ -1,0 +1,141 @@
+[
+  {
+    "en": "Breasts",
+    "zh": "胸部",
+    "where": [
+      "JiggleNames | set:JiggleNames"
+    ]
+  },
+  {
+    "en": "Butt",
+    "zh": "臀部",
+    "where": [
+      "JiggleNames | set:JiggleNames"
+    ]
+  },
+  {
+    "en": "Thighs",
+    "zh": "大腿",
+    "where": [
+      "JiggleNames | set:JiggleNames"
+    ]
+  },
+  {
+    "en": "Belly",
+    "zh": "腹部",
+    "where": [
+      "JiggleNames | set:JiggleNames"
+    ]
+  },
+  {
+    "en": "Classic",
+    "zh": "经典",
+    "where": [
+      "JiggleStyleNames | set:JiggleStyleNames"
+    ]
+  },
+  {
+    "en": "Jello",
+    "zh": "果冻",
+    "where": [
+      "JiggleStyleNames | set:JiggleStyleNames"
+    ]
+  },
+  {
+    "en": "Soft",
+    "zh": "柔软",
+    "where": [
+      "JiggleStyleNames | set:JiggleStyleNames"
+    ]
+  },
+  {
+    "en": "Firm",
+    "zh": "紧实",
+    "where": [
+      "JiggleStyleNames | set:JiggleStyleNames"
+    ]
+  },
+  {
+    "en": "Bouncy",
+    "zh": "弹性",
+    "where": [
+      "JiggleStyleNames | set:JiggleStyleNames"
+    ]
+  },
+  {
+    "en": "Heavy",
+    "zh": "沉重",
+    "where": [
+      "JiggleStyleNames | set:JiggleStyleNames"
+    ]
+  },
+  {
+    "en": "started over (its tip moved {0} cm in a frame, or went bad) - was {1} deg / {2} cm off",
+    "zh": null,
+    "holes": [
+      "Vector3.Distance(part.TipWas, tipWorld) * 100:0",
+      "part.ShownAngle:0",
+      "part.ShownSlide * 100:0.0"
+    ],
+    "where": [
+      "JiggleOne | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "snapped {0}->{1} deg, {2}->{3} cm (frame before changed {4}); strength {5}; tip kick {6} m/s{7}, impact shove {8}, spin shove {9}; lag {10} cm{11}; spin {12} deg; animation {13}; dt {14} ms (real {15}); taken {16}",
+    "zh": null,
+    "holes": [
+      "part.ShownAngle:0",
+      "shownAngle:0",
+      "part.ShownSlide * 100:0.0",
+      "shownSlide * 100:0.0",
+      "part.ShownDelta:0.0",
+      "strength:0.00",
+      "tipPushRaw:0.00",
+      "(tipPushRaw > 3f ? \" (cut to 3)\" : \"\")",
+      "push.Length():0.00",
+      "spinPush:0.00",
+      "lagWas * 100:0.0",
+      "(lagWas > mostLag ? $\" (held at {mostLag * 100:0.0})\" : \"\")",
+      "part.Spin * 180 / MathF.PI:0",
+      "(frozen ? \"frozen (our last frame kept)\" : \"fresh\")",
+      "dt * 1000:0",
+      "lastDt * 1000:0",
+      "run.Taken"
+    ],
+    "where": [
+      "JiggleOne | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": " (cut to 3)",
+    "zh": null,
+    "where": [
+      "JiggleOne | hole"
+    ]
+  },
+  {
+    "en": " (held at {0})",
+    "zh": null,
+    "holes": [
+      "mostLag * 100:0.0"
+    ],
+    "where": [
+      "JiggleOne | hole"
+    ]
+  },
+  {
+    "en": "frozen (our last frame kept)",
+    "zh": null,
+    "where": [
+      "JiggleOne | hole"
+    ]
+  },
+  {
+    "en": "fresh",
+    "zh": null,
+    "where": [
+      "JiggleOne | hole"
+    ]
+  }
+]

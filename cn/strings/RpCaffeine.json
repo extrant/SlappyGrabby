@@ -1,0 +1,114 @@
+[
+  {
+    "en": "wide awake",
+    "zh": "精神十足",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "wired",
+    "zh": "亢奋",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "jittery",
+    "zh": "坐立不安",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "shaking",
+    "zh": "浑身发抖",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Too sharp",
+    "zh": "过于锐利",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Hard edges, cold light.",
+    "zh": "边缘锐利，光线偏冷。",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Restless eyes",
+    "zh": "视线不安",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Sharp only where your eyes are, and they jump.",
+    "zh": "只有视线所在处清晰，而且视线会乱跳。",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Heartbeat",
+    "zh": "心跳",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Every beat goes out through the picture.",
+    "zh": "每次心跳都会在画面上荡开。",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Rushing",
+    "zh": "飞驰感",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Thin streaks run in from the sides.",
+    "zh": "细长的线条从两侧涌入。",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Twitchy eyelid",
+    "zh": "眼皮跳",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "One corner jumps now and then.",
+    "zh": "画面一角偶尔会跳一下。",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Shivers",
+    "zh": "战栗",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "The picture trembles for a moment.",
+    "zh": "画面会短暂颤抖。",
+    "where": [
+      "Ways | tuple"
+    ]
+  }
+]

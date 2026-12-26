@@ -1,0 +1,9 @@
+[
+  {
+    "en": "colorSet1",
+    "zh": null,
+    "where": [
+      "BuildSkinMaterial | call:Add"
+    ]
+  }
+]

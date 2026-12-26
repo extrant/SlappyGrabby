@@ -1,0 +1,128 @@
+[
+  {
+    "en": "Water",
+    "zh": "水",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Whisky",
+    "zh": "威士忌",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Beer",
+    "zh": "啤酒",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Champagne",
+    "zh": "香槟",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Red wine",
+    "zh": "红葡萄酒",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Cola",
+    "zh": "可乐",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Orange",
+    "zh": "香橙",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Pineapple",
+    "zh": "菠萝",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Lime",
+    "zh": "青柠",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Melon",
+    "zh": "蜜瓜",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Absinthe",
+    "zh": "苦艾酒",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Violet",
+    "zh": "紫罗兰",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Cranberry",
+    "zh": "蔓越莓",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Grenadine",
+    "zh": "红石榴",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Coffee",
+    "zh": "咖啡",
+    "where": [
+      "RpColours | tuple"
+    ]
+  },
+  {
+    "en": "Milk",
+    "zh": "牛奶",
+    "where": [
+      "RpColours | tuple"
+    ]
+  }
+]

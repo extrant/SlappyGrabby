@@ -1,0 +1,26 @@
+[
+  {
+    "en": "invalid server",
+    "zh": "服务器无效",
+    "where": [
+      "AskOnline | set:onlineText"
+    ]
+  },
+  {
+    "en": "{0} online",
+    "zh": "{0} 人在线",
+    "holes": [
+      "text[3..]"
+    ],
+    "where": [
+      "AskOnline | set:onlineText"
+    ]
+  },
+  {
+    "en": "server not answering",
+    "zh": "服务器没有响应",
+    "where": [
+      "AskOnline | set:onlineText"
+    ]
+  }
+]

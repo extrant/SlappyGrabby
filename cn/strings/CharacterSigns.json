@@ -1,0 +1,665 @@
+[
+  {
+    "en": "None",
+    "zh": "无",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Wave",
+    "zh": "挥手",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Peace",
+    "zh": "剪刀手",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Thumbs up",
+    "zh": "肯定",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Horns",
+    "zh": "摇滚手势",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Erm Actually",
+    "zh": "呃，其实…",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "High five",
+    "zh": "击掌",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Rock",
+    "zh": "石头",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Fist pump",
+    "zh": "振作精神",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Middle finger",
+    "zh": "竖中指",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Heart",
+    "zh": "双手比心",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Diamond",
+    "zh": "菱形",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Prayer",
+    "zh": "祈祷",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "In & out",
+    "zh": "进进出出",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Mouth stroke",
+    "zh": "嘴边撸动",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Lip tease",
+    "zh": "撩拨嘴唇",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Lip V",
+    "zh": "V 字抵唇",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Salute",
+    "zh": "敬礼",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Finger Guns",
+    "zh": "手枪手势",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Point",
+    "zh": "指向",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Okay",
+    "zh": "OK 手势",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Fingers Crossed",
+    "zh": "交叉手指",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Thumbs Down",
+    "zh": "拇指向下",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Finger Heart",
+    "zh": "手指比心",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Call Me",
+    "zh": "打给我",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Shush",
+    "zh": "嘘",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Thinking",
+    "zh": "思考",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Facepalm",
+    "zh": "捂脸",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Chef's Kiss",
+    "zh": "厨师之吻",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Beckon",
+    "zh": "招手",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Blow Kiss",
+    "zh": "飞吻",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Pinky Promise",
+    "zh": "拉钩",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Crossed Arms",
+    "zh": "双臂交叉",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Cat Paws",
+    "zh": "猫爪",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Bunny Ears",
+    "zh": "兔耳",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Keep Watching",
+    "zh": "盯着你",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Finger Frame",
+    "zh": "手指取景框",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Shrug",
+    "zh": "耸肩",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Tiny",
+    "zh": "一点点",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Money",
+    "zh": "数钱",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Dramatic Gasp",
+    "zh": "夸张惊呼",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Cheek Hook",
+    "zh": "勾脸颊",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Signs###GrabbySlappySigns",
+    "zh": "手势###GrabbySlappySigns",
+    "where": [
+      "SignsWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Left",
+    "zh": "左",
+    "where": [
+      "DrawBody | call:Toggle"
+    ]
+  },
+  {
+    "en": "Right",
+    "zh": "右",
+    "where": [
+      "DrawBody | call:Toggle"
+    ]
+  },
+  {
+    "en": "Animate",
+    "zh": "动态",
+    "where": [
+      "DrawBody | call:Toggle"
+    ]
+  },
+  {
+    "en": "Keep Sign",
+    "zh": "保持手势",
+    "where": [
+      "DrawBody | call:SettingsWindow.ActionButton"
+    ]
+  },
+  {
+    "en": "Resume this sign when switching Slappy back on, and keep it through Stop All. Logging out or unloading always lowers your hands.",
+    "zh": "重新启用 Slappy 时恢复这个手势，“全部停止”时也保留。登出或卸载插件时总会放下双手。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Matching Face",
+    "zh": "配套表情",
+    "where": [
+      "DrawBody | call:Toggle"
+    ]
+  },
+  {
+    "en": "Use the gesture's expression until the hands lower. Pair emotes use your choice when you join.",
+    "zh": "放下双手前，使用手势自带的表情。双人动作以你加入时的选择为准。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Combined face active",
+    "zh": "组合表情生效中",
+    "where": [
+      "DrawBody | call:ExpressionNotice"
+    ]
+  },
+  {
+    "en": "Face active: {0}",
+    "zh": "表情生效中：{0}",
+    "holes": [
+      "(eyes ?? mouth)!.Style.Name"
+    ],
+    "where": [
+      "DrawBody | call:ExpressionNotice"
+    ]
+  },
+  {
+    "en": "Lowering hands keeps your idle face.\nChoose None in Face to clear it.",
+    "zh": "放下双手后，待机表情会保留。\n要清除，请在“表情”中选择“无”。",
+    "where": [
+      "DrawBody | call:ExpressionNotice"
+    ]
+  },
+  {
+    "en": "Gestures",
+    "zh": "单人手势",
+    "where": [
+      "DrawBody | call:Toggle"
+    ]
+  },
+  {
+    "en": "Pair Emotes",
+    "zh": "双人动作",
+    "where": [
+      "DrawBody | call:Toggle",
+      "DrawBody | call:ExpressionNotice"
+    ]
+  },
+  {
+    "en": "Search...",
+    "zh": "搜索…",
+    "where": [
+      "DrawBody | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "Tongue",
+    "zh": "舌头",
+    "where": [
+      "Group | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Include tongue movement with Matching Face.",
+    "zh": "配套表情中包含舌头动作。",
+    "where": [
+      "Group | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Both hands. The right index slides through a loop on the left.",
+    "zh": "双手。右手食指在左手圈成的环中来回滑动。",
+    "where": [
+      "Group | switch"
+    ]
+  },
+  {
+    "en": "A loose grip moving back and forth in front of the lips.",
+    "zh": "虚握的手在嘴前来回移动。",
+    "where": [
+      "Group | switch"
+    ]
+  },
+  {
+    "en": "Rest a fingertip on the lower lip.",
+    "zh": "指尖轻放在下唇上。",
+    "where": [
+      "Group | switch"
+    ]
+  },
+  {
+    "en": "Frame the lips with two fingers.",
+    "zh": "用两根手指框住嘴唇。",
+    "where": [
+      "Group | switch"
+    ]
+  },
+  {
+    "en": "Lower hands",
+    "zh": "放下双手",
+    "where": [
+      "Group | tuple",
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Select gesture",
+    "zh": "选择手势",
+    "where": [
+      "Group | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "Group | tuple"
+    ]
+  },
+  {
+    "en": "One hand",
+    "zh": "单手",
+    "where": [
+      "DrawBody | call:Group"
+    ]
+  },
+  {
+    "en": "Two hands",
+    "zh": "双手",
+    "where": [
+      "DrawBody | call:Group"
+    ]
+  },
+  {
+    "en": "Suggestive",
+    "zh": "挑逗",
+    "where": [
+      "DrawBody | call:Group"
+    ]
+  },
+  {
+    "en": "Everyday",
+    "zh": "日常",
+    "where": [
+      "DrawBody | call:Group"
+    ]
+  },
+  {
+    "en": "Expressive",
+    "zh": "表达",
+    "where": [
+      "DrawBody | call:Group"
+    ]
+  },
+  {
+    "en": "Poses",
+    "zh": "姿势",
+    "where": [
+      "DrawBody | call:Group"
+    ]
+  },
+  {
+    "en": "No matching gestures.",
+    "zh": "没有匹配的手势。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Position",
+    "zh": "位置",
+    "where": [
+      "DrawBody | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Position · Custom",
+    "zh": "位置 · 自定义",
+    "where": [
+      "DrawBody | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Position · Default",
+    "zh": "位置 · 默认",
+    "where": [
+      "DrawBody | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Pick a gesture to pose it.",
+    "zh": "先选择一个手势再调整。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Hover a raised hand or elbow to move it.",
+    "zh": "将鼠标移到抬起的手或手肘上即可移动。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Pose",
+    "zh": "姿势",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Saved per gesture and hand.",
+    "zh": "按手势和左右手分别保存。",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Rotate",
+    "zh": "旋转",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "RMB + drag",
+    "zh": "右键拖动",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Roll",
+    "zh": "翻滚",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Shift + RMB",
+    "zh": "Shift + 右键",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Depth",
+    "zh": "深度",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Both hands together",
+    "zh": "双手一起",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Mirror other hand",
+    "zh": "镜像到另一只手",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Ctrl",
+    "zh": null,
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Swing elbow",
+    "zh": "摆动手肘",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag the elbow",
+    "zh": "左键拖动手肘",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Reset position",
+    "zh": "重置位置",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Restore the hand positions for this gesture.",
+    "zh": "恢复这个手势的手部位置。",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  }
+]

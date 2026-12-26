@@ -1,0 +1,370 @@
+[
+  {
+    "en": "Quick Bar###SlappyQuickBar",
+    "zh": "快捷栏###SlappyQuickBar",
+    "where": [
+      "QuickBarWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Slot {0}",
+    "zh": "第 {0} 格",
+    "holes": [
+      "slot + 1"
+    ],
+    "where": [
+      "OpenFor | set:slotName"
+    ]
+  },
+  {
+    "en": "Adjust value",
+    "zh": "调整数值",
+    "where": [
+      "Percent | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "Percent | tuple",
+      "Choice | tuple"
+    ]
+  },
+  {
+    "en": "Reset to default",
+    "zh": "恢复默认",
+    "where": [
+      "Percent | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "Percent | tuple"
+    ]
+  },
+  {
+    "en": "Save",
+    "zh": "保存",
+    "where": [
+      "Draw | call:ActionWidth",
+      "Draw | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Revert",
+    "zh": "还原",
+    "where": [
+      "Draw | call:ActionWidth",
+      "Draw | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Reset to Default",
+    "zh": "恢复默认",
+    "where": [
+      "Draw | call:ActionWidth",
+      "Draw | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Show the bar",
+    "zh": "显示快捷栏",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Keeps the Quick Bar on your screen.",
+    "zh": "让快捷栏一直显示在屏幕上。",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Second row",
+    "zh": "第二排",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Adds five more slots.",
+    "zh": "增加五个格子。",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Vertical",
+    "zh": "竖排",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Stands the bar upright.",
+    "zh": "让快捷栏竖着排列。",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Lock position",
+    "zh": "锁定位置",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Stops the bar and its slots from being dragged by accident.",
+    "zh": "防止不小心拖动快捷栏和格子。",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Show in combat",
+    "zh": "战斗中显示",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Keeps the bar on your screen while you fight.",
+    "zh": "战斗时快捷栏也留在屏幕上。",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Resize with Ctrl + Scroll",
+    "zh": "用 Ctrl + 滚轮调整大小",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Hold Ctrl and scroll over the bar to make it bigger or smaller.",
+    "zh": "按住 Ctrl 在快捷栏上滚动滚轮，可放大或缩小。",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Icon size",
+    "zh": "图标大小",
+    "where": [
+      "Draw | call:ImGui.CalcTextSize",
+      "Draw | call:Percent"
+    ]
+  },
+  {
+    "en": "Idle opacity",
+    "zh": "闲置不透明度",
+    "where": [
+      "Draw | call:ImGui.CalcTextSize",
+      "Draw | call:Percent"
+    ]
+  },
+  {
+    "en": "How big the bar is.",
+    "zh": "快捷栏的大小。",
+    "where": [
+      "Draw | call:Percent"
+    ]
+  },
+  {
+    "en": "How visible the bar is while your mouse is off it.",
+    "zh": "鼠标不在快捷栏上时的清晰程度。",
+    "where": [
+      "Draw | call:Percent"
+    ]
+  },
+  {
+    "en": "Reset position",
+    "zh": "重置位置",
+    "where": [
+      "Draw | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Moves the bar back to where it started, right away.",
+    "zh": "立即把快捷栏移回最初的位置。",
+    "where": [
+      "Draw | call:Tip"
+    ]
+  },
+  {
+    "en": "Click to confirm",
+    "zh": "点击确认",
+    "where": [
+      "Draw | call:ActionButton",
+      "Draw | call:ActionWidth"
+    ]
+  },
+  {
+    "en": "Default slots",
+    "zh": "默认动作",
+    "where": [
+      "Draw | call:ActionButton",
+      "Draw | call:ActionWidth"
+    ]
+  },
+  {
+    "en": "Replaces everything on the bar with the actions it came with.",
+    "zh": "把快捷栏上的所有动作换回最初自带的动作。",
+    "where": [
+      "Draw | call:Tip"
+    ]
+  },
+  {
+    "en": "Empty",
+    "zh": "空",
+    "where": [
+      "SlotSection | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "(not available right now)",
+    "zh": "（现在无法使用）",
+    "where": [
+      "SlotSection | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Add",
+    "zh": "添加",
+    "where": [
+      "SlotSection | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Change",
+    "zh": "更换",
+    "where": [
+      "SlotSection | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Pick an action for this slot.",
+    "zh": "为这一格选择动作。",
+    "where": [
+      "SlotSection | call:Tip"
+    ]
+  },
+  {
+    "en": "Clear",
+    "zh": "清除",
+    "where": [
+      "SlotSection | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Empties this slot, right away.",
+    "zh": "立即清空这一格。",
+    "where": [
+      "SlotSection | call:Tip"
+    ]
+  },
+  {
+    "en": "Stop",
+    "zh": "停止",
+    "where": [
+      "SlotSection | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Ends it now and keeps it on the bar.",
+    "zh": "立即结束该动作，但保留在快捷栏上。",
+    "where": [
+      "SlotSection | call:Tip"
+    ]
+  },
+  {
+    "en": "Quick Bar - Pick an action###SlappyQuickPick",
+    "zh": "快捷栏 - 选择动作###SlappyQuickPick",
+    "where": [
+      "QuickPickWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Search all actions...",
+    "zh": "搜索所有动作…",
+    "where": [
+      "DrawBody | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "Nothing found.",
+    "zh": "没有找到。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Nothing here yet.",
+    "zh": "这里还没有内容。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "a",
+    "zh": null,
+    "where": [
+      "DrawBody | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "b",
+    "zh": null,
+    "where": [
+      "DrawBody | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "Slot {0} of {1}. Click to add, or drag onto the bar.",
+    "zh": "第 {0} 格，共 {1} 格。点击添加，或拖到快捷栏上。",
+    "holes": [
+      "slot + 1",
+      "Total"
+    ],
+    "where": [
+      "DrawBody | set:hint"
+    ]
+  },
+  {
+    "en": "All",
+    "zh": "全部",
+    "where": [
+      "Categories | call:SettingsWindow.ActionButton"
+    ]
+  },
+  {
+    "en": "Put in slot {0}",
+    "zh": "放到第 {0} 格",
+    "holes": [
+      "slot + 1"
+    ],
+    "where": [
+      "Choice | tuple"
+    ]
+  },
+  {
+    "en": "Put on any slot",
+    "zh": "放到任意一格",
+    "where": [
+      "Choice | tuple"
+    ]
+  },
+  {
+    "en": "Drag",
+    "zh": "拖动",
+    "where": [
+      "Choice | tuple"
+    ]
+  }
+]

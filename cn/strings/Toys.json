@@ -1,0 +1,456 @@
+[
+  {
+    "en": "the stop key",
+    "zh": null,
+    "where": [
+      "UpdateToys | call:ToysPanic"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] toys stopped and turned off - /slappy toys on to turn them back on.",
+    "zh": "[Slappy & Grabby] 玩具已停止并关闭，使用 /slappy toys on 重新开启。",
+    "where": [
+      "ToysPanic | call:Say"
+    ]
+  },
+  {
+    "en": "/slappy toys stop",
+    "zh": null,
+    "where": [
+      "ToysCommand | call:ToysPanic"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] toys on - connecting to Intiface Central at {0} (it has to be running, its server started).",
+    "zh": "[Slappy & Grabby] 玩具已开启，正在连接 {0} 的 Intiface Central（需要已运行并启动服务器）。",
+    "holes": [
+      "config.ToysUrl"
+    ],
+    "where": [
+      "ToysCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] toys off.",
+    "zh": "[Slappy & Grabby] 玩具已关闭。",
+    "where": [
+      "ToysCommand | call:Say"
+    ]
+  },
+  {
+    "en": "Connect to my toys (18+)##toyson",
+    "zh": "连接我的玩具（18+）##toyson",
+    "where": [
+      "DrawToys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Your toys buzz with what happens to you - impacts and depth in a DPS, slaps.\nNeeds Intiface Central running on this PC, its server started (intiface.com/central).\nNothing leaves this PC: only what you give or take reaches your toys, and none of it is sent anywhere.",
+    "zh": "你的玩具会随发生在你身上的事振动：DPS 的撞击和深度、拍打。\n需要在这台电脑上运行 Intiface Central 并启动其服务器（intiface.com/central）。\n任何数据都不会离开这台电脑：只有你给予或接受的动作会传给你的玩具，且不会发送到任何地方。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Intiface Central address##toysurl",
+    "zh": "Intiface Central 地址##toysurl",
+    "where": [
+      "DrawToys | call:ImGui.InputText"
+    ]
+  },
+  {
+    "en": "Where Intiface Central's server is - as its Server tab shows it. Usually {0}",
+    "zh": "Intiface Central 服务器的地址，与其 Server 页显示的一致。通常是 {0}",
+    "holes": [
+      "DefaultToysUrl"
+    ],
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Status:",
+    "zh": "状态：",
+    "where": [
+      "DrawToys | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Connecting...",
+    "zh": "正在连接…",
+    "where": [
+      "DrawToys | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Off",
+    "zh": "关闭",
+    "where": [
+      "DrawToys | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Stop all toys##toysstop",
+    "zh": "停止所有玩具##toysstop",
+    "where": [
+      "DrawToys | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "the Stop button",
+    "zh": null,
+    "where": [
+      "DrawToys | call:ToysPanic"
+    ]
+  },
+  {
+    "en": "Every toy stops at once, and toys are turned off.\nAlso: the stop key (Keybinds), /slappy toys stop",
+    "zh": "立即停止所有玩具，并关闭玩具功能。\n也可以使用：停止键（见“键位”）、/slappy toys stop",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Scan##toysscan",
+    "zh": "扫描##toysscan",
+    "where": [
+      "DrawToys | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Look for toys again - turn yours on first.",
+    "zh": "重新查找玩具，请先打开你的玩具。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Test##toystest",
+    "zh": "测试##toystest",
+    "where": [
+      "DrawToys | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Half a second at the max intensity - a stroker strokes once.",
+    "zh": "以最大强度运行半秒，撸动器则撸动一次。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "No toys found yet - turn yours on and press Scan.",
+    "zh": "还没有找到玩具，请打开你的玩具并点击“扫描”。",
+    "where": [
+      "DrawToys | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "(stroker)",
+    "zh": "（撸动器）",
+    "where": [
+      "DrawToys | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "({0} motors, a stroker)",
+    "zh": "（{0} 个马达，带撸动器）",
+    "holes": [
+      "device.Motors"
+    ],
+    "where": [
+      "DrawToys | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "(1 motor)",
+    "zh": "（1 个马达）",
+    "where": [
+      "DrawToys | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "({0} motors)",
+    "zh": "（{0} 个马达）",
+    "holes": [
+      "device.Motors"
+    ],
+    "where": [
+      "DrawToys | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Strokes follow depth##toystrokes{0}",
+    "zh": "行程跟随深度##toystrokes{0}",
+    "holes": [
+      "device.Name"
+    ],
+    "where": [
+      "DrawToys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Its stroker goes with each stroke: deepest - the sleeve down, furthest out - up.\nIts whole length, however far the animation goes: it takes a few seconds to get there.\nThe Depth row's Taken / Given say whose - not scaled by its strength or the max intensity.\nThe wrong way round? Turn Reverse on for it in Intiface Central.\nOff: driven by a level, like the others.",
+    "zh": "撸动器跟随每一次抽插：最深时套筒向下，退到最外时向上。\n无论动画幅度多大都使用全部行程，需要几秒钟来适应。\n由“深度”一行的“接受 / 给予”决定跟随谁的动作，不受该行强度和最大强度影响。\n方向反了？在 Intiface Central 中为它打开 Reverse。\n关闭：和其他玩具一样按强度驱动。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Impacts##toyroutep{0}",
+    "zh": "撞击##toyroutep{0}",
+    "holes": [
+      "device.Name"
+    ],
+    "where": [
+      "DrawToys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "This toy buzzes with the impacts (the Impacts row below).",
+    "zh": "此玩具随撞击振动（见下方“撞击”一行）。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Depth##toyrouted{0}",
+    "zh": "深度##toyrouted{0}",
+    "holes": [
+      "device.Name"
+    ],
+    "where": [
+      "DrawToys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "This toy buzzes with the depth (the Depth row below).",
+    "zh": "此玩具随深度振动（见下方“深度”一行）。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Slaps##toyroutes{0}",
+    "zh": "拍打##toyroutes{0}",
+    "holes": [
+      "device.Name"
+    ],
+    "where": [
+      "DrawToys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "This toy buzzes with slaps (the Slaps row below).",
+    "zh": "此玩具随拍打振动（见下方“拍打”一行）。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Remote##toyrouter{0}",
+    "zh": "遥控器##toyrouter{0}",
+    "holes": [
+      "device.Name"
+    ],
+    "where": [
+      "DrawToys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "This toy buzzes with a pair's toy remote on yours and the wand (the Remote and Wand rows below).",
+    "zh": "此玩具随配对玩家对你使用的玩具遥控器和按摩棒振动（见下方“遥控器”和“按摩棒”两行）。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Max intensity##toysmax",
+    "zh": "最大强度##toysmax",
+    "where": [
+      "DrawToys | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Never stronger than this - everything below is a share of it.",
+    "zh": "永远不会超过此强度，下方各项都是它的百分比。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Taken##toys{0}taken",
+    "zh": "接受##toys{0}taken",
+    "holes": [
+      "id"
+    ],
+    "where": [
+      "Row | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Done to you.",
+    "zh": "别人对你做的。",
+    "where": [
+      "Row | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Given##toys{0}given",
+    "zh": "给予##toys{0}given",
+    "holes": [
+      "id"
+    ],
+    "where": [
+      "Row | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Done by you to someone.",
+    "zh": "你对别人做的。",
+    "where": [
+      "Row | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "How strong (of the max intensity).",
+    "zh": "强度（占最大强度的百分比）。",
+    "where": [
+      "Row | call:PluginTip.Text",
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Impacts",
+    "zh": "撞击",
+    "where": [
+      "DrawToys | call:Row"
+    ]
+  },
+  {
+    "en": "A DPS's impacts: a buzz each - harder, stronger.",
+    "zh": "DPS 的撞击：每次撞击振动一下，越用力越强。",
+    "where": [
+      "DrawToys | call:Row"
+    ]
+  },
+  {
+    "en": "Depth",
+    "zh": "深度",
+    "where": [
+      "DrawToys | call:Row"
+    ]
+  },
+  {
+    "en": "A DPS or a toy from the Toys window: the deeper it is, the stronger it buzzes - all the while. A stroker goes with its strokes.",
+    "zh": "DPS 或“玩具”窗口中的玩具：插得越深，振动越强，全程持续。撸动器则跟随抽插。",
+    "where": [
+      "DrawToys | call:Row"
+    ]
+  },
+  {
+    "en": "Also",
+    "zh": "还包括",
+    "where": [
+      "DrawToys | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Mouth##toysdepthmouth",
+    "zh": "嘴##toysdepthmouth",
+    "where": [
+      "DrawToys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Depth goes with a blowjob's strokes too.\nTaken: in your mouth. Given: yours in theirs.",
+    "zh": "深度也跟随口交的动作。\n接受：在你嘴里。给予：你的在对方嘴里。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Breasts##toysdepthtits",
+    "zh": "胸部##toysdepthtits",
+    "where": [
+      "DrawToys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Depth goes with a titjob's strokes too.\nTaken: between your breasts. Given: yours between theirs.",
+    "zh": "深度也跟随乳交的动作。\n接受：在你的双乳之间。给予：你的在对方的双乳之间。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Hands##toysdepthhands",
+    "zh": "手##toysdepthhands",
+    "where": [
+      "DrawToys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Depth goes with a hand stroking or fingering you too - someone's or your own.\nWith Taken or Given on, either.",
+    "zh": "深度也跟随对你撸动或指交的手，不论是别人的还是你自己的。\n开启“接受”或“给予”任一项即可。",
+    "where": [
+      "DrawToys | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Slaps",
+    "zh": "拍打",
+    "where": [
+      "DrawToys | call:Row"
+    ]
+  },
+  {
+    "en": "A buzz on each slap.",
+    "zh": "每次拍打振动一下。",
+    "where": [
+      "DrawToys | call:Row"
+    ]
+  },
+  {
+    "en": "Wand",
+    "zh": "按摩棒",
+    "where": [
+      "DrawToys | call:Row"
+    ]
+  },
+  {
+    "en": "The wand (Toys window): buzzes while it's on you, or yours is on someone.",
+    "zh": "按摩棒（“玩具”窗口）：贴在你身上，或你把它贴在别人身上时振动。",
+    "where": [
+      "DrawToys | call:Row"
+    ]
+  },
+  {
+    "en": "Remote",
+    "zh": "遥控器",
+    "where": [
+      "DrawToys | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "A pair's toy remote on your toys (/slappy remote): your real toys buzz as theirs on you do.",
+    "zh": "配对玩家用玩具遥控器控制你的玩具（/slappy remote）时，你的真实玩具会随之振动。",
+    "where": [
+      "DrawToys | set:remoteTip"
+    ]
+  },
+  {
+    "en": "Taken##toysremotetaken",
+    "zh": "接受##toysremotetaken",
+    "where": [
+      "DrawToys | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Only what's done to you or by you - nobody else's. Nothing leaves this PC.",
+    "zh": "只包括别人对你做的或你做的，与其他人无关。任何数据都不会离开这台电脑。",
+    "where": [
+      "DrawToys | call:ImGui.TextDisabled"
+    ]
+  }
+]

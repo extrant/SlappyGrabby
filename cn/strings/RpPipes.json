@@ -1,0 +1,16 @@
+[
+  {
+    "en": "no lighter",
+    "zh": null,
+    "where": [
+      "RunHit | return"
+    ]
+  },
+  {
+    "en": "lost mouth contact",
+    "zh": "离开了嘴边",
+    "where": [
+      "RunHit | return"
+    ]
+  }
+]

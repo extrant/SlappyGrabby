@@ -1,0 +1,79 @@
+[
+  {
+    "en": "Sober",
+    "zh": "清醒",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Warm",
+    "zh": "身上发热",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Tipsy",
+    "zh": "微醺",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Drunk",
+    "zh": "醉了",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Wasted",
+    "zh": "烂醉",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Hammered",
+    "zh": "酩酊大醉",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Legless",
+    "zh": "醉得站不稳",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Gone",
+    "zh": "不省人事",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "a little high",
+    "zh": "有点嗨",
+    "where": [
+      "Feels | set:smoked"
+    ]
+  },
+  {
+    "en": "high",
+    "zh": "嗨了",
+    "where": [
+      "Feels | set:smoked"
+    ]
+  },
+  {
+    "en": "very high",
+    "zh": "非常嗨",
+    "where": [
+      "Feels | set:smoked"
+    ]
+  }
+]

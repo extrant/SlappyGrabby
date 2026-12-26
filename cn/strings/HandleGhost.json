@@ -1,0 +1,9 @@
+[
+  {
+    "en": "the moment to draw it in the game's picture never came (something else drawing over the game can do that).",
+    "zh": "一直没有等到将其绘制到游戏画面中的时机（可能是有其他程序在游戏画面上绘制）。",
+    "where": [
+      "EndHandles | call:GhostTrouble"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "en": "tray gone",
+    "zh": null,
+    "where": [
+      "RunTap | return",
+      "RunStub | return",
+      "RunRestOn | return"
+    ]
+  },
+  {
+    "en": "Nothing to rest it in",
+    "zh": "没有可以搁烟的地方",
+    "where": [
+      "RestIn | call:Reject"
+    ]
+  },
+  {
+    "en": "Finish the current gesture first",
+    "zh": "先完成当前动作",
+    "where": [
+      "RestIn | call:Reject"
+    ]
+  },
+  {
+    "en": "There's no room in that one",
+    "zh": "那个烟灰缸没有空位了",
+    "where": [
+      "RestIn | call:Reject"
+    ]
+  }
+]

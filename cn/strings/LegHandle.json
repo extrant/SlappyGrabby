@@ -1,0 +1,123 @@
+[
+  {
+    "en": "Hand",
+    "zh": "手",
+    "where": [
+      "LeanHandHandle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "It stays on what it's touching.",
+    "zh": "保持放在当前接触的位置。",
+    "where": [
+      "LeanHandHandle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Slide",
+    "zh": "滑动",
+    "where": [
+      "LeanHandHandle | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "LeanHandHandle | tuple",
+      "FootHandle | tuple"
+    ]
+  },
+  {
+    "en": "Turn while sliding",
+    "zh": "滑动时旋转",
+    "where": [
+      "LeanHandHandle | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "LeanHandHandle | tuple",
+      "FootHandle | tuple"
+    ]
+  },
+  {
+    "en": "Take it off",
+    "zh": "摘下",
+    "where": [
+      "LeanHandHandle | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "LeanHandHandle | tuple"
+    ]
+  },
+  {
+    "en": "Foot",
+    "zh": "脚",
+    "where": [
+      "FootHandle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "FootHandle | tuple"
+    ]
+  },
+  {
+    "en": "Lift",
+    "zh": "抬起",
+    "where": [
+      "FootHandle | tuple"
+    ]
+  },
+  {
+    "en": "Turn",
+    "zh": "水平旋转",
+    "where": [
+      "FootHandle | tuple"
+    ]
+  },
+  {
+    "en": "RMB + drag",
+    "zh": "右键拖动",
+    "where": [
+      "FootHandle | tuple"
+    ]
+  },
+  {
+    "en": "Back to automatic",
+    "zh": "恢复自动",
+    "where": [
+      "FootHandle | tuple"
+    ]
+  },
+  {
+    "en": "Double-click",
+    "zh": "双击",
+    "where": [
+      "FootHandle | tuple"
+    ]
+  },
+  {
+    "en": "Mirror other leg",
+    "zh": "镜像到另一条腿",
+    "where": [
+      "FootHandle | tuple"
+    ]
+  },
+  {
+    "en": "Ctrl",
+    "zh": null,
+    "where": [
+      "FootHandle | tuple"
+    ]
+  }
+]

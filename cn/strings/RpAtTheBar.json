@@ -1,0 +1,156 @@
+[
+  {
+    "en": "Your hands are full.",
+    "zh": "你的双手都拿着东西。",
+    "where": [
+      "RpBarSip | set:rpSaid"
+    ]
+  },
+  {
+    "en": "It's full.",
+    "zh": "已经满了。",
+    "where": [
+      "RpAdd | set:rpSaid"
+    ]
+  },
+  {
+    "en": "{0}: {1}% full",
+    "zh": "{0}：{1}% 满",
+    "holes": [
+      "RpRecipes.Things[now.Thing].Name",
+      "full * 100:0"
+    ],
+    "where": [
+      "RpAddHolds | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "To the brim",
+    "zh": "满到杯沿了",
+    "where": [
+      "RpAddHolds | call:RpAddSays"
+    ]
+  },
+  {
+    "en": "Let go when it's enough",
+    "zh": "够了就松开",
+    "where": [
+      "RpAddHolds | call:RpAddSays"
+    ]
+  },
+  {
+    "en": "Open it",
+    "zh": "打开",
+    "where": [
+      "RpDrinkMore | call:Line"
+    ]
+  },
+  {
+    "en": "Sip",
+    "zh": "小口喝",
+    "where": [
+      "RpDrinkMore | call:Line"
+    ]
+  },
+  {
+    "en": "Stop sipping",
+    "zh": "停止小口喝",
+    "where": [
+      "RpDrinkMore | call:Line"
+    ]
+  },
+  {
+    "en": "Keep sipping",
+    "zh": "持续小口喝",
+    "where": [
+      "RpDrinkMore | call:Line"
+    ]
+  },
+  {
+    "en": "Hand off it",
+    "zh": "手拿开",
+    "where": [
+      "RpDrinkMore | call:Line"
+    ]
+  },
+  {
+    "en": "Hand on it",
+    "zh": "手放上去",
+    "where": [
+      "RpDrinkMore | call:Line"
+    ]
+  },
+  {
+    "en": "Stir it",
+    "zh": "搅拌",
+    "where": [
+      "RpDrinkMore | call:Line"
+    ]
+  },
+  {
+    "en": "Add",
+    "zh": "添加",
+    "where": [
+      "RpDrinkMore | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "Toppings",
+    "zh": "配料",
+    "where": [
+      "RpDrinkMore | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "Stop making it",
+    "zh": "停止调制",
+    "where": [
+      "RpDrinkMore | call:Line"
+    ]
+  },
+  {
+    "en": "Make a drink",
+    "zh": "调饮品",
+    "where": [
+      "RpDrinkMore | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "Fill it up",
+    "zh": "倒满",
+    "where": [
+      "RpDrinkMore | call:Line"
+    ]
+  },
+  {
+    "en": "Too far away. Step closer.",
+    "zh": "太远了，走近些。",
+    "where": [
+      "RpPlaceByGrab | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Your {0} hand is full.",
+    "zh": "你的{0}手拿着东西。",
+    "holes": [
+      "(rpFullSide == 0 ? \"left\" : \"right\")"
+    ],
+    "where": [
+      "RpFullSay | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "left",
+    "zh": "左",
+    "where": [
+      "RpFullSay | hole"
+    ]
+  },
+  {
+    "en": "right",
+    "zh": "右",
+    "where": [
+      "RpFullSay | hole"
+    ]
+  }
+]

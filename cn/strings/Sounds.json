@@ -1,0 +1,23 @@
+[
+  {
+    "en": "WINEPREFIX",
+    "zh": null,
+    "where": [
+      "RunningOnWine | call:Environment.GetEnvironmentVariable"
+    ]
+  },
+  {
+    "en": "WINELOADER",
+    "zh": null,
+    "where": [
+      "RunningOnWine | call:Environment.GetEnvironmentVariable"
+    ]
+  },
+  {
+    "en": "wireless controller",
+    "zh": null,
+    "where": [
+      "ControllerWords | set:ControllerWords"
+    ]
+  }
+]

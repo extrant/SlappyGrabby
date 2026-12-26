@@ -1,0 +1,16 @@
+[
+  {
+    "en": "put back",
+    "zh": null,
+    "where": [
+      "RunTakeOne | return"
+    ]
+  },
+  {
+    "en": "burnt out",
+    "zh": null,
+    "where": [
+      "RunSmoking | return"
+    ]
+  }
+]

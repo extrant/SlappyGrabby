@@ -1,0 +1,80 @@
+[
+  {
+    "en": "[Slappy & Grabby] {0} test props taken away: the game needs the room.",
+    "zh": null,
+    "holes": [
+      "go.Length"
+    ],
+    "where": [
+      "UpdateRpTest | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] stopped at {0} props. The game can animate {1} models at once, everyone's together, and crashes past that. {2} are in use.",
+    "zh": null,
+    "holes": [
+      "RpTests()",
+      "SkeletonPlaces",
+      "skeletonsNow"
+    ],
+    "where": [
+      "UpdateRpTest | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] stopped at {0} props: {1}. /slappy prop test clear",
+    "zh": null,
+    "holes": [
+      "RpTests()",
+      "(refused ? \"the game takes no more models\" : \"under 6 FPS\")"
+    ],
+    "where": [
+      "UpdateRpTest | call:Say"
+    ]
+  },
+  {
+    "en": "the game takes no more models",
+    "zh": null,
+    "where": [
+      "UpdateRpTest | hole"
+    ]
+  },
+  {
+    "en": "under 6 FPS",
+    "zh": null,
+    "where": [
+      "UpdateRpTest | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] prop test stopped: {0}",
+    "zh": null,
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "UpdateRpTest | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} test props on the floor{1}.",
+    "zh": null,
+    "holes": [
+      "RpTests()",
+      "(rpTestOut > 0 ? $\", {rpTestOut} had no floor to stand on\" : string.Empty)"
+    ],
+    "where": [
+      "UpdateRpTest | call:Say"
+    ]
+  },
+  {
+    "en": ", {0} had no floor to stand on",
+    "zh": null,
+    "holes": [
+      "rpTestOut"
+    ],
+    "where": [
+      "UpdateRpTest | hole"
+    ]
+  }
+]

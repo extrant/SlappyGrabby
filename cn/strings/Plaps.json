@@ -1,0 +1,58 @@
+[
+  {
+    "en": "Default Plaps",
+    "zh": "默认撞击声",
+    "where": [
+      "PlapNames | set:PlapNames"
+    ]
+  },
+  {
+    "en": "Thick Plaps",
+    "zh": "厚重撞击声",
+    "where": [
+      "PlapNames | set:PlapNames"
+    ]
+  },
+  {
+    "en": "Hard Plaps",
+    "zh": "用力撞击声",
+    "where": [
+      "PlapNames | set:PlapNames"
+    ]
+  },
+  {
+    "en": "Sloppy Plaps",
+    "zh": "湿滑撞击声",
+    "where": [
+      "PlapNames | set:PlapNames"
+    ]
+  },
+  {
+    "en": "Sexy Plaps",
+    "zh": "性感撞击声",
+    "where": [
+      "PlapNames | set:PlapNames"
+    ]
+  },
+  {
+    "en": "Hyper Plaps",
+    "zh": "激烈撞击声",
+    "where": [
+      "PlapNames | set:PlapNames"
+    ]
+  },
+  {
+    "en": "Knot Plap",
+    "zh": "结撞击声",
+    "where": [
+      "PlapNames | set:PlapNames"
+    ]
+  },
+  {
+    "en": "Silky Plaps",
+    "zh": "丝滑撞击声",
+    "where": [
+      "PlapNames | set:PlapNames"
+    ]
+  }
+]

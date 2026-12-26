@@ -1,0 +1,16 @@
+[
+  {
+    "en": "BCDE0395-E52F-467C-8E3D-C4579291692E",
+    "zh": null,
+    "where": [
+      "ClsidDeviceEnumerator | new:"
+    ]
+  },
+  {
+    "en": "77AA99A0-1BD6-484F-8BC7-2C654C9A9B6F",
+    "zh": null,
+    "where": [
+      "IidSessionManager2 | new:"
+    ]
+  }
+]

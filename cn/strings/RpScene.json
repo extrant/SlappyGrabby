@@ -1,0 +1,87 @@
+[
+  {
+    "en": "That can't be put down",
+    "zh": "那个不能放下",
+    "where": [
+      "Place | call:Reject"
+    ]
+  },
+  {
+    "en": "Finish the current gesture first",
+    "zh": "先完成当前动作",
+    "where": [
+      "Place | call:Reject"
+    ]
+  },
+  {
+    "en": "Pick a spot",
+    "zh": "选一个位置",
+    "where": [
+      "Place | call:Reject"
+    ]
+  },
+  {
+    "en": "Too far away",
+    "zh": "太远了",
+    "where": [
+      "Place | call:Reject",
+      "PickUp | call:Reject"
+    ]
+  },
+  {
+    "en": "Pickup unavailable",
+    "zh": "无法拿起",
+    "where": [
+      "PickUp | call:Reject"
+    ]
+  },
+  {
+    "en": "Hand-off unavailable",
+    "zh": "无法递过去",
+    "where": [
+      "Give | call:Reject"
+    ]
+  },
+  {
+    "en": "Recipient out of reach",
+    "zh": "够不着对方",
+    "where": [
+      "Give | call:Reject"
+    ]
+  },
+  {
+    "en": "Not in a hand",
+    "zh": "没有拿在手里",
+    "where": [
+      "ToHand | call:Reject"
+    ]
+  },
+  {
+    "en": "That hand is full",
+    "zh": "那只手已经拿着东西",
+    "where": [
+      "ToHand | call:Reject"
+    ]
+  },
+  {
+    "en": "It's full",
+    "zh": "已经满了",
+    "where": [
+      "AddTo | call:Reject"
+    ]
+  },
+  {
+    "en": "actor left",
+    "zh": null,
+    "where": [
+      "Untrack | call:End"
+    ]
+  },
+  {
+    "en": "scene cleared",
+    "zh": null,
+    "where": [
+      "Clear | call:End"
+    ]
+  }
+]

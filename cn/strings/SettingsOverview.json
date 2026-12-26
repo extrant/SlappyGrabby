@@ -1,0 +1,328 @@
+[
+  {
+    "en": "Lightless",
+    "zh": null,
+    "where": [
+      "Providers | set:Providers"
+    ]
+  },
+  {
+    "en": "Snowcloak",
+    "zh": null,
+    "where": [
+      "Providers | set:Providers"
+    ]
+  },
+  {
+    "en": "Copy version {0}",
+    "zh": "复制版本号 {0}",
+    "holes": [
+      "SettingsWindow.BuildVersion"
+    ],
+    "where": [
+      "VersionHint | set:VersionHint"
+    ]
+  },
+  {
+    "en": "{0} nearby",
+    "zh": "附近 {0} 人",
+    "holes": [
+      "direct + auto"
+    ],
+    "where": [
+      "UpdateOverview | set:nearbyLabel"
+    ]
+  },
+  {
+    "en": "Direct  {0}",
+    "zh": "直接  {0}",
+    "holes": [
+      "direct"
+    ],
+    "where": [
+      "UpdateOverview | set:directLabel"
+    ]
+  },
+  {
+    "en": "Auto  {0}",
+    "zh": "自动  {0}",
+    "holes": [
+      "auto"
+    ],
+    "where": [
+      "UpdateOverview | set:autoLabel"
+    ]
+  },
+  {
+    "en": "Auto-Pair off",
+    "zh": "自动配对已关闭",
+    "where": [
+      "UpdateOverview | set:integrations",
+      "ProviderStatus | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "Offline",
+    "zh": "离线",
+    "where": [
+      "UpdateOverview | set:integrations",
+      "ProviderStatus | call:ImGui.TextWrapped",
+      "Overview | set:state"
+    ]
+  },
+  {
+    "en": "Not checked",
+    "zh": "未检查",
+    "where": [
+      "UpdateOverview | set:integrations"
+    ]
+  },
+  {
+    "en": "None detected",
+    "zh": "未检测到",
+    "where": [
+      "UpdateOverview | set:integrations"
+    ]
+  },
+  {
+    "en": "Sounds muted",
+    "zh": "声音已静音",
+    "where": [
+      "UpdateOverview | set:audioLabel"
+    ]
+  },
+  {
+    "en": "Pair sounds on",
+    "zh": "配对玩家声音已开启",
+    "where": [
+      "UpdateOverview | set:audioLabel"
+    ]
+  },
+  {
+    "en": "{0} paused   /   {1} muted individually",
+    "zh": "已暂停 {0} 人   /   单独静音 {1} 人",
+    "holes": [
+      "paused",
+      "muted"
+    ],
+    "where": [
+      "UpdateOverview | set:pairSummary"
+    ]
+  },
+  {
+    "en": "Default permissions",
+    "zh": "默认权限",
+    "where": [
+      "UpdateOverview | set:permissionLabel"
+    ]
+  },
+  {
+    "en": "Custom permissions",
+    "zh": "自定义权限",
+    "where": [
+      "UpdateOverview | set:permissionLabel"
+    ]
+  },
+  {
+    "en": "Disconnected",
+    "zh": "已断开",
+    "where": [
+      "Diagnostics | switch"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby {0}\nSync: {1}\nAuto-Pair: {2}\nDetected integrations: {3}",
+    "zh": "Slappy & Grabby {0}\n同步：{1}\n自动配对：{2}\n检测到的同步插件：{3}",
+    "holes": [
+      "SettingsWindow.BuildVersion",
+      "status",
+      "(autoPair ? \"On\" : \"Off\")",
+      "detected"
+    ],
+    "where": [
+      "Diagnostics | return"
+    ]
+  },
+  {
+    "en": "On",
+    "zh": "开启",
+    "where": [
+      "Diagnostics | hole"
+    ]
+  },
+  {
+    "en": "Off",
+    "zh": "关闭",
+    "where": [
+      "Diagnostics | hole"
+    ]
+  },
+  {
+    "en": "Paused in GPose",
+    "zh": "集体动作中已暂停",
+    "where": [
+      "ProviderStatus | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "Waiting for check",
+    "zh": "等待检查",
+    "where": [
+      "ProviderStatus | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "Active",
+    "zh": "活跃",
+    "where": [
+      "ProviderStatus | call:SummaryLine"
+    ]
+  },
+  {
+    "en": "Ready",
+    "zh": "就绪",
+    "where": [
+      "ProviderStatus | call:SummaryLine"
+    ]
+  },
+  {
+    "en": "Reported characters in the last sync check.",
+    "zh": "在最近一次同步检查中报告了角色。",
+    "where": [
+      "ProviderStatus | call:SummaryLine"
+    ]
+  },
+  {
+    "en": "Responded, with no characters to sync.",
+    "zh": "有响应，但没有可同步的角色。",
+    "where": [
+      "ProviderStatus | call:SummaryLine"
+    ]
+  },
+  {
+    "en": "No response. The plugin may be absent, starting up or incompatible.",
+    "zh": "没有响应。该插件可能未安装、正在启动或不兼容。",
+    "where": [
+      "ProviderStatus | call:SummaryLine"
+    ]
+  },
+  {
+    "en": "Slappy is off",
+    "zh": "Slappy 已关闭",
+    "where": [
+      "Overview | set:state"
+    ]
+  },
+  {
+    "en": "Connection",
+    "zh": "连接",
+    "where": [
+      "Overview | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Last server count from the main window.",
+    "zh": "主窗口最近一次获取的服务器人数。",
+    "where": [
+      "Overview | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Paused",
+    "zh": "已暂停",
+    "where": [
+      "Overview | call:SummaryLine"
+    ]
+  },
+  {
+    "en": "Paused direct and configured auto-pairs.",
+    "zh": "已暂停的直接配对玩家和设置过的自动配对玩家。",
+    "where": [
+      "Overview | call:SummaryLine"
+    ]
+  },
+  {
+    "en": "Muted",
+    "zh": "已静音",
+    "where": [
+      "Overview | call:SummaryLine"
+    ]
+  },
+  {
+    "en": "Individual mutes only. Group mutes are excluded.",
+    "zh": "仅统计单独静音，不含整组静音。",
+    "where": [
+      "Overview | call:SummaryLine"
+    ]
+  },
+  {
+    "en": "Auto-Pair",
+    "zh": "自动配对",
+    "where": [
+      "Overview | call:GroupHeading"
+    ]
+  },
+  {
+    "en": "Sound",
+    "zh": "声音",
+    "where": [
+      "Overview | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Consent",
+    "zh": "许可",
+    "where": [
+      "Overview | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Statistics",
+    "zh": "统计",
+    "where": [
+      "Overview | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Discord",
+    "zh": null,
+    "where": [
+      "Overview | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Ko-fi",
+    "zh": null,
+    "where": [
+      "Overview | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Report an issue",
+    "zh": "反馈问题",
+    "where": [
+      "Overview | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Copied",
+    "zh": "已复制",
+    "where": [
+      "Overview | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Diagnostics",
+    "zh": "诊断信息",
+    "where": [
+      "Overview | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Copy diagnostics: version, sync status, Auto-Pair and detected integrations",
+    "zh": "复制诊断信息：版本、同步状态、自动配对和检测到的同步插件",
+    "where": [
+      "Overview | call:ToolButton"
+    ]
+  }
+]

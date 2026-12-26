@@ -1,0 +1,22 @@
+[
+  {
+    "en": "[Slappy & Grabby] You got on a mount - let go of {0}.",
+    "zh": "[Slappy & Grabby] 你骑上了坐骑，已松开{0}。",
+    "holes": [
+      "names"
+    ],
+    "where": [
+      "LetGoOnMounts | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} got on a mount - let go.",
+    "zh": "[Slappy & Grabby] {0}骑上了坐骑，已松开。",
+    "holes": [
+      "names"
+    ],
+    "where": [
+      "LetGoOnMounts | call:Say"
+    ]
+  }
+]

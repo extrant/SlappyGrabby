@@ -1,0 +1,30 @@
+[
+  {
+    "en": "Click where squirting comes out (Esc: cancel)",
+    "zh": "点击潮吹喷出的位置（Esc：取消）",
+    "where": [
+      "UpdateFluidPick | set:hint"
+    ]
+  },
+  {
+    "en": "Click where milk comes out - a nipple (Esc: cancel)",
+    "zh": "点击乳汁流出的位置，即一侧乳头（Esc：取消）",
+    "where": [
+      "UpdateFluidPick | set:hint"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] squirting comes out there now.",
+    "zh": "[Slappy & Grabby] 潮吹现在会从那里喷出。",
+    "where": [
+      "UpdateFluidPick | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] milk comes out there now - and the same spot on the other breast.",
+    "zh": "[Slappy & Grabby] 乳汁现在会从那里流出，另一侧乳房的相同位置也一样。",
+    "where": [
+      "UpdateFluidPick | call:Say"
+    ]
+  }
+]

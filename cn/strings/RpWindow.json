@@ -1,0 +1,2676 @@
+[
+  {
+    "en": "Bar",
+    "zh": "酒吧",
+    "where": [
+      "RpTabs | tuple"
+    ]
+  },
+  {
+    "en": "Cafe",
+    "zh": "咖啡馆",
+    "where": [
+      "RpTabs | tuple"
+    ]
+  },
+  {
+    "en": "Snacks",
+    "zh": "零食",
+    "where": [
+      "RpTabs | tuple"
+    ]
+  },
+  {
+    "en": "Smokes",
+    "zh": "烟具",
+    "where": [
+      "RpTabs | tuple"
+    ]
+  },
+  {
+    "en": "More",
+    "zh": "更多",
+    "where": [
+      "RpTabs | tuple"
+    ]
+  },
+  {
+    "en": "Glasses",
+    "zh": "酒杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Whiskey",
+    "zh": "威士忌",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Shot",
+    "zh": "子弹杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Highball",
+    "zh": "高球杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Martini",
+    "zh": "马天尼杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Coupe",
+    "zh": "碟形香槟杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Wine",
+    "zh": "葡萄酒杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Tall glass",
+    "zh": "直身高杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Bottles",
+    "zh": "酒瓶",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Bourbon",
+    "zh": "波本威士忌",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Decanter",
+    "zh": "醒酒瓶",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Vodka",
+    "zh": "伏特加",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Herbal liqueur",
+    "zh": "草本利口酒",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Red wine",
+    "zh": "红葡萄酒",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Champagne",
+    "zh": "香槟",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Sake",
+    "zh": "清酒",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Syrup",
+    "zh": "糖浆",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Juice",
+    "zh": "果汁",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Shaker",
+    "zh": "摇酒壶",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Beer",
+    "zh": "啤酒",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Amber ale",
+    "zh": "琥珀艾尔",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Lager",
+    "zh": "拉格啤酒",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Dry lager can",
+    "zh": "罐装干拉格",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Stout can",
+    "zh": "罐装世涛",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Six ales",
+    "zh": "六瓶装艾尔",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Six lagers",
+    "zh": "六瓶装拉格",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Six lager cans",
+    "zh": "六罐装拉格",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Six stout cans",
+    "zh": "六罐装世涛",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Cups",
+    "zh": "杯子",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Mug",
+    "zh": "马克杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Coffee cup",
+    "zh": "咖啡杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Espresso cup",
+    "zh": "浓缩咖啡杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Teacup",
+    "zh": "茶杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Latte glass",
+    "zh": "拿铁玻璃杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Paper cup",
+    "zh": "纸杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Iced cup",
+    "zh": "冷饮杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Milkshake glass",
+    "zh": "奶昔杯",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Pots",
+    "zh": "壶具",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Coffee pot",
+    "zh": "咖啡壶",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Teapot",
+    "zh": "茶壶",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Creamer",
+    "zh": "奶壶",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Soft drinks",
+    "zh": "软饮",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Cola",
+    "zh": "可乐",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Citrus soda",
+    "zh": "柑橘汽水",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Energy drink",
+    "zh": "能量饮料",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Water",
+    "zh": "水",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Food",
+    "zh": "食物",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Club sandwich",
+    "zh": "总汇三明治",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Burger",
+    "zh": "汉堡",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Pizza slice",
+    "zh": "披萨切片",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Hot dog",
+    "zh": "热狗",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Taco",
+    "zh": "塔可",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Rice ball",
+    "zh": "饭团",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Apple",
+    "zh": "苹果",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Sweet",
+    "zh": "甜食",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Lollipop",
+    "zh": "棒棒糖",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Donut",
+    "zh": "甜甜圈",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Cookie",
+    "zh": "曲奇",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Ice cream",
+    "zh": "冰淇淋",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Chocolate bar",
+    "zh": "巧克力排",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "To share",
+    "zh": "分享装",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Bag of crisps",
+    "zh": "袋装薯片",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Popcorn",
+    "zh": "爆米花",
+    "where": [
+      "RpGroups | tuple",
+      "RpName | switch"
+    ]
+  },
+  {
+    "en": "Fries",
+    "zh": "薯条",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Pizza box",
+    "zh": "盒装披萨",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Smoking",
+    "zh": "吸烟",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Cigarette",
+    "zh": "香烟",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Joint",
+    "zh": "大麻烟",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Lighter",
+    "zh": "打火机",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Blowtorch",
+    "zh": "喷枪",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Cigarette pack",
+    "zh": "烟盒",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Pod vape",
+    "zh": "换弹电子烟",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Vape pen",
+    "zh": "电子烟笔",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "They burn down",
+    "zh": "会逐渐燃尽",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Burning cigarette",
+    "zh": "燃烧的香烟",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Burning joint",
+    "zh": "燃烧的大麻烟",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Burning cigar",
+    "zh": "燃烧的雪茄",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Cigars",
+    "zh": "雪茄用品",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Cigar",
+    "zh": "雪茄",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Cigar box",
+    "zh": "雪茄盒",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Cigar cutter",
+    "zh": "雪茄剪",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Matches",
+    "zh": "火柴盒",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Glass ashtray",
+    "zh": "玻璃烟灰缸",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Marble ashtray",
+    "zh": "大理石烟灰缸",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Stage and camera",
+    "zh": "舞台与摄像",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Microphone",
+    "zh": "麦克风",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "News mic",
+    "zh": "采访话筒",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "News camera",
+    "zh": "新闻摄像机",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Games",
+    "zh": "游戏",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Basketball",
+    "zh": "篮球",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Hoop",
+    "zh": "篮球架",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Volleyball",
+    "zh": "排球",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Dart",
+    "zh": "飞镖",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Dart board",
+    "zh": "飞镖盘",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Gym",
+    "zh": "健身",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Dumbbell",
+    "zh": "哑铃",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Towel",
+    "zh": "毛巾",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Little things",
+    "zh": "小物件",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Lipstick",
+    "zh": "口红",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Hand fan",
+    "zh": "折扇",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Soap bubbles",
+    "zh": "泡泡水",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Pistol",
+    "zh": "手枪",
+    "where": [
+      "RpGroups | tuple"
+    ]
+  },
+  {
+    "en": "Match",
+    "zh": "火柴",
+    "where": [
+      "RpName | switch"
+    ]
+  },
+  {
+    "en": "Bar spoon",
+    "zh": "吧勺",
+    "where": [
+      "RpName | switch"
+    ]
+  },
+  {
+    "en": "Crisp",
+    "zh": "薯片",
+    "where": [
+      "RpName | switch"
+    ]
+  },
+  {
+    "en": "Fry",
+    "zh": "一根薯条",
+    "where": [
+      "RpName | switch"
+    ]
+  },
+  {
+    "en": "Pour",
+    "zh": "倒",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "{0} Hold to keep pouring, Shift for faster. A click pours a measure.",
+    "zh": "{0}按住可持续倒，按 Shift 更快。点击倒一份。",
+    "holes": [
+      "(RpPutsDown ? \"Into a glass: in your other hand, or put down in reach.\" : \"Into an open glass in your other hand.\")"
+    ],
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Into a glass: in your other hand, or put down in reach.",
+    "zh": "倒进杯子里：另一只手拿着的，或放在够得着处的。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Into an open glass in your other hand.",
+    "zh": "倒进另一只手拿着的敞口杯里。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Sip",
+    "zh": "小口喝",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "A sip.",
+    "zh": "喝一小口。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Drink",
+    "zh": "喝",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Click: a sip. Hold: keep drinking, Shift for faster.",
+    "zh": "点击：小口喝。按住：持续喝，按 Shift 更快。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Take cap off",
+    "zh": "打开盖子",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "With your other hand, if that's free. It stays off.",
+    "zh": "另一只手空着时用它打开，之后一直开着。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Put cap on",
+    "zh": "盖上盖子",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Back on it.",
+    "zh": "重新盖好。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Puff",
+    "zh": "吸一口",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Click: one puff. Hold: for as long as you hold.",
+    "zh": "点击：吸一口。按住：按多久吸多久。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Shake",
+    "zh": "摇晃",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "With both hands, if the other one's empty.",
+    "zh": "另一只手空着时用双手摇。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Light",
+    "zh": "点燃",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "In your lips, a lighter under it. Needs your other hand empty, or a lighter in it.",
+    "zh": "叼在嘴上，用打火机点燃。另一只手要空着，或拿着打火机。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "To lips",
+    "zh": "叼在嘴上",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Left between your lips, your hands free.",
+    "zh": "叼在双唇之间，双手空出来。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Take out",
+    "zh": "从嘴上拿下",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Out of your lips, into a free hand.",
+    "zh": "从嘴上拿下来，放到空着的手里。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Flick",
+    "zh": "打火",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Open and burning until you stop.",
+    "zh": "打开并一直燃着，直到你停止。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Take one",
+    "zh": "拿一个",
+    "where": [
+      "RpUse | tuple",
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "One out of the pack, into your other hand.",
+    "zh": "从烟盒里拿一支到另一只手。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "One out of it, into your other hand.",
+    "zh": "从里面拿一个到另一只手。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Cut the end",
+    "zh": "剪开茄帽",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "With a cutter in your other hand.",
+    "zh": "用另一只手里的雪茄剪。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Strike",
+    "zh": "划燃",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "On its box, in your other hand.",
+    "zh": "在另一只手里的火柴盒上划。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Shake out",
+    "zh": "甩灭",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Tap ash",
+    "zh": "弹烟灰",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Into an ashtray in reach, or off to the side.",
+    "zh": "弹进够得着的烟灰缸，或弹到一旁。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Stub out",
+    "zh": "按灭",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "In an ashtray in reach. It stays in there.",
+    "zh": "在够得着的烟灰缸里按灭，烟头会留在里面。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Rest it",
+    "zh": "搁下",
+    "where": [
+      "RpUse | tuple",
+      "Actions | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Left burning in the rim of an ashtray in reach.",
+    "zh": "不熄灭，搁在够得着的烟灰缸边沿。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Throw",
+    "zh": "投掷",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Aim at a spot or at someone, then click. Glass breaks. Or right-click its bubble. Of a six pack, one bottle after another.",
+    "zh": "瞄准一个位置或某个人，然后点击。玻璃会碎。也可以右键点击道具气泡。六瓶装会一瓶接一瓶地扔。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Toss",
+    "zh": "丢掉",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Flicked away. It's gone a few seconds after it lands.",
+    "zh": "随手弹开，落地几秒后消失。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Taste",
+    "zh": "舔一舔",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Bite",
+    "zh": "咬一口",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "One bite.",
+    "zh": "只咬一口。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Eat it",
+    "zh": "吃掉",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Bite after bite, until it's gone or you stop.",
+    "zh": "一口接一口，直到吃完或你停止。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Play",
+    "zh": "玩",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "In both hands, until you stop.",
+    "zh": "用双手拿着玩，直到你停止。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Light hookah",
+    "zh": "点燃水烟壶",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "The coals of one put down in reach.",
+    "zh": "点燃放在够得着处的水烟壶的炭火。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Hang up",
+    "zh": "挂回去",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Back on its hook.",
+    "zh": "挂回挂钩上。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Stir",
+    "zh": "搅拌",
+    "where": [
+      "RpUse | tuple",
+      "Actions | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "The drink in your other hand, or one in reach.",
+    "zh": "搅拌另一只手里的饮品，或够得着的一杯。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Put down",
+    "zh": "放下",
+    "where": [
+      "RpUse | tuple",
+      "DrawBody | call:Section",
+      "Actions | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Dribble",
+    "zh": "运球",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Bounced on the floor until you stop. You can walk with it.",
+    "zh": "在地上拍球，直到你停止。可以边走边拍。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Toss it up",
+    "zh": "抛接",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Up and caught again, until you stop.",
+    "zh": "抛起再接住，直到你停止。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Curls",
+    "zh": "弯举",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Up and down until you stop. One in each hand takes turns.",
+    "zh": "上下弯举，直到你停止。双手各拿一个时会交替进行。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Overhead",
+    "zh": "过顶推举",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Pressed up over your head until you stop.",
+    "zh": "推举过头顶，直到你停止。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Read",
+    "zh": "阅读",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Page after page, until you stop.",
+    "zh": "一页接一页地读，直到你停止。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Next page",
+    "zh": "下一页",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Page back",
+    "zh": "上一页",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Blow bubbles",
+    "zh": "吹泡泡",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "With your other hand, until you stop.",
+    "zh": "用另一只手吹，直到你停止。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Fan yourself",
+    "zh": "扇风",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Until you stop.",
+    "zh": "直到你停止。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Wipe face",
+    "zh": "擦脸",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Across your brow, down your cheek and neck.",
+    "zh": "擦过额头、脸颊和脖子。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "On shoulder",
+    "zh": "搭到肩上",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Over your shoulder, your hand's free again.",
+    "zh": "搭在肩上，手就空出来了。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Round neck",
+    "zh": "围到脖子上",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Round your neck, your hand's free again.",
+    "zh": "围在脖子上，手就空出来了。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Take it off",
+    "zh": "摘下",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Into a free hand.",
+    "zh": "拿到空着的手里。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Holding it out",
+    "zh": "正在递出",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Till they take it.",
+    "zh": "直到对方接过。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Giving a light",
+    "zh": "正在借火",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Held to their lips",
+    "zh": "送到对方嘴边",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Till they've had enough, or you have.",
+    "zh": "直到对方或你觉得够了。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Lit",
+    "zh": "已点燃",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Offer",
+    "zh": "递出",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Held out to someone.",
+    "zh": "递向某人。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Open",
+    "zh": "打开",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "The lid lifted, then closed again.",
+    "zh": "掀开盖子，然后再合上。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Smell",
+    "zh": "闻一闻",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Brought up to your nose.",
+    "zh": "拿到鼻子前。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Talk",
+    "zh": "讲话",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Held at your mouth until you stop.",
+    "zh": "举在嘴边，直到你停止。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Record",
+    "zh": "录像",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Held up filming, its red light on, until you stop.",
+    "zh": "举起来拍摄，红灯亮着，直到你停止。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Take photo",
+    "zh": "拍照",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Held up, with a flash.",
+    "zh": "举起来，带闪光灯。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Brush hair",
+    "zh": "梳头",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Down one side of your hair.",
+    "zh": "沿着一侧的头发梳下来。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Put on lipstick",
+    "zh": "涂口红",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Along your lips. With a mirror in the other hand, you look in it.",
+    "zh": "沿着嘴唇涂抹。另一只手拿着镜子时会照着镜子涂。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Look in mirror",
+    "zh": "照镜子",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Held up to your face.",
+    "zh": "举到面前。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Tug",
+    "zh": "拉一下",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "A pull on the string.",
+    "zh": "拉一下绳子。",
+    "where": [
+      "RpUse | tuple"
+    ]
+  },
+  {
+    "en": "Easy",
+    "zh": "随意",
+    "where": [
+      "RpPoseNames | set:RpPoseNames"
+    ]
+  },
+  {
+    "en": "Raised",
+    "zh": "抬高",
+    "where": [
+      "RpPoseNames | set:RpPoseNames"
+    ]
+  },
+  {
+    "en": "Pinched",
+    "zh": "捏住",
+    "where": [
+      "RpPoseNames | set:RpPoseNames"
+    ]
+  },
+  {
+    "en": "Cupped",
+    "zh": "捂嘴",
+    "where": [
+      "RpPoseNames | set:RpPoseNames"
+    ]
+  },
+  {
+    "en": "Reversed",
+    "zh": "反拿",
+    "where": [
+      "RpPoseNames | set:RpPoseNames"
+    ]
+  },
+  {
+    "en": "Low, between two fingers.",
+    "zh": "放低，夹在两指之间。",
+    "where": [
+      "RpPoseTips | set:RpPoseTips"
+    ]
+  },
+  {
+    "en": "Up beside your face.",
+    "zh": "举在脸旁。",
+    "where": [
+      "RpPoseTips | set:RpPoseTips"
+    ]
+  },
+  {
+    "en": "Between thumb and fingertips.",
+    "zh": "捏在拇指和指尖之间。",
+    "where": [
+      "RpPoseTips | set:RpPoseTips"
+    ]
+  },
+  {
+    "en": "Deep between the fingers, the hand over your mouth for a drag.",
+    "zh": "夹在指根，抽的时候手会捂住嘴。",
+    "where": [
+      "RpPoseTips | set:RpPoseTips"
+    ]
+  },
+  {
+    "en": "Up by your shoulder, pinched with the lit end pointing down.",
+    "zh": "举在肩旁，捏着，点燃的一头朝下。",
+    "where": [
+      "RpPoseTips | set:RpPoseTips"
+    ]
+  },
+  {
+    "en": "Your other hand is full.",
+    "zh": "你的另一只手拿着东西。",
+    "where": [
+      "RpUseIt | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Your other hand is busy.",
+    "zh": "你的另一只手正忙。",
+    "where": [
+      "RpUseIt | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Both hands are full.",
+    "zh": "两只手都拿着东西。",
+    "where": [
+      "RpUseIt | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Left",
+    "zh": "左",
+    "where": [
+      "SideNames | set:SideNames"
+    ]
+  },
+  {
+    "en": "Right",
+    "zh": "右",
+    "where": [
+      "SideNames | set:SideNames"
+    ]
+  },
+  {
+    "en": "Lips",
+    "zh": "嘴上",
+    "where": [
+      "SideNames | set:SideNames"
+    ]
+  },
+  {
+    "en": "Worn",
+    "zh": "身上",
+    "where": [
+      "SideNames | set:SideNames"
+    ]
+  },
+  {
+    "en": "RP Props (Experimental)###GrabbySlappyRpProps",
+    "zh": "RP 道具（实验性）###GrabbySlappyRpProps",
+    "where": [
+      "RpPropsWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Enable Slappy to hold a prop.",
+    "zh": "启用 Slappy 后才能拿道具。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "The props couldn't be loaded. See /xllog.",
+    "zh": "道具加载失败，详见 /xllog。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Getting the props ready...",
+    "zh": "正在准备道具…",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Phone",
+    "zh": "手机",
+    "where": [
+      "DrawBody | hole"
+    ]
+  },
+  {
+    "en": "empty",
+    "zh": "空着",
+    "where": [
+      "DrawBody | hole"
+    ]
+  },
+  {
+    "en": "Between your lips",
+    "zh": "叼在你嘴上",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Select",
+    "zh": "选择",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawBody | tuple",
+      "Colours | tuple"
+    ]
+  },
+  {
+    "en": "Put away",
+    "zh": "收起",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DrawBody | tuple",
+      "Colours | tuple"
+    ]
+  },
+  {
+    "en": "Round your neck",
+    "zh": "围在你脖子上",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Over your shoulder",
+    "zh": "搭在你肩上",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Your phone is in this hand.",
+    "zh": "你的手机在这只手里。",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Select hand",
+    "zh": "选择这只手",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Pick a prop for it below.",
+    "zh": "在下方为它选一个道具。",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Drag the hand to move it.",
+    "zh": "拖动这只手可以移动它。",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Make a drink",
+    "zh": "调饮品",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Cocktails, coffee, tea, hot chocolate, milkshakes, sodas: the right glass, and everything poured into it.",
+    "zh": "鸡尾酒、咖啡、茶、热巧克力、奶昔、汽水：自动选好杯子，并倒入所有材料。",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Your phone is in that hand.",
+    "zh": "你的手机在那只手里。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Hold an empty one",
+    "zh": "拿一个空的",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Hold a filled one",
+    "zh": "拿一个装满的",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Out of a pack, if your other hand's empty.",
+    "zh": "另一只手空着时，会从烟盒里取出。",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Without the pack",
+    "zh": "不用烟盒",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Hold",
+    "zh": "拿起",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "Actions",
+    "zh": "动作",
+    "where": [
+      "DrawBody | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Pick a prop to use it.",
+    "zh": "选一个道具来使用。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Put down ({0})",
+    "zh": "已放下（{0}）",
+    "holes": [
+      "placed.Length"
+    ],
+    "where": [
+      "DrawBody | call:Section"
+    ]
+  },
+  {
+    "en": "Pick up",
+    "zh": "拿起来",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "That hand is full",
+    "zh": "那只手已经拿着东西",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Remove",
+    "zh": "移除",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton",
+      "Colours | tuple"
+    ]
+  },
+  {
+    "en": "Click where. Wheel turns it, right-click cancels.",
+    "zh": "点击要放的位置。滚轮旋转，右键取消。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Reset position",
+    "zh": "重置位置",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Put this hand back where it comes for this prop.",
+    "zh": "把这只手恢复到该道具的默认位置。",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Put all away",
+    "zh": "全部收起",
+    "where": [
+      "DrawBody | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Colour",
+    "zh": "颜色",
+    "where": [
+      "Colours | call:PanelLabel"
+    ]
+  },
+  {
+    "en": "Any colour for it.",
+    "zh": "可以选任意颜色。",
+    "where": [
+      "Colours | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Drinks",
+    "zh": "饮品",
+    "where": [
+      "Colours | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Ready ones, and those you've kept.",
+    "zh": "现成的饮品，以及你保存的饮品。",
+    "where": [
+      "Colours | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Keep this",
+    "zh": "保存这杯",
+    "where": [
+      "Colours | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Kept as a drink of yours, with this colour and strength.",
+    "zh": "以当前的颜色和酒精度，保存为你自己的饮品。",
+    "where": [
+      "Colours | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "{0}% alcohol",
+    "zh": "酒精 {0}%",
+    "holes": [
+      "kept.Strength * 100:0.#"
+    ],
+    "where": [
+      "Colours | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "Use",
+    "zh": "使用",
+    "where": [
+      "Colours | tuple"
+    ]
+  },
+  {
+    "en": "Name",
+    "zh": "名称",
+    "where": [
+      "Colours | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "Keep",
+    "zh": "保存",
+    "where": [
+      "Colours | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "In the hand",
+    "zh": "拿在手中",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "Held flat along your fingers.",
+    "zh": "平贴着手指拿。",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "Down at your side.",
+    "zh": "垂在身侧。",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "On the wrist",
+    "zh": "挂在手腕上",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "By its loop, your hand free to look at.",
+    "zh": "用提环挂着，手空出来，方便看。",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "Bend of the arm",
+    "zh": "挎在臂弯",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "Your forearm up, the bag swinging from it.",
+    "zh": "抬起前臂，包挂在臂弯上摇晃。",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "Over the shoulder",
+    "zh": "甩在肩后",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "Your hand up at your shoulder, the bag down your back.",
+    "zh": "手举到肩头，包垂在背后。",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "Hand on the strap",
+    "zh": "手扶背带",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "On your shoulder, your hand on its strap. \"On shoulder\" leaves your hands free.",
+    "zh": "背在肩上，手扶着背带。选“搭到肩上”则双手都空着。",
+    "where": [
+      "Bag | tuple"
+    ]
+  },
+  {
+    "en": "left",
+    "zh": "左",
+    "where": [
+      "InLips | hole"
+    ]
+  },
+  {
+    "en": "right",
+    "zh": "右",
+    "where": [
+      "InLips | hole"
+    ]
+  },
+  {
+    "en": "In the lips",
+    "zh": "嘴上的位置",
+    "where": [
+      "InLips | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Where it sits in your lips: 0 is the middle, then as far to your left or right as you like.",
+    "zh": "叼在嘴唇的哪个位置：0 是正中，可以向左或向右随意调整。",
+    "where": [
+      "InLips | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Colours",
+    "zh": "配色",
+    "where": [
+      "Dyes | call:PanelLabel"
+    ]
+  },
+  {
+    "en": "Ready ones",
+    "zh": "现成配色",
+    "where": [
+      "Dyes | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Colours that go together, and how it comes.",
+    "zh": "搭配好的配色，以及原本的配色。",
+    "where": [
+      "Dyes | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "As it comes",
+    "zh": "原本的配色",
+    "where": [
+      "Dyes | call:Set"
+    ]
+  },
+  {
+    "en": "Drunk and high",
+    "zh": "醉酒与嗨",
+    "where": [
+      "Feeling | call:Section"
+    ]
+  },
+  {
+    "en": "Sober up",
+    "zh": "醒酒",
+    "where": [
+      "Feeling | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "A bottle of water in your hand. A few mouthfuls and you're sober.",
+    "zh": "给你一瓶水，喝几口就清醒了。",
+    "where": [
+      "Feeling | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Effects",
+    "zh": "效果",
+    "where": [
+      "Feeling | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "What it does to you and your screen.",
+    "zh": "对你和你的画面产生的影响。",
+    "where": [
+      "Feeling | call:OptionsWindow.ToolButton"
+    ]
+  },
+  {
+    "en": "Goes to head",
+    "zh": "上头速度",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "never",
+    "zh": "从不",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "How fast a drink works. 0: you drink all night and feel nothing.",
+    "zh": "酒劲上来的速度。0：喝一整晚也没感觉。",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Wears off",
+    "zh": "消退速度",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "How fast it goes. 1: a drink in about a quarter of an hour.",
+    "zh": "酒劲消退的速度。1：一杯酒大约一刻钟消退。",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Drunk screen",
+    "zh": "醉酒画面",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "off",
+    "zh": "关闭",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Your own screen only. Off by itself in cutscenes, PvP, and fights outside duties.",
+    "zh": "只影响你自己的画面。过场动画、PvP 和副本外的战斗中会自动关闭。",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "High screen",
+    "zh": "嗨时画面",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Less motion on screen",
+    "zh": "减少画面晃动",
+    "where": [
+      "Feeling | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Only the colours and the blur: nothing swims, doubles or trails. The sound doesn't waver either.",
+    "zh": "只保留颜色和模糊：画面不会漂浮、重影或拖尾，声音也不会摇摆。",
+    "where": [
+      "Feeling | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Drunk sound",
+    "zh": "醉酒声音",
+    "where": [
+      "Feeling | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Drunk or high, sounds go dull, waver and echo. Only you hear it.",
+    "zh": "醉了或嗨了的时候，声音会变闷、摇摆并带有回声。只有你能听到。",
+    "where": [
+      "Feeling | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "How strong",
+    "zh": "声音效果强度",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "How much of it you hear.",
+    "zh": "你能听到多少这种效果。",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Game sounds too",
+    "zh": "也影响游戏声音",
+    "where": [
+      "Feeling | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Music, steps, voices. Turn it off if the game ever crashes while you're drunk.",
+    "zh": "音乐、脚步声、语音。如果醉酒时游戏崩溃过，请关闭这一项。",
+    "where": [
+      "Feeling | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Pass out",
+    "zh": "醉倒",
+    "where": [
+      "Feeling | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Way too much, and you're out for a minute. Then a click on the bubble gets you up.",
+    "zh": "喝得太多会昏过去一分钟，之后点击气泡就能起来。",
+    "where": [
+      "Feeling | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Blackout",
+    "zh": "昏迷画面",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "How dark and blurry your screen gets.",
+    "zh": "昏过去时画面有多暗、多模糊。",
+    "where": [
+      "Feeling | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Sway and heavy eyes",
+    "zh": "摇晃和眼皮沉重",
+    "where": [
+      "Feeling | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Pairs see it too.",
+    "zh": "配对玩家也能看到。",
+    "where": [
+      "Feeling | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Caffeine jitters",
+    "zh": "咖啡因亢奋",
+    "where": [
+      "Feeling | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Shaky hands, a knee that won't keep still. Pairs see it too.",
+    "zh": "手会发抖，膝盖停不下来。配对玩家也能看到。",
+    "where": [
+      "Feeling | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Drunk walk",
+    "zh": "醉步",
+    "where": [
+      "Feeling | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Only how you're drawn: you still go exactly where you steer.",
+    "zh": "只影响外观：你仍会准确走向操控的方向。",
+    "where": [
+      "Feeling | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Pairs can take what I put down",
+    "zh": "配对玩家可以拿走我放下的东西",
+    "where": [
+      "Feeling | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Pairs can light and pour for me",
+    "zh": "配对玩家可以给我点烟、倒酒",
+    "where": [
+      "Feeling | call:UiToggle"
+    ]
+  },
+  {
+    "en": "A light for what you smoke, more in the glass you hold.",
+    "zh": "为你抽的烟点火，往你拿着的杯子里添酒水。",
+    "where": [
+      "Feeling | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Catch balls thrown to me",
+    "zh": "接住扔给我的球",
+    "where": [
+      "Feeling | call:UiToggle"
+    ]
+  },
+  {
+    "en": "You have water already: drink it.",
+    "zh": "你已经有水了，喝吧。",
+    "where": [
+      "SoberUp | set:p.rpSaid"
+    ]
+  },
+  {
+    "en": "Your hands are full. Water needs one.",
+    "zh": "你的双手都拿着东西，需要空出一只手来拿水。",
+    "where": [
+      "SoberUp | set:p.rpSaid"
+    ]
+  },
+  {
+    "en": "Drink it: a few mouthfuls sober you up.",
+    "zh": "喝吧，几口就能醒酒。",
+    "where": [
+      "SoberUp | tuple"
+    ]
+  },
+  {
+    "en": "Auto puff is on. Click to stop it.",
+    "zh": "自动抽吸已开启，点击停止。",
+    "where": [
+      "Loop | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Auto puff: by itself, now a few in a row, now none for a while.",
+    "zh": "自动抽吸：会自己抽，有时连抽几口，有时隔一会儿。",
+    "where": [
+      "Loop | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Stop making it",
+    "zh": "停止调制",
+    "where": [
+      "Actions | call:SettingsWindow.ActionButton"
+    ]
+  },
+  {
+    "en": "What's in the glass stays in it.",
+    "zh": "已经倒进杯子里的会留着。",
+    "where": [
+      "Actions | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Light {0}",
+    "zh": "点燃{0}",
+    "holes": [
+      "RpName(unlit.P.Type).ToLowerInvariant()"
+    ],
+    "where": [
+      "Actions | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "With the flame that's burning.",
+    "zh": "用正燃着的火。",
+    "where": [
+      "Actions | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Stop",
+    "zh": "停止",
+    "where": [
+      "Actions | call:SettingsWindow.ActionButton"
+    ]
+  },
+  {
+    "en": "Stop, auto puff too",
+    "zh": "停止，同时停止自动抽吸",
+    "where": [
+      "Actions | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Stop: {0}",
+    "zh": "停止：{0}",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "Actions | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Hold an open glass with room in the other hand, or put one down in reach.",
+    "zh": "另一只手拿一个没装满的敞口杯，或在够得着的地方放一个。",
+    "where": [
+      "Actions | set:p.rpSaid"
+    ]
+  },
+  {
+    "en": "Hold an open glass with room in your other hand.",
+    "zh": "另一只手拿一个没装满的敞口杯。",
+    "where": [
+      "Actions | set:p.rpSaid"
+    ]
+  },
+  {
+    "en": "Lit first, if your other hand's free.",
+    "zh": "另一只手空着时会先点燃。",
+    "where": [
+      "Actions | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "put down",
+    "zh": "已放下",
+    "where": [
+      "Actions | hole"
+    ]
+  },
+  {
+    "en": "On a table, a counter or the ground near you.",
+    "zh": "放在你附近的桌子、柜台或地面上。",
+    "where": [
+      "Actions | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "How often",
+    "zh": "抽吸频率",
+    "where": [
+      "Actions | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Auto puff. Real smokers are at about 50.",
+    "zh": "自动抽吸的频率。真实的烟民大约是 50。",
+    "where": [
+      "Actions | call:PanelSlider"
+    ]
+  },
+  {
+    "en": "Toss there",
+    "zh": "丢到那里",
+    "where": [
+      "Actions | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Pick where with the mouse.",
+    "zh": "用鼠标选择位置。",
+    "where": [
+      "Actions | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Not with a straw in it.",
+    "zh": "插着吸管时不行。",
+    "where": [
+      "Actions | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Put out",
+    "zh": "熄灭",
+    "where": [
+      "Actions | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Toppings",
+    "zh": "配料",
+    "where": [
+      "Actions | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Ice, a straw, cream, a slice: your other hand puts it on.",
+    "zh": "冰块、吸管、奶油、果片：用另一只手加上去。",
+    "where": [
+      "Actions | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Fill up",
+    "zh": "倒满",
+    "where": [
+      "Actions | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Add",
+    "zh": "添加",
+    "where": [
+      "Actions | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Anything from the bar or the kitchen: your other hand pours it in. The longer you hold one down, the more.",
+    "zh": "吧台或厨房里的任何东西：用另一只手倒进去。按住越久，加得越多。",
+    "where": [
+      "Actions | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Fizzy",
+    "zh": "气泡",
+    "where": [
+      "Actions | call:PanelChoice"
+    ]
+  },
+  {
+    "en": "Bubbles in it.",
+    "zh": "饮品里会有气泡。",
+    "where": [
+      "Actions | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Empty",
+    "zh": "空",
+    "where": [
+      "Actions | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "{0}% full, no alcohol",
+    "zh": "{0}% 满，无酒精",
+    "holes": [
+      "prop.Fill * 100:0"
+    ],
+    "where": [
+      "Actions | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "{0}% full, {1}, {2}% alcohol",
+    "zh": "{0}% 满，{1}，酒精 {2}%",
+    "holes": [
+      "prop.Fill * 100:0",
+      "RpStrength.Name(prop.Strength).ToLowerInvariant()",
+      "prop.Strength * 100:0.#"
+    ],
+    "where": [
+      "Actions | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": ", {0} mg caffeine",
+    "zh": "，咖啡因 {0} mg",
+    "holes": [
+      "prop.Wakes * prop.Ml:0"
+    ],
+    "where": [
+      "Actions | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "Hand",
+    "zh": "手",
+    "where": [
+      "PoseHandle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "PoseHandle | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "PoseHandle | tuple"
+    ]
+  },
+  {
+    "en": "Rotate",
+    "zh": "旋转",
+    "where": [
+      "PoseHandle | tuple"
+    ]
+  },
+  {
+    "en": "RMB + drag",
+    "zh": "右键拖动",
+    "where": [
+      "PoseHandle | tuple"
+    ]
+  },
+  {
+    "en": "Roll",
+    "zh": "翻滚",
+    "where": [
+      "PoseHandle | tuple"
+    ]
+  },
+  {
+    "en": "Shift + RMB",
+    "zh": "Shift + 右键",
+    "where": [
+      "PoseHandle | tuple"
+    ]
+  },
+  {
+    "en": "Closer or further",
+    "zh": "拉近或推远",
+    "where": [
+      "PoseHandle | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "PoseHandle | tuple"
+    ]
+  }
+]

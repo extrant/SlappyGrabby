@@ -1,0 +1,398 @@
+[
+  {
+    "en": "High Five",
+    "zh": "击掌",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Handshake",
+    "zh": "握手",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Rock Paper Scissors",
+    "zh": "石头剪刀布",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Fist Bump",
+    "zh": "对拳",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Pinky Promise",
+    "zh": "拉钩",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Half Heart",
+    "zh": "双人比心",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Double High Five",
+    "zh": "双手击掌",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Hand Kiss",
+    "zh": "吻手礼",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Secret Handshake",
+    "zh": "秘密握手",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Thumb War",
+    "zh": "拇指大战",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Forehead Touch",
+    "zh": "碰额头",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Pat-a-Cake",
+    "zh": "拍手游戏",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Mirror",
+    "zh": "镜像模仿",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Waiting for the actor to load.",
+    "zh": "正在等待召唤角色加载。",
+    "where": [
+      "PreviewProblem | return"
+    ]
+  },
+  {
+    "en": "Select yourself in GPose first.",
+    "zh": "请先在集体动作中选中自己。",
+    "where": [
+      "PreviewProblem | return"
+    ]
+  },
+  {
+    "en": "Free the actor's hands first.",
+    "zh": "请先空出召唤角色的双手。",
+    "where": [
+      "PreviewProblem | return"
+    ]
+  },
+  {
+    "en": "Waiting for both poses to load.",
+    "zh": "正在等待双方的姿势加载。",
+    "where": [
+      "PreviewProblem | return"
+    ]
+  },
+  {
+    "en": "Move the actor within 2 m.",
+    "zh": "请把召唤角色移到 2 m 以内。",
+    "where": [
+      "PreviewProblem | return"
+    ]
+  },
+  {
+    "en": "invites you to {0}.",
+    "zh": "邀请你做双人动作：{0}。",
+    "holes": [
+      "DuoNames[(int)ask.Kind]"
+    ],
+    "where": [
+      "UpdateDuo | call:ConsentPrompt"
+    ]
+  },
+  {
+    "en": "No start confirmation from the other player.",
+    "zh": "没有收到对方的开始确认。",
+    "where": [
+      "End | set:note"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}: {1}",
+    "zh": "[Slappy & Grabby] {0}：{1}",
+    "holes": [
+      "DuoNames[(int)s.Kind]",
+      "note"
+    ],
+    "where": [
+      "End | call:Say"
+    ]
+  },
+  {
+    "en": "Preview stopped.",
+    "zh": "预览已停止。",
+    "where": [
+      "UpdateDuo | call:End"
+    ]
+  },
+  {
+    "en": "Pair unavailable, out of range or busy.",
+    "zh": "配对玩家不可用、超出范围或正忙。",
+    "where": [
+      "UpdateDuo | call:End"
+    ]
+  },
+  {
+    "en": "Invitation expired.",
+    "zh": "邀请已过期。",
+    "where": [
+      "UpdateDuo | call:End"
+    ]
+  },
+  {
+    "en": "Invitation declined.",
+    "zh": "邀请被拒绝。",
+    "where": [
+      "UpdateDuo | call:End"
+    ]
+  },
+  {
+    "en": "Start confirmed, but the pose was interrupted.",
+    "zh": "已确认开始，但姿势被中断。",
+    "where": [
+      "UpdateDuo | set:StartProblem"
+    ]
+  },
+  {
+    "en": "Random",
+    "zh": "随机",
+    "where": [
+      "Throws | set:Throws"
+    ]
+  },
+  {
+    "en": "Rock",
+    "zh": "石头",
+    "where": [
+      "Throws | set:Throws"
+    ]
+  },
+  {
+    "en": "Paper",
+    "zh": "布",
+    "where": [
+      "Throws | set:Throws"
+    ]
+  },
+  {
+    "en": "Scissors",
+    "zh": "剪刀",
+    "where": [
+      "Throws | set:Throws"
+    ]
+  },
+  {
+    "en": "Throw",
+    "zh": "出拳",
+    "where": [
+      "PlayChoice | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Free your hands to respond to the invitation.",
+    "zh": "请空出双手以回应邀请。",
+    "where": [
+      "DuoStatus | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Pinned! You win!",
+    "zh": "压住了！你赢了！",
+    "where": [
+      "DuoStatus | set:label"
+    ]
+  },
+  {
+    "en": "Pinned! You lose",
+    "zh": "被压住了！你输了",
+    "where": [
+      "DuoStatus | set:label"
+    ]
+  },
+  {
+    "en": "Throw in {0}",
+    "zh": "{0} 后出拳",
+    "holes": [
+      "Math.Clamp((int)Math.Ceiling((2.35f - t) / .6f), 1, 3)"
+    ],
+    "where": [
+      "DuoStatus | set:label"
+    ]
+  },
+  {
+    "en": "Draw",
+    "zh": "平局",
+    "where": [
+      "DuoStatus | switch"
+    ]
+  },
+  {
+    "en": "You win!",
+    "zh": "你赢了！",
+    "where": [
+      "DuoStatus | switch"
+    ]
+  },
+  {
+    "en": "You lose",
+    "zh": "你输了",
+    "where": [
+      "DuoStatus | switch"
+    ]
+  },
+  {
+    "en": "Preview • ",
+    "zh": "预览 • ",
+    "where": [
+      "DuoStatus | set:text"
+    ]
+  },
+  {
+    "en": "Waiting • ",
+    "zh": "等待中 • ",
+    "where": [
+      "DuoStatus | set:text"
+    ]
+  },
+  {
+    "en": "Stop",
+    "zh": "停止",
+    "where": [
+      "DuoStatus | call:ImGui.CalcTextSize",
+      "DuoStatus | call:SettingsWindow.ActionButton"
+    ]
+  },
+  {
+    "en": "Stop##duo",
+    "zh": "停止##duo",
+    "where": [
+      "DuoStatus | call:SettingsWindow.ActionButton"
+    ]
+  },
+  {
+    "en": "Cancel invitation",
+    "zh": "取消邀请",
+    "where": [
+      "DuoStatus | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Stop pair emote",
+    "zh": "停止双人动作",
+    "where": [
+      "DuoStatus | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Invitations",
+    "zh": "邀请",
+    "where": [
+      "DrawDuoMenu | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Actor • {0}",
+    "zh": "召唤角色 • {0}",
+    "holes": [
+      "actor.Label"
+    ],
+    "where": [
+      "DrawDuoMenu | set:name"
+    ]
+  },
+  {
+    "en": "Choose pair or actor",
+    "zh": "选择配对玩家或召唤角色",
+    "where": [
+      "DrawDuoMenu | set:name"
+    ]
+  },
+  {
+    "en": "Actor • {0}##actor{1}",
+    "zh": "召唤角色 • {0}##actor{1}",
+    "holes": [
+      "a.Label",
+      "a.Index"
+    ],
+    "where": [
+      "DrawDuoMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Local preview • no invite",
+    "zh": "本地预览 • 不发送邀请",
+    "where": [
+      "DrawDuoMenu | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Free your hands first.",
+    "zh": "请先空出双手。",
+    "where": [
+      "DrawDuoMenu | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Face each other within arm's reach.",
+    "zh": "请面对面站在伸手可及的距离内。",
+    "where": [
+      "DrawDuoMenu | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Pair emotes",
+    "zh": "双人动作",
+    "where": [
+      "DrawDuoMenu | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "No matching pair emotes.",
+    "zh": "没有匹配的双人动作。",
+    "where": [
+      "DrawDuoMenu | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Mirror copies the inviter's solo signs.",
+    "zh": "“镜像模仿”会复制邀请方的单人手势。",
+    "where": [
+      "DrawDuoMenu | call:ImGui.TextDisabled"
+    ]
+  }
+]

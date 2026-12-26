@@ -1,0 +1,212 @@
+[
+  {
+    "en": "Slappy - Resume",
+    "zh": "Slappy - 恢复",
+    "where": [
+      "OnPairMenuOpened | set:Name"
+    ]
+  },
+  {
+    "en": "Slappy - Pause",
+    "zh": "Slappy - 暂停",
+    "where": [
+      "OnPairMenuOpened | set:Name"
+    ]
+  },
+  {
+    "en": "Slappy - Change Permissions",
+    "zh": "Slappy - 更改权限",
+    "where": [
+      "OnPairMenuOpened | set:Name"
+    ]
+  },
+  {
+    "en": "Permissions###SlappyPairPermissions",
+    "zh": "权限###SlappyPairPermissions",
+    "where": [
+      "PairPermissionsWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Permissions - {0} - {1}",
+    "zh": "权限 - {0} - {1}",
+    "holes": [
+      "selected.Name",
+      "FormatUid(selected.Uid)"
+    ],
+    "where": [
+      "OpenFor | set:title"
+    ]
+  },
+  {
+    "en": "Save",
+    "zh": "保存",
+    "where": [
+      "Draw | call:ActionWidth",
+      "Draw | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Revert",
+    "zh": "还原",
+    "where": [
+      "Draw | call:ActionWidth",
+      "Draw | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Reset to Default",
+    "zh": "恢复默认",
+    "where": [
+      "Draw | call:ActionWidth",
+      "Draw | call:ActionButton"
+    ]
+  },
+  {
+    "en": "Direct pair",
+    "zh": "直接配对",
+    "where": [
+      "Draw | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Auto-pair",
+    "zh": "自动配对",
+    "where": [
+      "Draw | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Hover over a permission for details.",
+    "zh": "将鼠标悬停在权限上可查看说明。",
+    "where": [
+      "Draw | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Pause Sync",
+    "zh": "暂停同步",
+    "where": [
+      "Draw | call:PermissionCheck"
+    ]
+  },
+  {
+    "en": "Pause synchronization with this pair without removing them.",
+    "zh": "暂停与该配对玩家的同步，但不移除对方。",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Mute Sounds",
+    "zh": "静音",
+    "where": [
+      "Draw | call:PermissionCheck"
+    ]
+  },
+  {
+    "en": "Only affects what you hear.",
+    "zh": "只影响你自己听到的声音。",
+    "where": [
+      "Draw | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Unmute",
+    "zh": "取消静音",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Mute",
+    "zh": "静音",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Restore default",
+    "zh": "恢复默认",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Allow without asking",
+    "zh": "允许且不询问",
+    "where": [
+      "Draw | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": "牵手",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Leash",
+    "zh": "牵绳",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Carry",
+    "zh": "抱起",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Kiss",
+    "zh": "亲吻",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Undress",
+    "zh": "脱衣",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "DPS",
+    "zh": null,
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Touch",
+    "zh": "触碰",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Settings changed. Revert to load the latest values.",
+    "zh": "设置已在别处更改。点击“还原”载入最新的值。",
+    "where": [
+      "Draw | call:ImGui.TextColored"
+    ]
+  }
+]

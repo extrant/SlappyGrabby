@@ -1,0 +1,79 @@
+AnimStatus	Names	someone
+AnimStatus	Rows	playing
+AnimSync	AnimAsks	starting
+AutoPair	AddAuto	someone
+Carry	CarryDevDraw	roll##carryrotz
+Carry	CarryDevDraw	turn##carryroty
+Dps	DpsCommand	stopped.
+Dps	DpsEnd	stopped.
+Dps	DpsNames	breasts
+Dps	DpsNames	butthole
+Dps	DpsNames	mouth
+Dps	DpsNames	pussy
+Dps	DpsStopAll	stopped.
+Dps	DrawDpsMarker	end
+Dps	DrawDpsMarker	middle
+Dps	Occupant	someone
+Dps	UpdateDps	stopped.
+DpsWindows	DrawAlignDrawer	%.1f deg
+DroolPick	UpdateDroolPick	lip
+DroolPick	UpdateDroolPick	tongue
+HoldHandsWindow	DrawBody	B/F##holdz{0}
+HoldHandsWindow	DrawBody	L/R##holdx{0}
+IdleFace	Describe	 and 
+IdleFace	Describe	drool
+IdleFace	Describe	tongue
+LeashWindow	DrawBody	Handle/Leather
+LeashWindow	DrawHands	Handle/Leather
+OptionsWindow	DpsToySettings	anus
+OptionsWindow	DpsToySettings	hands
+OptionsWindow	DpsToySettings	oral
+OptionsWindow	DpsToySettings	pussy
+PartialUndress	UpdatePartialUndress	you
+PerfWindow	Draw	garbage
+PerfWindow	Draw	waiting
+RemoteToy	DrawRemoteTab	stopped.
+RemoteToy	RemoteTargetNow	nobody
+RemoteToy	RemoteToyCommand	stopped.
+RemoteToy	RemoteToyRows	stopped.
+RemoteToy	UpdateRemoteToys	stopped.
+RpBallGame	RpScored	2 points
+RpBallGame	RpScored	3 points
+RpCaffeine	Name	jittery
+RpCaffeine	Name	shaking
+RpCaffeine	Name	wired
+RpJittery	CaffeineSettings	off
+RpTipsy	Feels	high
+RpWindow	Feeling	never
+RpWindow	Feeling	off
+SettingsWindow	DpsWindowBody	%.0f / min
+SettingsWindow	DpsWindowBody	000 / min
+SettingsWindow	DpsWindowBody	fingering
+SettingsWindow	DpsWindowBody	fingering 
+SettingsWindow	DpsWindowBody	licking
+SettingsWindow	DpsWindowBody	licking 
+SettingsWindow	DpsWindowBody	stroking
+SettingsWindow	DpsWindowBody	{0}000 / min
+SettingsWindow	NowHands	butthole
+SettingsWindow	NowHands	vagina
+SettingsWindow	NowRow	butthole
+StatsWindow	nsfw	came
+StatsWindow	nsfw	filled
+StatsWindow	nsfw	given
+StatsWindow	nsfw	received
+StatsWindow	nsfw	taken
+StatsWindow	nsfw	times
+StatsWindow	sfw	deaths
+StatsWindow	sfw	given
+StatsWindow	sfw	kills
+StatsWindow	sfw	received
+StatsWindow	sfw	taken
+StatsWindow	sfw	times
+ToyWindow	DrawBody	%.0f / min
+Undress	UndressName	clothes
+Undress	UndressSlots	gloves
+Undress	UndressSlots	headwear
+Undress	UndressSlots	legwear
+Undress	UndressSlots	shoes
+Undress	UndressSlots	top
+Undress	UpdateUndressKey	you

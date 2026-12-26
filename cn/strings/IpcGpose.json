@@ -1,0 +1,214 @@
+[
+  {
+    "en": "Actions",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func"
+    ]
+  },
+  {
+    "en": "Kinds",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func1<int, List<string>>"
+    ]
+  },
+  {
+    "en": "Link.OptionsSchema",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func1<int, string>"
+    ]
+  },
+  {
+    "en": "Actor.SettingsSchema",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func"
+    ]
+  },
+  {
+    "en": "Presets",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func"
+    ]
+  },
+  {
+    "en": "Links",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func"
+    ]
+  },
+  {
+    "en": "Link.Add",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func4<int, int, int, int, int>"
+    ]
+  },
+  {
+    "en": "Link.Remove",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func3<int, int, int, bool>"
+    ]
+  },
+  {
+    "en": "Link.Clear",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Gate",
+      "RegisterGposeIpc | call:IpcTry"
+    ]
+  },
+  {
+    "en": "Link.Options",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func3<int, int, int, string>"
+    ]
+  },
+  {
+    "en": "Link.SetOptions",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func4<int, int, int, string, bool>"
+    ]
+  },
+  {
+    "en": "Link.AlignPoints",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func3<int, int, int, (bool Ok, float Fx, float Fy, float Fz, float Tx, float Ty, float Tz)>"
+    ]
+  },
+  {
+    "en": "Actor.Settings",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func1<int, string>"
+    ]
+  },
+  {
+    "en": "Actor.SetSettings",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func2<int, string, bool>"
+    ]
+  },
+  {
+    "en": "Actor.State",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func1<int, string>"
+    ]
+  },
+  {
+    "en": "Actor.SetCrouch",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func2<int, float, bool>"
+    ]
+  },
+  {
+    "en": "Actor.Climax",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func1<int, bool>"
+    ]
+  },
+  {
+    "en": "Actor.PushOut",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func1<int, bool>"
+    ]
+  },
+  {
+    "en": "Actor.CleanUp",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func1<int, bool>"
+    ]
+  },
+  {
+    "en": "Preset.Load",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func1<string, bool>"
+    ]
+  },
+  {
+    "en": "Preset.Save",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func1<string, bool>"
+    ]
+  },
+  {
+    "en": "Preset.Delete",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Func1<string, bool>"
+    ]
+  },
+  {
+    "en": "Changed",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:Gate"
+    ]
+  },
+  {
+    "en": "measuredSpots",
+    "zh": null,
+    "where": [
+      "IpcMeasured | set:IpcMeasured"
+    ]
+  },
+  {
+    "en": "{0}Mid",
+    "zh": null,
+    "holes": [
+      "IpcSpotKeys[i]"
+    ],
+    "where": [
+      "IpcActorSettings | tuple",
+      "IpcActorPut | call:told.TryGetValue"
+    ]
+  },
+  {
+    "en": "{0}Inside",
+    "zh": null,
+    "holes": [
+      "IpcSpotKeys[i]"
+    ],
+    "where": [
+      "IpcActorSettings | tuple",
+      "IpcActorPut | call:told.TryGetValue"
+    ]
+  },
+  {
+    "en": "hasPenis",
+    "zh": null,
+    "where": [
+      "IpcActorState | call:w.WriteBoolean"
+    ]
+  },
+  {
+    "en": "pussy butthole mouth",
+    "zh": null,
+    "where": [
+      "IpcActorState | call:w.WriteStringValue"
+    ]
+  },
+  {
+    "en": "canCrouch",
+    "zh": null,
+    "where": [
+      "IpcActorState | call:w.WriteBoolean"
+    ]
+  }
+]

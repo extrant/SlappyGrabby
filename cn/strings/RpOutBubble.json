@@ -1,0 +1,23 @@
+[
+  {
+    "en": "Get up",
+    "zh": "起来",
+    "where": [
+      "DrawOutBubble | call:BubbleWords"
+    ]
+  },
+  {
+    "en": "Click when you're ready",
+    "zh": "准备好了就点击",
+    "where": [
+      "DrawOutBubble | call:BubbleWords"
+    ]
+  },
+  {
+    "en": "Passed out",
+    "zh": "醉倒了",
+    "where": [
+      "DrawOutBubble | call:BubbleWords"
+    ]
+  }
+]

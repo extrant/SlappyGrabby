@@ -1,0 +1,53 @@
+[
+  {
+    "en": "Fight invitation",
+    "zh": "打架邀请",
+    "where": [
+      "notification | set:Title"
+    ]
+  },
+  {
+    "en": "Permission request",
+    "zh": "许可请求",
+    "where": [
+      "notification | set:Title"
+    ]
+  },
+  {
+    "en": "Fight!",
+    "zh": "开打！",
+    "where": [
+      "ConsentButtons | call:ImGui.CalcTextSize",
+      "ConsentButtons | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Always Accept",
+    "zh": "始终接受",
+    "where": [
+      "ConsentButtons | call:ImGui.CalcTextSize",
+      "ConsentButtons | call:ColoredButton"
+    ]
+  },
+  {
+    "en": "Accept Once",
+    "zh": "接受一次",
+    "where": [
+      "ConsentButtons | call:ColoredButton"
+    ]
+  },
+  {
+    "en": "No",
+    "zh": "不打",
+    "where": [
+      "ConsentButtons | call:ColoredButton"
+    ]
+  },
+  {
+    "en": "Deny",
+    "zh": "拒绝",
+    "where": [
+      "ConsentButtons | call:ColoredButton"
+    ]
+  }
+]

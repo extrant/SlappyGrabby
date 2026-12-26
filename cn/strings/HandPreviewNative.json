@@ -1,0 +1,73 @@
+[
+  {
+    "en": "[Slappy & Grabby] The hand previews turned themselves off because they couldn't be drawn: {0} You can turn them back on in the settings.",
+    "zh": "[Slappy & Grabby] 手部预览无法绘制，已自动关闭：{0}你可以在设置中重新开启。",
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "GhostTrouble | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "its drawing couldn't be started ({0}).",
+    "zh": "无法开始绘制（{0}）。",
+    "holes": [
+      "ex.Message"
+    ],
+    "where": [
+      "GhostHostReady | call:GhostTrouble"
+    ]
+  },
+  {
+    "en": "the hand's shape couldn't be made ready ({0}).",
+    "zh": "无法准备手部模型（{0}）。",
+    "holes": [
+      "ex.Message"
+    ],
+    "where": [
+      "DrawNativeGhost | call:GhostTrouble"
+    ]
+  },
+  {
+    "en": "the moment to draw it in the game's picture never came (something else drawing over the game can do that).",
+    "zh": "一直没有等到将其绘制到游戏画面中的时机（可能是有其他程序在游戏画面上绘制）。",
+    "where": [
+      "DrawNativeGhost | call:GhostTrouble"
+    ]
+  },
+  {
+    "en": " (taken)",
+    "zh": null,
+    "where": [
+      "On | hole"
+    ]
+  },
+  {
+    "en": "Overlays: {0}. {1}, {2}, {3}",
+    "zh": null,
+    "holes": [
+      "(there.Length > 0 ? string.Join(\", \", there) : \"none known\")",
+      "On(\"targets\", targets)",
+      "On(\"present\", present)",
+      "On(\"resize\", resize)"
+    ],
+    "where": [
+      "NeighboursOf | return"
+    ]
+  },
+  {
+    "en": "none known",
+    "zh": null,
+    "where": [
+      "NeighboursOf | hole"
+    ]
+  },
+  {
+    "en": "the game's picture is drawn in a way it can't be put into (multisampled).",
+    "zh": "游戏画面的绘制方式不支持加入预览（多重采样）。",
+    "where": [
+      "GhostNoSmoothing | set:GhostNoSmoothing"
+    ]
+  }
+]

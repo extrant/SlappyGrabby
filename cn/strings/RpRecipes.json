@@ -1,0 +1,1265 @@
+[
+  {
+    "en": "Wine and beer",
+    "zh": "葡萄酒与啤酒",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Hot chocolate",
+    "zh": "热巧克力",
+    "where": [
+      "Name | switch",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "No alcohol",
+    "zh": "无酒精",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "House specials",
+    "zh": "本店特调",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Vodka",
+    "zh": "伏特加",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Gin",
+    "zh": "金酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "White rum",
+    "zh": "白朗姆酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Dark rum",
+    "zh": "黑朗姆酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Tequila",
+    "zh": "龙舌兰酒",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Whiskey",
+    "zh": "威士忌",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Brandy",
+    "zh": "白兰地",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Absinthe",
+    "zh": "苦艾酒",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Orange liqueur",
+    "zh": "橙味利口酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Blue orange liqueur",
+    "zh": "蓝橙利口酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Coffee liqueur",
+    "zh": "咖啡利口酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Irish cream",
+    "zh": "爱尔兰奶油利口酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Melon liqueur",
+    "zh": "蜜瓜利口酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Peach liqueur",
+    "zh": "蜜桃利口酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Elderflower liqueur",
+    "zh": "接骨木花利口酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Bitter red aperitif",
+    "zh": "红色苦味开胃酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Herbal liqueur",
+    "zh": "草本利口酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Almond liqueur",
+    "zh": "杏仁利口酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Mint liqueur",
+    "zh": "薄荷利口酒",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Red vermouth",
+    "zh": "红味美思",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Dry vermouth",
+    "zh": "干味美思",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Red wine",
+    "zh": "红葡萄酒",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "White wine",
+    "zh": "白葡萄酒",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Rosé",
+    "zh": "桃红葡萄酒",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Champagne",
+    "zh": "香槟",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Sake",
+    "zh": "清酒",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Beer",
+    "zh": "啤酒",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Stout",
+    "zh": "世涛啤酒",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cider",
+    "zh": "苹果酒",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Espresso",
+    "zh": "意式浓缩",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Coffee",
+    "zh": "咖啡",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cold brew",
+    "zh": "冷萃咖啡",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Black tea",
+    "zh": "红茶",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Green tea",
+    "zh": "绿茶",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Herbal tea",
+    "zh": "花草茶",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Fruit tea",
+    "zh": "水果茶",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Mint tea",
+    "zh": "薄荷茶",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Matcha",
+    "zh": "抹茶",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Chai",
+    "zh": "印度香料茶",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Taro",
+    "zh": "香芋",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Cocoa",
+    "zh": "可可",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "White chocolate",
+    "zh": "白巧克力",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Milk",
+    "zh": "牛奶",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Milk foam",
+    "zh": "奶泡",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Cream",
+    "zh": "奶油",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Oat milk",
+    "zh": "燕麦奶",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Coconut cream",
+    "zh": "椰浆",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Vanilla ice cream",
+    "zh": "香草冰淇淋",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Chocolate syrup",
+    "zh": "巧克力糖浆",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Caramel",
+    "zh": "焦糖",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Vanilla syrup",
+    "zh": "香草糖浆",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Cookie crumbs",
+    "zh": "曲奇碎",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Honey",
+    "zh": "蜂蜜",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Mint syrup",
+    "zh": "薄荷糖浆",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Melon syrup",
+    "zh": "蜜瓜糖浆",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Sugar syrup",
+    "zh": "糖浆",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Lime",
+    "zh": "青柠",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Lemon",
+    "zh": "柠檬",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Orange juice",
+    "zh": "橙汁",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cranberry",
+    "zh": "蔓越莓",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Pineapple",
+    "zh": "菠萝",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Tomato",
+    "zh": "番茄",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Apple juice",
+    "zh": "苹果汁",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Peach",
+    "zh": "蜜桃",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Passion fruit",
+    "zh": "百香果",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Mango",
+    "zh": "芒果",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Grapefruit",
+    "zh": "西柚",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Watermelon",
+    "zh": "西瓜",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Strawberry",
+    "zh": "草莓",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Banana",
+    "zh": "香蕉",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Blueberry",
+    "zh": "蓝莓",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Raspberry",
+    "zh": "树莓",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Cherry",
+    "zh": "樱桃",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Grenadine",
+    "zh": "红石榴糖浆",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Blue raspberry syrup",
+    "zh": "蓝树莓糖浆",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Cucumber",
+    "zh": "黄瓜",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Soda water",
+    "zh": "苏打水",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Tonic",
+    "zh": "汤力水",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Cola",
+    "zh": "可乐",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Lemonade",
+    "zh": "柠檬汽水",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Ginger ale",
+    "zh": "姜汁汽水",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Orange soda",
+    "zh": "橙味汽水",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cream soda",
+    "zh": "奶油汽水",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Energy drink",
+    "zh": "能量饮料",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Water",
+    "zh": "水",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Hot water",
+    "zh": "热水",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Old Fashioned",
+    "zh": "古典鸡尾酒",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Negroni",
+    "zh": "内格罗尼",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Whiskey Sour",
+    "zh": "威士忌酸酒",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "White Russian",
+    "zh": "白俄罗斯",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Margarita",
+    "zh": "玛格丽特",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Martini",
+    "zh": "马天尼",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cosmopolitan",
+    "zh": "大都会",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Espresso Martini",
+    "zh": "浓缩咖啡马天尼",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Strawberry Daiquiri",
+    "zh": "草莓得其利",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Manhattan",
+    "zh": "曼哈顿",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Sidecar",
+    "zh": "边车",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Mojito",
+    "zh": "莫吉托",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Tequila Sunrise",
+    "zh": "龙舌兰日出",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Blue Lagoon",
+    "zh": "蓝色泻湖",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Long Island Iced Tea",
+    "zh": "长岛冰茶",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Gin and Tonic",
+    "zh": "金汤力",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Rum and Cola",
+    "zh": "朗姆可乐",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Bloody Mary",
+    "zh": "血腥玛丽",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Vodka Mule",
+    "zh": "伏特加骡子",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Piña Colada",
+    "zh": "椰林飘香",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Mai Tai",
+    "zh": "迈泰",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Melon Sour",
+    "zh": "蜜瓜沙瓦",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Orange Spritz",
+    "zh": "香橙斯普利茨",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Irish Coffee",
+    "zh": "爱尔兰咖啡",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Herbal",
+    "zh": "草本酒",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Three Layers",
+    "zh": "三层酒",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "After Dinner Mint",
+    "zh": "餐后薄荷酒",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Mulled wine",
+    "zh": "热红酒",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Macchiato",
+    "zh": "玛奇朵",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Black coffee",
+    "zh": "黑咖啡",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Coffee with milk",
+    "zh": "加奶咖啡",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Americano",
+    "zh": "美式咖啡",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cappuccino",
+    "zh": "卡布奇诺",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Latte",
+    "zh": "拿铁",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Flat white",
+    "zh": "澳白",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Latte macchiato",
+    "zh": "拿铁玛奇朵",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Mocha",
+    "zh": "摩卡",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Caramel latte",
+    "zh": "焦糖拿铁",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Vienna coffee",
+    "zh": "维也纳咖啡",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Coffee to go",
+    "zh": "外带咖啡",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Iced coffee",
+    "zh": "冰咖啡",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Iced latte",
+    "zh": "冰拿铁",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Caramel frappé",
+    "zh": "焦糖咖啡冰沙",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Mocha frappé",
+    "zh": "摩卡咖啡冰沙",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Tea with milk",
+    "zh": "加奶红茶",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Chamomile tea",
+    "zh": "洋甘菊茶",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Fresh mint tea",
+    "zh": "鲜薄荷茶",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Chai latte",
+    "zh": "印度香料茶拿铁",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Matcha latte",
+    "zh": "抹茶拿铁",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Iced lemon tea",
+    "zh": "冰柠檬茶",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Iced peach tea",
+    "zh": "冰蜜桃茶",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Iced matcha latte",
+    "zh": "冰抹茶拿铁",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Bubble tea",
+    "zh": "珍珠奶茶",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Taro bubble tea",
+    "zh": "香芋珍珠奶茶",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Strawberry bubble tea",
+    "zh": "草莓珍珠奶茶",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "With marshmallows",
+    "zh": "棉花糖热巧克力",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "With whipped cream",
+    "zh": "鲜奶油热巧克力",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "White hot chocolate",
+    "zh": "热白巧克力",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Mint hot chocolate",
+    "zh": "薄荷热巧克力",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Hot chocolate with rum",
+    "zh": "朗姆热巧克力",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Vanilla",
+    "zh": "香草",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Chocolate",
+    "zh": "巧克力",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Salted caramel",
+    "zh": "海盐焦糖",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cookies and cream",
+    "zh": "曲奇奶油",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Mint chocolate",
+    "zh": "薄荷巧克力",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Pink lemonade",
+    "zh": "粉红柠檬汽水",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cherry cola",
+    "zh": "樱桃可乐",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Melon cream soda",
+    "zh": "蜜瓜奶油苏打",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cola float",
+    "zh": "可乐漂浮",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Blue raspberry",
+    "zh": "蓝树莓",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Virgin mojito",
+    "zh": "无酒精莫吉托",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Shirley Temple",
+    "zh": "秀兰·邓波儿",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Sunset fizz",
+    "zh": "日落气泡饮",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cucumber cooler",
+    "zh": "黄瓜清凉饮",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Watermelon crush",
+    "zh": "西瓜冰沙",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Mango smoothie",
+    "zh": "芒果思慕雪",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Berry smoothie",
+    "zh": "莓果思慕雪",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Warm milk and honey",
+    "zh": "蜂蜜热牛奶",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Costa del Sol Sunrise",
+    "zh": "太阳海岸日出",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Coerthan Snowdrift",
+    "zh": "库尔札斯飞雪",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Black Shroud Cooler",
+    "zh": "黑衣森林清凉饮",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Thanalan Gold",
+    "zh": "萨纳兰黄金",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Limsan Grog",
+    "zh": "利姆萨·罗敏萨格罗格酒",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Moogle Milkshake",
+    "zh": "莫古力奶昔",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Chocobo Float",
+    "zh": "陆行鸟漂浮",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Aether Fizz",
+    "zh": "以太气泡饮",
+    "where": [
+      "All | new:"
+    ]
+  }
+]

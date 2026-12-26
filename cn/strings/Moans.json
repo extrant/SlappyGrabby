@@ -1,0 +1,233 @@
+[
+  {
+    "en": "Deep",
+    "zh": "低沉",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Erotic",
+    "zh": "情色",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Sexy",
+    "zh": "性感",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Sexier",
+    "zh": "更性感",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Kinky",
+    "zh": "重口",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Hentai",
+    "zh": "里番",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Mommy",
+    "zh": "妈妈",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Shy",
+    "zh": "害羞",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Soft",
+    "zh": "轻柔",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Laughing",
+    "zh": "带笑",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Gagged",
+    "zh": "堵嘴",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Male Medium Moan",
+    "zh": "男声中音呻吟",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Male Deep Moan",
+    "zh": "男声低音呻吟",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Femboy Moan",
+    "zh": "伪娘呻吟",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Femboy Closed Mouth",
+    "zh": "伪娘闭口呻吟",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Softboy Moans",
+    "zh": "柔弱男声呻吟",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Softboy Closed Mouth",
+    "zh": "柔弱男声闭口呻吟",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Male Grunt",
+    "zh": "男声闷哼",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Aggressive",
+    "zh": "强势",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Chest Deep",
+    "zh": "胸腔低音",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Deeper",
+    "zh": "更低沉",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Guttural",
+    "zh": "喉音",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "Heavy Breathing",
+    "zh": "粗重喘息",
+    "where": [
+      "MoanNames | set:MoanNames"
+    ]
+  },
+  {
+    "en": "As my character",
+    "zh": "与我的角色一致",
+    "where": [
+      "MoanGenderNames | set:MoanGenderNames"
+    ]
+  },
+  {
+    "en": "Female",
+    "zh": "女声",
+    "where": [
+      "MoanGenderNames | set:MoanGenderNames"
+    ]
+  },
+  {
+    "en": "Male",
+    "zh": "男声",
+    "where": [
+      "MoanGenderNames | set:MoanGenderNames"
+    ]
+  },
+  {
+    "en": "Your own moans while you're in a DPS - giving or taking: now and then, and more with the thrusts.\nFrom your head; pairs hear them.",
+    "zh": "你在 DPS 中（给予或接受时）自己的呻吟：不时发出，随抽插变得更多。\n从你的头部发出，配对玩家能听到。",
+    "where": [
+      "DrawMoans | set:tip"
+    ]
+  },
+  {
+    "en": "Gender##moangender",
+    "zh": "性别##moangender",
+    "where": [
+      "DrawMoans | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Voice##moanvoice",
+    "zh": "嗓音##moanvoice",
+    "where": [
+      "DrawMoans | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "How loud.",
+    "zh": "声音大小。",
+    "where": [
+      "DrawMoans | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "How often##moanrate",
+    "zh": "频率##moanrate",
+    "where": [
+      "DrawMoans | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "50% is the default. Higher values shorten pauses. Movement and climax timing shape each reaction.",
+    "zh": "默认为 50%。数值越高，停顿越短。每次反应由动作和高潮时机决定。",
+    "where": [
+      "DrawMoans | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Hear one##moantry",
+    "zh": "试听##moantry",
+    "where": [
+      "DrawMoans | call:ImGui.Button"
+    ]
+  }
+]

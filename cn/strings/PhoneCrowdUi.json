@@ -1,0 +1,183 @@
+[
+  {
+    "en": "NPC",
+    "zh": null,
+    "where": [
+      "DrawCrowdList | call:PhoneButton",
+      "CrowdRow | hole"
+    ]
+  },
+  {
+    "en": "List NPCs.",
+    "zh": "列出 NPC。",
+    "where": [
+      "DrawCrowdList | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "PC",
+    "zh": "玩家",
+    "where": [
+      "DrawCrowdList | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "List players.",
+    "zh": "列出玩家。",
+    "where": [
+      "DrawCrowdList | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Within %.0f m",
+    "zh": "%.0f m 以内",
+    "where": [
+      "DrawCrowdList | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How near you they have to be. Right-click for 8 m.",
+    "zh": "对方需要离你多近。右键恢复为 8 m。",
+    "where": [
+      "DrawCrowdList | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "No one this near.",
+    "zh": "这个范围内没有人。",
+    "where": [
+      "DrawCrowdList | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Turn on NPC or PC.",
+    "zh": "请打开“NPC”或“玩家”。",
+    "where": [
+      "DrawCrowdList | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Look",
+    "zh": "看镜头",
+    "where": [
+      "CrowdRow | call:ImGui.CalcTextSize",
+      "CrowdRow | call:PhoneButton"
+    ]
+  },
+  {
+    "en": "{0}\n{1}, {2} m away",
+    "zh": "{0}\n{1}，距离 {2} m",
+    "holes": [
+      "one.Name",
+      "(one.Pc ? \"Player\" : \"NPC\")",
+      "one.Far:0.#"
+    ],
+    "where": [
+      "CrowdRow | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "Player",
+    "zh": "玩家",
+    "where": [
+      "CrowdRow | hole"
+    ]
+  },
+  {
+    "en": "Hand sign: {0}",
+    "zh": "手势：{0}",
+    "holes": [
+      "GestureNames[(int)one.Sign.Kind]"
+    ],
+    "where": [
+      "CrowdRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Hand sign",
+    "zh": "手势",
+    "where": [
+      "CrowdRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Face: {0}",
+    "zh": "表情：{0}",
+    "holes": [
+      "worn.Name"
+    ],
+    "where": [
+      "CrowdRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Face",
+    "zh": "表情",
+    "where": [
+      "CrowdRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Looking at the camera. Click to let them go.",
+    "zh": "正在看镜头。点击取消。",
+    "where": [
+      "CrowdRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Have them look at the camera.",
+    "zh": "让对方看镜头。",
+    "where": [
+      "CrowdRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "No sign",
+    "zh": "无手势",
+    "where": [
+      "CrowdSignRow | call:BeginPick"
+    ]
+  },
+  {
+    "en": "Drag the circles on their hand and elbow to move them.",
+    "zh": "拖动对方手和手肘上的圆圈来移动。",
+    "where": [
+      "CrowdSignRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "L",
+    "zh": "左",
+    "where": [
+      "CrowdSignRow | switch"
+    ]
+  },
+  {
+    "en": "R",
+    "zh": "右",
+    "where": [
+      "CrowdSignRow | switch"
+    ]
+  },
+  {
+    "en": "LR",
+    "zh": "双",
+    "where": [
+      "CrowdSignRow | switch"
+    ]
+  },
+  {
+    "en": "Their hand: right, left or both.",
+    "zh": "对方的手：右手、左手或双手。",
+    "where": [
+      "CrowdSignRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Their own face",
+    "zh": "对方原本的表情",
+    "where": [
+      "CrowdFaceRow | set:own"
+    ]
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "en": "they cleaned themselves",
+    "zh": null,
+    "where": [
+      "KeptSyncFrame | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "gone from here",
+    "zh": null,
+    "where": [
+      "KeptSyncPut | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "not a pair here now",
+    "zh": null,
+    "where": [
+      "KeptSyncPut | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "cum not shown here now",
+    "zh": null,
+    "where": [
+      "KeptSyncPut | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "cleaned off",
+    "zh": null,
+    "where": [
+      "KeptSyncPut | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "not their own body here",
+    "zh": null,
+    "where": [
+      "KeptSyncPut | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "drawn as a Lalafell here",
+    "zh": null,
+    "where": [
+      "KeptSyncPut | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "their body not here",
+    "zh": null,
+    "where": [
+      "KeptSyncPut | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "none on them now",
+    "zh": null,
+    "where": [
+      "KeptSyncPut | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "further than {0} m",
+    "zh": null,
+    "holes": [
+      "(h.On ? KeptSyncOffBeyond : KeptSyncPutWithin):0"
+    ],
+    "where": [
+      "KeptSyncPut | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "more near you than kept cum's most",
+    "zh": null,
+    "where": [
+      "KeptSyncPut | call:KeptSyncOff"
+    ]
+  },
+  {
+    "en": "someone new near",
+    "zh": null,
+    "where": [
+      "KeptSyncState | set:keptSyncAgainWhy"
+    ]
+  },
+  {
+    "en": "first",
+    "zh": null,
+    "where": [
+      "KeptSyncState | set:why"
+    ]
+  },
+  {
+    "en": "wiped",
+    "zh": null,
+    "where": [
+      "KeptSyncState | set:why"
+    ]
+  },
+  {
+    "en": "new zone",
+    "zh": null,
+    "where": [
+      "KeptSyncState | set:why"
+    ]
+  },
+  {
+    "en": "changed",
+    "zh": null,
+    "where": [
+      "KeptSyncState | set:why"
+    ]
+  }
+]

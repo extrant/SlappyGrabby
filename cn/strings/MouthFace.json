@@ -1,0 +1,82 @@
+[
+  {
+    "en": "Match the stroke",
+    "zh": "匹配动作",
+    "where": [
+      "BjSuckNames | set:BjSuckNames",
+      "BjGagNames | set:BjGagNames"
+    ]
+  },
+  {
+    "en": "Succ",
+    "zh": "嘬吸",
+    "where": [
+      "BjSuckNames | set:BjSuckNames"
+    ]
+  },
+  {
+    "en": "Wet Suck",
+    "zh": "湿润吮吸",
+    "where": [
+      "BjSuckNames | set:BjSuckNames"
+    ]
+  },
+  {
+    "en": "Suck",
+    "zh": "吮吸",
+    "where": [
+      "BjSuckNames | set:BjSuckNames"
+    ]
+  },
+  {
+    "en": "Male Gag Suck #1",
+    "zh": "男声呛咽吮吸 #1",
+    "where": [
+      "BjSuckNames | set:BjSuckNames",
+      "BjGagNames | set:BjGagNames"
+    ]
+  },
+  {
+    "en": "Male Gag Suck #2",
+    "zh": "男声呛咽吮吸 #2",
+    "where": [
+      "BjSuckNames | set:BjSuckNames",
+      "BjGagNames | set:BjGagNames"
+    ]
+  },
+  {
+    "en": "Small Gag",
+    "zh": "轻微呛咽",
+    "where": [
+      "BjGagNames | set:BjGagNames"
+    ]
+  },
+  {
+    "en": "Fast Gag",
+    "zh": "快速呛咽",
+    "where": [
+      "BjGagNames | set:BjGagNames"
+    ]
+  },
+  {
+    "en": "Medium Gag",
+    "zh": "中等呛咽",
+    "where": [
+      "BjGagNames | set:BjGagNames"
+    ]
+  },
+  {
+    "en": "Slow Gag",
+    "zh": "缓慢呛咽",
+    "where": [
+      "BjGagNames | set:BjGagNames"
+    ]
+  },
+  {
+    "en": "Fast Glucks",
+    "zh": "快速咕噜声",
+    "where": [
+      "BjGagNames | set:BjGagNames"
+    ]
+  }
+]

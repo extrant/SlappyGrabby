@@ -1,0 +1,534 @@
+[
+  {
+    "en": "hand {0} {1}",
+    "zh": null,
+    "holes": [
+      "zoneDef.Name",
+      "fits"
+    ],
+    "where": [
+      "TryPlanHands | call:looseSaid.Add"
+    ]
+  },
+  {
+    "en": "{0} hand {1} m from it, reaches {2}, it's {3} m up from your feet",
+    "zh": null,
+    "holes": [
+      "(sides[i] == 0 ? \"left\" : \"right\")",
+      "armDistance:0.00",
+      "armReach * GrabStretch + 0.06f:0.00",
+      "aimAt.Y - ActorAt(self.Address).Y:0.00"
+    ],
+    "where": [
+      "TryPlanHands | set:handsMissWhy"
+    ]
+  },
+  {
+    "en": "left",
+    "zh": null,
+    "where": [
+      "TryPlanHands | hole"
+    ]
+  },
+  {
+    "en": "right",
+    "zh": null,
+    "where": [
+      "TryPlanHands | hole"
+    ]
+  },
+  {
+    "en": "not set",
+    "zh": "未设置",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Alt",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Ctrl",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Shift",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Space",
+    "zh": "空格",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Enter",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Backspace",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Tab",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Esc",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Caps Lock",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Page Up",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Page Down",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "End",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Home",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Insert",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Delete",
+    "zh": null,
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Left",
+    "zh": "左方向键",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Right",
+    "zh": "右方向键",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Up",
+    "zh": "上方向键",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Down",
+    "zh": "下方向键",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Mouse 4",
+    "zh": "鼠标 4 键",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Mouse 5",
+    "zh": "鼠标 5 键",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Middle Click",
+    "zh": "鼠标中键",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Left Click",
+    "zh": "鼠标左键",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Right Click",
+    "zh": "鼠标右键",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Numpad *",
+    "zh": "小键盘 *",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Numpad +",
+    "zh": "小键盘 +",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Numpad -",
+    "zh": "小键盘 -",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Numpad .",
+    "zh": "小键盘 .",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Numpad /",
+    "zh": "小键盘 /",
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "Numpad {0}",
+    "zh": "小键盘 {0}",
+    "holes": [
+      "name[6..]"
+    ],
+    "where": [
+      "KeyLabel | return"
+    ]
+  },
+  {
+    "en": "too far ({0} of {1}) ",
+    "zh": null,
+    "holes": [
+      "distance:0.00",
+      "reach * (1 + letGo):0.00"
+    ],
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "turned away {0}° ",
+    "zh": null,
+    "holes": [
+      "turnedAway:0"
+    ],
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "shoulder {0}° past ",
+    "zh": null,
+    "holes": [
+      "shoulderOver:0"
+    ],
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "riding ",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "twist wanted {0}°, forearm roll {1}°, wrist {2}/{3}/{4}°, arm {5}° past its ranges, elbow swung {6}°",
+    "zh": null,
+    "holes": [
+      "hold.NaturalTwist:0",
+      "hold.NaturalRoll ?? 0:0",
+      "hold.NaturalAngles?.X ?? 0:0",
+      "hold.NaturalAngles?.Y ?? 0:0",
+      "hold.NaturalAngles?.Z ?? 0:0",
+      "hold.ArmBad:0",
+      "hold.ArmSwing:0"
+    ],
+    "where": [
+      "ApplyHandSet | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "forearm roll {0}° (most {1}), wrist bend wanted {2}° (most {3})",
+    "zh": null,
+    "holes": [
+      "hold.Roll * 180 / MathF.PI:0",
+      "MaxForearmRoll * 180 / MathF.PI:0",
+      "hold.WristBend * 180 / MathF.PI:0",
+      "MaxWristBend * 180 / MathF.PI:0"
+    ],
+    "where": [
+      "ApplyHandSet | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "skin: {0}, palm skin {1}, Customize+ moves your hand {2} cm",
+    "zh": null,
+    "holes": [
+      "(grip ? $\"shaft {tubeRadius * rootScale.Y * 200:0.0} cm thick here\" : $\"{contactAt.Count} skin pts round the hand\")",
+      "(measuredDepth > 0 ? $\"{measuredDepth * rootScale.Y * 100:0.0} cm deep\" : \"unknown\")",
+      "Vector3.Distance(palmAt, Vector3.Transform(palmAt, handDelta)) * rootScale.Y * 100:0.0"
+    ],
+    "where": [
+      "ApplyHandSet | call:string.Create"
+    ]
+  },
+  {
+    "en": "shaft {0} cm thick here",
+    "zh": null,
+    "holes": [
+      "tubeRadius * rootScale.Y * 200:0.0"
+    ],
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "{0} skin pts round the hand",
+    "zh": null,
+    "holes": [
+      "contactAt.Count"
+    ],
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "{0} cm deep",
+    "zh": null,
+    "holes": [
+      "measuredDepth * rootScale.Y * 100:0.0"
+    ],
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "unknown",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "skin: not on it (not read yet / none near)",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | set:SkinInfo"
+    ]
+  },
+  {
+    "en": "tube {0} cm thick = {1} x scale {2}",
+    "zh": null,
+    "holes": [
+      "tubeRadius * rootScale.Y * 200:0.0",
+      "(MeasuredRadius(hold.Actor) > 0 ? $\"measured {MeasuredRadius(hold.Actor) * 200:0.0} x fit {config.PenisFit:0.00}\" : $\"setting {config.PenisRadius * 200:0.0}\")",
+      "hold.ShaftScale:0.00"
+    ],
+    "where": [
+      "ApplyHandSet | call:string.Create"
+    ]
+  },
+  {
+    "en": "measured {0} x fit {1}",
+    "zh": null,
+    "holes": [
+      "MeasuredRadius(hold.Actor) * 200:0.0",
+      "config.PenisFit:0.00"
+    ],
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "setting {0}",
+    "zh": null,
+    "holes": [
+      "config.PenisRadius * 200:0.0"
+    ],
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "measuring...",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "own",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": " grip",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": " loose",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": " fingering",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": " holding",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": " part",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": " touch",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": " on skin",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": " natural",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": " steady",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": " avoid",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | hole"
+    ]
+  },
+  {
+    "en": "{0} hand: {1} / {2} m{3}",
+    "zh": null,
+    "holes": [
+      "(side == 0 ? \"L\" : \"R\")",
+      "d.Distance:0.00",
+      "d.Reach:0.00",
+      "(d.InReach ? \"\" : \" TOO FAR\")"
+    ],
+    "where": [
+      "DrawHandDebug | call:draw.AddText"
+    ]
+  },
+  {
+    "en": "L",
+    "zh": null,
+    "where": [
+      "DrawHandDebug | hole"
+    ]
+  },
+  {
+    "en": "R",
+    "zh": null,
+    "where": [
+      "DrawHandDebug | hole"
+    ]
+  },
+  {
+    "en": "  TOO FAR",
+    "zh": null,
+    "where": [
+      "DrawHandDebug | hole"
+    ]
+  }
+]

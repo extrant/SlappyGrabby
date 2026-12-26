@@ -1,0 +1,450 @@
+[
+  {
+    "en": "Alert",
+    "zh": "吃惊",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Amazed",
+    "zh": "意外",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Angry",
+    "zh": "不满",
+    "where": [
+      "BuildIdleLooks | call:Bake"
+    ]
+  },
+  {
+    "en": "Annoyed",
+    "zh": "反感",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Apologetic",
+    "zh": "歉意",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Beam",
+    "zh": "满足",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Big Grin",
+    "zh": "咧嘴",
+    "where": [
+      "BuildIdleLooks | call:Bake"
+    ]
+  },
+  {
+    "en": "Concentrate",
+    "zh": "认真",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Confused",
+    "zh": "困惑",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Content",
+    "zh": "幸福",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Endure",
+    "zh": "忍耐",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Fake Smile",
+    "zh": "假笑",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Furrow",
+    "zh": "皱眉",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Grin",
+    "zh": "笑颜",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Laugh",
+    "zh": "大笑",
+    "where": [
+      "BuildIdleLooks | call:Bake"
+    ]
+  },
+  {
+    "en": "Ouch",
+    "zh": "痛苦",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Ponder",
+    "zh": "思索",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Pucker Up",
+    "zh": "嘟嘴",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Reflect",
+    "zh": "沉思",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Sad",
+    "zh": "悲伤",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Scared",
+    "zh": "恐怖",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Scoff",
+    "zh": "苦笑",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Shut Eyes",
+    "zh": "闭目",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Simper",
+    "zh": "柔和",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Smile",
+    "zh": "微笑",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Smirk",
+    "zh": "自信",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Sneer",
+    "zh": "阴险",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Straight Face",
+    "zh": "平常",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Stunned",
+    "zh": "愣住",
+    "where": [
+      "BuildIdleLooks | call:Bake"
+    ]
+  },
+  {
+    "en": "Surprised",
+    "zh": "惊讶",
+    "where": [
+      "BuildIdleLooks | call:Bake"
+    ]
+  },
+  {
+    "en": "Taunt",
+    "zh": "无畏",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Wink (Left)",
+    "zh": "左飞眼",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Wink (Right)",
+    "zh": "右飞眼",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Worried",
+    "zh": "担心",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Warm Smile",
+    "zh": "温暖微笑",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Excited",
+    "zh": "兴奋",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Eepy",
+    "zh": "困倦",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Super eepy",
+    "zh": "超级困",
+    "where": [
+      "BuildIdleLooks | call:Add"
+    ]
+  },
+  {
+    "en": "Eyebrow Raise",
+    "zh": "挑眉",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Judging",
+    "zh": "审视",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Unimpressed",
+    "zh": "不为所动",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Suspicious",
+    "zh": "怀疑",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Mischievous",
+    "zh": "坏笑",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Cocky",
+    "zh": "嚣张",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Flustered",
+    "zh": "慌乱",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Embarrassed",
+    "zh": "难为情",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Crazy",
+    "zh": "疯狂",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Bored",
+    "zh": "无聊",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Puppy Eyes",
+    "zh": "楚楚可怜",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Sulking",
+    "zh": "赌气",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Holding Back Laughter",
+    "zh": "憋笑",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Disgusted",
+    "zh": "厌恶",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Disappointed",
+    "zh": "大失所望",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Lost in Thought",
+    "zh": "出神",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Whistling",
+    "zh": "吹口哨",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Cheek Puff",
+    "zh": "鼓腮",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Lip Bite",
+    "zh": "咬唇",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Teasing",
+    "zh": "逗弄",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Tongue Out",
+    "zh": "吐舌",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Smitten",
+    "zh": "痴迷",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Dead Inside",
+    "zh": "心如死灰",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Chewing",
+    "zh": "咀嚼",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Talking",
+    "zh": "说话",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  },
+  {
+    "en": "Eye Pop",
+    "zh": "瞪大眼",
+    "where": [
+      "BuildIdleLooks | call:Mood"
+    ]
+  }
+]

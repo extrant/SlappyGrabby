@@ -1,0 +1,16 @@
+[
+  {
+    "en": "Nothing to toss",
+    "zh": "没有可以丢的东西",
+    "where": [
+      "Toss | call:Reject"
+    ]
+  },
+  {
+    "en": "Finish the current gesture first",
+    "zh": "先完成当前动作",
+    "where": [
+      "Toss | call:Reject"
+    ]
+  }
+]

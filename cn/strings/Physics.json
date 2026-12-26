@@ -1,0 +1,124 @@
+[
+  {
+    "en": "Left cheek",
+    "zh": "左臀瓣",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Right cheek",
+    "zh": "右臀瓣",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Left breast",
+    "zh": "左胸",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Right breast",
+    "zh": "右胸",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Belly",
+    "zh": "腹部",
+    "where": [
+      "All | new:",
+      "RueBelly | new:"
+    ]
+  },
+  {
+    "en": "Left thigh",
+    "zh": "左大腿",
+    "where": [
+      "All | new:",
+      "SoftThighs | new:"
+    ]
+  },
+  {
+    "en": "Right thigh",
+    "zh": "右大腿",
+    "where": [
+      "All | new:",
+      "SoftThighs | new:"
+    ]
+  },
+  {
+    "en": "Penis",
+    "zh": "阴茎",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Left ball",
+    "zh": "左睾丸",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Right ball",
+    "zh": "右睾丸",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Skin",
+    "zh": "皮肤",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Hand L",
+    "zh": "左手",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Hand R",
+    "zh": "右手",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Left ear",
+    "zh": "左耳",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Right ear",
+    "zh": "右耳",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Tail",
+    "zh": "尾巴",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Hair",
+    "zh": "头发",
+    "where": [
+      "All | new:"
+    ]
+  }
+]

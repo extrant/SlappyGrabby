@@ -1,0 +1,195 @@
+[
+  {
+    "en": "(none found)",
+    "zh": "（未找到）",
+    "where": [
+      "YankAnimName | return"
+    ]
+  },
+  {
+    "en": "{0}'s leash: {1}%  (Ctrl + wheel)",
+    "zh": "{0} 的牵绳：{1}%  （Ctrl + 滚轮）",
+    "holes": [
+      "NameOf(now.Line.Actor)",
+      "now.Line.Length * 100:0"
+    ],
+    "where": [
+      "UpdateYankClick | call:Dalamud.Bindings.ImGui.ImGui.GetForegroundDrawList().AddText"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] get closer to {0} to clip the leash on.",
+    "zh": "[Slappy & Grabby] 请靠近 {0} 再扣上牵绳。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "StartLeashReach | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] leash: free mode - nobody's walked along or slowed down.",
+    "zh": "[Slappy & Grabby] 牵绳：自由模式，不会带着任何人走，也不会减速。",
+    "where": [
+      "ChangePose | call:Say"
+    ]
+  },
+  {
+    "en": " (cuffed behind their back)",
+    "zh": " （双手铐在背后）",
+    "where": [
+      "ChangePose | set:cuffs"
+    ]
+  },
+  {
+    "en": " (cuffed in front)",
+    "zh": " （双手铐在身前）",
+    "where": [
+      "ChangePose | set:cuffs"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] leash: you walk them in front of you.",
+    "zh": "[Slappy & Grabby] 牵绳：让对方走在你前面。",
+    "where": [
+      "ChangePose | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] leash: you pull them along behind you.",
+    "zh": "[Slappy & Grabby] 牵绳：把对方牵在你身后。",
+    "where": [
+      "ChangePose | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] nothing to change the pose of right now (/slappy cpose works with a leash out, or holding hands).",
+    "zh": "[Slappy & Grabby] 现在没有可以切换的姿势（/slappy cpose 需要拿着牵绳或正在牵手时使用）。",
+    "where": [
+      "ChangePose | call:Say"
+    ]
+  },
+  {
+    "en": "L",
+    "zh": "左",
+    "where": [
+      "DrawLeashSpots | hole"
+    ]
+  },
+  {
+    "en": "R",
+    "zh": "右",
+    "where": [
+      "DrawLeashSpots | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] no leash while you carry someone - put them down first (/slappy carry).",
+    "zh": "[Slappy & Grabby] 抱着人时不能用牵绳，请先放下对方（/slappy carry）。",
+    "where": [
+      "LeashCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] no leash called {0} - there's {1}.",
+    "zh": "[Slappy & Grabby] 没有叫 {0} 的牵绳，可用的有：{1}。",
+    "holes": [
+      "skin",
+      "string.Join(\", \", Array.ConvertAll(LeashSkins, k => k.Id))"
+    ],
+    "where": [
+      "LeashCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] spare leash put away.",
+    "zh": "[Slappy & Grabby] 备用牵绳已收起。",
+    "where": [
+      "ToggleLeash | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] leash put away.",
+    "zh": "[Slappy & Grabby] 牵绳已收起。",
+    "where": [
+      "ToggleLeash | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] six leashes is all your hands can hold.",
+    "zh": "[Slappy & Grabby] 你的双手最多只能拿六条牵绳。",
+    "where": [
+      "ToggleLeash | call:Say",
+      "AttachLeash | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] another leash in hand ({0} on) - clip it on someone too.",
+    "zh": "[Slappy & Grabby] 又拿出一条牵绳（已系上 {0} 条），可以再给一个人扣上。",
+    "holes": [
+      "leashLines.Count"
+    ],
+    "where": [
+      "ToggleLeash | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] leash in hand - hold the hold hands key, or Ctrl / Alt + click someone's throat, to clip it on.",
+    "zh": "[Slappy & Grabby] 牵绳已在手中。按住牵手键，或用 Ctrl / Alt + 点击某人的喉咙，即可扣上。",
+    "where": [
+      "ToggleLeash | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your leash only goes on a minion.",
+    "zh": "[Slappy & Grabby] 你的牵绳只能系在宠物上。",
+    "where": [
+      "AttachLeash | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] leashes only go on your synced pairs.",
+    "zh": "[Slappy & Grabby] 牵绳只能系在已同步的配对玩家身上。",
+    "where": [
+      "AttachLeash | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} said no just now - give it a moment.",
+    "zh": "[Slappy & Grabby] {0} 刚刚拒绝过，请稍等片刻。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "AttachLeash | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} is leading you - get off their leash first.",
+    "zh": "[Slappy & Grabby] {0} 正牵着你，请先脱离对方的牵绳。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "AttachLeash | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} is on your leash ({1} on) - /slappy leash for another one.",
+    "zh": "[Slappy & Grabby] 已给 {0} 系上你的牵绳（共 {1} 条）。使用 /slappy leash 再拿一条。",
+    "holes": [
+      "NameOf(who)",
+      "leashLines.Count"
+    ],
+    "where": [
+      "AttachLeash | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Penumbra isn't there to show the leash - one of you summons the Wind-Up Leviathan with the Slappy Leash mod on instead.",
+    "zh": "[Slappy & Grabby] 没有 Penumbra，无法显示牵绳。可以改由你们其中一人启用 Slappy Leash 模组并召唤宠物“利维亚桑之形”。",
+    "where": [
+      "SayIfNoLeashMinion | call:Say"
+    ]
+  }
+]

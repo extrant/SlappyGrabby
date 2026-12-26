@@ -1,0 +1,390 @@
+[
+  {
+    "en": "On your hip",
+    "zh": "夹在腰侧",
+    "where": [
+      "RpBallPoses | set:RpBallPoses"
+    ]
+  },
+  {
+    "en": "In your hand",
+    "zh": "拿在手里",
+    "where": [
+      "RpBallPoses | set:RpBallPoses"
+    ]
+  },
+  {
+    "en": "On your finger",
+    "zh": "指尖转球",
+    "where": [
+      "RpBallPoses | set:RpBallPoses"
+    ]
+  },
+  {
+    "en": "Ready",
+    "zh": "准备投掷",
+    "where": [
+      "RpBallPoses | set:RpDartPoses"
+    ]
+  },
+  {
+    "en": "At your side",
+    "zh": "垂在身侧",
+    "where": [
+      "RpBallPoses | set:RpDartPoses"
+    ]
+  },
+  {
+    "en": "Full height",
+    "zh": "标准高度",
+    "where": [
+      "RpBallPoses | set:RpHoopPoses"
+    ]
+  },
+  {
+    "en": "Lower",
+    "zh": "较低",
+    "where": [
+      "RpBallPoses | set:RpHoopPoses"
+    ]
+  },
+  {
+    "en": "Small",
+    "zh": "最低",
+    "where": [
+      "RpBallPoses | set:RpHoopPoses"
+    ]
+  },
+  {
+    "en": "On its stand",
+    "zh": "立在支架上",
+    "where": [
+      "RpBallPoses | set:RpBoardPoses"
+    ]
+  },
+  {
+    "en": "On the wall",
+    "zh": "挂在墙上",
+    "where": [
+      "RpBallPoses | set:RpBoardPoses"
+    ]
+  },
+  {
+    "en": "Under your arm, against your hip.",
+    "zh": "夹在手臂下，靠着腰侧。",
+    "where": [
+      "RpBallTips | set:RpBallTips"
+    ]
+  },
+  {
+    "en": "On your open hand.",
+    "zh": "托在张开的手掌上。",
+    "where": [
+      "RpBallTips | set:RpBallTips"
+    ]
+  },
+  {
+    "en": "Spinning on one finger.",
+    "zh": "在一根手指上旋转。",
+    "where": [
+      "RpBallTips | set:RpBallTips"
+    ]
+  },
+  {
+    "en": "Up beside your eye.",
+    "zh": "举到眼睛旁边。",
+    "where": [
+      "RpBallTips | set:RpDartTips"
+    ]
+  },
+  {
+    "en": "Hanging down.",
+    "zh": "手臂自然垂下。",
+    "where": [
+      "RpBallTips | set:RpDartTips"
+    ]
+  },
+  {
+    "en": "3.05 m, as it should be.",
+    "zh": "3.05 m，标准高度。",
+    "where": [
+      "RpBallTips | set:RpHoopTips"
+    ]
+  },
+  {
+    "en": "1.80 m, for Lalafells and dunks.",
+    "zh": "1.80 m，适合拉拉菲尔族和扣篮。",
+    "where": [
+      "RpBallTips | set:RpHoopTips"
+    ]
+  },
+  {
+    "en": "Stands wherever you put it.",
+    "zh": "放在哪里就立在哪里。",
+    "where": [
+      "RpBallTips | set:RpBoardTips"
+    ]
+  },
+  {
+    "en": "Slide it to a wall and it hangs itself up.",
+    "zh": "滑到墙边会自动挂上。",
+    "where": [
+      "RpBallTips | set:RpBoardTips"
+    ]
+  },
+  {
+    "en": "Ball",
+    "zh": "球面",
+    "where": [
+      "RpBallDyes | set:RpBallDyes",
+      "RpBallDyes | set:RpVolleyDyes"
+    ]
+  },
+  {
+    "en": "Lines",
+    "zh": "线条",
+    "where": [
+      "RpBallDyes | set:RpBallDyes",
+      "RpBallDyes | set:RpHoopDyes"
+    ]
+  },
+  {
+    "en": "Lettering",
+    "zh": "文字",
+    "where": [
+      "RpBallDyes | set:RpBallDyes",
+      "RpBallDyes | set:RpVolleyDyes"
+    ]
+  },
+  {
+    "en": "Other panels",
+    "zh": "其他球面",
+    "where": [
+      "RpBallDyes | set:RpBallDyes"
+    ]
+  },
+  {
+    "en": "Stripes",
+    "zh": "条纹",
+    "where": [
+      "RpBallDyes | set:RpVolleyDyes"
+    ]
+  },
+  {
+    "en": "Other stripes",
+    "zh": "其他条纹",
+    "where": [
+      "RpBallDyes | set:RpVolleyDyes"
+    ]
+  },
+  {
+    "en": "Barrel",
+    "zh": "镖身",
+    "where": [
+      "RpBallDyes | set:RpDartDyes"
+    ]
+  },
+  {
+    "en": "Shaft",
+    "zh": "镖杆",
+    "where": [
+      "RpBallDyes | set:RpDartDyes"
+    ]
+  },
+  {
+    "en": "Flight",
+    "zh": "镖翼",
+    "where": [
+      "RpBallDyes | set:RpDartDyes"
+    ]
+  },
+  {
+    "en": "Print",
+    "zh": "印花",
+    "where": [
+      "RpBallDyes | set:RpDartDyes"
+    ]
+  },
+  {
+    "en": "Board",
+    "zh": "篮板",
+    "where": [
+      "RpBallDyes | set:RpHoopDyes"
+    ]
+  },
+  {
+    "en": "Pole",
+    "zh": "立柱",
+    "where": [
+      "RpBallDyes | set:RpHoopDyes"
+    ]
+  },
+  {
+    "en": "Ring",
+    "zh": "篮圈",
+    "where": [
+      "RpBallDyes | set:RpHoopDyes"
+    ]
+  },
+  {
+    "en": "Dark",
+    "zh": "深色区",
+    "where": [
+      "RpBallDyes | set:RpBoardDyes"
+    ]
+  },
+  {
+    "en": "Light",
+    "zh": "浅色区",
+    "where": [
+      "RpBallDyes | set:RpBoardDyes"
+    ]
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "RpBallDyes | set:RpBoardDyes",
+      "RpDartSets | tuple",
+      "RpHoopSets | tuple"
+    ]
+  },
+  {
+    "en": "Green",
+    "zh": "绿色",
+    "where": [
+      "RpBallDyes | set:RpBoardDyes",
+      "RpDartSets | tuple"
+    ]
+  },
+  {
+    "en": "Classic",
+    "zh": "经典",
+    "where": [
+      "RpBasketSets | tuple",
+      "RpBoardSets | tuple"
+    ]
+  },
+  {
+    "en": "Street",
+    "zh": "街头",
+    "where": [
+      "RpBasketSets | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "RpBasketSets | tuple",
+      "RpVolleySets | tuple",
+      "RpDartSets | tuple",
+      "RpHoopSets | tuple",
+      "RpBoardSets | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "RpBasketSets | tuple",
+      "RpVolleySets | tuple",
+      "RpDartSets | tuple",
+      "RpHoopSets | tuple"
+    ]
+  },
+  {
+    "en": "Night",
+    "zh": "夜色",
+    "where": [
+      "RpBasketSets | tuple",
+      "RpVolleySets | tuple"
+    ]
+  },
+  {
+    "en": "Mint",
+    "zh": "薄荷绿",
+    "where": [
+      "RpBasketSets | tuple",
+      "RpVolleySets | tuple"
+    ]
+  },
+  {
+    "en": "Red and white",
+    "zh": "红白",
+    "where": [
+      "RpBasketSets | tuple"
+    ]
+  },
+  {
+    "en": "Sky",
+    "zh": "天蓝",
+    "where": [
+      "RpBasketSets | tuple"
+    ]
+  },
+  {
+    "en": "Beach",
+    "zh": "海滩",
+    "where": [
+      "RpVolleySets | tuple"
+    ]
+  },
+  {
+    "en": "White",
+    "zh": "白色",
+    "where": [
+      "RpVolleySets | tuple"
+    ]
+  },
+  {
+    "en": "Sunset",
+    "zh": "日落",
+    "where": [
+      "RpVolleySets | tuple"
+    ]
+  },
+  {
+    "en": "Black and gold",
+    "zh": "黑金",
+    "where": [
+      "RpDartSets | tuple"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "RpDartSets | tuple",
+      "RpHoopSets | tuple"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "RpHoopSets | tuple"
+    ]
+  },
+  {
+    "en": "Wood",
+    "zh": "木纹",
+    "where": [
+      "RpHoopSets | tuple"
+    ]
+  },
+  {
+    "en": "Blue and red",
+    "zh": "蓝红",
+    "where": [
+      "RpBoardSets | tuple"
+    ]
+  },
+  {
+    "en": "Gold",
+    "zh": "金色",
+    "where": [
+      "RpBoardSets | tuple"
+    ]
+  }
+]

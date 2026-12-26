@@ -1,0 +1,179 @@
+[
+  {
+    "en": "Your other hand is full.",
+    "zh": "你的另一只手拿着东西。",
+    "where": [
+      "RpWith | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Finish this first.",
+    "zh": "先完成这一步。",
+    "where": [
+      "RpTakeFrom | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Both hoses are taken.",
+    "zh": "两根烟管都有人用。",
+    "where": [
+      "RpTakeFrom | set:rpSaid"
+    ]
+  },
+  {
+    "en": "It's empty.",
+    "zh": "已经空了。",
+    "where": [
+      "RpTakeFrom | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Your hand is full.",
+    "zh": "你的手里拿着东西。",
+    "where": [
+      "RpTakeFrom | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Put a hookah down in reach.",
+    "zh": "在够得着的地方放一个水烟壶。",
+    "where": [
+      "RpUseMore | set:rpSaid"
+    ]
+  },
+  {
+    "en": "No ashtray in reach.",
+    "zh": "附近没有够得着的烟灰缸。",
+    "where": [
+      "RpUseMore | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Hold a drink in the other hand.",
+    "zh": "另一只手要拿着饮品。",
+    "where": [
+      "RpUseMore | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Put an ashtray down in reach.",
+    "zh": "在够得着的地方放一个烟灰缸。",
+    "where": [
+      "RpRest | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Stirred.",
+    "zh": "搅拌好了。",
+    "where": [
+      "RpStir | set:rpSaid"
+    ]
+  },
+  {
+    "en": "The hookah is gone.",
+    "zh": "水烟壶不见了。",
+    "where": [
+      "RpMoreStep | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Too far for the hose.",
+    "zh": "离得太远，烟管够不着了。",
+    "where": [
+      "RpMoreStep | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Take the darts out",
+    "zh": "取下飞镖",
+    "where": [
+      "RpPlacedFirst | tuple"
+    ]
+  },
+  {
+    "en": "Light it",
+    "zh": "点燃",
+    "where": [
+      "RpPlacedFirst | tuple"
+    ]
+  },
+  {
+    "en": "Take a hose",
+    "zh": "拿一根烟管",
+    "where": [
+      "RpPlacedFirst | tuple",
+      "RpPlacedMore | call:Line"
+    ]
+  },
+  {
+    "en": "Take one",
+    "zh": "拿一个",
+    "where": [
+      "RpPlacedFirst | tuple",
+      "RpPlacedMore | call:Line"
+    ]
+  },
+  {
+    "en": "Tap the ash off",
+    "zh": "弹掉烟灰",
+    "where": [
+      "RpPlacedFirst | tuple"
+    ]
+  },
+  {
+    "en": "Put it in",
+    "zh": "放进去",
+    "where": [
+      "RpPlacedFirst | tuple"
+    ]
+  },
+  {
+    "en": "Stir it",
+    "zh": "搅拌",
+    "where": [
+      "RpPlacedFirst | tuple"
+    ]
+  },
+  {
+    "en": "Light the coals",
+    "zh": "点燃炭火",
+    "where": [
+      "RpPlacedMore | call:Line"
+    ]
+  },
+  {
+    "en": "Put the coals out",
+    "zh": "熄灭炭火",
+    "where": [
+      "RpPlacedMore | call:Line"
+    ]
+  },
+  {
+    "en": "Fill it up",
+    "zh": "倒满",
+    "where": [
+      "RpPlacedMore | call:Line"
+    ]
+  },
+  {
+    "en": "Rest it here",
+    "zh": "搁在这里",
+    "where": [
+      "RpPlacedMore | call:Line"
+    ]
+  },
+  {
+    "en": "Stub it out",
+    "zh": "在这里按灭",
+    "where": [
+      "RpPlacedMore | call:Line"
+    ]
+  },
+  {
+    "en": "Empty it",
+    "zh": "倒空",
+    "where": [
+      "RpPlacedMore | call:Line"
+    ]
+  }
+]

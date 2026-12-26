@@ -1,0 +1,249 @@
+[
+  {
+    "en": "skeleton; settings say {0}",
+    "zh": null,
+    "holes": [
+      "fromSettings:0000"
+    ],
+    "where": [
+      "DrawnRace | set:from"
+    ]
+  },
+  {
+    "en": "Nothing to read: {0} models, skeleton {1}.",
+    "zh": null,
+    "holes": [
+      "files.Count",
+      "(pose == null ? \"missing\" : \"ok\")"
+    ],
+    "where": [
+      "RequestSkin | set:cloud.Note"
+    ]
+  },
+  {
+    "en": "missing",
+    "zh": null,
+    "where": [
+      "RequestSkin | hole"
+    ]
+  },
+  {
+    "en": "ok",
+    "zh": null,
+    "where": [
+      "RequestSkin | hole"
+    ]
+  },
+  {
+    "en": "Couldn't start reading the skin.",
+    "zh": null,
+    "where": [
+      "RequestSkin | set:cloud.Note"
+    ]
+  },
+  {
+    "en": " (as {0})",
+    "zh": null,
+    "holes": [
+      "Path.GetFileName(Known(file))"
+    ],
+    "where": [
+      "LoadSkin | set:shortName"
+    ]
+  },
+  {
+    "en": "{0}: not found ({1})",
+    "zh": null,
+    "holes": [
+      "shortName",
+      "file"
+    ],
+    "where": [
+      "LoadSkin | call:report.Add"
+    ]
+  },
+  {
+    "en": "{0}: unreadable ({1}: {2})",
+    "zh": null,
+    "holes": [
+      "shortName",
+      "ex.GetType().Name",
+      "file"
+    ],
+    "where": [
+      "LoadSkin | call:report.Add"
+    ]
+  },
+  {
+    "en": "{0} mesh {1}{2}",
+    "zh": null,
+    "holes": [
+      "Path.GetFileName(file)",
+      "meshNo",
+      "(mesh.Material.Length > 0 ? $\" ({Path.GetFileName(mesh.Material)})\" : string.Empty)"
+    ],
+    "where": [
+      "LoadSkin | set:groupNames[group]"
+    ]
+  },
+  {
+    "en": "Hands {0}",
+    "zh": null,
+    "holes": [
+      "handCount"
+    ],
+    "where": [
+      "LoadSkin | call:parts2.Add"
+    ]
+  },
+  {
+    "en": "{0} (v{1}, race {2}{3}{4}): {5} meshes, {6} verts{7}{8}",
+    "zh": null,
+    "holes": [
+      "shortName",
+      "mdl.Version & 0xFF",
+      "modelRace:0000",
+      "(named == 0 ? \" (guessed)\" : string.Empty)",
+      "(reshape != null ? $\" -> {cloud.Race:0000}\" : string.Empty)",
+      "mdl.Meshes.Count",
+      "vertices",
+      "(cloud.Masks.TryGetValue(file, out var shownMask) ? $\" (drawn: {mdl.Meshes.Sum(m => m.Vertices.Count)} of {mdl.Meshes.Sum(m => m.Total)}; attributes {shownMask.Attributes:x}, shapes {shownMask.Shapes:x})\" : string.Empty)",
+      "(parts2.Count > 0 ? \", \" + string.Join(\", \", parts2) : string.Empty)"
+    ],
+    "where": [
+      "LoadSkin | call:report.Add"
+    ]
+  },
+  {
+    "en": " (guessed)",
+    "zh": null,
+    "where": [
+      "LoadSkin | hole"
+    ]
+  },
+  {
+    "en": " (drawn: {0} of {1}; attributes {2}, shapes {3})",
+    "zh": null,
+    "holes": [
+      "mdl.Meshes.Sum(m => m.Vertices.Count)",
+      "mdl.Meshes.Sum(m => m.Total)",
+      "shownMask.Attributes:x",
+      "shownMask.Shapes:x"
+    ],
+    "where": [
+      "LoadSkin | hole"
+    ]
+  },
+  {
+    "en": "belly bulging by {0} ({1})",
+    "zh": null,
+    "holes": [
+      "(cloud.BulgeBone ? BulgeBoneName : \"the spine\")",
+      "bulgeWhy"
+    ],
+    "where": [
+      "LoadSkin | call:kept.Add"
+    ]
+  },
+  {
+    "en": "the spine",
+    "zh": null,
+    "where": [
+      "LoadSkin | hole"
+    ]
+  },
+  {
+    "en": "no {0} hand (best: {1}, {2} pts, {3} on the palm, {4} fingers - not a hand)",
+    "zh": null,
+    "holes": [
+      "sideName",
+      "Path.GetFileName(bestFile)",
+      "chosen.Count",
+      "onPalm",
+      "fingersCovered.Count"
+    ],
+    "where": [
+      "LoadSkin | call:kept.Add"
+    ]
+  },
+  {
+    "en": "{0} hand from {1}",
+    "zh": null,
+    "holes": [
+      "sideName",
+      "Path.GetFileName(bestFile)"
+    ],
+    "where": [
+      "LoadSkin | call:kept.Add"
+    ]
+  },
+  {
+    "en": "{0} (thighs)",
+    "zh": null,
+    "holes": [
+      "groupNames.GetValueOrDefault(file, file)"
+    ],
+    "where": [
+      "LoadSkin | set:groupNames[file + \"#thighs\"]"
+    ]
+  },
+  {
+    "en": "{0} from {1}",
+    "zh": null,
+    "holes": [
+      "kind",
+      "(kind is ZoneKind.Penis or ZoneKind.Skin or ZoneKind.Body ? bestFile : groupNames.GetValueOrDefault(bestFile!, bestFile!))"
+    ],
+    "where": [
+      "LoadSkin | call:kept.Add"
+    ]
+  },
+  {
+    "en": "Drawn as race {0} ({1}).\nUsing: {2}.\n{3}",
+    "zh": null,
+    "holes": [
+      "cloud.Race:0000",
+      "cloud.RaceFrom",
+      "(kept.Count > 0 ? string.Join(\", \", kept) : \"nothing\")",
+      "string.Join(\"\\n\", report)"
+    ],
+    "where": [
+      "LoadSkin | set:cloud.Note"
+    ]
+  },
+  {
+    "en": "nothing",
+    "zh": null,
+    "where": [
+      "LoadSkin | hole"
+    ]
+  },
+  {
+    "en": "Reading the skin failed: {0}\n{1}",
+    "zh": null,
+    "holes": [
+      "ex.Message",
+      "string.Join(\"\\n\", report)"
+    ],
+    "where": [
+      "LoadSkin | set:cloud.Note"
+    ]
+  },
+  {
+    "en": "Reading the models...",
+    "zh": null,
+    "where": [
+      "DrawSkin | set:note"
+    ]
+  },
+  {
+    "en": "\n\nThe character in your hand:\n{0}",
+    "zh": null,
+    "holes": [
+      "note"
+    ],
+    "where": [
+      "DrawSkin | set:SkinNote"
+    ]
+  }
+]

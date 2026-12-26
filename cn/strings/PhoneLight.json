@@ -1,0 +1,114 @@
+[
+  {
+    "en": "The torch is unavailable on this game version.",
+    "zh": "补光灯在当前游戏版本中不可用。",
+    "where": [
+      "DrawTorchButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Torch",
+    "zh": "补光灯",
+    "where": [
+      "DrawTorchButton | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Only you see this light in Selfie and Back modes.",
+    "zh": "在“自拍”和“后置”模式下，只有你自己能看到这道光。",
+    "where": [
+      "DrawTorchButton | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Turn off",
+    "zh": "关闭",
+    "where": [
+      "DrawTorchButton | tuple"
+    ]
+  },
+  {
+    "en": "Turn on",
+    "zh": "打开",
+    "where": [
+      "DrawTorchButton | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawTorchButton | tuple"
+    ]
+  },
+  {
+    "en": "Brightness, range and colour",
+    "zh": "亮度、范围和颜色",
+    "where": [
+      "DrawTorchButton | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DrawTorchButton | tuple"
+    ]
+  },
+  {
+    "en": "Brightness##plb",
+    "zh": "亮度##plb",
+    "where": [
+      "DrawTorchButton | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Reach##plr",
+    "zh": "照射距离##plr",
+    "where": [
+      "DrawTorchButton | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.2f m",
+    "zh": null,
+    "where": [
+      "DrawTorchButton | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How far the light reaches (times your character's size).",
+    "zh": "光能照到多远（按你的角色体型缩放）。",
+    "where": [
+      "DrawTorchButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Out from the lens##plo",
+    "zh": "离镜头距离##plo",
+    "where": [
+      "DrawTorchButton | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Moved from the camera toward your face (Back: the way it looks) - more: less on the hand holding it.",
+    "zh": "光源从镜头向你的脸移动的距离（后置模式下为镜头朝向）。数值越大，照在持机手上的光越少。",
+    "where": [
+      "DrawTorchButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Colour##plc",
+    "zh": "颜色##plc",
+    "where": [
+      "DrawTorchButton | call:ImGui.ColorEdit3"
+    ]
+  },
+  {
+    "en": "Reset##plreset",
+    "zh": "重置##plreset",
+    "where": [
+      "DrawTorchButton | call:ImGui.Button"
+    ]
+  }
+]

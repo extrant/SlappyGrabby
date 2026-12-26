@@ -1,0 +1,9 @@
+[
+  {
+    "en": "Automatic",
+    "zh": "自动",
+    "where": [
+      "ExprStyleNames | set:exprStyleNames"
+    ]
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "en": "none (bones)",
+    "zh": null,
+    "where": [
+      "ApplyTits | set:skin"
+    ]
+  },
+  {
+    "en": "the shaft not measured yet",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "the shaft's owner not posed",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "no shaft base",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "no cleavage",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "no lips",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "not posed",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "not finite",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "knelt no longer",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "too far off to kneel to",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "out of reach",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "the goal not finite",
+    "zh": null,
+    "where": [
+      "TitsGoal | set:titsMiss"
+    ]
+  },
+  {
+    "en": "no pose",
+    "zh": null,
+    "where": [
+      "TitsTorsoBob | return"
+    ]
+  },
+  {
+    "en": "no j_sebo_a",
+    "zh": null,
+    "where": [
+      "TitsTorsoBob | return"
+    ]
+  },
+  {
+    "en": "no shoulders",
+    "zh": null,
+    "where": [
+      "TitsTorsoBob | return"
+    ]
+  },
+  {
+    "en": "{0}x(low {1}, high {2}, nod {3}) deg, axis {4}/{5}/{6}",
+    "zh": null,
+    "holes": [
+      "s * 180f / MathF.PI:0.00",
+      "TitsTorsoLow",
+      "TitsTorsoHigh",
+      "TitsNod",
+      "across.X:0.00",
+      "across.Y:0.00",
+      "across.Z:0.00"
+    ],
+    "where": [
+      "TitsTorsoBob | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "asked {0}/{1}/{2}cm got {3}/{4}/{5}cm",
+    "zh": null,
+    "holes": [
+      "local.X * 100:0.0",
+      "local.Y * 100:0.0",
+      "local.Z * 100:0.0",
+      "offset.X * 100:0.0",
+      "offset.Y * 100:0.0",
+      "offset.Z * 100:0.0"
+    ],
+    "where": [
+      "TitsHandsFor | call:FormattableString.Invariant"
+    ]
+  }
+]

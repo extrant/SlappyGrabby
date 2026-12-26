@@ -1,0 +1,223 @@
+[
+  {
+    "en": "directSound",
+    "zh": null,
+    "where": [
+      "PairHeader | call:Speaker"
+    ]
+  },
+  {
+    "en": "visibleSound",
+    "zh": null,
+    "where": [
+      "PairHeader | call:Speaker"
+    ]
+  },
+  {
+    "en": "Direct pairs",
+    "zh": "直接配对",
+    "where": [
+      "PairHeader | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Visible pairs",
+    "zh": "可见的配对玩家",
+    "where": [
+      "PairHeader | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Personal sound settings take priority.",
+    "zh": "单独的音效设置优先。",
+    "where": [
+      "PairHeader | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Changes individual sound settings for the players in this list only. Search filters apply.",
+    "zh": "只更改此列表中玩家的单独音效设置。搜索筛选同样生效。",
+    "where": [
+      "PairHeader | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Unmute group",
+    "zh": "取消整组静音",
+    "where": [
+      "PairHeader | tuple"
+    ]
+  },
+  {
+    "en": "Mute group",
+    "zh": "整组静音",
+    "where": [
+      "PairHeader | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "PairHeader | tuple",
+      "PairIndicators | tuple"
+    ]
+  },
+  {
+    "en": "Paused",
+    "zh": "已暂停",
+    "where": [
+      "PairStatus | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Online",
+    "zh": "在线",
+    "where": [
+      "PairStatus | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Offline",
+    "zh": "离线",
+    "where": [
+      "PairStatus | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Playing sound now",
+    "zh": "正在播放音效",
+    "where": [
+      "PairIndicators | set:activity"
+    ]
+  },
+  {
+    "en": "Last sound {0}s ago",
+    "zh": "上次音效：{0} 秒前",
+    "holes": [
+      "Math.Max(1, age / 1000)"
+    ],
+    "where": [
+      "PairIndicators | set:activity"
+    ]
+  },
+  {
+    "en": "Mute this player",
+    "zh": "将该玩家静音",
+    "where": [
+      "PairIndicators | tuple"
+    ]
+  },
+  {
+    "en": "Pair permissions",
+    "zh": "配对权限",
+    "where": [
+      "PairIndicators | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "pairSound",
+    "zh": null,
+    "where": [
+      "PairSpeaker | call:Speaker"
+    ]
+  },
+  {
+    "en": "Unmute",
+    "zh": "取消静音",
+    "where": [
+      "PairSpeaker | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Mute",
+    "zh": "静音",
+    "where": [
+      "PairSpeaker | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": "牵手",
+    "where": [
+      "PermissionSummary | call:Add"
+    ]
+  },
+  {
+    "en": "Leash",
+    "zh": "牵绳",
+    "where": [
+      "PermissionSummary | call:Add"
+    ]
+  },
+  {
+    "en": "Carry",
+    "zh": "抱起",
+    "where": [
+      "PermissionSummary | call:Add"
+    ]
+  },
+  {
+    "en": "Kiss",
+    "zh": "亲吻",
+    "where": [
+      "PermissionSummary | call:Add"
+    ]
+  },
+  {
+    "en": "Undress",
+    "zh": "脱衣",
+    "where": [
+      "PermissionSummary | call:Add"
+    ]
+  },
+  {
+    "en": "DPS",
+    "zh": null,
+    "where": [
+      "PermissionSummary | call:Add"
+    ]
+  },
+  {
+    "en": "Pair Emotes",
+    "zh": "双人动作",
+    "where": [
+      "PermissionSummary | call:Add"
+    ]
+  },
+  {
+    "en": "Animation Sync",
+    "zh": "动画同步",
+    "where": [
+      "PermissionSummary | call:Add"
+    ]
+  },
+  {
+    "en": "Touch",
+    "zh": "触碰",
+    "where": [
+      "PermissionSummary | call:Add"
+    ]
+  },
+  {
+    "en": "Allowed",
+    "zh": "已允许",
+    "where": [
+      "PermissionSummary | call:Section"
+    ]
+  },
+  {
+    "en": "Ask first",
+    "zh": "先询问",
+    "where": [
+      "PermissionSummary | call:Section"
+    ]
+  },
+  {
+    "en": "Disabled",
+    "zh": "已禁用",
+    "where": [
+      "PermissionSummary | call:Section"
+    ]
+  }
+]

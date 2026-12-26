@@ -1,0 +1,107 @@
+[
+  {
+    "en": "Room echo (yours - the DPS window's)##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:UiToggle"
+    ]
+  },
+  {
+    "en": "All sounds, with it on##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Reverb",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Amount##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:Slide"
+    ]
+  },
+  {
+    "en": "Room size##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:Slide"
+    ]
+  },
+  {
+    "en": "Damping (duller tail)##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:Slide"
+    ]
+  },
+  {
+    "en": "Width##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:Slide"
+    ]
+  },
+  {
+    "en": "Pre-delay (ms)##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:Slide"
+    ]
+  },
+  {
+    "en": "More reverb far off (x)##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:Slide"
+    ]
+  },
+  {
+    "en": "Distance and placement",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Muffled far off##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:Slide"
+    ]
+  },
+  {
+    "en": "Far-off highs cut at (Hz)##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:Slide"
+    ]
+  },
+  {
+    "en": "Left / right pan##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:Slide"
+    ]
+  },
+  {
+    "en": "Play an impact##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Back to defaults##sfx",
+    "zh": null,
+    "where": [
+      "DrawSoundFx | call:ImGui.Button"
+    ]
+  }
+]

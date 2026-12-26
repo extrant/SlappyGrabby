@@ -1,0 +1,282 @@
+[
+  {
+    "en": "Together",
+    "zh": "双人",
+    "where": [
+      "QuickSources | call:QuickTiles"
+    ]
+  },
+  {
+    "en": "Fun",
+    "zh": "娱乐",
+    "where": [
+      "QuickSources | call:QuickTiles"
+    ]
+  },
+  {
+    "en": "Character",
+    "zh": "角色",
+    "where": [
+      "QuickSources | call:QuickTiles"
+    ]
+  },
+  {
+    "en": "Props",
+    "zh": "道具",
+    "where": [
+      "QuickSources | new:QuickSource"
+    ]
+  },
+  {
+    "en": "Signs",
+    "zh": "手势",
+    "where": [
+      "QuickSources | new:QuickSource"
+    ]
+  },
+  {
+    "en": "Faces",
+    "zh": "表情",
+    "where": [
+      "QuickSources | new:QuickSource"
+    ]
+  },
+  {
+    "en": "DPS",
+    "zh": null,
+    "where": [
+      "QuickSources | new:QuickSource"
+    ]
+  },
+  {
+    "en": "Slappy is switched off.",
+    "zh": "Slappy 已关闭。",
+    "where": [
+      "QuickOff | new:"
+    ]
+  },
+  {
+    "en": "Take photo",
+    "zh": "拍照",
+    "where": [
+      "Make | set:OtherName"
+    ]
+  },
+  {
+    "en": "{0} glass",
+    "zh": "{0}杯",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "QuickProp | new:"
+    ]
+  },
+  {
+    "en": "Put away",
+    "zh": "收起",
+    "where": [
+      "QuickProp | set:StopName"
+    ]
+  },
+  {
+    "en": "The props couldn't be loaded.",
+    "zh": "道具加载失败。",
+    "where": [
+      "QuickPropNow | new:"
+    ]
+  },
+  {
+    "en": "Getting the props ready...",
+    "zh": "正在准备道具…",
+    "where": [
+      "QuickPropNow | new:"
+    ]
+  },
+  {
+    "en": "Both hands are full.",
+    "zh": "两只手都拿着东西。",
+    "where": [
+      "QuickPropNow | new:",
+      "QuickPropPress | set:rpSaid",
+      "QuickPropOther | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Hold",
+    "zh": "拿起",
+    "where": [
+      "QuickPropPressName | return"
+    ]
+  },
+  {
+    "en": "Stop",
+    "zh": "停止",
+    "where": [
+      "QuickPropPressName | return"
+    ]
+  },
+  {
+    "en": "Refill",
+    "zh": "重新装满",
+    "where": [
+      "QuickPropPressName | return"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}",
+    "zh": null,
+    "holes": [
+      "rpSaid"
+    ],
+    "where": [
+      "QuickPropPress | call:Say",
+      "QuickPropOtherPress | call:Say"
+    ]
+  },
+  {
+    "en": "Hold an open glass with room in your other hand, or put one down in reach.",
+    "zh": "另一只手拿一个没装满的敞口杯，或在够得着的地方放一个。",
+    "where": [
+      "QuickPropUse | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Stop auto puff",
+    "zh": "停止自动抽吸",
+    "where": [
+      "QuickPropOther | tuple"
+    ]
+  },
+  {
+    "en": "Start auto puff",
+    "zh": "开始自动抽吸",
+    "where": [
+      "QuickPropOther | tuple"
+    ]
+  },
+  {
+    "en": "Light {0}",
+    "zh": "点燃{0}",
+    "holes": [
+      "RpName(one.P.Type).ToLowerInvariant()"
+    ],
+    "where": [
+      "QuickPropOther | tuple"
+    ]
+  },
+  {
+    "en": "Put in lips",
+    "zh": "叼在嘴上",
+    "where": [
+      "QuickPropOther | tuple"
+    ]
+  },
+  {
+    "en": "Take out of lips",
+    "zh": "从嘴上拿下",
+    "where": [
+      "QuickPropOther | tuple"
+    ]
+  },
+  {
+    "en": "It takes both hands - put the phone away first.",
+    "zh": "需要用到双手，先收起手机。",
+    "where": [
+      "QuickSign | new:"
+    ]
+  },
+  {
+    "en": "Lower hands",
+    "zh": "放下手",
+    "where": [
+      "QuickSign | set:PressName"
+    ]
+  },
+  {
+    "en": "Make the sign",
+    "zh": "做出手势",
+    "where": [
+      "QuickSign | set:PressName"
+    ]
+  },
+  {
+    "en": "Take off",
+    "zh": "取消",
+    "where": [
+      "QuickFace | set:PressName",
+      "QuickFavorite | set:PressName"
+    ]
+  },
+  {
+    "en": "Wear",
+    "zh": "换上",
+    "where": [
+      "QuickFace | set:PressName",
+      "QuickFavorite | set:PressName"
+    ]
+  },
+  {
+    "en": "That favorite was deleted.",
+    "zh": "这个收藏已被删除。",
+    "where": [
+      "QuickFavorite | new:"
+    ]
+  },
+  {
+    "en": "bot",
+    "zh": null,
+    "where": [
+      "QuickDpsSpot | hole"
+    ]
+  },
+  {
+    "en": "top",
+    "zh": null,
+    "where": [
+      "QuickDpsSpot | hole"
+    ]
+  },
+  {
+    "en": "Bottom: ",
+    "zh": "受方：",
+    "where": [
+      "QuickDpsSpot | new:"
+    ]
+  },
+  {
+    "en": "Top: ",
+    "zh": "攻方：",
+    "where": [
+      "QuickDpsSpot | new:"
+    ]
+  },
+  {
+    "en": "DPS is switched off.",
+    "zh": "DPS 已关闭。",
+    "where": [
+      "QuickDpsSpot | new:"
+    ]
+  },
+  {
+    "en": "Not in a duty, PvP or GPose.",
+    "zh": "副本、PvP 和集体动作中无法使用。",
+    "where": [
+      "QuickDpsSpot | new:"
+    ]
+  },
+  {
+    "en": "Receive",
+    "zh": "接受",
+    "where": [
+      "QuickDpsSpot | set:PressName"
+    ]
+  },
+  {
+    "en": "Give",
+    "zh": "给予",
+    "where": [
+      "QuickDpsSpot | set:PressName"
+    ]
+  }
+]

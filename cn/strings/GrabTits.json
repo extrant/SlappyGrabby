@@ -1,0 +1,173 @@
+[
+  {
+    "en": "Cycle",
+    "zh": "循环",
+    "where": [
+      "GrabTitsModeNames | set:GrabTitsModeNames"
+    ]
+  },
+  {
+    "en": "Squeeze",
+    "zh": "揉捏",
+    "where": [
+      "GrabTitsModeNames | set:GrabTitsModeNames"
+    ]
+  },
+  {
+    "en": "Rotate",
+    "zh": "旋转",
+    "where": [
+      "GrabTitsModeNames | set:GrabTitsModeNames"
+    ]
+  },
+  {
+    "en": "Pull",
+    "zh": "拉扯",
+    "where": [
+      "GrabTitsModeNames | set:GrabTitsModeNames"
+    ]
+  },
+  {
+    "en": "Bounce",
+    "zh": "弹动",
+    "where": [
+      "GrabTitsModeNames | set:GrabTitsModeNames"
+    ]
+  },
+  {
+    "en": "You, on yourself",
+    "zh": "你（对自己）",
+    "where": [
+      "GrabTitsWho | return"
+    ]
+  },
+  {
+    "en": "You  →  {0}",
+    "zh": "你  →  {0}",
+    "holes": [
+      "ShownNameOf(grabTitsOf)"
+    ],
+    "where": [
+      "GrabTitsWho | return"
+    ]
+  },
+  {
+    "en": "let go.",
+    "zh": null,
+    "where": [
+      "ToggleGrabTits | call:StopGrabTits"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] not now.",
+    "zh": "[Slappy & Grabby] 现在不行。",
+    "where": [
+      "ToggleGrabTits | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] target someone first - or nobody, for your own.",
+    "zh": "[Slappy & Grabby] 请先选中目标；不选目标则为你自己。",
+    "where": [
+      "ToggleGrabTits | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] only your pairs (and your test copy).",
+    "zh": "[Slappy & Grabby] 只能对你的配对玩家（和测试分身）使用。",
+    "where": [
+      "ToggleGrabTits | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} has Touch off for you - no hand of yours lands on them.",
+    "zh": "[Slappy & Grabby] {0} 对你关闭了“触碰”权限，你的手无法碰到对方。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "ToggleGrabTits | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your breasts are busy with a titjob.",
+    "zh": "[Slappy & Grabby] 你的胸部正在进行乳交。",
+    "where": [
+      "ToggleGrabTits | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} breasts can't be found (their body needs breast bones).",
+    "zh": "[Slappy & Grabby] 找不到{0}胸部（身体需要有胸部骨骼）。",
+    "holes": [
+      "(who == me.Address ? \"your\" : NameOf(who) + \"'s\")"
+    ],
+    "where": [
+      "ToggleGrabTits | call:Say"
+    ]
+  },
+  {
+    "en": "your",
+    "zh": "你的",
+    "where": [
+      "ToggleGrabTits | hole",
+      "UpdateGrabTits | hole"
+    ]
+  },
+  {
+    "en": "{0}'s",
+    "zh": "{0}的",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "ToggleGrabTits | hole",
+      "UpdateGrabTits | hole"
+    ]
+  },
+  {
+    "en": "a hand was taken off.",
+    "zh": null,
+    "where": [
+      "UpdateGrabTits | call:StopGrabTits"
+    ]
+  },
+  {
+    "en": "both hands are busy.",
+    "zh": null,
+    "where": [
+      "UpdateGrabTits | call:StopGrabTits"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} breasts are out of reach.",
+    "zh": "[Slappy & Grabby] 够不着{0}胸部。",
+    "holes": [
+      "(who == me ? \"your\" : NameOf(who) + \"'s\")"
+    ],
+    "where": [
+      "UpdateGrabTits | call:Say"
+    ]
+  },
+  {
+    "en": "out of reach.",
+    "zh": null,
+    "where": [
+      "UpdateGrabTits | call:StopGrabTits"
+    ]
+  },
+  {
+    "en": "they've turned Touch off for you.",
+    "zh": null,
+    "where": [
+      "UpdateGrabTitsEveryone | call:StopGrabTits"
+    ]
+  },
+  {
+    "en": "they've passed out.",
+    "zh": null,
+    "where": [
+      "UpdateGrabTitsEveryone | call:StopGrabTits"
+    ]
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "en": " at {0}/{1}/{2}",
+    "zh": null,
+    "holes": [
+      "d[index].Translation.X:0.000",
+      "d[index].Translation.Y:0.000",
+      "d[index].Translation.Z:0.000"
+    ],
+    "where": [
+      "ZoneScaleLog | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "[zone size] {0} skeletons:",
+    "zh": null,
+    "holes": [
+      "(Objects.LocalPlayer is { } me && me.Address == actor ? \"YOU\" : \"THEM\")"
+    ],
+    "where": [
+      "MuneBonesLog | new:System.Text.StringBuilder"
+    ]
+  },
+  {
+    "en": "YOU",
+    "zh": null,
+    "where": [
+      "MuneBonesLog | hole"
+    ]
+  },
+  {
+    "en": "THEM",
+    "zh": null,
+    "where": [
+      "MuneBonesLog | hole"
+    ]
+  },
+  {
+    "en": " | #{0} ({1} bones, hung on main bone {2} by its {3}, in sync {4})",
+    "zh": null,
+    "holes": [
+      "p",
+      "bones.Length",
+      "partial.ConnectedParentBoneIndex",
+      "partial.ConnectedBoneIndex",
+      "pose->ModelInSync"
+    ],
+    "where": [
+      "MuneBonesLog | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": " {0}[{1}] {2}/{3}/{4} at {5}/{6}/{7}",
+    "zh": null,
+    "holes": [
+      "name",
+      "i",
+      "t.Scale.X:0.000",
+      "t.Scale.Y:0.000",
+      "t.Scale.Z:0.000",
+      "t.Translation.X:0.000",
+      "t.Translation.Y:0.000",
+      "t.Translation.Z:0.000"
+    ],
+    "where": [
+      "MuneBonesLog | call:FormattableString.Invariant"
+    ]
+  }
+]

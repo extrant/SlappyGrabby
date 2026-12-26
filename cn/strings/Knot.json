@@ -1,0 +1,58 @@
+[
+  {
+    "en": "Knot##knot",
+    "zh": "结##knot",
+    "where": [
+      "DrawKnot | call:UiToggle"
+    ]
+  },
+  {
+    "en": "On your shaft: at the opening it's held a moment - then it pops in.\nPairs see it on yours.",
+    "zh": "位于你的茎身上：到达穴口时会先卡住片刻，然后一下滑入。\n配对玩家能看到你的结。",
+    "where": [
+      "DrawKnot | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "(Experimental)",
+    "zh": "（实验性）",
+    "where": [
+      "DrawKnot | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "From the base##knotat",
+    "zh": "距根部##knotat",
+    "where": [
+      "DrawKnot | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.1f cm",
+    "zh": null,
+    "where": [
+      "DrawKnot | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Where the knot is on the shaft.",
+    "zh": "结在茎身上的位置。",
+    "where": [
+      "DrawKnot | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Pops in after##knotgive",
+    "zh": "滑入所需距离##knotgive",
+    "where": [
+      "DrawKnot | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How much further it's pushed, held at the opening, before it pops in - more: a longer squeeze.",
+    "zh": "卡在穴口时，还要再推进多少才会滑入。数值越大，挤压的时间越长。",
+    "where": [
+      "DrawKnot | call:PluginTip.Text"
+    ]
+  }
+]

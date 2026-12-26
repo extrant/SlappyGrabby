@@ -1,0 +1,51 @@
+[
+  {
+    "en": "Ahead",
+    "zh": "前方",
+    "where": [
+      "DrawPointMode | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Target",
+    "zh": "目标",
+    "where": [
+      "DrawPointMode | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Cancel pick",
+    "zh": "取消选取",
+    "where": [
+      "DrawPointMode | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Pick spot",
+    "zh": "选取位置",
+    "where": [
+      "DrawPointMode | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Click the ground to aim. Right-click cancels.",
+    "zh": "点击地面进行指向。右键取消。",
+    "where": [
+      "DrawPointMode | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "Select a game target to aim.",
+    "zh": "选中一个游戏目标进行指向。",
+    "where": [
+      "DrawPointMode | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Aiming at the picked spot.",
+    "zh": "正指向选取的位置。",
+    "where": [
+      "DrawPointMode | call:ImGui.TextDisabled"
+    ]
+  }
+]

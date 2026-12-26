@@ -1,0 +1,30 @@
+[
+  {
+    "en": "Click the very tip of the actor's penis (Esc: cancel)",
+    "zh": "点击该角色阴茎的最顶端（Esc：取消）",
+    "where": [
+      "UpdatePenisTipPick | set:hint"
+    ]
+  },
+  {
+    "en": "Click the very tip of your penis (Esc: cancel)",
+    "zh": "点击你阴茎的最顶端（Esc：取消）",
+    "where": [
+      "UpdatePenisTipPick | set:hint"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] the actor's penis tip is set - the drips come out there.",
+    "zh": "[Slappy & Grabby] 该角色的龟头位置已设置，滴落会从那里流出。",
+    "where": [
+      "UpdatePenisTipPick | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your penis tip is set - the drips come out there.",
+    "zh": "[Slappy & Grabby] 你的龟头位置已设置，滴落会从那里流出。",
+    "where": [
+      "UpdatePenisTipPick | call:Say"
+    ]
+  }
+]

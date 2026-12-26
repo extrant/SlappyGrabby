@@ -1,0 +1,50 @@
+[
+  {
+    "en": "Bullseye",
+    "zh": "正中靶心",
+    "where": [
+      "Worth | tuple"
+    ]
+  },
+  {
+    "en": "Outer bull",
+    "zh": "外靶心",
+    "where": [
+      "Worth | tuple"
+    ]
+  },
+  {
+    "en": "Missed",
+    "zh": "脱靶",
+    "where": [
+      "Worth | tuple"
+    ]
+  },
+  {
+    "en": "No score",
+    "zh": "不得分",
+    "where": [
+      "Worth | tuple"
+    ]
+  },
+  {
+    "en": "Triple {0}",
+    "zh": "三倍 {0}",
+    "holes": [
+      "n"
+    ],
+    "where": [
+      "Worth | tuple"
+    ]
+  },
+  {
+    "en": "Double {0}",
+    "zh": "双倍 {0}",
+    "holes": [
+      "n"
+    ],
+    "where": [
+      "Worth | tuple"
+    ]
+  }
+]

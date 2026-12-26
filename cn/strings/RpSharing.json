@@ -1,0 +1,252 @@
+[
+  {
+    "en": "They can't take it now.",
+    "zh": "对方现在接不了。",
+    "where": [
+      "RpGiveTo | tuple"
+    ]
+  },
+  {
+    "en": "Step closer to them.",
+    "zh": "离对方近一些。",
+    "where": [
+      "RpGiveTo | tuple"
+    ]
+  },
+  {
+    "en": "Light {0}'s",
+    "zh": "给 {0} 点烟",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "RpForThem | tuple"
+    ]
+  },
+  {
+    "en": "{0}, with this flame.",
+    "zh": "用这个火点燃{0}。",
+    "holes": [
+      "RpName(smoke.P.Type)"
+    ],
+    "where": [
+      "RpForThem | tuple"
+    ]
+  },
+  {
+    "en": "Pour for {0}",
+    "zh": "给 {0} 倒",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "RpForThem | tuple"
+    ]
+  },
+  {
+    "en": "Into the glass they hold. As long as you hold the mouse down.",
+    "zh": "倒进对方手中的杯子，按住鼠标多久就倒多久。",
+    "where": [
+      "RpForThem | tuple"
+    ]
+  },
+  {
+    "en": "Give to {0}",
+    "zh": "递给 {0}",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "RpForThem | tuple"
+    ]
+  },
+  {
+    "en": "Held out to them till they take it.",
+    "zh": "一直递着，直到对方接过。",
+    "where": [
+      "RpForThem | tuple"
+    ]
+  },
+  {
+    "en": "Held to their lips. They say yes first.",
+    "zh": "送到对方嘴边，对方同意后才会开始。",
+    "where": [
+      "RpForThem | tuple"
+    ]
+  },
+  {
+    "en": "They're not here.",
+    "zh": "对方不在这里。",
+    "where": [
+      "RpHandOver | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Your hands are full.",
+    "zh": "你的双手都拿着东西。",
+    "where": [
+      "RpLightTheirs | set:rpSaid",
+      "RpTakeIt | set:rpSaid",
+      "RpTakeOneOf | set:rpSaid",
+      "RpTheirsDoes | set:full"
+    ]
+  },
+  {
+    "en": "{0} props at once at most.",
+    "zh": "最多同时放 {0} 个道具。",
+    "holes": [
+      "RpMost"
+    ],
+    "where": [
+      "RpTakeIt | set:rpSaid"
+    ]
+  },
+  {
+    "en": "that's enough.",
+    "zh": "够了。",
+    "where": [
+      "RpSharingStep | hole"
+    ]
+  },
+  {
+    "en": "no, thanks.",
+    "zh": "不用了，谢谢。",
+    "where": [
+      "RpSharingStep | hole"
+    ]
+  },
+  {
+    "en": "That didn't work.",
+    "zh": "没有成功。",
+    "where": [
+      "RpSharingStep | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Hold it to something",
+    "zh": "凑近某样东西",
+    "where": [
+      "RpTheirsHover | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "RpTheirsHover | tuple"
+    ]
+  },
+  {
+    "en": "Take one",
+    "zh": "拿一个",
+    "where": [
+      "RpTheirsDoes | tuple",
+      "DrawRpOffers | set:takes",
+      "DrawRpOffers | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "RpTheirsDoes | tuple",
+      "DrawRpOffers | tuple"
+    ]
+  },
+  {
+    "en": "Take all of it",
+    "zh": "全部拿走",
+    "where": [
+      "RpTheirsDoes | tuple",
+      "DrawRpOffers | tuple"
+    ]
+  },
+  {
+    "en": "Shift + LMB",
+    "zh": "Shift + 左键",
+    "where": [
+      "RpTheirsDoes | tuple",
+      "DrawRpOffers | tuple"
+    ]
+  },
+  {
+    "en": "No, thanks",
+    "zh": "不用了，谢谢",
+    "where": [
+      "RpTheirsDoes | tuple",
+      "DrawRpOffers | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "RpTheirsDoes | tuple",
+      "DrawRpOffers | tuple"
+    ]
+  },
+  {
+    "en": "Take it",
+    "zh": "接过",
+    "where": [
+      "RpTheirsDoes | tuple",
+      "DrawRpOffers | set:takes"
+    ]
+  },
+  {
+    "en": "Light it",
+    "zh": "点燃",
+    "where": [
+      "RpTheirsDoes | tuple"
+    ]
+  },
+  {
+    "en": "Pour into it",
+    "zh": "倒进去",
+    "where": [
+      "RpTheirsDoes | tuple"
+    ]
+  },
+  {
+    "en": "Hold LMB",
+    "zh": "按住左键",
+    "where": [
+      "RpTheirsDoes | tuple"
+    ]
+  },
+  {
+    "en": "Drink",
+    "zh": "喝",
+    "where": [
+      "DrawRpOffers | set:takes"
+    ]
+  },
+  {
+    "en": "Take a puff",
+    "zh": "吸一口",
+    "where": [
+      "DrawRpOffers | set:takes"
+    ]
+  },
+  {
+    "en": "Your hands are full",
+    "zh": "你的双手都拿着东西",
+    "where": [
+      "DrawRpOffers | call:BubbleWords"
+    ]
+  },
+  {
+    "en": "holds it to your lips",
+    "zh": "送到你嘴边",
+    "where": [
+      "DrawRpOffers | hole"
+    ]
+  },
+  {
+    "en": "hands you",
+    "zh": "递给你",
+    "where": [
+      "DrawRpOffers | hole"
+    ]
+  }
+]

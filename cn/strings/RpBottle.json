@@ -1,0 +1,37 @@
+[
+  {
+    "en": "permission withdrawn",
+    "zh": null,
+    "where": [
+      "RunPour | return"
+    ]
+  },
+  {
+    "en": "target moved abruptly",
+    "zh": null,
+    "where": [
+      "RunPour | return"
+    ]
+  },
+  {
+    "en": "target hand unavailable",
+    "zh": null,
+    "where": [
+      "RunPour | return"
+    ]
+  },
+  {
+    "en": "lost pour alignment",
+    "zh": null,
+    "where": [
+      "RunPour | return"
+    ]
+  },
+  {
+    "en": "out of reach",
+    "zh": "够不着",
+    "where": [
+      "RunCap | return"
+    ]
+  }
+]

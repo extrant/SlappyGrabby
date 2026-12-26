@@ -1,0 +1,19 @@
+[
+  {
+    "en": "holding object {0} - their real character, placed by us",
+    "zh": null,
+    "holes": [
+      "obj->ObjectIndex"
+    ],
+    "where": [
+      "HoldReal | call:CloneSay"
+    ]
+  },
+  {
+    "en": "let go of a held real character - the game has them again",
+    "zh": null,
+    "where": [
+      "LetGoReal | call:CloneSay"
+    ]
+  }
+]

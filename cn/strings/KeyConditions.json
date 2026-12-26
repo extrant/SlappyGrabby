@@ -1,0 +1,74 @@
+[
+  {
+    "en": "All",
+    "zh": "全部",
+    "where": [
+      "KeyJobsLabel | return",
+      "JobPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Slappy's keys no longer do what the game has them bound to.\nExample: Hand lock on L locks your hands, and Linkshells doesn't open.\nOnly where Slappy's keys work, never while typing. Mouse buttons, Ctrl, Alt and Shift are never changed.",
+    "zh": "Slappy 使用的按键不再触发游戏中绑定的功能。\n例如：手部锁定设为 L 时，按下会锁定双手，不会打开通讯贝。\n仅在 Slappy 按键可用时生效，输入文字时不会。鼠标按键、Ctrl、Alt 和 Shift 始终不受影响。",
+    "where": [
+      "OverrideGameKeybindsTip | set:OverrideGameKeybindsTip"
+    ]
+  },
+  {
+    "en": "Jobs",
+    "zh": "职业",
+    "where": [
+      "DrawKeyConditions | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "HUD layouts",
+    "zh": "界面设置",
+    "where": [
+      "DrawKeyConditions | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Require a sheathed weapon",
+    "zh": "需要收回武器",
+    "where": [
+      "DrawKeyConditions | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Override game keybinds",
+    "zh": "覆盖游戏键位",
+    "where": [
+      "DrawKeyConditions | call:PermissionCheck",
+      "DrawKeyConditions | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Disable",
+    "zh": "关闭",
+    "where": [
+      "DrawKeyConditions | tuple"
+    ]
+  },
+  {
+    "en": "Enable",
+    "zh": "开启",
+    "where": [
+      "DrawKeyConditions | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawKeyConditions | tuple"
+    ]
+  },
+  {
+    "en": "Search...",
+    "zh": "搜索…",
+    "where": [
+      "JobPicker | call:ImGui.InputTextWithHint"
+    ]
+  }
+]

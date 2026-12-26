@@ -1,0 +1,80 @@
+[
+  {
+    "en": "ACTOR",
+    "zh": "角色",
+    "where": [
+      "DrawClimaxHeart | "
+    ]
+  },
+  {
+    "en": "CONTROL",
+    "zh": "操控",
+    "where": [
+      "DrawClimaxHeart | "
+    ]
+  },
+  {
+    "en": "Squirt",
+    "zh": "潮吹",
+    "where": [
+      "DrawClimaxHeart | tuple"
+    ]
+  },
+  {
+    "en": "Cum",
+    "zh": "射精",
+    "where": [
+      "DrawClimaxHeart | tuple"
+    ]
+  },
+  {
+    "en": "Settings",
+    "zh": "设置",
+    "where": [
+      "DrawClimaxHeart | tuple"
+    ]
+  },
+  {
+    "en": "Clean up",
+    "zh": "清理",
+    "where": [
+      "DrawClimaxHeart | tuple"
+    ]
+  },
+  {
+    "en": "Push out",
+    "zh": "排出",
+    "where": [
+      "DrawClimaxHeart | tuple"
+    ]
+  },
+  {
+    "en": "Clean all",
+    "zh": "全部清理",
+    "where": [
+      "DrawClimaxHeart | set:allLabel"
+    ]
+  },
+  {
+    "en": "Shoot milk",
+    "zh": "喷射乳汁",
+    "where": [
+      "DrawClimaxHeart | set:milkLabel"
+    ]
+  },
+  {
+    "en": "Aimed cum",
+    "zh": "瞄准射精",
+    "where": [
+      "DrawClimaxHeart | set:aimLabel"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] can't now",
+    "zh": "[Slappy & Grabby] 现在不行",
+    "where": [
+      "ClimaxCommand | call:Chat.Print",
+      "CumCommand | call:Chat.Print"
+    ]
+  }
+]

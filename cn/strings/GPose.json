@@ -1,0 +1,199 @@
+[
+  {
+    "en": "GPose - you let go of their tail.",
+    "zh": "进入集体动作，你松开了对方的尾巴。",
+    "where": [
+      "GposeTick | call:TailDragStop"
+    ]
+  },
+  {
+    "en": "GPose",
+    "zh": "集体动作",
+    "where": [
+      "DrawGposeDrawer | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Put the GPose settings away",
+    "zh": "收起集体动作设置",
+    "where": [
+      "DrawGposeDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "GPose settings: hand lock, crouch to reach, letting go, exporting a pose",
+    "zh": "集体动作设置：手部锁定、蹲下够取、松开、导出姿势",
+    "where": [
+      "DrawGposeDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Couldn't read their skeleton.",
+    "zh": "无法读取对方的骨骼。",
+    "where": [
+      "GposeExportFrame | set:exportSaid"
+    ]
+  },
+  {
+    "en": "Saved {0}",
+    "zh": "已保存 {0}",
+    "holes": [
+      "System.IO.Path.GetFileName(file)"
+    ],
+    "where": [
+      "GposeExportFrame | set:exportSaid"
+    ]
+  },
+  {
+    "en": "Couldn't save it ({0}).",
+    "zh": "无法保存（{0}）。",
+    "holes": [
+      "ex.GetType().Name"
+    ],
+    "where": [
+      "GposeExportFrame | set:exportSaid"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby - GPose###GrabbySlappyGpose",
+    "zh": "Slappy & Grabby - 集体动作###GrabbySlappyGpose",
+    "where": [
+      "GposeWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Only in GPose.",
+    "zh": "仅在集体动作中可用。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Actor##gposeactor",
+    "zh": "角色##gposeactor",
+    "where": [
+      "DrawBody | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "DPS window##gposedps",
+    "zh": "DPS 窗口##gposedps",
+    "where": [
+      "DrawBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "DPS settings, each actor's own - and, in its pink panel, who gives and receives here.",
+    "zh": "每个角色各自的 DPS 设置，其粉色面板中可设置这里谁给予、谁接受。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Grab & Kiss",
+    "zh": "抓握与亲吻",
+    "where": [
+      "DrawBody | call:ImGui.BeginTabItem"
+    ]
+  },
+  {
+    "en": "Hand lock##gposelock",
+    "zh": "手部锁定##gposelock",
+    "where": [
+      "GrabKiss | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Crouch to reach##gposecrouch",
+    "zh": "蹲下够取##gposecrouch",
+    "where": [
+      "GrabKiss | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Auto Open in GPose##gposeautoopen",
+    "zh": "进入集体动作时自动打开##gposeautoopen",
+    "where": [
+      "GrabKiss | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Let go: left hand##gposeletl",
+    "zh": "松开：左手##gposeletl",
+    "where": [
+      "GrabKiss | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Right hand##gposeletr",
+    "zh": "右手##gposeletr",
+    "where": [
+      "GrabKiss | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Kiss##gposeletk",
+    "zh": "亲吻##gposeletk",
+    "where": [
+      "GrabKiss | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "All##gposeleta",
+    "zh": "全部##gposeleta",
+    "where": [
+      "GrabKiss | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Grabbing and kissing as: {0}",
+    "zh": "抓握和亲吻的角色：{0}",
+    "holes": [
+      "plugin.NameOf(me.Address)"
+    ],
+    "where": [
+      "GrabKiss | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Target someone in GPose.",
+    "zh": "请在集体动作中选中一个目标。",
+    "where": [
+      "GrabKiss | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Export pose##gposeexportme",
+    "zh": "导出姿势##gposeexportme",
+    "where": [
+      "GrabKiss | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Export pose##gposeexport{0}",
+    "zh": "导出姿势##gposeexport{0}",
+    "holes": [
+      "who"
+    ],
+    "where": [
+      "GrabKiss | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Let go##gposeletgo{0}",
+    "zh": "松开##gposeletgo{0}",
+    "holes": [
+      "who"
+    ],
+    "where": [
+      "GrabKiss | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Open the poses folder##gposefolder",
+    "zh": "打开姿势文件夹##gposefolder",
+    "where": [
+      "GrabKiss | call:ImGui.SmallButton"
+    ]
+  }
+]

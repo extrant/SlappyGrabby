@@ -1,0 +1,363 @@
+[
+  {
+    "en": "At your side",
+    "zh": "垂在身侧",
+    "where": [
+      "RpDumbbellPoses | set:RpDumbbellPoses"
+    ]
+  },
+  {
+    "en": "Held up",
+    "zh": "举起",
+    "where": [
+      "RpDumbbellPoses | set:RpDumbbellPoses"
+    ]
+  },
+  {
+    "en": "On your shoulder",
+    "zh": "搁在肩上",
+    "where": [
+      "RpDumbbellPoses | set:RpDumbbellPoses"
+    ]
+  },
+  {
+    "en": "Open",
+    "zh": "展开",
+    "where": [
+      "RpDumbbellPoses | set:RpFanPoses"
+    ]
+  },
+  {
+    "en": "Over your mouth",
+    "zh": "遮住嘴",
+    "where": [
+      "RpDumbbellPoses | set:RpFanPoses"
+    ]
+  },
+  {
+    "en": "Closed",
+    "zh": "合拢",
+    "where": [
+      "RpDumbbellPoses | set:RpFanPoses"
+    ]
+  },
+  {
+    "en": "In your hand",
+    "zh": "拿在手里",
+    "where": [
+      "RpDumbbellPoses | set:RpTowelPoses"
+    ]
+  },
+  {
+    "en": "Over your arm",
+    "zh": "搭在手臂上",
+    "where": [
+      "RpDumbbellPoses | set:RpTowelPoses"
+    ]
+  },
+  {
+    "en": "Hanging down, next to your leg.",
+    "zh": "自然垂在腿边。",
+    "where": [
+      "RpDumbbellTips | set:RpDumbbellTips"
+    ]
+  },
+  {
+    "en": "Arm bent, the weight up in front of you.",
+    "zh": "弯起手臂，哑铃举在身前。",
+    "where": [
+      "RpDumbbellTips | set:RpDumbbellTips"
+    ]
+  },
+  {
+    "en": "Resting up by your shoulder.",
+    "zh": "靠在肩膀旁。",
+    "where": [
+      "RpDumbbellTips | set:RpDumbbellTips"
+    ]
+  },
+  {
+    "en": "Up beside your face.",
+    "zh": "举在脸旁。",
+    "where": [
+      "RpDumbbellTips | set:RpFanTips"
+    ]
+  },
+  {
+    "en": "Your eyes over the top of it.",
+    "zh": "只从扇面上方露出眼睛。",
+    "where": [
+      "RpDumbbellTips | set:RpFanTips"
+    ]
+  },
+  {
+    "en": "Folded, in front of you.",
+    "zh": "合起来，拿在身前。",
+    "where": [
+      "RpDumbbellTips | set:RpFanTips"
+    ]
+  },
+  {
+    "en": "Hanging from your hand.",
+    "zh": "从手中垂下。",
+    "where": [
+      "RpDumbbellTips | set:RpTowelTips"
+    ]
+  },
+  {
+    "en": "Across your forearm.",
+    "zh": "横搭在前臂上。",
+    "where": [
+      "RpDumbbellTips | set:RpTowelTips"
+    ]
+  },
+  {
+    "en": "Weights",
+    "zh": "哑铃头",
+    "where": [
+      "RpDumbbellDyes | set:RpDumbbellDyes"
+    ]
+  },
+  {
+    "en": "Handle",
+    "zh": "握把",
+    "where": [
+      "RpDumbbellDyes | set:RpDumbbellDyes"
+    ]
+  },
+  {
+    "en": "Lettering",
+    "zh": "文字",
+    "where": [
+      "RpDumbbellDyes | set:RpDumbbellDyes",
+      "RpDumbbellDyes | set:RpTowelDyes"
+    ]
+  },
+  {
+    "en": "Rings",
+    "zh": "圆环",
+    "where": [
+      "RpDumbbellDyes | set:RpDumbbellDyes"
+    ]
+  },
+  {
+    "en": "Paper",
+    "zh": "扇面",
+    "where": [
+      "RpDumbbellDyes | set:RpFanDyes"
+    ]
+  },
+  {
+    "en": "Pattern",
+    "zh": "花纹",
+    "where": [
+      "RpDumbbellDyes | set:RpFanDyes"
+    ]
+  },
+  {
+    "en": "Sticks",
+    "zh": "扇骨",
+    "where": [
+      "RpDumbbellDyes | set:RpFanDyes"
+    ]
+  },
+  {
+    "en": "Tassel",
+    "zh": "流苏",
+    "where": [
+      "RpDumbbellDyes | set:RpFanDyes"
+    ]
+  },
+  {
+    "en": "Towel",
+    "zh": "毛巾",
+    "where": [
+      "RpDumbbellDyes | set:RpTowelDyes"
+    ]
+  },
+  {
+    "en": "Stripes",
+    "zh": "条纹",
+    "where": [
+      "RpDumbbellDyes | set:RpTowelDyes"
+    ]
+  },
+  {
+    "en": "Edge",
+    "zh": "边缘",
+    "where": [
+      "RpDumbbellDyes | set:RpTowelDyes"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "RpDumbbellSets | tuple"
+    ]
+  },
+  {
+    "en": "All black",
+    "zh": "全黑",
+    "where": [
+      "RpDumbbellSets | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "RpDumbbellSets | tuple",
+      "RpTowelSets | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "RpDumbbellSets | tuple",
+      "RpTowelSets | tuple"
+    ]
+  },
+  {
+    "en": "Baby blue",
+    "zh": "浅蓝",
+    "where": [
+      "RpDumbbellSets | tuple"
+    ]
+  },
+  {
+    "en": "Mint",
+    "zh": "薄荷绿",
+    "where": [
+      "RpDumbbellSets | tuple",
+      "RpTowelSets | tuple"
+    ]
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "RpDumbbellSets | tuple"
+    ]
+  },
+  {
+    "en": "Iron",
+    "zh": "铁灰",
+    "where": [
+      "RpDumbbellSets | tuple"
+    ]
+  },
+  {
+    "en": "Gold",
+    "zh": "金色",
+    "where": [
+      "RpDumbbellSets | tuple"
+    ]
+  },
+  {
+    "en": "Red and cream",
+    "zh": "红配米白",
+    "where": [
+      "RpFanSets | tuple"
+    ]
+  },
+  {
+    "en": "Black and gold",
+    "zh": "黑金",
+    "where": [
+      "RpFanSets | tuple"
+    ]
+  },
+  {
+    "en": "White and pink",
+    "zh": "白粉",
+    "where": [
+      "RpFanSets | tuple"
+    ]
+  },
+  {
+    "en": "Purple night",
+    "zh": "紫夜",
+    "where": [
+      "RpFanSets | tuple"
+    ]
+  },
+  {
+    "en": "Baby pink",
+    "zh": "浅粉",
+    "where": [
+      "RpFanSets | tuple"
+    ]
+  },
+  {
+    "en": "Sea",
+    "zh": "海蓝",
+    "where": [
+      "RpFanSets | tuple"
+    ]
+  },
+  {
+    "en": "Emerald",
+    "zh": "祖母绿",
+    "where": [
+      "RpFanSets | tuple"
+    ]
+  },
+  {
+    "en": "Snow",
+    "zh": "雪白",
+    "where": [
+      "RpFanSets | tuple"
+    ]
+  },
+  {
+    "en": "Cherry",
+    "zh": "樱桃",
+    "where": [
+      "RpFanSets | tuple"
+    ]
+  },
+  {
+    "en": "White and blue",
+    "zh": "白蓝",
+    "where": [
+      "RpTowelSets | tuple"
+    ]
+  },
+  {
+    "en": "White",
+    "zh": "白色",
+    "where": [
+      "RpTowelSets | tuple"
+    ]
+  },
+  {
+    "en": "Black and white",
+    "zh": "黑白",
+    "where": [
+      "RpTowelSets | tuple"
+    ]
+  },
+  {
+    "en": "Grey and red",
+    "zh": "灰红",
+    "where": [
+      "RpTowelSets | tuple"
+    ]
+  },
+  {
+    "en": "Navy",
+    "zh": "藏青",
+    "where": [
+      "RpTowelSets | tuple"
+    ]
+  },
+  {
+    "en": "Sand",
+    "zh": "沙色",
+    "where": [
+      "RpTowelSets | tuple"
+    ]
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "en": "self face cheek grab",
+    "zh": null,
+    "where": [
+      "CheekPreset | new:"
+    ]
+  },
+  {
+    "en": "self top head grab",
+    "zh": null,
+    "where": [
+      "HeadTopPreset | new:"
+    ]
+  },
+  {
+    "en": "neck self grab",
+    "zh": null,
+    "where": [
+      "NeckPreset | new:"
+    ]
+  },
+  {
+    "en": "shoulder grabs",
+    "zh": null,
+    "where": [
+      "ShoulderPreset | new:"
+    ]
+  },
+  {
+    "en": "back self grab",
+    "zh": null,
+    "where": [
+      "BackPreset | new:"
+    ]
+  },
+  {
+    "en": "hip grab self",
+    "zh": null,
+    "where": [
+      "HipPreset | new:"
+    ]
+  },
+  {
+    "en": "tummy self grab",
+    "zh": null,
+    "where": [
+      "TummyPreset | new:"
+    ]
+  },
+  {
+    "en": "crouched cupping self knees",
+    "zh": null,
+    "where": [
+      "KneePreset | new:"
+    ]
+  },
+  {
+    "en": "ass lower grab self",
+    "zh": null,
+    "where": [
+      "ButtLowPreset | new:"
+    ]
+  },
+  {
+    "en": "hug face to face, round the back",
+    "zh": null,
+    "where": [
+      "HugFrontPreset | new:"
+    ]
+  },
+  {
+    "en": "hug from behind, round the front",
+    "zh": null,
+    "where": [
+      "HugBehindPreset | new:"
+    ]
+  },
+  {
+    "en": "from behind, low on the waist",
+    "zh": null,
+    "where": [
+      "LowWaistBehindPreset | new:"
+    ]
+  },
+  {
+    "en": "face to face, on the shoulder",
+    "zh": null,
+    "where": [
+      "ShoulderFrontPreset | new:"
+    ]
+  },
+  {
+    "en": "from behind, on the shoulder",
+    "zh": null,
+    "where": [
+      "ShoulderBehindPreset | new:"
+    ]
+  },
+  {
+    "en": "side by side, round the shoulders",
+    "zh": null,
+    "where": [
+      "ShoulderSidePreset | new:"
+    ]
+  },
+  {
+    "en": "face to face, on the cheek",
+    "zh": null,
+    "where": [
+      "CheekOtherPreset | new:"
+    ]
+  },
+  {
+    "en": "side by side, round the waist",
+    "zh": null,
+    "where": [
+      "WaistSidePreset | new:"
+    ]
+  },
+  {
+    "en": "yourself, on the other shoulder",
+    "zh": null,
+    "where": [
+      "SelfCrossShoulderPreset | new:"
+    ]
+  },
+  {
+    "en": "yourself, on the other side of the waist",
+    "zh": null,
+    "where": [
+      "SelfCrossWaistPreset | new:"
+    ]
+  },
+  {
+    "en": "face to face, on the breasts",
+    "zh": null,
+    "where": [
+      "BreastsFrontShape | new:"
+    ]
+  },
+  {
+    "en": "from behind, on the breasts",
+    "zh": null,
+    "where": [
+      "BreastsBehindShape | new:"
+    ]
+  },
+  {
+    "en": "on someone's butt",
+    "zh": null,
+    "where": [
+      "ButtOtherShape | new:"
+    ]
+  },
+  {
+    "en": "yourself, on the other breast",
+    "zh": null,
+    "where": [
+      "SelfCrossBreastsShape | new:"
+    ]
+  },
+  {
+    "en": "yourself, on the other cheek",
+    "zh": null,
+    "where": [
+      "SelfCrossButtShape | new:"
+    ]
+  }
+]

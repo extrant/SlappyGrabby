@@ -1,0 +1,50 @@
+[
+  {
+    "en": "[Slappy & Grabby] couldn't read your face - bring it into view and try again.",
+    "zh": "[Slappy & Grabby] 无法读取你的面部，请让面部进入画面后重试。",
+    "where": [
+      "UpdateFacePoseExport | call:Say"
+    ]
+  },
+  {
+    "en": "Save this face",
+    "zh": "保存这个表情",
+    "where": [
+      "UpdateFacePoseExport | call:facePoseFiles.SaveFileDialog"
+    ]
+  },
+  {
+    "en": "Pose{{.pose}}",
+    "zh": "姿势文件{{.pose}}",
+    "where": [
+      "UpdateFacePoseExport | call:facePoseFiles.SaveFileDialog"
+    ]
+  },
+  {
+    "en": "Face",
+    "zh": "表情",
+    "where": [
+      "UpdateFacePoseExport | call:facePoseFiles.SaveFileDialog"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] saved {0}.",
+    "zh": "[Slappy & Grabby] 已保存 {0}。",
+    "holes": [
+      "Path.GetFileName(path)"
+    ],
+    "where": [
+      "UpdateFacePoseExport | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] couldn't save it there ({0}).",
+    "zh": "[Slappy & Grabby] 无法保存到该位置（{0}）。",
+    "holes": [
+      "ex.GetType().Name"
+    ],
+    "where": [
+      "UpdateFacePoseExport | call:Say"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "en": "degrees off each bone's rest turn against its parent, about its own rest X / Y / Z (min, max) and in all (most); split: the twist round X (min, max) and the bend left over about Y / Z (bend_min, bend_max, bend_most)",
+    "zh": null,
+    "where": [
+      "SaveEmoteRanges | call:JsonSerializer.Serialize"
+    ]
+  }
+]

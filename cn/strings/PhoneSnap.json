@@ -1,0 +1,84 @@
+[
+  {
+    "en": "[Slappy & Grabby] The photo: {0}",
+    "zh": "[Slappy & Grabby] 照片：{0}",
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "StepPhoneSnap | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Photo copied, and saved in your Pictures, in the SlappyGrabby folder. (Right-click Capture to open it.)",
+    "zh": "[Slappy & Grabby] 照片已复制，并保存到“图片”中的 SlappyGrabby 文件夹。（右键“拍照”可以打开。）",
+    "where": [
+      "StepPhoneSnap | call:Say"
+    ]
+  },
+  {
+    "en": "phone photo",
+    "zh": null,
+    "where": [
+      "StepPhoneSnap | call:Textures.CreateFromImGuiViewportAsync"
+    ]
+  },
+  {
+    "en": "couldn't be taken - {0}",
+    "zh": "无法拍摄：{0}",
+    "holes": [
+      "ex.GetBaseException().Message"
+    ],
+    "where": [
+      "StepPhoneSnap | set:snapFailed"
+    ]
+  },
+  {
+    "en": "phone photo white",
+    "zh": null,
+    "where": [
+      "PhotoWithText | call:Textures.CreateFromRaw"
+    ]
+  },
+  {
+    "en": "phone photo with text",
+    "zh": null,
+    "where": [
+      "PhotoWithText | call:Textures.CreateDrawListTexture"
+    ]
+  },
+  {
+    "en": "it's saved, but couldn't be copied - {0}",
+    "zh": "已保存，但无法复制：{0}",
+    "holes": [
+      "ex.GetBaseException().Message"
+    ],
+    "where": [
+      "SavePhoto | set:snapFailed"
+    ]
+  },
+  {
+    "en": "couldn't be saved - {0}",
+    "zh": "无法保存：{0}",
+    "holes": [
+      "ex.GetBaseException().Message"
+    ],
+    "where": [
+      "SavePhoto | set:snapFailed"
+    ]
+  },
+  {
+    "en": "Capture",
+    "zh": "拍照",
+    "where": [
+      "DrawPhotoButton | set:text"
+    ]
+  },
+  {
+    "en": "Hold Space to capture. The photo is saved and copied.\nRight-click for the folder.",
+    "zh": "按住空格键拍照。照片会自动保存并复制。\n右键打开文件夹。",
+    "where": [
+      "DrawPhotoButton | call:PluginTip.Text"
+    ]
+  }
+]

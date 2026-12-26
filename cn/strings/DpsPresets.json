@@ -1,0 +1,148 @@
+[
+  {
+    "en": "[Slappy & Grabby] preset \"{0}\": {1} of its pairs aren't here (by name).",
+    "zh": "[Slappy & Grabby] 预设“{0}”：其中 {1} 对的角色不在这里（按名字查找）。",
+    "holes": [
+      "preset.Name",
+      "missing"
+    ],
+    "where": [
+      "DpsPresetLoad | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS preset \"{0}\" loaded.",
+    "zh": "[Slappy & Grabby] DPS 预设“{0}”已载入。",
+    "holes": [
+      "preset.Name"
+    ],
+    "where": [
+      "DpsPresetLoad | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS preset \"{0}\" saved.",
+    "zh": "[Slappy & Grabby] DPS 预设“{0}”已保存。",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "DpsPresetSaveAs | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS preset \"{0}\" deleted.",
+    "zh": "[Slappy & Grabby] DPS 预设“{0}”已删除。",
+    "holes": [
+      "gone"
+    ],
+    "where": [
+      "DpsPresetRemove | call:Say"
+    ]
+  },
+  {
+    "en": "Preset",
+    "zh": "预设",
+    "where": [
+      "DpsPresetsBar | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "None saved yet.",
+    "zh": "尚未保存任何预设。",
+    "where": [
+      "DpsPresetsBar | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Delete",
+    "zh": "删除",
+    "where": [
+      "DpsPresetsBar | call:ImGui.CalcTextSize",
+      "DpsPresetsBar | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "SAVE",
+    "zh": "保存",
+    "where": [
+      "DpsPresetsBar | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Save",
+    "zh": "保存",
+    "where": [
+      "DpsPresetsBar | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Preset {0}",
+    "zh": "预设 {0}",
+    "holes": [
+      "presets.Count + 1"
+    ],
+    "where": [
+      "DpsPresetsBar | set:dpsPresetName"
+    ]
+  },
+  {
+    "en": "Save the DPS settings - and who's posed into whom here - as:",
+    "zh": "保存 DPS 设置以及此处谁插入谁的安排，名称：",
+    "where": [
+      "DpsPresetsBar | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Save the DPS settings as:",
+    "zh": "保存 DPS 设置，名称：",
+    "where": [
+      "DpsPresetsBar | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "(that name's taken: it's saved over)",
+    "zh": "（该名称已存在，将会覆盖）",
+    "where": [
+      "DpsPresetsBar | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Save over it",
+    "zh": "覆盖保存",
+    "where": [
+      "DpsPresetsBar | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Cancel##dpspresetcancel",
+    "zh": "取消##dpspresetcancel",
+    "where": [
+      "DpsPresetsBar | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Delete the preset \"{0}\"? This can't be undone.",
+    "zh": "删除预设“{0}”？此操作无法撤销。",
+    "holes": [
+      "presets[dpsPresetDelete].Name"
+    ],
+    "where": [
+      "DpsPresetsBar | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Delete##dpspresetyes",
+    "zh": "删除##dpspresetyes",
+    "where": [
+      "DpsPresetsBar | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Cancel##dpspresetno",
+    "zh": "取消##dpspresetno",
+    "where": [
+      "DpsPresetsBar | call:ImGui.Button"
+    ]
+  }
+]

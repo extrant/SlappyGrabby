@@ -1,0 +1,86 @@
+[
+  {
+    "en": "Already at default",
+    "zh": "已是默认值",
+    "where": [
+      "ResetArrow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Restore default",
+    "zh": "恢复默认",
+    "where": [
+      "ResetArrow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "M:SndStrokeFar",
+    "zh": null,
+    "where": [
+      "DpsSectionResets | set:[17]"
+    ]
+  },
+  {
+    "en": "M:SndFingerFar",
+    "zh": null,
+    "where": [
+      "DpsSectionResets | set:[17]"
+    ]
+  },
+  {
+    "en": "M:SndTitsFar",
+    "zh": null,
+    "where": [
+      "DpsSectionResets | set:[17]"
+    ]
+  },
+  {
+    "en": "M:SndSquelchFar",
+    "zh": null,
+    "where": [
+      "DpsSectionResets | set:[17]"
+    ]
+  },
+  {
+    "en": "M:SndThrobFar",
+    "zh": null,
+    "where": [
+      "DpsSectionResets | set:[17]"
+    ]
+  },
+  {
+    "en": "M:PlapFar",
+    "zh": null,
+    "where": [
+      "DpsSectionResets | set:[17]"
+    ]
+  },
+  {
+    "en": "M:MoanFar",
+    "zh": null,
+    "where": [
+      "DpsSectionResets | set:[17]"
+    ]
+  },
+  {
+    "en": "M:MouthFar",
+    "zh": null,
+    "where": [
+      "DpsSectionResets | set:[17]"
+    ]
+  },
+  {
+    "en": "IHavePussy",
+    "zh": null,
+    "where": [
+      "DpsSectionResets | set:[7]"
+    ]
+  },
+  {
+    "en": "IHavePenis",
+    "zh": null,
+    "where": [
+      "DpsSectionResets | set:[13]"
+    ]
+  }
+]

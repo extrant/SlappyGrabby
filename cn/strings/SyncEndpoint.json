@@ -1,0 +1,9 @@
+[
+  {
+    "en": "Invalid sync server. Use a wss:// address without credentials, query or fragment.",
+    "zh": "同步服务器无效。请使用 wss:// 地址，且不含凭据、查询参数或片段。",
+    "where": [
+      "InvalidServer | set:InvalidServer"
+    ]
+  }
+]

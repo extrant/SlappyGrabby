@@ -1,0 +1,35 @@
+[
+  {
+    "en": "Penumbra",
+    "zh": null,
+    "where": [
+      "LoadBaseGhostHands | set:source"
+    ]
+  },
+  {
+    "en": "{0} preview hand from the base model ({1}: {2})",
+    "zh": null,
+    "holes": [
+      "(side == 0 ? \"left\" : \"right\")",
+      "source",
+      "Path.GetFileName(file.GamePath)"
+    ],
+    "where": [
+      "LoadBaseGhostHands | call:report.Add"
+    ]
+  },
+  {
+    "en": "left",
+    "zh": null,
+    "where": [
+      "LoadBaseGhostHands | hole"
+    ]
+  },
+  {
+    "en": "right",
+    "zh": null,
+    "where": [
+      "LoadBaseGhostHands | hole"
+    ]
+  }
+]

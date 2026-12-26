@@ -1,0 +1,16 @@
+[
+  {
+    "en": "Player",
+    "zh": "玩家",
+    "where": [
+      "FindCrowd | set:one.Name"
+    ]
+  },
+  {
+    "en": "NPC",
+    "zh": null,
+    "where": [
+      "FindCrowd | set:one.Name"
+    ]
+  }
+]

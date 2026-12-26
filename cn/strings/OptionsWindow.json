@@ -1,0 +1,3022 @@
+[
+  {
+    "en": "Earrings",
+    "zh": "耳饰",
+    "where": [
+      "UndressExtras | tuple"
+    ]
+  },
+  {
+    "en": "Necklace",
+    "zh": "项链",
+    "where": [
+      "UndressExtras | tuple"
+    ]
+  },
+  {
+    "en": "Bracelets",
+    "zh": "手镯",
+    "where": [
+      "UndressExtras | tuple"
+    ]
+  },
+  {
+    "en": "Right ring",
+    "zh": "右指",
+    "where": [
+      "UndressExtras | tuple"
+    ]
+  },
+  {
+    "en": "Left ring",
+    "zh": "左指",
+    "where": [
+      "UndressExtras | tuple"
+    ]
+  },
+  {
+    "en": "Facewear",
+    "zh": "面部配饰",
+    "where": [
+      "UndressExtras | tuple",
+      "UndressRows | tuple"
+    ]
+  },
+  {
+    "en": "Head",
+    "zh": "头部",
+    "where": [
+      "UndressRows | tuple",
+      "UndressPieceNames | tuple"
+    ]
+  },
+  {
+    "en": "Body",
+    "zh": "身体",
+    "where": [
+      "UndressRows | tuple",
+      "UndressPieceNames | tuple"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": "手臂",
+    "where": [
+      "UndressRows | tuple",
+      "UndressPieceNames | tuple",
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Legs",
+    "zh": "腿部",
+    "where": [
+      "UndressRows | tuple",
+      "UndressPieceNames | tuple"
+    ]
+  },
+  {
+    "en": "Feet",
+    "zh": "脚部",
+    "where": [
+      "UndressRows | tuple",
+      "UndressPieceNames | tuple"
+    ]
+  },
+  {
+    "en": "Ears",
+    "zh": "耳饰",
+    "where": [
+      "UndressRows | tuple"
+    ]
+  },
+  {
+    "en": "Neck",
+    "zh": "项链",
+    "where": [
+      "UndressRows | tuple"
+    ]
+  },
+  {
+    "en": "Wrists",
+    "zh": "手镯",
+    "where": [
+      "UndressRows | tuple"
+    ]
+  },
+  {
+    "en": "Right Ring",
+    "zh": "右指",
+    "where": [
+      "UndressRows | tuple"
+    ]
+  },
+  {
+    "en": "Left Ring",
+    "zh": "左指",
+    "where": [
+      "UndressRows | tuple"
+    ]
+  },
+  {
+    "en": "Smallclothes (NPC)",
+    "zh": "内衣（NPC）",
+    "where": [
+      "UndressSmallclothes | set:UndressSmallclothes"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby - Settings###GrabbySlappyOptions",
+    "zh": "Slappy & Grabby - 设置###GrabbySlappyOptions",
+    "where": [
+      "OptionsWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Pussy",
+    "zh": "小穴",
+    "where": [
+      "PoseActions | tuple",
+      "SpotNames | set:SpotNames",
+      "DpsSectionNames | set:DpsSectionNames",
+      "DpsConfig | switch",
+      "DpsToySettings | set:spotNames"
+    ]
+  },
+  {
+    "en": "Anus",
+    "zh": "后穴",
+    "where": [
+      "PoseActions | tuple",
+      "SpotNames | set:SpotNames",
+      "DpsSectionNames | set:DpsSectionNames",
+      "DpsConfig | switch",
+      "DpsToySettings | set:spotNames"
+    ]
+  },
+  {
+    "en": "Oral",
+    "zh": "口交",
+    "where": [
+      "PoseActions | tuple",
+      "SpotNames | set:SpotNames",
+      "DpsConfig | switch",
+      "DpsToySettings | set:spotNames"
+    ]
+  },
+  {
+    "en": "Rimjob",
+    "zh": "舔后穴",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "Tits",
+    "zh": "乳交",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "R Stroke",
+    "zh": "右手撸动",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "L Stroke",
+    "zh": "左手撸动",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "R Finger Pussy",
+    "zh": "右手指交小穴",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "L Finger Pussy",
+    "zh": "左手指交小穴",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "R Finger Anus",
+    "zh": "右手指交后穴",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "L Finger Anus",
+    "zh": "左手指交后穴",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "Carry",
+    "zh": "抱起",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "Hand hold",
+    "zh": "牵手",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "Leash",
+    "zh": "牵绳",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "Balloon",
+    "zh": "气球",
+    "where": [
+      "PoseActions | tuple"
+    ]
+  },
+  {
+    "en": "SFW",
+    "zh": null,
+    "where": [
+      "Stats | call:ToolButton"
+    ]
+  },
+  {
+    "en": "NSFW",
+    "zh": null,
+    "where": [
+      "Stats | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Reset stats",
+    "zh": "重置统计",
+    "where": [
+      "Stats | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Reset both SFW and NSFW counts to zero?",
+    "zh": "将 SFW 和 NSFW 的次数全部清零？",
+    "where": [
+      "Stats | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "This permanently clears all counts. Continue?",
+    "zh": "所有次数将被永久清除，确定继续？",
+    "where": [
+      "Stats | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "Yes, reset",
+    "zh": "是，重置",
+    "where": [
+      "Stats | call:ConfirmReset"
+    ]
+  },
+  {
+    "en": "Reset all",
+    "zh": "全部重置",
+    "where": [
+      "Stats | call:ConfirmReset"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] stats reset.",
+    "zh": "[Slappy & Grabby] 统计已重置。",
+    "where": [
+      "Stats | call:Say"
+    ]
+  },
+  {
+    "en": "Dalamud Toast",
+    "zh": "Dalamud 通知",
+    "where": [
+      "ConsentModes | set:ConsentModes"
+    ]
+  },
+  {
+    "en": "Centered Window",
+    "zh": "居中窗口",
+    "where": [
+      "ConsentModes | set:ConsentModes"
+    ]
+  },
+  {
+    "en": "None",
+    "zh": "无",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 1",
+    "zh": "提示音 1",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 2",
+    "zh": "提示音 2",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 3",
+    "zh": "提示音 3",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 4",
+    "zh": "提示音 4",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 5",
+    "zh": "提示音 5",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 6",
+    "zh": "提示音 6",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 7",
+    "zh": "提示音 7",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 8",
+    "zh": "提示音 8",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 9",
+    "zh": "提示音 9",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 10",
+    "zh": "提示音 10",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 11",
+    "zh": "提示音 11",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 12",
+    "zh": "提示音 12",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 13",
+    "zh": "提示音 13",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 14",
+    "zh": "提示音 14",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 15",
+    "zh": "提示音 15",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "Sound 16",
+    "zh": "提示音 16",
+    "where": [
+      "ConsentSounds | set:ConsentSounds"
+    ]
+  },
+  {
+    "en": "L Hand",
+    "zh": "左手",
+    "where": [
+      "SpotNames | set:SpotNames"
+    ]
+  },
+  {
+    "en": "R Hand",
+    "zh": "右手",
+    "where": [
+      "SpotNames | set:SpotNames"
+    ]
+  },
+  {
+    "en": "Breasts",
+    "zh": "胸部",
+    "where": [
+      "SpotNames | set:SpotNames"
+    ]
+  },
+  {
+    "en": "The dynamic penetration system isn't available to Lalafell.",
+    "zh": "动态插入系统不适用于拉拉菲尔族。",
+    "where": [
+      "Dps | call:ImGui.TextDisabled",
+      "DpsConfig | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "With your target",
+    "zh": "与你的目标",
+    "where": [
+      "Dps | call:GroupHeading"
+    ]
+  },
+  {
+    "en": "Top",
+    "zh": "攻方",
+    "where": [
+      "Dps | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Bot",
+    "zh": "受方",
+    "where": [
+      "Dps | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "You give. Your target receives.",
+    "zh": "你给予，目标接受。",
+    "where": [
+      "Dps | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Your target gives. You receive.",
+    "zh": "目标给予，你接受。",
+    "where": [
+      "Dps | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Select a pair first. They receive a request unless they already allow DPS.",
+    "zh": "请先选中一名配对玩家。对方会收到请求，除非已允许 DPS。",
+    "where": [
+      "Dps | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "Stop",
+    "zh": "停止",
+    "where": [
+      "Dps | call:ToolButton"
+    ]
+  },
+  {
+    "en": "End all your DPS interactions. You can also use /slappy stop.",
+    "zh": "结束你的所有 DPS 互动。也可以使用 /slappy stop。",
+    "where": [
+      "Dps | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Group with target",
+    "zh": "与目标编组",
+    "where": [
+      "Dps | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Toggle your target in the climax group. No active DPS is required.",
+    "zh": "将目标加入或移出高潮组，无需正在进行 DPS。",
+    "where": [
+      "Dps | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Clear group",
+    "zh": "清空编组",
+    "where": [
+      "Dps | call:ToolButton"
+    ]
+  },
+  {
+    "en": "{0} added",
+    "zh": "已加入 {0} 人",
+    "holes": [
+      "plugin.cumGroup.Count"
+    ],
+    "where": [
+      "Dps | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Presets",
+    "zh": "预设",
+    "where": [
+      "Dps | call:GroupHeading"
+    ]
+  },
+  {
+    "en": "Sounds###dpssounds",
+    "zh": "声音###dpssounds",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Jiggle###dpsjiggle",
+    "zh": "晃动###dpsjiggle",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Style",
+    "zh": "样式",
+    "where": [
+      "DpsSections | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Mixed",
+    "zh": "混合",
+    "where": [
+      "DpsSections | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "JiggleOn[{0}]",
+    "zh": null,
+    "holes": [
+      "j"
+    ],
+    "where": [
+      "DpsSections | call:plugin.ResetIcon"
+    ]
+  },
+  {
+    "en": "JiggleStrength[{0}]",
+    "zh": null,
+    "holes": [
+      "j"
+    ],
+    "where": [
+      "DpsSections | call:plugin.ResetIcon"
+    ]
+  },
+  {
+    "en": "JigglePartStyle[{0}]",
+    "zh": null,
+    "holes": [
+      "j"
+    ],
+    "where": [
+      "DpsSections | call:plugin.ResetIcon"
+    ]
+  },
+  {
+    "en": "Body##react",
+    "zh": "身体##react",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Bulge###dpsbulge",
+    "zh": "隆起###dpsbulge",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "%.0f cm",
+    "zh": null,
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Depth##bellyto",
+    "zh": "深度##bellyto",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Blowjob###dpsblowjob",
+    "zh": "口交###dpsblowjob",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Head bobbing##oralbob",
+    "zh": "头部起伏##oralbob",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Your head bobs back and forth on it by itself - on a penis. Your setting: pairs see your head bob as you set it.",
+    "zh": "为阴茎口交时，你的头会自动前后起伏。这是你自己的设置：配对玩家看到的起伏与你设置的一致。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "%.0f a minute",
+    "zh": "每分钟 %.0f 次",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Depth##oralbobto",
+    "zh": "深度##oralbobto",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Mouth opens##mouthopens",
+    "zh": "张嘴##mouthopens",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Throat bulge##throaton",
+    "zh": "喉部隆起##throaton",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Depth##throatto",
+    "zh": "深度##throatto",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Titjob###dpstitjob",
+    "zh": "乳交###dpstitjob",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Breast movement##titsmove",
+    "zh": "胸部移动##titsmove",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How far your breasts go up and down it",
+    "zh": "你的胸部沿茎身上下移动的幅度",
+    "where": [
+      "DpsSections | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Reset to 50%",
+    "zh": "重置为 50%",
+    "where": [
+      "DpsSections | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DpsSections | tuple"
+    ]
+  },
+  {
+    "en": "Mirror tits##titsmirror",
+    "zh": "双乳镜像##titsmirror",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "One goes up as the other goes down.",
+    "zh": "一侧向上时，另一侧向下。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Crouch to the shaft##titscrouch",
+    "zh": "蹲到茎身高度##titscrouch",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "As it starts you go down so your chest is at the shaft.\nHold the crouch key and scroll to adjust.",
+    "zh": "开始时你会蹲下，让胸部与茎身齐平。\n按住蹲下键并滚动滚轮可调整。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Body bob##titsbob",
+    "zh": "身体起伏##titsbob",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How much your body bobs with them",
+    "zh": "你的身体随胸部起伏的幅度",
+    "where": [
+      "DpsSections | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Reset to 25%",
+    "zh": "重置为 25%",
+    "where": [
+      "DpsSections | tuple"
+    ]
+  },
+  {
+    "en": "Depth##titsdepth",
+    "zh": "深度##titsdepth",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.1f cm",
+    "zh": null,
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat",
+      "PenisSettingsBody | call:ImGui.SliderFloat",
+      "DpsToySettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How deep between them it sits: more, closer to your chest",
+    "zh": "夹在双乳间的深度：数值越大越贴近你的胸口",
+    "where": [
+      "DpsSections | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Reset to 0",
+    "zh": "重置为 0",
+    "where": [
+      "DpsSections | tuple"
+    ]
+  },
+  {
+    "en": "Licking (pussy, rimjob)###dpslicking",
+    "zh": "舔舐（小穴、舔后穴）###dpslicking",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Licks##orallick",
+    "zh": "舔动##orallick",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Your head licks up and down by itself on a pussy (no penis showing).",
+    "zh": "面对小穴时（没有显示阴茎），你的头会自动上下舔动。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Length##orallicklength",
+    "zh": "长度##orallicklength",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How long each lick is. The head nods and the body rocks a little, so the lips move up and down across the clit by a quarter of this.",
+    "zh": "每次舔动的长度。头会点动，身体也会轻微摇晃，因此嘴唇会以该长度的四分之一在阴蒂上来回移动。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Tongue out##oraltongue",
+    "zh": "伸出舌头##oraltongue",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Lick sounds##orallickvolume",
+    "zh": "舔舐声##orallickvolume",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How loud the licks are. Higher = louder, Lower = quieter.",
+    "zh": "舔舐声的音量。数值越高越响，越低越轻。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Distance, pussy##orallickgap",
+    "zh": "距离（小穴）##orallickgap",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Your mouth further off her pussy, or (below 0) pressed in closer",
+    "zh": "让你的嘴离对方的小穴更远；低于 0 则贴得更紧",
+    "where": [
+      "DpsSections | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Distance, anus##oralrimgap",
+    "zh": "距离（后穴）##oralrimgap",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Your mouth further off their anus in a rimjob, or (below 0) pressed in closer",
+    "zh": "舔后穴时让你的嘴离对方的后穴更远；低于 0 则贴得更紧",
+    "where": [
+      "DpsSections | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Anus###dpsbutthole",
+    "zh": "后穴###dpsbutthole",
+    "where": [
+      "DpsSections | call:HoleHeader"
+    ]
+  },
+  {
+    "en": "Pussy###dpspussy",
+    "zh": "小穴###dpspussy",
+    "where": [
+      "DpsSections | call:HoleHeader"
+    ]
+  },
+  {
+    "en": "Facial expressions###dpsfaces",
+    "zh": "面部表情###dpsfaces",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Knot (Experimental)###dpsknot",
+    "zh": "结（实验性）###dpsknot",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Climax###dpsclimax",
+    "zh": "高潮###dpsclimax",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Enable Climax UI##climaxui",
+    "zh": "启用高潮界面##climaxui",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Heart button",
+    "zh": "爱心按钮",
+    "where": [
+      "DpsSections | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Cum, settings, clean up and push out.",
+    "zh": "射精、设置、清理和排出。",
+    "where": [
+      "DpsSections | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Adjust DPS speed",
+    "zh": "调整 DPS 速度",
+    "where": [
+      "DpsSections | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "DpsSections | tuple"
+    ]
+  },
+  {
+    "en": "Hide with UI##heartuihide",
+    "zh": "随界面隐藏##heartuihide",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Hidden along with the game's own UI. Off: it stays up.",
+    "zh": "随游戏自身的界面一起隐藏。关闭时：始终显示。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Climax UI Size##climaxui",
+    "zh": "高潮界面大小##climaxui",
+    "where": [
+      "DpsSections | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Climax UI Opacity##climaxui",
+    "zh": "高潮界面不透明度##climaxui",
+    "where": [
+      "DpsSections | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Liquids###dpsliquids",
+    "zh": "液体###dpsliquids",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Picking... (Esc: cancel)##liqnipple",
+    "zh": "选取中…（Esc：取消）##liqnipple",
+    "where": [
+      "DpsSections | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Pick nipple spot##liqnipple",
+    "zh": "选取乳头位置##liqnipple",
+    "where": [
+      "DpsSections | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "The same spot applies to both sides. Defaults to the breast tips.",
+    "zh": "左右两侧使用同一位置，默认为乳头。",
+    "where": [
+      "DpsSections | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Select a nipple",
+    "zh": "选取乳头",
+    "where": [
+      "DpsSections | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DpsSections | tuple",
+      "PenisSettingsBody | tuple",
+      "DpsConfig | tuple"
+    ]
+  },
+  {
+    "en": "Clear##liqnipple",
+    "zh": "清除##liqnipple",
+    "where": [
+      "DpsSections | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Milk thickness##milkthick",
+    "zh": "乳汁粗细##milkthick",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Drip milk during titjob##milkdrips",
+    "zh": "乳交时滴乳汁##milkdrips",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Your nipples drip milk while your breasts are round a shaft.",
+    "zh": "你的胸部夹着茎身时，乳头会滴出乳汁。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Drip milk during penetration##milkdripsdps",
+    "zh": "插入时滴乳汁##milkdripsdps",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Half a minute into any DPS using your mouth, anus, pussy or penis, your nipples start dripping milk - till it's over.",
+    "zh": "任何使用你的嘴、后穴、小穴或阴茎的 DPS 进行半分钟后，你的乳头会开始滴乳汁，直到结束。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Breast milk squirt climax##lactateclimax",
+    "zh": "高潮时喷乳汁##lactateclimax",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Coming makes your breasts squirt milk - and the heart gets a Shoot milk button beside Cum / Squirt\n(those two on their own don't bring milk).",
+    "zh": "高潮时你的胸部会喷出乳汁，爱心也会在“射精”/“潮吹”旁多出“喷射乳汁”按钮\n（单独使用那两项不会喷乳汁）。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Picking... (Esc: cancel)##liqpussy",
+    "zh": "选取中…（Esc：取消）##liqpussy",
+    "where": [
+      "DpsSections | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Pick pussy liquid spot##liqpussy",
+    "zh": "选取小穴液体位置##liqpussy",
+    "where": [
+      "DpsSections | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Defaults to the vaginal opening in Configure Holes.",
+    "zh": "默认使用“穴设置”中的小穴开口。",
+    "where": [
+      "DpsSections | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Select origin on body",
+    "zh": "在身体上选取起点",
+    "where": [
+      "DpsSections | tuple"
+    ]
+  },
+  {
+    "en": "Clear##liqpussy",
+    "zh": "清除##liqpussy",
+    "where": [
+      "DpsSections | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Pussy liquid thickness##squirtthick",
+    "zh": "小穴液体粗细##squirtthick",
+    "where": [
+      "DpsSections | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Pussy drip##pussydrips",
+    "zh": "小穴滴液##pussydrips",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Fingered for half a minute, your pussy starts dripping - till the fingers are out.",
+    "zh": "被指交半分钟后，你的小穴会开始滴液，直到手指抽出。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Pussy squirt climax##squirtclimax",
+    "zh": "高潮时潮吹##squirtclimax",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "With a pussy: coming makes you squirt - a stream, or bursting round what's in it.",
+    "zh": "拥有小穴时：高潮会让你潮吹，形成一道水流，或从插入物周围迸出。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "This actor's - only on your screen.",
+    "zh": "此角色的设置，仅在你的屏幕上显示。",
+    "where": [
+      "DpsSections | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Your pairs see them within 8 m of you.",
+    "zh": "你 8 m 内的配对玩家能看到。",
+    "where": [
+      "DpsSections | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Cum###dpscum",
+    "zh": "射精###dpscum",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Penis###dpspenis",
+    "zh": "阴茎###dpspenis",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Dangling limbs###dpsdangle",
+    "zh": "肢体垂软###dpsdangle",
+    "where": [
+      "DpsSections | call:DpsSection"
+    ]
+  },
+  {
+    "en": "Perma Dangle##dpspermadangle",
+    "zh": "始终垂软##dpspermadangle",
+    "where": [
+      "DpsSections | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Your loose limbs stay on: STOP ALL and /slappy stop leave them be.",
+    "zh": "你的肢体会一直垂软，“全部停止”和 /slappy stop 都不会影响。",
+    "where": [
+      "DpsSections | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Impact sounds",
+    "zh": "撞击声",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Jiggle",
+    "zh": "晃动",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Bulge",
+    "zh": "隆起",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Blowjob",
+    "zh": "口交",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Faces",
+    "zh": "表情",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Moans",
+    "zh": "呻吟",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Knot",
+    "zh": "结",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Dangling limbs",
+    "zh": "肢体垂软",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Cum",
+    "zh": "射精",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Penis",
+    "zh": "阴茎",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Climax",
+    "zh": "高潮",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "Licking",
+    "zh": "舔舐",
+    "where": [
+      "DpsSectionNames | set:DpsSectionNames"
+    ]
+  },
+  {
+    "en": "NEW!",
+    "zh": "新！",
+    "where": [
+      "DpsSection | set:tag",
+      "DpsSection | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Reset",
+    "zh": "重置",
+    "where": [
+      "DpsSection | set:word"
+    ]
+  },
+  {
+    "en": "Already at defaults.",
+    "zh": "已是默认值。",
+    "where": [
+      "DpsSection | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Restore defaults for this section.",
+    "zh": "将这一部分恢复默认。",
+    "where": [
+      "DpsSection | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Cum##cumon",
+    "zh": "精液##cumon",
+    "where": [
+      "CumSettings | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Off: no cum shown at all - yours or anyone's. Only on your screen.",
+    "zh": "关闭时：不显示任何精液，无论是你的还是别人的。仅影响你的屏幕。",
+    "where": [
+      "CumSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Colour##cum",
+    "zh": "颜色##cum",
+    "where": [
+      "CumSettings | call:ImGui.ColorEdit3"
+    ]
+  },
+  {
+    "en": "Style##cum",
+    "zh": "样式##cum",
+    "where": [
+      "CumSettings | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Shape##cum",
+    "zh": "形状##cum",
+    "where": [
+      "CumSettings | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Thickness##cum",
+    "zh": "粗细##cum",
+    "where": [
+      "CumSettings | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "How big the drops and drips are.",
+    "zh": "液滴和滴落的大小。",
+    "where": [
+      "CumSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "to",
+    "zh": "至",
+    "where": [
+      "CumSettings | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Rope thickness##cum",
+    "zh": "丝状粗细##cum",
+    "where": [
+      "CumSettings | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Each rope gets a thickness somewhere between these.",
+    "zh": "每一股的粗细都在这两个数值之间。",
+    "where": [
+      "CumSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Amount##cum",
+    "zh": "射精量##cum",
+    "where": [
+      "CumSettings | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "How much comes out.",
+    "zh": "射出多少。",
+    "where": [
+      "CumSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Distance##cum",
+    "zh": "距离##cum",
+    "where": [
+      "CumSettings | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "How far the shots go.",
+    "zh": "射出的距离。",
+    "where": [
+      "CumSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Spread##cum",
+    "zh": "散布##cum",
+    "where": [
+      "CumSettings | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "How scattered the shots are - each one aimed its own way, the strands snaking.",
+    "zh": "射出的分散程度：每一发方向各不相同，丝线弯曲蜿蜒。",
+    "where": [
+      "CumSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Eyes react to cum inside them##cum",
+    "zh": "精液入眼时闭眼##cum",
+    "where": [
+      "CumSettings | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Landing on or by an eye shuts that eye.",
+    "zh": "落在眼睛上或附近时，那只眼睛会闭上。",
+    "where": [
+      "CumSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Clean up##cum",
+    "zh": "清理##cum",
+    "where": [
+      "CumSettings | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Ropes",
+    "zh": "丝状",
+    "where": [
+      "CumStyleNames | set:CumStyleNames"
+    ]
+  },
+  {
+    "en": "Ropes+Droplets",
+    "zh": "丝状 + 液滴",
+    "where": [
+      "CumStyleNames | set:CumStyleNames"
+    ]
+  },
+  {
+    "en": "Smooth",
+    "zh": "平滑",
+    "where": [
+      "CumShapeNames | set:CumShapeNames"
+    ]
+  },
+  {
+    "en": "Splats",
+    "zh": "飞溅",
+    "where": [
+      "CumShapeNames | set:CumShapeNames"
+    ]
+  },
+  {
+    "en": "Stream",
+    "zh": "水流",
+    "where": [
+      "CageSquirtStyles | set:CageSquirtStyles"
+    ]
+  },
+  {
+    "en": "Splash",
+    "zh": "水花",
+    "where": [
+      "CageSquirtStyles | set:CageSquirtStyles"
+    ]
+  },
+  {
+    "en": "Cage Setup##cagesetup",
+    "zh": "贞操锁设置##cagesetup",
+    "where": [
+      "PenisSettings | call:ImGui.TreeNode"
+    ]
+  },
+  {
+    "en": "In a cage: {0} - shots and drips from its hole.",
+    "zh": "佩戴贞操锁：{0}，从锁的开口射出和滴落。",
+    "holes": [
+      "(cage.Item != 0 && plugin.wearableNames != null && plugin.wearableNames.TryGetValue(cage.Item, out var n) ? n : \"set up\")"
+    ],
+    "where": [
+      "PenisSettings | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "set up",
+    "zh": "已设置",
+    "where": [
+      "PenisSettings | hole"
+    ]
+  },
+  {
+    "en": "Squirt in cages##cagesquirt",
+    "zh": "佩戴贞操锁时潮吹##cagesquirt",
+    "where": [
+      "PenisSettings | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Coming in a cage: it squirts out of the cage's hole instead of cum.",
+    "zh": "佩戴贞操锁高潮时：从锁的开口潮吹，而不是射精。",
+    "where": [
+      "PenisSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Setup cages##setupcages",
+    "zh": "设置贞操锁##setupcages",
+    "where": [
+      "PenisSettings | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Pick gear pieces that are chastity cages - and where each one's hole and drip point are.",
+    "zh": "选择哪些装备是贞操锁，以及各自的开口和滴落位置。",
+    "where": [
+      "PenisSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "It has a penis##ihavepenis",
+    "zh": "它有阴茎##ihavepenis",
+    "where": [
+      "PenisSettingsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "I have a penis##ihavepenis",
+    "zh": "我有阴茎##ihavepenis",
+    "where": [
+      "PenisSettingsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Always counted as having one, even if it isn't found on the body.\nOff: found on the body as usual.",
+    "zh": "始终视为拥有，即使在身体上没有检测到。\n关闭时：照常从身体上检测。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "IHavePenis",
+    "zh": null,
+    "where": [
+      "PenisSettingsBody | call:plugin.ResetIcon"
+    ]
+  },
+  {
+    "en": "Dynamic penis##penisrests",
+    "zh": "动态阴茎##penisrests",
+    "where": [
+      "PenisSettingsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Goes soft when left alone, hard when touched.",
+    "zh": "无人触碰时疲软，触碰时勃起。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Perma soft##penispermasoft",
+    "zh": "始终疲软##penispermasoft",
+    "where": [
+      "PenisSettingsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Stays soft always - touched, used, whatever happens.",
+    "zh": "无论被触碰还是使用，始终保持疲软。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Penis physics##penisphysicson",
+    "zh": "阴茎物理##penisphysicson",
+    "where": [
+      "PenisSettingsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Swings and bounces as you move - a little when hard, more when soft.",
+    "zh": "随你的动作摆动和弹跳，勃起时幅度小，疲软时幅度大。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "It has an erect penis on.",
+    "zh": "它有勃起的阴茎。",
+    "where": [
+      "PenisSettingsBody | switch"
+    ]
+  },
+  {
+    "en": "It has a flaccid penis on.",
+    "zh": "它有疲软的阴茎。",
+    "where": [
+      "PenisSettingsBody | switch"
+    ]
+  },
+  {
+    "en": "No penis on it - taking it, it won't shoot.",
+    "zh": "它没有阴茎，作为接受方时不会射精。",
+    "where": [
+      "PenisSettingsBody | switch"
+    ]
+  },
+  {
+    "en": "You have an erect penis on.",
+    "zh": "你有勃起的阴茎。",
+    "where": [
+      "PenisSettingsBody | switch"
+    ]
+  },
+  {
+    "en": "You have a flaccid penis on.",
+    "zh": "你有疲软的阴茎。",
+    "where": [
+      "PenisSettingsBody | switch"
+    ]
+  },
+  {
+    "en": "No penis on - taking it, you won't shoot.",
+    "zh": "你没有阴茎，作为接受方时不会射精。",
+    "where": [
+      "PenisSettingsBody | switch"
+    ]
+  },
+  {
+    "en": "Goes soft after cumming after##penissoftens",
+    "zh": "射精后变软，次数##penissoftens",
+    "where": [
+      "PenisSettingsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Still stroked, it only goes half soft - and 10-20 s after that it firms up again. /slappy soft | hard | penis 0-100 to set it yourself.",
+    "zh": "若仍在被撸动，只会半软，10-20 秒后重新变硬。可用 /slappy soft | hard | penis 0-100 自行设置。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "time",
+    "zh": "次",
+    "where": [
+      "PenisSettingsBody | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "times",
+    "zh": "次",
+    "where": [
+      "PenisSettingsBody | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Stays hard for##penisstays",
+    "zh": "保持勃起时长##penisstays",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.1f minutes",
+    "zh": "%.1f 分钟",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Left alone this long, it starts to go soft. Touching, stroking or slapping it firms it up again.",
+    "zh": "无人触碰达到此时长后开始变软。触碰、撸动或拍打会使其重新变硬。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Perma Soft Penis settings##penissoftset",
+    "zh": "阴茎疲软设置##penissoftset",
+    "where": [
+      "PenisSettingsBody | call:ImGui.TreeNode"
+    ]
+  },
+  {
+    "en": "Toward the tummy##penisup",
+    "zh": "朝向腹部##penisup",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How far toward your upper body it may go, off where it'd point hard - standing or lying.",
+    "zh": "站立或躺下时，相对勃起时的朝向，最多可以向上半身偏移多少。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Toward the legs##penisdown",
+    "zh": "朝向腿部##penisdown",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How far down toward your legs it may go, off where it'd point hard.",
+    "zh": "相对勃起时的朝向，最多可以向腿部偏移多少。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Left / right##penisside",
+    "zh": "左右##penisside",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How far to your left or right it may go, off where it'd point hard.",
+    "zh": "相对勃起时的朝向，最多可以向左或向右偏移多少。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Offset out / in##penissoftout",
+    "zh": "进出偏移##penissoftout",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.2f cm",
+    "zh": null,
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Soft: moves it out from your body (+) or in (-).",
+    "zh": "疲软时：使其向身体外（+）或向内（-）移动。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Type a number",
+    "zh": "输入数值",
+    "where": [
+      "PenisSettingsBody | tuple"
+    ]
+  },
+  {
+    "en": "Ctrl + LMB",
+    "zh": "Ctrl + 左键",
+    "where": [
+      "PenisSettingsBody | tuple"
+    ]
+  },
+  {
+    "en": "Offset up / down##penissoftup",
+    "zh": "上下偏移##penissoftup",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Soft: moves it up (+) or down (-).",
+    "zh": "疲软时：使其向上（+）或向下（-）移动。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Balls##ballsset",
+    "zh": "睾丸##ballsset",
+    "where": [
+      "PenisSettingsBody | call:ImGui.TreeNode"
+    ]
+  },
+  {
+    "en": "Ball physics##ballphysics",
+    "zh": "睾丸物理##ballphysics",
+    "where": [
+      "PenisSettingsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "They swing as you move and droop toward the ground lying down or bent over.",
+    "zh": "随你的动作摆动，躺下或弯腰时垂向地面。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Droop##balldroop",
+    "zh": "下垂##balldroop",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How far they fall toward the ground when you lie down or bend over.",
+    "zh": "躺下或弯腰时垂向地面的程度。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Droop limit##balldroopmost",
+    "zh": "下垂上限##balldroopmost",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "The furthest they may go off where they'd normally hang.",
+    "zh": "最多可以偏离正常悬垂位置多少。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Hang lower when soft##balllower",
+    "zh": "疲软时垂得更低##balllower",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Draw in after cumming##ballsshrink",
+    "zh": "射精后收紧##ballsshrink",
+    "where": [
+      "PenisSettingsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Back to normal after 3 minutes.",
+    "zh": "3 分钟后恢复正常。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Tip opening (flaccid)###penistip",
+    "zh": "龟头开口（疲软）###penistip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.TreeNode"
+    ]
+  },
+  {
+    "en": "Tip opening (erect)###penistip",
+    "zh": "龟头开口（勃起）###penistip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.TreeNode"
+    ]
+  },
+  {
+    "en": "Click the tip on the actor...##picktip",
+    "zh": "点击召唤角色的龟头…##picktip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Click the tip on your character...##picktip",
+    "zh": "点击你角色的龟头…##picktip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Pick the tip again##picktip",
+    "zh": "重新选取龟头##picktip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Pick the tip##picktip",
+    "zh": "选取龟头##picktip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Select the tip to set the drip origin (blue dot).",
+    "zh": "选取龟头以设置滴落起点（蓝点）。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Pick on actor",
+    "zh": "在召唤角色上选取",
+    "where": [
+      "PenisSettingsBody | tuple",
+      "DpsConfig | tuple"
+    ]
+  },
+  {
+    "en": "Pick on your character",
+    "zh": "在你的角色上选取",
+    "where": [
+      "PenisSettingsBody | tuple",
+      "DpsConfig | tuple"
+    ]
+  },
+  {
+    "en": "Clear##cleartip",
+    "zh": "清除##cleartip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Default##cleartip",
+    "zh": "默认##cleartip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Drip after cumming, moved from the tip (blue dot):",
+    "zh": "射精后的滴落，相对龟头的偏移（蓝点）：",
+    "where": [
+      "PenisSettingsBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Along##driptip",
+    "zh": "沿茎身##driptip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Down / up##driptip",
+    "zh": "上下##driptip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Left / right##driptip",
+    "zh": "左右##driptip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Reset##driptip",
+    "zh": "重置##driptip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Where the shots come out (pink dot):",
+    "zh": "射出位置（粉点）：",
+    "where": [
+      "PenisSettingsBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Show it##cumtip",
+    "zh": "显示##cumtip",
+    "where": [
+      "PenisSettingsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "A pink dot where the shots come out - with a line the way they go. Only while this is open.",
+    "zh": "在射出位置显示粉点，并用线标出射出方向。仅在展开此处时显示。",
+    "where": [
+      "PenisSettingsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Along##cumtipf",
+    "zh": "沿茎身##cumtipf",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Down / up##cumtipf",
+    "zh": "上下##cumtipf",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Left / right##cumtipf",
+    "zh": "左右##cumtipf",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Aim down / up##cumtipf",
+    "zh": "瞄准上下##cumtipf",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Aim left / right##cumtipf",
+    "zh": "瞄准左右##cumtipf",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Reset##cumtipf",
+    "zh": "重置##cumtipf",
+    "where": [
+      "PenisSettingsBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Along##cumtip",
+    "zh": "沿茎身##cumtip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Down / up##cumtip",
+    "zh": "上下##cumtip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Left / right##cumtip",
+    "zh": "左右##cumtip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Aim down / up##cumtip",
+    "zh": "瞄准上下##cumtip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Aim left / right##cumtip",
+    "zh": "瞄准左右##cumtip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Reset##cumtip",
+    "zh": "重置##cumtip",
+    "where": [
+      "PenisSettingsBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "It has a pussy##ihavepussy",
+    "zh": "它有小穴##ihavepussy",
+    "where": [
+      "HoleHeader | call:UiToggle"
+    ]
+  },
+  {
+    "en": "I have a pussy##ihavepussy",
+    "zh": "我有小穴##ihavepussy",
+    "where": [
+      "HoleHeader | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Always counted as having one (and no penis), even if it isn't found on the body.\nOff: found on the body as usual.",
+    "zh": "始终视为拥有（且没有阴茎），即使在身体上没有检测到。\n关闭时：照常从身体上检测。",
+    "where": [
+      "HoleHeader | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "IHavePussy",
+    "zh": null,
+    "where": [
+      "HoleHeader | call:plugin.ResetIcon"
+    ]
+  },
+  {
+    "en": "Opens##holeopens{0}",
+    "zh": "扩张##holeopens{0}",
+    "holes": [
+      "which"
+    ],
+    "where": [
+      "HoleHeader | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Fits what's in it##holesfit{0}",
+    "zh": "贴合插入物##holesfit{0}",
+    "holes": [
+      "which"
+    ],
+    "where": [
+      "HoleHeader | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Opens as wide as it's thick.",
+    "zh": "按插入物的粗细扩张。",
+    "where": [
+      "HoleHeader | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Stays open after##holegapes{0}",
+    "zh": "之后保持扩张##holegapes{0}",
+    "holes": [
+      "which"
+    ],
+    "where": [
+      "HoleHeader | call:UiToggle"
+    ]
+  },
+  {
+    "en": "After a climax inside, or 2+ minutes of use.",
+    "zh": "在内部高潮后，或使用 2 分钟以上后。",
+    "where": [
+      "HoleHeader | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Belly fills up##bellyfills",
+    "zh": "腹部灌满##bellyfills",
+    "where": [
+      "HoleHeader | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Swells with each climax inside. Push out to empty.",
+    "zh": "每次在内部高潮都会使腹部鼓起。用“排出”清空。",
+    "where": [
+      "HoleHeader | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Click it on you... (Esc)###dpsset{0}",
+    "zh": "点击你身上的位置…（Esc）###dpsset{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Click where it is###dpsset{0}",
+    "zh": "点击选取位置###dpsset{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Set the starting position of {0}.",
+    "zh": "设置{0}的起始位置。",
+    "holes": [
+      "DpsNames[i]"
+    ],
+    "where": [
+      "DpsConfig | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Clear##dpsclear{0}",
+    "zh": "清除##dpsclear{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Back to how it comes.",
+    "zh": "恢复初始设置。",
+    "where": [
+      "DpsConfig | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Start (the opening)",
+    "zh": "起点（开口）",
+    "where": [
+      "DpsConfig | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "In / out##dps{0}",
+    "zh": "进出##dps{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "Left / right##dpsstart{0}",
+    "zh": "左右##dpsstart{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "Up / down##dpsstart{0}",
+    "zh": "上下##dpsstart{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "Forward / back##dpsstart{0}",
+    "zh": "前后##dpsstart{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "Middle (as deep as it goes - past it, it's pushed into itself)",
+    "zh": "中点（最深处；超过后会自身挤压）",
+    "where": [
+      "DpsConfig | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "How far to the end##dpsmid{0}",
+    "zh": "到终点的距离##dpsmid{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "Left / right##dpsmid{0}",
+    "zh": "左右##dpsmid{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "Up / down##dpsmid{0}",
+    "zh": "上下##dpsmid{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "Forward / back##dpsmid{0}",
+    "zh": "前后##dpsmid{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "End (where it heads for - from the neck)",
+    "zh": "终点（朝向，以颈部为基准）",
+    "where": [
+      "DpsConfig | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "End (where it heads for - from the spine's middle)",
+    "zh": "终点（朝向，以脊柱中部为基准）",
+    "where": [
+      "DpsConfig | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Left / right##dpsin{0}",
+    "zh": "左右##dpsin{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "Up / down##dpsin{0}",
+    "zh": "上下##dpsin{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "Forward / back##dpsin{0}",
+    "zh": "前后##dpsin{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DpsConfig | call:SpotSlider"
+    ]
+  },
+  {
+    "en": "In GPose, who gives and who receives is picked here.",
+    "zh": "在集体动作中，由此处选择给予方和接受方。",
+    "where": [
+      "DpsPose | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Two characters are needed in GPose.",
+    "zh": "集体动作中需要有两名角色。",
+    "where": [
+      "DpsPose | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Put the climax heart away",
+    "zh": "收起高潮爱心",
+    "where": [
+      "DpsPoseBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Bring up the climax heart",
+    "zh": "显示高潮爱心",
+    "where": [
+      "DpsPoseBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Target them in GPose.",
+    "zh": "在集体动作中选中对方。",
+    "where": [
+      "Pick | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Giver##dpspose",
+    "zh": "给予方##dpspose",
+    "where": [
+      "DpsPoseBody | call:Pick"
+    ]
+  },
+  {
+    "en": "Stop all",
+    "zh": "全部停止",
+    "where": [
+      "DpsPoseBody | call:SettingsWindow.DpsPill",
+      "DpsPoseBody | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Ends every one going on here.",
+    "zh": "结束这里正在进行的所有互动。",
+    "where": [
+      "DpsPoseBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Receiver##dpspose",
+    "zh": "接受方##dpspose",
+    "where": [
+      "DpsPoseBody | call:Pick"
+    ]
+  },
+  {
+    "en": "Action##dpspose",
+    "zh": "动作##dpspose",
+    "where": [
+      "DpsPoseBody | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "DPS",
+    "zh": null,
+    "where": [
+      "DpsPoseBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Other",
+    "zh": "其他",
+    "where": [
+      "DpsPoseBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Add##dpspose",
+    "zh": "添加##dpspose",
+    "where": [
+      "DpsPoseBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "DPS: the giver's goes into the receiver's spot - a hand: the giver's hand on the receiver.\nOther: the giver carries the receiver, holds their hand, has them on a leash or as a balloon.\nEach one going is in the rows at the top - ended there, and for a carry or a hand held, which way.",
+    "zh": "DPS：给予方进入接受方的对应部位；选择手时，由给予方的手作用于接受方。\n其他：给予方抱起接受方、牵对方的手、用牵绳牵着对方，或把对方当作气球。\n正在进行的互动都列在顶部，可在那里结束；抱起和牵手还可以选择方式。",
+    "where": [
+      "DpsPoseBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Clear all##dpspose",
+    "zh": "全部清除##dpspose",
+    "where": [
+      "DpsPoseBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Align",
+    "zh": "对齐",
+    "where": [
+      "DpsPoseBody | call:ImGui.CalcTextSize",
+      "DpsPoseBody | call:SettingsWindow.DpsSwitch"
+    ]
+  },
+  {
+    "en": "A pussy or a butthole added: the giver is moved and turned onto it.\nThe align nudge moves it from there.",
+    "zh": "添加小穴或后穴时：给予方会移动并转向对准。\n之后可用对齐微调继续调整位置。",
+    "where": [
+      "DpsPoseBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "How fast every DPS posed here goes",
+    "zh": "这里摆出的所有 DPS 的速度",
+    "where": [
+      "DpsPoseBody | call:plugin.settingsWindow.DpsSpeedSlider"
+    ]
+  },
+  {
+    "en": "each spot in turn",
+    "zh": "依次使用各部位",
+    "where": [
+      "DpsToySettings | set:none"
+    ]
+  },
+  {
+    "en": "Left hand",
+    "zh": "左手",
+    "where": [
+      "DpsToySettings | set:spotNames"
+    ]
+  },
+  {
+    "en": "Right hand",
+    "zh": "右手",
+    "where": [
+      "DpsToySettings | set:spotNames"
+    ]
+  },
+  {
+    "en": "Both hands",
+    "zh": "双手",
+    "where": [
+      "DpsToySettings | set:spotNames"
+    ]
+  },
+  {
+    "en": "Into##dpsprop",
+    "zh": "插入部位##dpsprop",
+    "where": [
+      "DpsToySettings | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "The hands: held up in front of you, your own hands stroking it - their speed and length\nin the Left hand / Right hand settings. Only on your screen.",
+    "zh": "选择手时：举在你面前，由你自己的手撸动，速度和长度\n使用“左手”/“右手”设置。仅在你的屏幕上显示。",
+    "where": [
+      "DpsToySettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Strokes a minute##dpsprop",
+    "zh": "每分钟抽插次数##dpsprop",
+    "where": [
+      "DpsToySettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Scale##dpsprop",
+    "zh": "缩放##dpsprop",
+    "where": [
+      "DpsToySettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Offset toy for {0}###dpspropoffsetnode",
+    "zh": "玩具偏移：{0}###dpspropoffsetnode",
+    "holes": [
+      "(propEditSpot switch { 0 => \"pussy\", 1 => \"anus\", 2 => \"oral\", _ => \"hands\" })"
+    ],
+    "where": [
+      "DpsToySettings | set:offsetLabel"
+    ]
+  },
+  {
+    "en": "pussy",
+    "zh": "小穴",
+    "where": [
+      "DpsToySettings | switch"
+    ]
+  },
+  {
+    "en": "anus",
+    "zh": "后穴",
+    "where": [
+      "DpsToySettings | switch"
+    ]
+  },
+  {
+    "en": "oral",
+    "zh": "嘴",
+    "where": [
+      "DpsToySettings | switch"
+    ]
+  },
+  {
+    "en": "hands",
+    "zh": "双手",
+    "where": [
+      "DpsToySettings | switch"
+    ]
+  },
+  {
+    "en": "(the spot it's in now)",
+    "zh": "（当前所在的部位）",
+    "where": [
+      "DpsToySettings | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Left / right##dpspropx",
+    "zh": "左右##dpspropx",
+    "where": [
+      "DpsToySettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Down / up##dpspropy",
+    "zh": "上下##dpspropy",
+    "where": [
+      "DpsToySettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Back / forward##dpspropz",
+    "zh": "前后##dpspropz",
+    "where": [
+      "DpsToySettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Tilt##dpsproptilt",
+    "zh": "俯仰##dpsproptilt",
+    "where": [
+      "DpsToySettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.0f deg",
+    "zh": "%.0f°",
+    "where": [
+      "DpsToySettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Turn##dpspropturn",
+    "zh": "水平旋转##dpspropturn",
+    "where": [
+      "DpsToySettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Roll##dpsproproll",
+    "zh": "翻滚##dpsproproll",
+    "where": [
+      "DpsToySettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Reset##dpspropoffset",
+    "zh": "重置##dpspropoffset",
+    "where": [
+      "DpsToySettings | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Plap impact sounds##sndimpacts",
+    "zh": "撞击声##sndimpacts",
+    "where": [
+      "DpsSoundsBody | call:LitTreeNode"
+    ]
+  },
+  {
+    "en": "Impacts sound off the one being entered - their sound, as loud as they set it.\nThe mouth has none.",
+    "zh": "撞击声由被插入的一方发出：使用对方选择的音效和音量。\n嘴没有撞击声。",
+    "where": [
+      "DpsSoundsBody | set:offReceiver"
+    ]
+  },
+  {
+    "en": "Impact sound##plap",
+    "zh": "撞击音效##plap",
+    "where": [
+      "DpsSoundsBody | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Heard within##plapfar",
+    "zh": "可听范围##plapfar",
+    "where": [
+      "DpsSoundsBody | call:plugin.SoundFarSlider"
+    ]
+  },
+  {
+    "en": "Moans (voice volume)##sndmoans",
+    "zh": "呻吟（语音音量）##sndmoans",
+    "where": [
+      "DpsSoundsBody | call:LitTreeNode"
+    ]
+  },
+  {
+    "en": "Heard within##moanfar",
+    "zh": "可听范围##moanfar",
+    "where": [
+      "DpsSoundsBody | call:plugin.SoundFarSlider"
+    ]
+  },
+  {
+    "en": "Blowjob sucks and gags##sndmouth",
+    "zh": "口交吮吸声和呛咳声##sndmouth",
+    "where": [
+      "DpsSoundsBody | call:LitTreeNode"
+    ]
+  },
+  {
+    "en": "Sucks##bjsucks",
+    "zh": "吮吸声##bjsucks",
+    "where": [
+      "DpsSoundsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "How loud it is. Higher = louder, Lower = quieter.",
+    "zh": "音量大小。数值越高越响，越低越轻。",
+    "where": [
+      "DpsSoundsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Gags##bjgags",
+    "zh": "呛咳声##bjgags",
+    "where": [
+      "DpsSoundsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Heard within (and licks)##mouthfar",
+    "zh": "可听范围（含舔舐声）##mouthfar",
+    "where": [
+      "DpsSoundsBody | call:plugin.SoundFarSlider"
+    ]
+  },
+  {
+    "en": "Room echo##roomecho",
+    "zh": "房间回声##roomecho",
+    "where": [
+      "DpsSoundsBody | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Your impact sounds (as the one being entered) with a space around them - a little echo, and duller further off.\nEveryone hears them so.",
+    "zh": "为你的撞击声（作为被插入的一方）加上空间感：带少许回声，距离越远越沉闷。\n所有人听到的都是这样。",
+    "where": [
+      "DpsSoundsBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Leash/Chain sounds##snd",
+    "zh": "牵绳/锁链声##snd",
+    "where": [
+      "Sound | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Chain clinking while it moves##snd",
+    "zh": "移动时锁链碰撞声##snd",
+    "where": [
+      "Sound | call:UiToggle"
+    ]
+  },
+  {
+    "en": "The soft clink of a chain leash while it swings - walking, dancing.\nOff: only its clicks, pops and rattles, and the yank when it goes tight.",
+    "zh": "行走、跳舞时锁链牵绳摆动发出的轻微碰撞声。\n关闭时：只保留扣上、解开、晃响的声音，以及绷紧时的拽绳声。",
+    "where": [
+      "Sound | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Leash volume##snd",
+    "zh": "牵绳音量##snd",
+    "where": [
+      "Sound | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "How loud the leash's sounds are - on top of the Volume below.",
+    "zh": "牵绳声音的大小，与下方的音量叠加。",
+    "where": [
+      "Sound | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Slap sounds##snd",
+    "zh": "拍打声##snd",
+    "where": [
+      "Sound | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Kiss sounds##snd",
+    "zh": "亲吻声##snd",
+    "where": [
+      "Sound | call:UiToggle"
+    ]
+  },
+  {
+    "en": "DPS (18+) sounds##snd",
+    "zh": "DPS (18+) 声音##snd",
+    "where": [
+      "Sound | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Moans, impacts, sucks and gags.",
+    "zh": "呻吟声、撞击声、吮吸声和呛咳声。",
+    "where": [
+      "Sound | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Other people's DPS sounds##snd",
+    "zh": "其他人的 DPS 声音##snd",
+    "where": [
+      "Sound | call:UiToggle"
+    ]
+  },
+  {
+    "en": "The DPS sounds of other pairs' DPS near you - ones you're not part of.\nOff: only the scene you're in is heard - you, the ones in a DPS with you, and the ones in a DPS with them.",
+    "zh": "附近其他配对玩家之间、你没有参与的 DPS 的声音。\n关闭时：只能听到你所在场景的声音，即你、与你 DPS 的人，以及与他们 DPS 的人。",
+    "where": [
+      "Sound | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Volume##snd",
+    "zh": "音量##snd",
+    "where": [
+      "Sound | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "On top of the game's own sound effects volume.",
+    "zh": "与游戏自身的音效音量叠加。",
+    "where": [
+      "Sound | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Distance (Away from camera)##snd",
+    "zh": "距离（离镜头）##snd",
+    "where": [
+      "Sound | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "%d m",
+    "zh": null,
+    "where": [
+      "Sound | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "How far from your camera sounds can still be heard - they fade with distance and are silent beyond this.",
+    "zh": "离镜头多远还能听到声音。声音随距离减弱，超出后完全听不到。",
+    "where": [
+      "Sound | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Tabbed out: muted when the game mutes its own sound (System Configuration, Sound).",
+    "zh": "切出游戏时：游戏静音自身声音时插件也会静音（系统设置中的声音设置）。",
+    "where": [
+      "Sound | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Naked Layer",
+    "zh": "裸体层",
+    "where": [
+      "Undress | tuple"
+    ]
+  },
+  {
+    "en": "Underwear Layer",
+    "zh": "内衣层",
+    "where": [
+      "Undress | tuple"
+    ]
+  },
+  {
+    "en": "Enable underwear layer",
+    "zh": "启用内衣层",
+    "where": [
+      "Undress | call:UiToggle"
+    ]
+  },
+  {
+    "en": "On: a piece comes off to this first - taken off again, to the naked layer.",
+    "zh": "开启时：脱下装备后先变成内衣，再脱一次才到裸体层。",
+    "where": [
+      "Undress | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Your own character: what each slot becomes as underwear (through Glamourer).",
+    "zh": "你自己的角色：各栏位作为内衣时的外观（通过 Glamourer）。",
+    "where": [
+      "Undress | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Your own character: what each slot becomes when it's taken off (through Glamourer).",
+    "zh": "你自己的角色：各栏位脱下后的外观（通过 Glamourer）。",
+    "where": [
+      "Undress | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Stays on",
+    "zh": "不脱下",
+    "where": [
+      "Undress | call:ImGui.BeginCombo",
+      "Undress | call:ImGui.Selectable",
+      "PieceName | return"
+    ]
+  },
+  {
+    "en": "Off with {0}",
+    "zh": "随{0}脱下",
+    "holes": [
+      "PieceName(goesWith)"
+    ],
+    "where": [
+      "Undress | call:ImGui.BeginCombo",
+      "Undress | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Which area's undressing changes this slot.",
+    "zh": "哪个部位脱衣时会改变此栏位。",
+    "where": [
+      "Undress | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Get dressed again",
+    "zh": "穿回衣服",
+    "where": [
+      "Undress | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Same as /slappy redress: what you wore before the first piece came off, back on.",
+    "zh": "等同于 /slappy redress：穿回脱下第一件之前的全部装扮。",
+    "where": [
+      "Undress | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Redress target",
+    "zh": "让目标穿回",
+    "where": [
+      "Undress | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Same as /slappy dress target: your target (a pair) is asked to put back on what they wore before it came off.\nIt's their game that does it - they're asked first, unless they've ticked Undress for you.",
+    "zh": "等同于 /slappy dress target：请求你的目标（配对玩家）穿回脱下之前的装扮。\n操作由对方的游戏执行；会先询问对方，除非对方已为你勾选“脱衣”。",
+    "where": [
+      "Undress | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "No dye",
+    "zh": "无染色",
+    "where": [
+      "DyeSquare | set:shown",
+      "DyeSquare | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "{0}pick",
+    "zh": null,
+    "holes": [
+      "id"
+    ],
+    "where": [
+      "DyeSquare | call:PluginTip.BeginPopup"
+    ]
+  },
+  {
+    "en": "Search...",
+    "zh": "搜索…",
+    "where": [
+      "DyeSquare | call:ImGui.InputTextWithHint",
+      "ItemCombo | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "Nothing",
+    "zh": "无",
+    "where": [
+      "ItemCombo | set:shown",
+      "ItemCombo | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Item {0}",
+    "zh": "物品 {0}",
+    "holes": [
+      "current"
+    ],
+    "where": [
+      "ItemCombo | set:shown"
+    ]
+  },
+  {
+    "en": "... more - type to narrow it down",
+    "zh": "…还有更多，输入文字可缩小范围",
+    "where": [
+      "ItemCombo | call:ImGui.TextDisabled"
+    ]
+  }
+]

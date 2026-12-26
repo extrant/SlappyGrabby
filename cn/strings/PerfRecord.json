@@ -1,0 +1,390 @@
+[
+  {
+    "en": "Stand still. Don't touch any key or the mouse.",
+    "zh": "站着不动，不要碰键盘和鼠标。",
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "2 first preview",
+    "zh": null,
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "Hold the grab key and move the mouse slowly over the body. Don't click.",
+    "zh": "按住抓握键，让鼠标在身体上缓慢移动，不要点击。",
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "The same again: grab key held, mouse slowly over the body.",
+    "zh": "再来一次：按住抓握键，让鼠标在身体上缓慢移动。",
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "Grab with one hand and slide slowly over the whole body. Don't let go.",
+    "zh": "用一只手抓握，在全身缓慢滑动，不要松开。",
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "5 both hands still",
+    "zh": null,
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "Grab with both hands and hold still.",
+    "zh": "用双手抓握并保持不动。",
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "6 both hands moving",
+    "zh": null,
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "Keep both hands on and pull them about.",
+    "zh": "双手保持抓握，来回拉扯。",
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "7 idle again",
+    "zh": null,
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "Let go of everything. Stand still.",
+    "zh": "全部松开，站着不动。",
+    "where": [
+      "PerfTest | new:"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] ",
+    "zh": null,
+    "where": [
+      "PerfCommand | set:say"
+    ]
+  },
+  {
+    "en": "{0}test started: follow the text on the screen (about 3 minutes). /slappy perf stop ends it early.",
+    "zh": "{0}测试已开始：请按屏幕上的文字操作（约 3 分钟）。/slappy perf stop 可提前结束。",
+    "holes": [
+      "say"
+    ],
+    "where": [
+      "PerfCommand | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "{0}recording. /slappy perf mark <what you're doing> between parts, /slappy perf stop to end.",
+    "zh": "{0}正在记录。各部分之间用 /slappy perf mark <正在做什么> 标记，用 /slappy perf stop 结束。",
+    "holes": [
+      "say"
+    ],
+    "where": [
+      "PerfCommand | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "{0}not recording - /slappy perf start first.",
+    "zh": "{0}没有在记录，请先使用 /slappy perf start。",
+    "holes": [
+      "say"
+    ],
+    "where": [
+      "PerfCommand | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "{0}now recording: {1}",
+    "zh": "{0}正在记录：{1}",
+    "holes": [
+      "say",
+      "name"
+    ],
+    "where": [
+      "PerfCommand | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "{0}not recording.",
+    "zh": "{0}没有在记录。",
+    "holes": [
+      "say"
+    ],
+    "where": [
+      "PerfCommand | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "{0}/slappy perf, perf test, perf start, perf mark <what>, perf stop",
+    "zh": "{0}/slappy perf、perf test、perf start、perf mark <内容>、perf stop",
+    "holes": [
+      "say"
+    ],
+    "where": [
+      "PerfCommand | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "(getting ready)",
+    "zh": null,
+    "where": [
+      "PerfTestNext | call:PerfNextPart"
+    ]
+  },
+  {
+    "en": "Writing the report...",
+    "zh": "正在写入报告…",
+    "where": [
+      "PerfStop | set:perfNote"
+    ]
+  },
+  {
+    "en": "Saved {0}_report.txt and _frames.csv",
+    "zh": "已保存 {0}_report.txt 和 _frames.csv",
+    "holes": [
+      "Path.GetFileName(stem)"
+    ],
+    "where": [
+      "PerfStop | set:perfNote"
+    ]
+  },
+  {
+    "en": "Couldn't write the report: {0}",
+    "zh": "无法写入报告：{0}",
+    "holes": [
+      "ex.Message"
+    ],
+    "where": [
+      "PerfStop | set:perfNote"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}. Folder: /slappy perf, Open folder.",
+    "zh": "[Slappy & Grabby] {0}。文件夹：使用 /slappy perf，点击“打开文件夹”。",
+    "holes": [
+      "perfNote"
+    ],
+    "where": [
+      "PerfStop | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "{0}Settings: hand preview for grabs {1}, for pose adjust {2}, hands {3}, on the skin {4}, keep off the body {5}, cancel C+ on arms {6}, logging {7}, timings in the log {8}\nThe first use's code ready: {9}",
+    "zh": null,
+    "holes": [
+      "FormattableString.Invariant($\"Plugin {typeof(Plugin).Assembly.GetName().Version?.ToString(3)} ({PerfBuild}), .NET {Environment.Version}, server GC {On(System.Runtime.GCSettings.IsServerGC)}, {System.Runtime.GCSettings.LatencyMode}\\n\") + FormattableString.Invariant($\"Processor: {Environment.GetEnvironmentVariable(\"PROCESSOR_IDENTIFIER\")}, {Environment.ProcessorCount} threads\\n\") + FormattableString.Invariant($\"Game picture: {viewSize.X:0} x {viewSize.Y:0}\\n\")",
+      "On(config.ShowHandPreview)",
+      "On(config.ShowPosePreview)",
+      "On(config.UseHands)",
+      "On(config.SnapToSkin)",
+      "On(config.AvoidBody)",
+      "On(config.CancelArmChanges)",
+      "On(LoggingOn)",
+      "On(config.PerfLog)",
+      "warmNote"
+    ],
+    "where": [
+      "PerfSetup | return"
+    ]
+  },
+  {
+    "en": "Plugin {0} ({1}), .NET {2}, server GC {3}, {4}\n",
+    "zh": null,
+    "holes": [
+      "typeof(Plugin).Assembly.GetName().Version?.ToString(3)",
+      "PerfBuild",
+      "Environment.Version",
+      "On(System.Runtime.GCSettings.IsServerGC)",
+      "System.Runtime.GCSettings.LatencyMode"
+    ],
+    "where": [
+      "PerfSetup | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "Processor: {0}, {1} threads\n",
+    "zh": null,
+    "holes": [
+      "Environment.GetEnvironmentVariable(\"PROCESSOR_IDENTIFIER\")",
+      "Environment.ProcessorCount"
+    ],
+    "where": [
+      "PerfSetup | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "Game picture: {0} x {1}\n",
+    "zh": null,
+    "holes": [
+      "viewSize.X:0",
+      "viewSize.Y:0"
+    ],
+    "where": [
+      "PerfSetup | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "SLAPPY & GRABBY PERFORMANCE REPORT - {0}, {1}{2}",
+    "zh": null,
+    "holes": [
+      "PerfBuild",
+      "run.Began:yyyy-MM-dd HH:mm",
+      "(run.Guided ? \", guided test\" : \"\")"
+    ],
+    "where": [
+      "PerfReport | call:Line"
+    ]
+  },
+  {
+    "en": ", guided test",
+    "zh": null,
+    "where": [
+      "PerfReport | hole"
+    ]
+  },
+  {
+    "en": "1. EACH PART (ms a frame; 'ours' is this plugin)",
+    "zh": null,
+    "where": [
+      "PerfReport | call:text.AppendLine().AppendLine"
+    ]
+  },
+  {
+    "en": "   fps    usual  1in100   worst    ours  ours1in100  share  main thread  garbage KB ours/all  spikes  part",
+    "zh": null,
+    "where": [
+      "PerfReport | call:text.AppendLine"
+    ]
+  },
+  {
+    "en": "2. WHERE THE SPIKES CAME FROM (a frame half as long again as usual, and 5 ms over)",
+    "zh": null,
+    "where": [
+      "PerfReport | call:text.AppendLine().AppendLine"
+    ]
+  },
+  {
+    "en": "   {0}x  {1} ms lost, worst {2} ms  {3}",
+    "zh": null,
+    "holes": [
+      "g.Count(),4",
+      "g.Sum(s => s.F.Ms - s.F.Typical),7:0",
+      "g.Max(s => s.F.Ms),6:0.0",
+      "PerfCauseSay(g.Key)"
+    ],
+    "where": [
+      "PerfReport | call:Line"
+    ]
+  },
+  {
+    "en": "   The worst 25:",
+    "zh": null,
+    "where": [
+      "PerfReport | call:text.AppendLine().AppendLine"
+    ]
+  },
+  {
+    "en": "   {0} s  [{1}]  {2}",
+    "zh": null,
+    "holes": [
+      "f.At:0.00",
+      "name",
+      "PerfSpikeSay(f)"
+    ],
+    "where": [
+      "PerfReport | call:Line"
+    ]
+  },
+  {
+    "en": "3. BY WHAT WAS GOING ON (whole run)",
+    "zh": null,
+    "where": [
+      "PerfReport | call:text.AppendLine().AppendLine"
+    ]
+  },
+  {
+    "en": "   {0} {1} frames  {2} fps  ours {3} ms (bones {4}, UI {5}, update {6}, graphics {7})",
+    "zh": null,
+    "holes": [
+      "PerfDoingNames[(int)g.Key],-10",
+      "g.Count(),6",
+      "1000 / g.Average(f => f.Ms),6:0.0",
+      "g.Average(f => f.Ours):0.00",
+      "g.Average(f => f.Bones):0.00",
+      "g.Average(f => f.Ui):0.00",
+      "g.Average(f => f.Update):0.00",
+      "g.Average(f => f.Graphics):0.00"
+    ],
+    "where": [
+      "PerfReport | call:Line"
+    ]
+  },
+  {
+    "en": "4. OUR STEPS IN EACH PART (own time only, so they add up; 20 biggest)",
+    "zh": null,
+    "where": [
+      "PerfReport | call:text.AppendLine().AppendLine"
+    ]
+  },
+  {
+    "en": "      own ms  with inside  calls  worst frame",
+    "zh": null,
+    "where": [
+      "PerfReport | call:text.AppendLine"
+    ]
+  },
+  {
+    "en": "{0} ({1} of {2}) - {3} s",
+    "zh": "{0}（第 {1} 步，共 {2} 步）- {3} 秒",
+    "holes": [
+      "(perfTestReady ? \"Get ready\" : \"Now\")",
+      "perfTestAt + 1",
+      "PerfTest.Length",
+      "Math.Ceiling(left):0"
+    ],
+    "where": [
+      "DrawPerfTest | set:first"
+    ]
+  },
+  {
+    "en": "Get ready",
+    "zh": "请准备",
+    "where": [
+      "DrawPerfTest | hole"
+    ]
+  },
+  {
+    "en": "Now",
+    "zh": "现在开始",
+    "where": [
+      "DrawPerfTest | hole"
+    ]
+  },
+  {
+    "en": "Turn on Hand preview for grabs for this part.",
+    "zh": "这一步请开启“抓握时的手部预览”。",
+    "where": [
+      "DrawPerfTest | set:third"
+    ]
+  }
+]

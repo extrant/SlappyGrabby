@@ -1,0 +1,924 @@
+[
+  {
+    "en": "pussy",
+    "zh": "小穴",
+    "where": [
+      "DpsNames | set:DpsNames"
+    ]
+  },
+  {
+    "en": "butthole",
+    "zh": "后穴",
+    "where": [
+      "DpsNames | set:DpsNames"
+    ]
+  },
+  {
+    "en": "mouth",
+    "zh": "嘴",
+    "where": [
+      "DpsNames | set:DpsNames"
+    ]
+  },
+  {
+    "en": "left hand",
+    "zh": "左手",
+    "where": [
+      "DpsNames | set:DpsNames"
+    ]
+  },
+  {
+    "en": "right hand",
+    "zh": "右手",
+    "where": [
+      "DpsNames | set:DpsNames"
+    ]
+  },
+  {
+    "en": "breasts",
+    "zh": "胸部",
+    "where": [
+      "DpsNames | set:DpsNames"
+    ]
+  },
+  {
+    "en": "Actor {0}",
+    "zh": "角色 {0}",
+    "holes": [
+      "obj.ObjectIndex"
+    ],
+    "where": [
+      "DpsPoseActors | set:name"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] /slappy top <pussy | butthole | mouth | lhand | rhand | tits> - yours into your target's. /slappy bot <...> - theirs into yours. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] /slappy top <pussy | butthole | mouth | lhand | rhand | tits>：你插入目标。/slappy bot <...>：目标插入你。输入 /slappy stop 结束。",
+    "where": [
+      "DpsCommandText | call:Say"
+    ]
+  },
+  {
+    "en": "Penis",
+    "zh": "阴茎",
+    "where": [
+      "DpsFrontWord | return"
+    ]
+  },
+  {
+    "en": "Pussy",
+    "zh": "小穴",
+    "where": [
+      "DpsFrontWord | return"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] not in a duty, PvP or GPose.",
+    "zh": "[Slappy & Grabby] 副本、PvP 和集体动作中无法使用。",
+    "where": [
+      "DpsCommand | call:Say"
+    ]
+  },
+  {
+    "en": "stopped.",
+    "zh": "已停止。",
+    "where": [
+      "DpsCommand | call:DpsStop",
+      "DpsEnd | call:DpsStop",
+      "DpsStopAll | call:StopGrabTits",
+      "DpsStopAll | call:RemoteStop",
+      "UpdateDps | call:DpsStop"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your body has no shaft bones (it needs a body mod with them).",
+    "zh": "[Slappy & Grabby] 你的身体没有茎身骨骼（需要带有该骨骼的体型模组）。",
+    "where": [
+      "DpsCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your {0} is already occupied by {1}.",
+    "zh": "[Slappy & Grabby] 你的{0}已被{1}占用。",
+    "holes": [
+      "DpsNames[which]",
+      "Occupant(inHand)"
+    ],
+    "where": [
+      "DpsCommand | call:Say",
+      "SwitchDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] yours is already taken by {0}.",
+    "zh": "[Slappy & Grabby] 你的阴茎已被{0}占用。",
+    "holes": [
+      "Occupant(handShaftBy, true)"
+    ],
+    "where": [
+      "DpsCommand | call:Say",
+      "SwitchDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] target who first.",
+    "zh": "[Slappy & Grabby] 请先选中目标。",
+    "where": [
+      "DpsCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}",
+    "zh": null,
+    "holes": [
+      "whyNot"
+    ],
+    "where": [
+      "DpsCommand | call:Say"
+    ]
+  },
+  {
+    "en": "your {0} is already occupied by {1}.",
+    "zh": "你的{0}已被{1}占用。",
+    "holes": [
+      "DpsNames[which]",
+      "Occupant(inIt)"
+    ],
+    "where": [
+      "DpsWhyNot | return"
+    ]
+  },
+  {
+    "en": "{0}'s {1} is already occupied.",
+    "zh": "{0}的{1}已被占用。",
+    "holes": [
+      "NameOf(who)",
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DpsWhyNot | return"
+    ]
+  },
+  {
+    "en": "yours is already taken by {0}.",
+    "zh": "你的阴茎已被{0}占用。",
+    "holes": [
+      "Occupant(shaftBy, true)"
+    ],
+    "where": [
+      "DpsWhyNot | return"
+    ]
+  },
+  {
+    "en": "your body has no shaft bones to bend (it needs a body mod with them) - /slappy bot is theirs into yours.",
+    "zh": "你的身体没有可弯曲的茎身骨骼（需要带有该骨骼的体型模组）。/slappy bot 是对方插入你。",
+    "where": [
+      "DpsWhyNot | return"
+    ]
+  },
+  {
+    "en": "{0}'s body has no shaft bones to bend - /slappy top is yours into theirs.",
+    "zh": "{0}的身体没有可弯曲的茎身骨骼。/slappy top 是你插入对方。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "DpsWhyNot | return"
+    ]
+  },
+  {
+    "en": "only your pairs (and your test copy).",
+    "zh": "只能对你的配对玩家（以及你的测试分身）使用。",
+    "where": [
+      "DpsWhyNot | return"
+    ]
+  },
+  {
+    "en": "can't with {0}: {1}",
+    "zh": "无法与{0}进行：{1}",
+    "holes": [
+      "NameOf(who)",
+      "why"
+    ],
+    "where": [
+      "DpsWhyNot | return"
+    ]
+  },
+  {
+    "en": "{0} has DPS off - or isn't on this version.",
+    "zh": "{0}关闭了 DPS，或使用的不是这个版本。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "DpsWhyNot | return"
+    ]
+  },
+  {
+    "en": "{0}'s into your {1}",
+    "zh": "{0}插入你的{1}",
+    "holes": [
+      "NameOf(who)",
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "yours into {0}'s {1}",
+    "zh": "你插入{0}的{1}",
+    "holes": [
+      "NameOf(who)",
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "your mouth on {0}'s pussy",
+    "zh": "你舔{0}的小穴",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "{0}'s mouth on your pussy",
+    "zh": "{0}舔你的小穴",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "you finger {0} with your {1}",
+    "zh": "你用{1}为{0}指交",
+    "holes": [
+      "NameOf(who)",
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "{0} fingers you with their {1}",
+    "zh": "{0}用{1}为你指交",
+    "holes": [
+      "NameOf(who)",
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "{0}'s between your breasts",
+    "zh": "{0}的阴茎夹在你的双乳间",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "yours between {0}'s breasts",
+    "zh": "你的阴茎夹在{0}的双乳间",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "your mouth on {0}'s anus",
+    "zh": "你舔{0}的后穴",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "{0}'s mouth on your anus",
+    "zh": "{0}舔你的后穴",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "you finger {0}'s anus with your {1}",
+    "zh": "你用{1}为{0}指交后穴",
+    "holes": [
+      "NameOf(who)",
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "{0} fingers your anus with their {1}",
+    "zh": "{0}用{1}为你指交后穴",
+    "holes": [
+      "NameOf(who)",
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "you finger your own anus with your {0}",
+    "zh": "你用{0}为自己指交后穴",
+    "holes": [
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "you finger yourself with your {0}",
+    "zh": "你用{0}为自己指交",
+    "holes": [
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "your own in your {0}",
+    "zh": "你用{0}握着自己的阴茎",
+    "holes": [
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DpsBegin | set:what"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: {0}{1}. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：{0}{1}。输入 /slappy stop 结束。",
+    "holes": [
+      "what",
+      "(who == testClone ? \" (your copy)\" : IsActor(who) ? \" (your actor)\" : string.Empty)"
+    ],
+    "where": [
+      "DpsBegin | call:Say"
+    ]
+  },
+  {
+    "en": " (your copy)",
+    "zh": "（你的分身）",
+    "where": [
+      "DpsBegin | hole"
+    ]
+  },
+  {
+    "en": " (your actor)",
+    "zh": "（你的召唤角色）",
+    "where": [
+      "DpsBegin | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: {0} - they're asked first, unless they ticked DPS for you. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：{0}。会先询问对方，除非对方已为你勾选 DPS。输入 /slappy stop 结束。",
+    "holes": [
+      "what"
+    ],
+    "where": [
+      "DpsBegin | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] on yourself: only your hands.",
+    "zh": "[Slappy & Grabby] 对自己只能用手。",
+    "where": [
+      "SwitchDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} has no {1} set up for DPS.",
+    "zh": "[Slappy & Grabby] {0}没有为 DPS 设置{1}。",
+    "holes": [
+      "NameOf(m.Target)",
+      "DpsNames[hole]"
+    ],
+    "where": [
+      "SwitchDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your body has no penis showing to put in.",
+    "zh": "[Slappy & Grabby] 你的身体没有显示可插入的阴茎。",
+    "where": [
+      "SwitchDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}'s body has no penis showing to put in.",
+    "zh": "[Slappy & Grabby] {0}的身体没有显示可插入的阴茎。",
+    "holes": [
+      "NameOf(giver)"
+    ],
+    "where": [
+      "SwitchDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}'s {1} is already occupied.",
+    "zh": "[Slappy & Grabby] {0}的{1}已被占用。",
+    "holes": [
+      "NameOf(m.Target)",
+      "DpsNames[hole]"
+    ],
+    "where": [
+      "SwitchDps | call:Say"
+    ]
+  },
+  {
+    "en": "someone",
+    "zh": "某人",
+    "where": [
+      "Occupant | return"
+    ]
+  },
+  {
+    "en": "your own hand",
+    "zh": "你自己的手",
+    "where": [
+      "Occupant | return"
+    ]
+  },
+  {
+    "en": "your own",
+    "zh": "你自己",
+    "where": [
+      "Occupant | return"
+    ]
+  },
+  {
+    "en": "- your {0} is already occupied by {1}.",
+    "zh": "- 你的{0}已被{1}占用。",
+    "holes": [
+      "DpsNames[m.Hole]",
+      "Occupant(inIt)"
+    ],
+    "where": [
+      "DpsHoldOrStop | call:DpsStop"
+    ]
+  },
+  {
+    "en": "- yours is already taken by {0}.",
+    "zh": "- 你的阴茎已被{0}占用。",
+    "holes": [
+      "Occupant(taker, true)"
+    ],
+    "where": [
+      "DpsHoldOrStop | call:DpsStop"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS {0}",
+    "zh": "[Slappy & Grabby] DPS {0}",
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "DpsStop | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS stopped.",
+    "zh": "[Slappy & Grabby] DPS 已停止。",
+    "where": [
+      "DpsEnd | call:Say",
+      "DpsStopAll | call:Say"
+    ]
+  },
+  {
+    "en": "stopped - they're gone.",
+    "zh": "已停止：对方不在了。",
+    "where": [
+      "UpdateDps | call:DpsStop"
+    ]
+  },
+  {
+    "en": "stopped - too far apart.",
+    "zh": "已停止：距离太远。",
+    "where": [
+      "UpdateDps | call:DpsStop"
+    ]
+  },
+  {
+    "en": "- {0}'s is already taken.",
+    "zh": "- {0}的阴茎已被占用。",
+    "holes": [
+      "NameOf(m.Target)"
+    ],
+    "where": [
+      "UpdateDps | call:DpsStop"
+    ]
+  },
+  {
+    "en": "- {0}'s {1} is already occupied.",
+    "zh": "- {0}的{1}已被占用。",
+    "holes": [
+      "NameOf(m.Target)",
+      "DpsNames[m.Hole]"
+    ],
+    "where": [
+      "UpdateDps | call:DpsStop"
+    ]
+  },
+  {
+    "en": "- {0} said no.",
+    "zh": "- {0}拒绝了。",
+    "holes": [
+      "NameOf(m.Target)"
+    ],
+    "where": [
+      "UpdateDps | call:DpsStop"
+    ]
+  },
+  {
+    "en": "- no answer from {0}.",
+    "zh": "- {0}没有回应。",
+    "holes": [
+      "NameOf(m.Target)"
+    ],
+    "where": [
+      "UpdateDps | call:DpsStop"
+    ]
+  },
+  {
+    "en": "stopped - they ended it.",
+    "zh": "已停止：对方结束了。",
+    "where": [
+      "UpdateDps | call:DpsStop"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: {0} has their mouth on your anus. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：{0}正在舔你的后穴。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: your mouth is on {0}'s anus. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：你正在舔{0}的后穴。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: {0} is fingering your anus with their {1}. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：{0}正在用{1}为你指交后穴。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)",
+      "DpsNames[hole]"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: you're fingering {0}'s anus with your {1}. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：你正在用{1}为{0}指交后穴。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)",
+      "DpsNames[hole]"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: {0} has their mouth on your pussy. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：{0}正在舔你的小穴。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: your mouth is on {0}'s pussy. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：你正在舔{0}的小穴。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: {0} is fingering you with their {1}. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：{0}正在用{1}为你指交。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)",
+      "DpsNames[hole]"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: you're fingering {0} with your {1}. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：你正在用{1}为{0}指交。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)",
+      "DpsNames[hole]"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: {0} has yours between their breasts. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：你的阴茎正夹在{0}的双乳间。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: {0}'s is between your breasts. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：{0}的阴茎正夹在你的双乳间。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: {0} has yours going into their {1}. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：你正在插入{0}的{1}。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)",
+      "DpsNames[hole]"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: {0}'s is going into your {1}. /slappy stop ends it.",
+    "zh": "[Slappy & Grabby] DPS：{0}正在插入你的{1}。输入 /slappy stop 结束。",
+    "holes": [
+      "NameOf(remote.Owner)",
+      "DpsNames[hole]"
+    ],
+    "where": [
+      "UpdateDps | call:Say"
+    ]
+  },
+  {
+    "en": "wants their mouth on your anus.",
+    "zh": "想舔你的后穴。",
+    "where": [
+      "DrawDpsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants your mouth on their anus.",
+    "zh": "想让你舔对方的后穴。",
+    "where": [
+      "DrawDpsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants to finger your anus with their {0}.",
+    "zh": "想用{0}为你指交后穴。",
+    "holes": [
+      "spotName"
+    ],
+    "where": [
+      "DrawDpsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants you to finger their anus with your {0}.",
+    "zh": "想让你用{0}为对方指交后穴。",
+    "holes": [
+      "spotName"
+    ],
+    "where": [
+      "DrawDpsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants to go down on you.",
+    "zh": "想舔你的小穴。",
+    "where": [
+      "DrawDpsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants your mouth on their pussy.",
+    "zh": "想让你舔对方的小穴。",
+    "where": [
+      "DrawDpsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants to finger you with their {0}.",
+    "zh": "想用{0}为你指交。",
+    "holes": [
+      "spotName"
+    ],
+    "where": [
+      "DrawDpsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants you to finger them with your {0}.",
+    "zh": "想让你用{0}为对方指交。",
+    "holes": [
+      "spotName"
+    ],
+    "where": [
+      "DrawDpsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants yours in their {0}.",
+    "zh": "想让你插入对方的{0}。",
+    "holes": [
+      "spotName"
+    ],
+    "where": [
+      "DrawDpsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants to put theirs in your {0}.",
+    "zh": "想插入你的{0}。",
+    "holes": [
+      "spotName"
+    ],
+    "where": [
+      "DrawDpsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: already recording.",
+    "zh": "[Slappy & Grabby] DPS：已经在录制了。",
+    "where": [
+      "DpsLogStart | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: nothing's going on to record - start it first.",
+    "zh": "[Slappy & Grabby] DPS：没有正在进行的内容可录制，请先开始。",
+    "where": [
+      "DpsLogStart | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: recording for {0} s{1}...",
+    "zh": "[Slappy & Grabby] DPS：正在录制 {0} 秒{1}…",
+    "holes": [
+      "seconds:0.#",
+      "(dpsLogWho != 0 ? \" (your target's)\" : string.Empty)"
+    ],
+    "where": [
+      "DpsLogStart | call:Say"
+    ]
+  },
+  {
+    "en": " (your target's)",
+    "zh": "（你的目标）",
+    "where": [
+      "DpsLogStart | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: recorded ({0} KB) - on the clipboard, and in {1}",
+    "zh": "[Slappy & Grabby] DPS：已录制（{0} KB），已复制到剪贴板，并保存在 {1}",
+    "holes": [
+      "text.Length / 1024",
+      "path"
+    ],
+    "where": [
+      "DpsLogTick | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] DPS: the recording couldn't be saved - {0}",
+    "zh": "[Slappy & Grabby] DPS：录制内容无法保存：{0}",
+    "holes": [
+      "ex.Message"
+    ],
+    "where": [
+      "DpsLogTick | call:Say"
+    ]
+  },
+  {
+    "en": "Click the {0} on {1} (Esc: cancel)",
+    "zh": "点击{1}的{0}（Esc：取消）",
+    "holes": [
+      "DpsNames[which]",
+      "GposeActorName(whoAt)"
+    ],
+    "where": [
+      "UpdateDpsPick | set:hint"
+    ]
+  },
+  {
+    "en": "Click your {0} on your own character (Esc: cancel)",
+    "zh": "在你自己的角色上点击你的{0}（Esc：取消）",
+    "holes": [
+      "DpsNames[which]"
+    ],
+    "where": [
+      "UpdateDpsPick | set:hint"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}'s {1} is set ({2}).",
+    "zh": "[Slappy & Grabby] {0}的{1}已设置（{2}）。",
+    "holes": [
+      "GposeActorName(whoAt)",
+      "DpsNames[which]",
+      "(Client.IsGPosing ? \"GPose only\" : \"while it's there\")"
+    ],
+    "where": [
+      "UpdateDpsPick | call:Say"
+    ]
+  },
+  {
+    "en": "GPose only",
+    "zh": "仅限集体动作",
+    "where": [
+      "UpdateDpsPick | hole"
+    ]
+  },
+  {
+    "en": "while it's there",
+    "zh": "仅在其存在期间",
+    "where": [
+      "UpdateDpsPick | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your {0} is set.",
+    "zh": "[Slappy & Grabby] 你的{0}已设置。",
+    "holes": [
+      "DpsNames[which]"
+    ],
+    "where": [
+      "UpdateDpsPick | call:Say"
+    ]
+  },
+  {
+    "en": "{0}: start",
+    "zh": "{0}：起点",
+    "holes": [
+      "DpsNames[which]"
+    ],
+    "where": [
+      "DrawDpsMarker | call:Name"
+    ]
+  },
+  {
+    "en": "middle",
+    "zh": "中间",
+    "where": [
+      "DrawDpsMarker | call:Name"
+    ]
+  },
+  {
+    "en": "end",
+    "zh": "末端",
+    "where": [
+      "DrawDpsMarker | call:Name"
+    ]
+  }
+]

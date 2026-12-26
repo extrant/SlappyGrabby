@@ -1,0 +1,353 @@
+[
+  {
+    "en": "The tip",
+    "zh": "龟头",
+    "where": [
+      "HandThumbWays | set:HandThumbWays"
+    ]
+  },
+  {
+    "en": "The base",
+    "zh": "根部",
+    "where": [
+      "HandThumbWays | set:HandThumbWays"
+    ]
+  },
+  {
+    "en": "The side",
+    "zh": "侧面",
+    "where": [
+      "HandStrokeFroms | set:HandStrokeFroms"
+    ]
+  },
+  {
+    "en": "The top",
+    "zh": "上方",
+    "where": [
+      "HandStrokeFroms | set:HandStrokeFroms"
+    ]
+  },
+  {
+    "en": "Underneath",
+    "zh": "下方",
+    "where": [
+      "HandStrokeFroms | set:HandStrokeFroms"
+    ]
+  },
+  {
+    "en": "Hands##handdpshead",
+    "zh": "手部##handdpshead",
+    "where": [
+      "HandDpsSettings | call:optionsWindow.DpsSection"
+    ]
+  },
+  {
+    "en": "Left##handspick",
+    "zh": "左##handspick",
+    "where": [
+      "HandDpsSettings | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Right##handspick",
+    "zh": "右##handspick",
+    "where": [
+      "HandDpsSettings | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Speed",
+    "zh": "速度",
+    "in": {
+      "HandDpsSettings | call:ResetIconOf": null
+    },
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat",
+      "HandDpsSettings | call:ResetIconOf"
+    ]
+  },
+  {
+    "en": "%.0f a minute",
+    "zh": "每分钟 %.0f 次",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Amount",
+    "zh": "幅度",
+    "in": {
+      "HandDpsSettings | call:ResetIconOf": null
+    },
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat",
+      "HandDpsSettings | call:ResetIconOf"
+    ]
+  },
+  {
+    "en": "%.0f%% of it",
+    "zh": "%.0f%%",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "On a shaft: how much of it the strokes take.\nOn a pussy: from rubbing her (low) to the fingers in (high).",
+    "zh": "对阴茎：撸动覆盖茎身的多少。\n对小穴：从揉弄（低）到手指插入（高）。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Fingering##handfinger",
+    "zh": "指交##handfinger",
+    "where": [
+      "HandDpsSettings | call:ImGui.TreeNode"
+    ]
+  },
+  {
+    "en": "Left / right##finger",
+    "zh": "左右##finger",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.1f cm",
+    "zh": null,
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Toward her left (+) or her right (-).",
+    "zh": "向对方的左侧（+）或右侧（-）。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Up / down##finger",
+    "zh": "上下##finger",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Up her body (+) or down, toward her feet (-).",
+    "zh": "沿对方身体向上（+）或向下、朝脚的方向（-）。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Forward / back##finger",
+    "zh": "前后##finger",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Toward her front (+) or her back (-).",
+    "zh": "向对方的正面（+）或背面（-）。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Stroking##handstroke",
+    "zh": "撸动##handstroke",
+    "where": [
+      "HandDpsSettings | call:ImGui.TreeNode"
+    ]
+  },
+  {
+    "en": "Grip from",
+    "zh": "握持方向",
+    "where": [
+      "HandDpsSettings | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Stroking only.",
+    "zh": "仅限撸动。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "From",
+    "zh": null,
+    "where": [
+      "HandDpsSettings | call:ResetIconOf"
+    ]
+  },
+  {
+    "en": "Thumb toward",
+    "zh": "拇指朝向",
+    "where": [
+      "HandDpsSettings | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Thumb",
+    "zh": null,
+    "where": [
+      "HandDpsSettings | call:ResetIconOf"
+    ]
+  },
+  {
+    "en": "Left / right",
+    "zh": "左右",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Left",
+    "zh": null,
+    "where": [
+      "HandDpsSettings | call:ResetIconOf"
+    ]
+  },
+  {
+    "en": "Up / down",
+    "zh": "上下",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Up",
+    "zh": null,
+    "where": [
+      "HandDpsSettings | call:ResetIconOf"
+    ]
+  },
+  {
+    "en": "Thickness",
+    "zh": "粗细",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%+.1f cm",
+    "zh": null,
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Thick",
+    "zh": null,
+    "where": [
+      "HandDpsSettings | call:ResetIconOf"
+    ]
+  },
+  {
+    "en": "Tapping##handpat",
+    "zh": "轻拍##handpat",
+    "where": [
+      "HandDpsSettings | call:ImGui.TreeNode"
+    ]
+  },
+  {
+    "en": "On a flaccid penis the hand taps it instead of stroking.",
+    "zh": "阴茎疲软时，手会轻拍而不是撸动。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Speed##pat",
+    "zh": "速度##pat",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Strength##pat",
+    "zh": "强度##pat",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Left / right##pat",
+    "zh": "左右##pat",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Toward their left (+) or their right (-).",
+    "zh": "向对方的左侧（+）或右侧（-）。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Up / down##pat",
+    "zh": "上下##pat",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Forward / back##pat",
+    "zh": "前后##pat",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Further out in front of them (+) or closer (-).",
+    "zh": "离对方身前更远（+）或更近（-）。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Turn##pat",
+    "zh": "水平旋转##pat",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Round them: the hand comes more from their left (+) or their right (-).",
+    "zh": "绕着对方转：手更多地从对方左侧（+）或右侧（-）伸来。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Tilt##pat",
+    "zh": "俯仰##pat",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "The fingers toward them (+) or away (-).",
+    "zh": "手指朝向对方（+）或远离对方（-）。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Roll##pat",
+    "zh": "翻滚##pat",
+    "where": [
+      "HandDpsSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "The hand rolled round its fingers.",
+    "zh": "手以手指为轴翻滚。",
+    "where": [
+      "HandDpsSettings | call:PluginTip.Text"
+    ]
+  }
+]

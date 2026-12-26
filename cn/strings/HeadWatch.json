@@ -1,0 +1,192 @@
+[
+  {
+    "en": " (as left last frame - not posed again)",
+    "zh": null,
+    "where": [
+      "HeadTrace | call:track.Line.Append"
+    ]
+  },
+  {
+    "en": "buzz: back and forth {0} frames running, {1} mm this frame",
+    "zh": null,
+    "holes": [
+      "HeadBuzzRun + 1",
+      "move.Length() * 1000f:0.0"
+    ],
+    "where": [
+      "HeadWatchEnd | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "jump: {0} mm this frame, {1} the one before",
+    "zh": null,
+    "holes": [
+      "move.Length() * 1000f:0.0",
+      "track.Move.Length() * 1000f:0.0"
+    ],
+    "where": [
+      "HeadWatchEnd | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "frame {0} dt {1} ms, root {2}; {3}; frozen starts {4} ({5} after others) || {6}",
+    "zh": null,
+    "holes": [
+      "renderFrame",
+      "dt * 1000f:0.0",
+      "Mm(rootAt)",
+      "HeadOralState(actor, rootAt)",
+      "frozen",
+      "frozenAfter",
+      "track.Line"
+    ],
+    "where": [
+      "HeadWatchEnd | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "{0} of {1}: w {2} phase {3}",
+    "zh": null,
+    "holes": [
+      "(run.Lick ? run.Rim ? \"rim\" : \"lick\" : \"bob\")",
+      "NameOf(key.From)",
+      "run.Weight:0.00",
+      "run.Phase:0.00"
+    ],
+    "where": [
+      "HeadOralState | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "rim",
+    "zh": null,
+    "where": [
+      "HeadOralState | hole"
+    ]
+  },
+  {
+    "en": "lick",
+    "zh": null,
+    "where": [
+      "HeadOralState | hole"
+    ]
+  },
+  {
+    "en": "bob",
+    "zh": null,
+    "where": [
+      "HeadOralState | hole"
+    ]
+  },
+  {
+    "en": " (not going)",
+    "zh": null,
+    "where": [
+      "HeadOralState | call:said.Append"
+    ]
+  },
+  {
+    "en": " pace {0}",
+    "zh": null,
+    "holes": [
+      "run.Pace:0.00"
+    ],
+    "where": [
+      "HeadOralState | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": " coming {0}",
+    "zh": null,
+    "holes": [
+      "run.Come:0.00"
+    ],
+    "where": [
+      "HeadOralState | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": " found {0} reach {1} leant {2}",
+    "zh": null,
+    "holes": [
+      "run.Found",
+      "run.InReach",
+      "run.Leant"
+    ],
+    "where": [
+      "HeadOralState | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": " fix {0} settled {1}",
+    "zh": null,
+    "holes": [
+      "run.DepthFix * 1000f:0.0",
+      "run.Settled:0.0"
+    ],
+    "where": [
+      "HeadOralState | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": " shaft {0} (measured {1})",
+    "zh": null,
+    "holes": [
+      "(dpsShaftMetres.TryGetValue(key.From, out var eased) ? eased * 1000f : -1f):0.0",
+      "(dpsShaftRaw.TryGetValue(key.From, out var raw) ? raw * 1000f : -1f):0.0"
+    ],
+    "where": [
+      "HeadOralState | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "mouth open {0} (wants {1}), in {2} cm; ",
+    "zh": null,
+    "holes": [
+      "m.Open:0.00",
+      "m.Want:0.00",
+      "m.LastIn * 100f:0.0"
+    ],
+    "where": [
+      "HeadOralState | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "legs w {0} knelt {1}; ",
+    "zh": null,
+    "holes": [
+      "stance.W:0.00",
+      "stance.KneelShown:0.00"
+    ],
+    "where": [
+      "HeadOralState | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "crouch {0}",
+    "zh": null,
+    "holes": [
+      "CrouchLevelOf(actor):0.00"
+    ],
+    "where": [
+      "HeadOralState | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "C+ ",
+    "zh": null,
+    "where": [
+      "HeadPosedBy | return"
+    ]
+  },
+  {
+    "en": "dps x{0} ",
+    "zh": null,
+    "holes": [
+      "dps"
+    ],
+    "where": [
+      "HeadPosedBy | return"
+    ]
+  }
+]

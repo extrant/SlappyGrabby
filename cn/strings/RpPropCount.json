@@ -1,0 +1,98 @@
+[
+  {
+    "en": "Props##GrabbySlappyRpCount",
+    "zh": "道具##GrabbySlappyRpCount",
+    "where": [
+      "RpCountDrawn | call:ImGui.Begin"
+    ]
+  },
+  {
+    "en": "Props out",
+    "zh": null,
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  },
+  {
+    "en": "{0} ({1} test)",
+    "zh": null,
+    "holes": [
+      "all",
+      "tests"
+    ],
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  },
+  {
+    "en": "Loaded",
+    "zh": null,
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  },
+  {
+    "en": "{0} ({1} too far)",
+    "zh": null,
+    "holes": [
+      "loaded",
+      "far"
+    ],
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  },
+  {
+    "en": "In view",
+    "zh": null,
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  },
+  {
+    "en": "Drawn",
+    "zh": null,
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  },
+  {
+    "en": "not known",
+    "zh": null,
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  },
+  {
+    "en": "Stand-ins",
+    "zh": null,
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  },
+  {
+    "en": "Game models",
+    "zh": null,
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  },
+  {
+    "en": "{0} of {1}",
+    "zh": null,
+    "holes": [
+      "skeletonsNow",
+      "SkeletonPlaces"
+    ],
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  },
+  {
+    "en": "FPS",
+    "zh": null,
+    "where": [
+      "RpCountDrawn | call:Line"
+    ]
+  }
+]

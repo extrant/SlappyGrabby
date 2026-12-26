@@ -1,0 +1,26 @@
+[
+  {
+    "en": "one of them has no shaft bones, or the other no bone for that spot",
+    "zh": "其中一人没有茎身骨骼，或另一人没有该部位的骨骼",
+    "where": [
+      "SceneAlignRender | tuple"
+    ]
+  },
+  {
+    "en": "they're too far apart",
+    "zh": "双方距离太远",
+    "where": [
+      "SceneAlignRender | tuple"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] auto align: {0}.",
+    "zh": "[Slappy & Grabby] 自动对齐：{0}。",
+    "holes": [
+      "done.Failed"
+    ],
+    "where": [
+      "UpdateSceneAlign | call:Say"
+    ]
+  }
+]

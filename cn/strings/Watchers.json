@@ -1,0 +1,29 @@
+[
+  {
+    "en": "watching object {0} walk hand in hand - their real character",
+    "zh": null,
+    "holes": [
+      "obj->ObjectIndex"
+    ],
+    "where": [
+      "WatchPlace | call:CloneSay"
+    ]
+  },
+  {
+    "en": "watching object {0} walk hand in hand - a copy of them",
+    "zh": null,
+    "holes": [
+      "obj->ObjectIndex"
+    ],
+    "where": [
+      "WatchPlace | call:CloneSay"
+    ]
+  },
+  {
+    "en": "let go key",
+    "zh": null,
+    "where": [
+      "UpdateLetGoKey | call:LetGoOfEverything"
+    ]
+  }
+]

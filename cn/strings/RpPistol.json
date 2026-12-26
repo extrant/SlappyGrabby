@@ -1,0 +1,163 @@
+[
+  {
+    "en": "Down",
+    "zh": "放低",
+    "where": [
+      "RpPistolPoses | set:RpPistolPoses"
+    ]
+  },
+  {
+    "en": "Up",
+    "zh": "举起",
+    "where": [
+      "RpPistolPoses | set:RpPistolPoses"
+    ]
+  },
+  {
+    "en": "At the chest",
+    "zh": "贴在胸前",
+    "where": [
+      "RpPistolPoses | set:RpPistolPoses"
+    ]
+  },
+  {
+    "en": "Ahead",
+    "zh": "指向前方",
+    "where": [
+      "RpPistolPoses | set:RpPistolPoses"
+    ]
+  },
+  {
+    "en": "By your side.",
+    "zh": "垂在身侧。",
+    "where": [
+      "RpPistolPoseTips | set:RpPistolPoseTips"
+    ]
+  },
+  {
+    "en": "By your shoulder, pointing up.",
+    "zh": "举在肩旁，枪口朝上。",
+    "where": [
+      "RpPistolPoseTips | set:RpPistolPoseTips"
+    ]
+  },
+  {
+    "en": "Held in front of you, pointing up.",
+    "zh": "握在身前，枪口朝上。",
+    "where": [
+      "RpPistolPoseTips | set:RpPistolPoseTips"
+    ]
+  },
+  {
+    "en": "Arm out in front of you.",
+    "zh": "手臂向前伸直。",
+    "where": [
+      "RpPistolPoseTips | set:RpPistolPoseTips"
+    ]
+  },
+  {
+    "en": "Top",
+    "zh": "上半部",
+    "where": [
+      "RpPistolDyes | set:RpPistolDyes"
+    ]
+  },
+  {
+    "en": "Bottom",
+    "zh": "下半部",
+    "where": [
+      "RpPistolDyes | set:RpPistolDyes"
+    ]
+  },
+  {
+    "en": "Small parts",
+    "zh": "小零件",
+    "where": [
+      "RpPistolDyes | set:RpPistolDyes"
+    ]
+  },
+  {
+    "en": "Glitter",
+    "zh": "闪粉",
+    "where": [
+      "RpPistolDyes | set:RpPistolDyes"
+    ]
+  },
+  {
+    "en": "Pink top, black bottom",
+    "zh": "上粉下黑",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  },
+  {
+    "en": "Black top, pink bottom",
+    "zh": "上黑下粉",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  },
+  {
+    "en": "Baby pink",
+    "zh": "浅粉",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  },
+  {
+    "en": "Mint",
+    "zh": "薄荷绿",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  },
+  {
+    "en": "Baby blue",
+    "zh": "浅蓝",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  },
+  {
+    "en": "White and gold",
+    "zh": "白金",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  },
+  {
+    "en": "Gold",
+    "zh": "金色",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  },
+  {
+    "en": "Silver",
+    "zh": "银色",
+    "where": [
+      "RpPistolSets | tuple"
+    ]
+  }
+]

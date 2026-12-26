@@ -1,0 +1,170 @@
+[
+  {
+    "en": "Plappy",
+    "zh": null,
+    "where": [
+      "Plappy | set:Plappy",
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Penumbra",
+    "zh": null,
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Leash looks, partial undressing and your mods on copies of you.",
+    "zh": "牵绳外观、局部脱衣，以及让你的分身显示你的模组。",
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Glamourer",
+    "zh": null,
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Undressing, and your outfit on copies of you.",
+    "zh": "脱衣，以及让你的分身显示你的装备。",
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Customize+",
+    "zh": null,
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Your body's sizes on copies of you.",
+    "zh": "让你的分身使用你的体型数值。",
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Simple Heels",
+    "zh": null,
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Lines you up with your partner before a DPS.",
+    "zh": "DPS 开始前让你和搭档对齐位置。",
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "A library of partner animations to play with your pairs, by your Animation Sync permission.",
+    "zh": "双人动画库，可与配对玩家一起播放，遵循你的“动画同步”权限。",
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Honorific",
+    "zh": null,
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Your stats as the title on your nameplate. Set it up in Basics, Honorific.",
+    "zh": "把你的统计数据显示为名牌上的称号。在“基础”的 Honorific 中设置。",
+    "where": [
+      "LinkedPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Running",
+    "zh": "运行中",
+    "where": [
+      "Dependencies | tuple"
+    ]
+  },
+  {
+    "en": "Outdated",
+    "zh": "已过时",
+    "where": [
+      "Dependencies | tuple"
+    ]
+  },
+  {
+    "en": "Not running",
+    "zh": "未运行",
+    "where": [
+      "Dependencies | tuple"
+    ]
+  },
+  {
+    "en": "Not installed",
+    "zh": "未安装",
+    "where": [
+      "Dependencies | tuple"
+    ]
+  },
+  {
+    "en": "Version {0}",
+    "zh": "版本 {0}",
+    "holes": [
+      "version"
+    ],
+    "where": [
+      "Dependencies | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Open",
+    "zh": "打开",
+    "where": [
+      "Dependencies | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Open {0}",
+    "zh": "打开 {0}",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "Dependencies | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Find",
+    "zh": "查找",
+    "where": [
+      "Dependencies | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Search the plugin installer. It only lists what's in your repositories.",
+    "zh": "在插件安装器中搜索。只会列出你已添加的仓库里的插件。",
+    "where": [
+      "Dependencies | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Manage",
+    "zh": "管理",
+    "where": [
+      "Dependencies | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Find it in the plugin installer",
+    "zh": "在插件安装器中查看",
+    "where": [
+      "Dependencies | call:ToolButton"
+    ]
+  }
+]

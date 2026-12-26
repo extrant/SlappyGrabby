@@ -1,0 +1,134 @@
+[
+  {
+    "en": "Hands",
+    "zh": "牵手",
+    "where": [
+      "consentTips | set:consentTips"
+    ]
+  },
+  {
+    "en": "Hand holding.\nTicked: they can take your hand and walk with you without asking.\nUnticked: you get asked each time.",
+    "zh": "牵手。\n勾选：对方可以直接牵你的手并带着你走，无需询问。\n不勾选：每次都会先询问你。",
+    "where": [
+      "consentTips | set:[\"Hands\"]"
+    ]
+  },
+  {
+    "en": "Leash",
+    "zh": "牵绳",
+    "where": [
+      "consentTips | set:consentTips"
+    ]
+  },
+  {
+    "en": "Leash.\nTicked: they can put you on their leash without asking.\nUnticked: you get asked each time.",
+    "zh": "牵绳。\n勾选：对方可以直接给你系上牵绳，无需询问。\n不勾选：每次都会先询问你。",
+    "where": [
+      "consentTips | set:[\"Leash\"]"
+    ]
+  },
+  {
+    "en": "Carry",
+    "zh": "抱起",
+    "where": [
+      "consentTips | set:consentTips"
+    ]
+  },
+  {
+    "en": "Carry - and being dragged along by your tail.\nTicked: they can pick you up and carry you, or drag you along by your tail, without asking.\nUnticked: you get asked each time.",
+    "zh": "抱起，以及被拽着尾巴拖着走。\n勾选：对方可以直接抱起你带着走，或拽着你的尾巴拖着走，无需询问。\n不勾选：每次都会先询问你。",
+    "where": [
+      "consentTips | set:[\"Carry\"]"
+    ]
+  },
+  {
+    "en": "Kiss",
+    "zh": "亲吻",
+    "where": [
+      "consentTips | set:consentTips"
+    ]
+  },
+  {
+    "en": "Kissing.\nTicked: they can kiss you without asking.\nUnticked: you get asked first - Accept Once, Always Accept or Deny.",
+    "zh": "亲吻。\n勾选：对方可以直接亲吻你，无需询问。\n不勾选：会先询问你：接受一次、始终接受或拒绝。",
+    "where": [
+      "consentTips | set:[\"Kiss\"]"
+    ]
+  },
+  {
+    "en": "Undress",
+    "zh": "脱衣",
+    "where": [
+      "consentTips | set:consentTips"
+    ]
+  },
+  {
+    "en": "Undress.\nTicked: with a hand on you, their undress key takes that piece of your outfit off without asking.\nUnticked: you get asked first.\nIt happens in your own game through Glamourer; /slappy redress puts everything back.",
+    "zh": "脱衣。\n勾选：对方的手放在你身上时，按下脱衣键就会脱下该处的装备，无需询问。\n不勾选：会先询问你。\n脱衣通过 Glamourer 在你自己的游戏里进行；/slappy redress 可以全部穿回。",
+    "where": [
+      "consentTips | set:[\"Undress\"]"
+    ]
+  },
+  {
+    "en": "DPS",
+    "zh": null,
+    "where": [
+      "consentTips | set:consentTips"
+    ]
+  },
+  {
+    "en": "DPS.\nTicked: they can start DPS with you without asking.\nUnticked: you get asked each time.",
+    "zh": "DPS。\n勾选：对方可以直接与你开始 DPS，无需询问。\n不勾选：每次都会先询问你。",
+    "where": [
+      "consentTips | set:[\"DPS\"]"
+    ]
+  },
+  {
+    "en": "Touch",
+    "zh": "触碰",
+    "where": [
+      "consentTips | set:consentTips"
+    ]
+  },
+  {
+    "en": "Touch.\nTicked: their grabs and slaps can land on you.\nUnticked: they can't grab or slap you at all, on anyone's screen.\nHand holding has its own setting.",
+    "zh": "触碰。\n勾选：对方可以抓握和拍打你。\n不勾选：对方完全无法抓握或拍打你，在任何人的画面上都不行。\n牵手有单独的设置。",
+    "where": [
+      "consentTips | set:[\"Touch\"]"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} said no to holding hands.",
+    "zh": "[Slappy & Grabby] {0} 拒绝了牵手。",
+    "holes": [
+      "NameOf(real)"
+    ],
+    "where": [
+      "ReceiveHandConsent | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} said no to holding hands a moment ago.",
+    "zh": "[Slappy & Grabby] {0} 刚刚拒绝过牵手。",
+    "holes": [
+      "NameOf(remote.Owner)"
+    ],
+    "where": [
+      "UpdateHandConsent | call:Say"
+    ]
+  },
+  {
+    "en": "wants to hold hands with you.",
+    "zh": "想和你牵手。",
+    "where": [
+      "DrawHandsPrompt | set:message"
+    ]
+  },
+  {
+    "en": "Someone",
+    "zh": "某人",
+    "where": [
+      "NameOf | return"
+    ]
+  }
+]

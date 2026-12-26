@@ -1,0 +1,192 @@
+[
+  {
+    "en": "Anim.Peers",
+    "zh": null,
+    "where": [
+      "RegisterAnimIpc | call:IpcTry"
+    ]
+  },
+  {
+    "en": "Anim.Send",
+    "zh": null,
+    "where": [
+      "RegisterAnimIpc | call:IpcTry"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby couldn't send it.",
+    "zh": "Slappy & Grabby 无法发送。",
+    "where": [
+      "RegisterAnimIpc | call:IpcTry"
+    ]
+  },
+  {
+    "en": "Anim.Hold",
+    "zh": null,
+    "where": [
+      "RegisterAnimIpc | call:IpcTry"
+    ]
+  },
+  {
+    "en": "no answer from {0} to {1}",
+    "zh": "{0} 没有回应 {1}",
+    "holes": [
+      "AnimStatus.Names(silent.Select(AnimName).ToList())",
+      "AnimQuoted(animMine.Title)"
+    ],
+    "where": [
+      "IpcAnimSend | call:AnimNote"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby isn't connected.",
+    "zh": "Slappy & Grabby 未连接。",
+    "where": [
+      "IpcAnimSend | return"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby can't send that much.",
+    "zh": "Slappy & Grabby 无法发送这么多内容。",
+    "where": [
+      "IpcAnimSend | return"
+    ]
+  },
+  {
+    "en": "Your partner isn't connected any more.",
+    "zh": "你的搭档已断开连接。",
+    "where": [
+      "IpcAnimSend | return"
+    ]
+  },
+  {
+    "en": "Animation Sync is denied for {0}.",
+    "zh": "对 {0} 的动画同步已设为拒绝。",
+    "holes": [
+      "NameOf(actor)"
+    ],
+    "where": [
+      "IpcAnimSend | return"
+    ]
+  },
+  {
+    "en": "ended",
+    "zh": "结束了",
+    "where": [
+      "UpdateAnimSync | hole"
+    ]
+  },
+  {
+    "en": "left",
+    "zh": "离开了",
+    "where": [
+      "UpdateAnimSync | hole"
+    ]
+  },
+  {
+    "en": "{0} declined {1}",
+    "zh": "{0} 拒绝了 {1}",
+    "holes": [
+      "AnimName(r.Uid)",
+      "AnimQuoted(mine.Title)"
+    ],
+    "where": [
+      "UpdateAnimSync | call:AnimNote"
+    ]
+  },
+  {
+    "en": "wants to play \"{0}\" with you.",
+    "zh": "想和你一起播放“{0}”。",
+    "holes": [
+      "told.Title"
+    ],
+    "where": [
+      "UpdateAnimSync | call:ConsentPrompt"
+    ]
+  },
+  {
+    "en": "{0} didn't start with {1}{2}",
+    "zh": "{0} 未能与 {1} 一起开始{2}",
+    "holes": [
+      "AnimQuoted(told.Title)",
+      "AnimName(r.Uid)",
+      "(no.Why.Length > 0 ? $\": {no.Why}\" : string.Empty)"
+    ],
+    "where": [
+      "AnimPass | call:AnimNote"
+    ]
+  },
+  {
+    "en": "Anim.Received",
+    "zh": null,
+    "where": [
+      "AnimTell | call:IpcTry"
+    ]
+  },
+  {
+    "en": "/plappy stop",
+    "zh": null,
+    "where": [
+      "AnimStop | call:Commands.ProcessCommand"
+    ]
+  },
+  {
+    "en": "your partner",
+    "zh": "你的搭档",
+    "where": [
+      "AnimName | call:animNames.GetValueOrDefault"
+    ]
+  },
+  {
+    "en": "the animation",
+    "zh": "该动画",
+    "where": [
+      "AnimQuoted | return"
+    ]
+  },
+  {
+    "en": "Animation",
+    "zh": "动画",
+    "where": [
+      "AnimRows | new:"
+    ]
+  },
+  {
+    "en": "waits for your fight to end",
+    "zh": "等待你的打架结束",
+    "where": [
+      "AnimAsks | set:waits"
+    ]
+  },
+  {
+    "en": "stand within {0} m of them",
+    "zh": "请站到对方 {0} m 以内",
+    "holes": [
+      "AnimReach:0"
+    ],
+    "where": [
+      "AnimAsks | set:waits"
+    ]
+  },
+  {
+    "en": "starting",
+    "zh": "即将开始",
+    "where": [
+      "AnimAsks | set:waits"
+    ]
+  },
+  {
+    "en": "put your phone away to answer",
+    "zh": "收起手机后才能回应",
+    "where": [
+      "AnimAsks | set:waits"
+    ]
+  },
+  {
+    "en": "waiting for your answer",
+    "zh": "等待你的回应",
+    "where": [
+      "AnimAsks | set:waits"
+    ]
+  }
+]

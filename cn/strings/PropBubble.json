@@ -1,0 +1,379 @@
+[
+  {
+    "en": "Whisky",
+    "zh": "威士忌",
+    "where": [
+      "BubbleColours | set:BubbleColours"
+    ]
+  },
+  {
+    "en": "Red wine",
+    "zh": "红葡萄酒",
+    "where": [
+      "BubbleColours | set:BubbleColours"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "BubbleColours | set:BubbleColours"
+    ]
+  },
+  {
+    "en": "Melon",
+    "zh": "蜜瓜",
+    "where": [
+      "BubbleColours | set:BubbleColours"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "BubbleColours | set:BubbleColours"
+    ]
+  },
+  {
+    "en": "Sip",
+    "zh": "小口喝",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Pick it up",
+    "zh": "拿起来",
+    "where": [
+      "BubbleMainOf | tuple",
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Open and drink",
+    "zh": "打开喝",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Hold: keep sipping",
+    "zh": "长按：持续小口喝",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Empty",
+    "zh": "空",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "It's empty.",
+    "zh": "已经空了。",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Hold: keep drinking",
+    "zh": "长按：持续喝",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Pour",
+    "zh": "倒",
+    "where": [
+      "BubbleMainOf | tuple",
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Hold a cup in your other hand, or put one down.",
+    "zh": "另一只手拿个杯子，或在旁边放一个。",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Hold: keep pouring",
+    "zh": "长按：持续倒",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Put down",
+    "zh": "放下",
+    "where": [
+      "BubbleMainOf | tuple",
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Light it and puff",
+    "zh": "点燃并吸一口",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Puff",
+    "zh": "吸一口",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Hold: a longer one. Double click: by itself",
+    "zh": "长按：吸久一点。双击：自动抽吸",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Put it on",
+    "zh": "涂上",
+    "where": [
+      "BubbleMainOf | switch"
+    ]
+  },
+  {
+    "en": "Look in it",
+    "zh": "照一照",
+    "where": [
+      "BubbleMainOf | switch"
+    ]
+  },
+  {
+    "en": "Make a drink",
+    "zh": "调饮品",
+    "where": [
+      "BubbleEmpty | tuple"
+    ]
+  },
+  {
+    "en": "Fill it up",
+    "zh": "倒满",
+    "where": [
+      "BubbleEmpty | tuple"
+    ]
+  },
+  {
+    "en": "Finish this first.",
+    "zh": "先完成这一步。",
+    "where": [
+      "BubbleFill | set:busy"
+    ]
+  },
+  {
+    "en": "Stir",
+    "zh": "搅拌",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Nothing in it.",
+    "zh": "里面什么都没有。",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Toppings",
+    "zh": "配料",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Colour",
+    "zh": "颜色",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "More",
+    "zh": "更多",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Let go",
+    "zh": "松开",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Put out",
+    "zh": "熄灭",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "How it's held",
+    "zh": "拿法",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Light {0}",
+    "zh": "点燃{0}",
+    "holes": [
+      "RpName(one.P.Type).ToLowerInvariant()"
+    ],
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Light one",
+    "zh": "点一支",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Nothing here to light.",
+    "zh": "这里没有可点燃的东西。",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Hold a glass in your other hand.",
+    "zh": "另一只手要拿着杯子。",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Light",
+    "zh": "点燃",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "To lips",
+    "zh": "叼在嘴上",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "There's one in your lips already.",
+    "zh": "你嘴上已经叼着一支了。",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Take out",
+    "zh": "从嘴上拿下",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Both hands are full.",
+    "zh": "两只手都拿着东西。",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Offer",
+    "zh": "递出",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Put away",
+    "zh": "收起",
+    "where": [
+      "BubbleFill | new:"
+    ]
+  },
+  {
+    "en": "Pour it in",
+    "zh": "倒进去",
+    "where": [
+      "BubbleTogether | new:"
+    ]
+  },
+  {
+    "en": "Light it",
+    "zh": "点燃",
+    "where": [
+      "BubbleTogether | new:"
+    ]
+  },
+  {
+    "en": "Stop",
+    "zh": "停止",
+    "where": [
+      "BubbleFrame | tuple"
+    ]
+  },
+  {
+    "en": "Click: stop",
+    "zh": "点击：停止",
+    "where": [
+      "BubbleFrame | tuple"
+    ]
+  },
+  {
+    "en": "{0}  (hold)",
+    "zh": "{0}（长按）",
+    "holes": [
+      "button.Name"
+    ],
+    "where": [
+      "BubbleRound | tuple",
+      "BubbleBetween | tuple"
+    ]
+  },
+  {
+    "en": "Any colour",
+    "zh": "任意颜色",
+    "where": [
+      "BubbleRound | tuple"
+    ]
+  },
+  {
+    "en": "Give to {0}",
+    "zh": "递给 {0}",
+    "holes": [
+      "them.Name"
+    ],
+    "where": [
+      "BubbleGives | call:One"
+    ]
+  },
+  {
+    "en": "Enough",
+    "zh": "够了",
+    "where": [
+      "BubbleGives | call:One"
+    ]
+  },
+  {
+    "en": "Your other hand has to be free: it pours.",
+    "zh": "另一只手要空着，用来倒。",
+    "where": [
+      "BubbleMake | set:rpSaid"
+    ]
+  }
+]

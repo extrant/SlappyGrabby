@@ -1,0 +1,128 @@
+[
+  {
+    "en": "Lightless",
+    "zh": null,
+    "where": [
+      "SyncPlugins | tuple"
+    ]
+  },
+  {
+    "en": "LightlessSync.GetHandledAddresses",
+    "zh": null,
+    "where": [
+      "SyncPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Snowcloak",
+    "zh": null,
+    "where": [
+      "SyncPlugins | tuple"
+    ]
+  },
+  {
+    "en": "Snowcloak.GetHandledAddresses",
+    "zh": null,
+    "where": [
+      "SyncPlugins | tuple"
+    ]
+  },
+  {
+    "en": "MareSynchronos.GetHandledAddresses",
+    "zh": null,
+    "where": [
+      "SyncPlugins | tuple"
+    ]
+  },
+  {
+    "en": "MareSempiterne.GetHandledAddresses",
+    "zh": null,
+    "where": [
+      "SyncPlugins | tuple"
+    ]
+  },
+  {
+    "en": "PlayerSync.GetHandledAddresses",
+    "zh": null,
+    "where": [
+      "SyncPlugins | tuple"
+    ]
+  },
+  {
+    "en": "someone",
+    "zh": "某人",
+    "where": [
+      "AddAuto | call:audio.AutoNames.GetValueOrDefault"
+    ]
+  },
+  {
+    "en": "Visible",
+    "zh": "可见",
+    "where": [
+      "DrawPairLists | call:PairHeader"
+    ]
+  },
+  {
+    "en": "No visible pairs",
+    "zh": "没有可见的配对玩家",
+    "where": [
+      "DrawPairLists | call:EmptyPairList"
+    ]
+  },
+  {
+    "en": "No matching pairs",
+    "zh": "没有匹配的配对玩家",
+    "where": [
+      "DrawPairLists | call:EmptyPairList"
+    ]
+  },
+  {
+    "en": "Direct Pairs",
+    "zh": "直接配对",
+    "where": [
+      "DrawPairLists | call:PairHeader"
+    ]
+  },
+  {
+    "en": "No direct pairs",
+    "zh": "没有直接配对的玩家",
+    "where": [
+      "DrawPairLists | call:EmptyPairList"
+    ]
+  },
+  {
+    "en": "Configured Auto-Pairs",
+    "zh": "已设置的自动配对",
+    "where": [
+      "DrawPairLists | call:PairHeader"
+    ]
+  },
+  {
+    "en": "No configured pairs",
+    "zh": "没有已设置的配对玩家",
+    "where": [
+      "DrawPairLists | call:EmptyPairList"
+    ]
+  },
+  {
+    "en": "Target player",
+    "zh": "选中该玩家",
+    "where": [
+      "DrawPairRows | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Resume sync",
+    "zh": "恢复同步",
+    "where": [
+      "DrawPairRows | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Pause sync",
+    "zh": "暂停同步",
+    "where": [
+      "DrawPairRows | call:PluginTip.Action"
+    ]
+  }
+]

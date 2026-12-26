@@ -1,0 +1,149 @@
+[
+  {
+    "en": "Slappy & Grabby - Performance###GrabbySlappyPerf",
+    "zh": "Slappy & Grabby - 性能###GrabbySlappyPerf",
+    "where": [
+      "PerfWindowView.ctor | new:base"
+    ]
+  },
+  {
+    "en": "performance window",
+    "zh": null,
+    "where": [
+      "Draw | call:plugin.Time"
+    ]
+  },
+  {
+    "en": "{0} fps   usual frame {1} ms   worst {2} ms   this plugin {3} ms ({4}%)   garbage {5} KB a frame",
+    "zh": "{0} fps   平均帧 {1} ms   最差 {2} ms   本插件 {3} ms（{4}%）   每帧垃圾 {5} KB",
+    "holes": [
+      "(sum > 0 ? n * 1000 / sum : 0):0",
+      "plugin.perfTypical:0.0",
+      "worst:0.0",
+      "ours / n:0.00",
+      "(sum > 0 ? ours / sum * 100 : 0):0",
+      "kb / n:0.0"
+    ],
+    "where": [
+      "Draw | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "this plugin",
+    "zh": "本插件",
+    "where": [
+      "Draw | call:Key"
+    ]
+  },
+  {
+    "en": "everything else",
+    "zh": "其他全部",
+    "where": [
+      "Draw | call:Key"
+    ]
+  },
+  {
+    "en": "spike: ours",
+    "zh": "卡顿：本插件",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "our first use",
+    "zh": "本插件首次使用",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "garbage",
+    "zh": "垃圾回收",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "other plugin's first use",
+    "zh": "其他插件首次使用",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "waiting",
+    "zh": "等待",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "game / others",
+    "zh": "游戏 / 其他",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "No spikes yet.",
+    "zh": "暂无卡顿。",
+    "where": [
+      "Draw | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "The last spikes:",
+    "zh": "最近的卡顿：",
+    "where": [
+      "Draw | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "{0} s ago  {1} ms (usual {2})  {3}",
+    "zh": "{0} 秒前  {1} ms（通常 {2}）  {3}",
+    "holes": [
+      "now - f.At,5:0",
+      "f.Ms:0.0",
+      "f.Typical:0.0",
+      "PerfCauseSay(f.Cause)"
+    ],
+    "where": [
+      "Draw | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "Guided test",
+    "zh": "引导测试",
+    "where": [
+      "Draw | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Says on the screen what to do, part by part. About 3 minutes.",
+    "zh": "屏幕上会逐步提示该做什么，约 3 分钟。",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Record",
+    "zh": "记录",
+    "where": [
+      "Draw | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Stop and save",
+    "zh": "停止并保存",
+    "where": [
+      "Draw | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Open folder",
+    "zh": "打开文件夹",
+    "where": [
+      "Draw | call:ImGui.Button"
+    ]
+  }
+]

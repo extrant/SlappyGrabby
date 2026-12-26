@@ -1,0 +1,68 @@
+[
+  {
+    "en": "[Slappy & Grabby] face capture: couldn't open the file - {0}",
+    "zh": "[Slappy & Grabby] 表情采集：无法打开文件，{0}",
+    "holes": [
+      "e.Message"
+    ],
+    "where": [
+      "FaceCaptureStart | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] face capture on: pick the faces one after another - each is written down under its name. Your idle face is off meanwhile. Close the window: stop.",
+    "zh": "[Slappy & Grabby] 表情采集已开启：请逐个选择表情，每个都会按名称记录。期间待机表情关闭。关闭窗口即停止。",
+    "where": [
+      "FaceCaptureStart | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] face capture off: {0} expression{1} written to face_capture.jsonl in the plugin's folder.",
+    "zh": "[Slappy & Grabby] 表情采集已关闭：{0} 个表情已写入插件文件夹中的 face_capture.jsonl。",
+    "holes": [
+      "count",
+      "(count == 1 ? \"\" : \"s\")"
+    ],
+    "where": [
+      "FaceCaptureStop | call:Say"
+    ]
+  },
+  {
+    "en": "s",
+    "zh": null,
+    "where": [
+      "FaceCaptureStop | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] face capture #{0}: {1}",
+    "zh": "[Slappy & Grabby] 表情采集 #{0}：{1}",
+    "holes": [
+      "faceCaptureCount",
+      "name"
+    ],
+    "where": [
+      "FaceCaptureBegin | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] face capture: {0} - no frames (a DPS or idle face was on you)",
+    "zh": "[Slappy & Grabby] 表情采集：{0}，没有采集到帧（当时你正使用 DPS 表情或待机表情）",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "FaceCaptureEnd | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] face capture: writing failed - {0}",
+    "zh": "[Slappy & Grabby] 表情采集：写入失败，{0}",
+    "holes": [
+      "e.Message"
+    ],
+    "where": [
+      "FaceCaptureWrite | call:Say"
+    ]
+  }
+]

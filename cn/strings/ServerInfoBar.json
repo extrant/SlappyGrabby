@@ -1,0 +1,51 @@
+[
+  {
+    "en": "Slappy & Grabby",
+    "zh": null,
+    "where": [
+      "UpdateServerInfoBar | call:DtrBar.Get"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby: turned off",
+    "zh": "Slappy & Grabby：已关闭",
+    "where": [
+      "UpdateServerInfoBar | set:tip"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby: sync is off",
+    "zh": "Slappy & Grabby：同步已关闭",
+    "where": [
+      "UpdateServerInfoBar | set:tip"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby: not connected ({0})",
+    "zh": "Slappy & Grabby：未连接（{0}）",
+    "holes": [
+      "sync?.Status ?? \"waiting\""
+    ],
+    "where": [
+      "UpdateServerInfoBar | set:tip"
+    ]
+  },
+  {
+    "en": "waiting",
+    "zh": "等待中",
+    "where": [
+      "UpdateServerInfoBar | hole"
+    ]
+  },
+  {
+    "en": "Slappy & Grabby: {0} paired near you{1}",
+    "zh": "Slappy & Grabby：附近有 {0} 名配对玩家{1}",
+    "holes": [
+      "near",
+      "players"
+    ],
+    "where": [
+      "UpdateServerInfoBar | set:tip"
+    ]
+  }
+]

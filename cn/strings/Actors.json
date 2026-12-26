@@ -1,0 +1,633 @@
+[
+  {
+    "en": "Slappy Actor",
+    "zh": null,
+    "where": [
+      "ActorNames | set:ActorNames"
+    ]
+  },
+  {
+    "en": "Slappy Doll",
+    "zh": null,
+    "where": [
+      "ActorNames | set:ActorNames"
+    ]
+  },
+  {
+    "en": "Slappy Muse",
+    "zh": null,
+    "where": [
+      "ActorNames | set:ActorNames"
+    ]
+  },
+  {
+    "en": "Slappy Mate",
+    "zh": null,
+    "where": [
+      "ActorNames | set:ActorNames"
+    ]
+  },
+  {
+    "en": "Slappy Friend",
+    "zh": null,
+    "where": [
+      "ActorNames | set:ActorNames"
+    ]
+  },
+  {
+    "en": "Slappy Guest",
+    "zh": null,
+    "where": [
+      "ActorNames | set:ActorNames"
+    ]
+  },
+  {
+    "en": "Clone of you",
+    "zh": "你的分身",
+    "where": [
+      "ActorsChanged | set:name",
+      "LookOfYou | set:Description"
+    ]
+  },
+  {
+    "en": "Actor",
+    "zh": "召唤角色",
+    "where": [
+      "ActorsChanged | set:name"
+    ]
+  },
+  {
+    "en": "No character.",
+    "zh": "没有角色。",
+    "where": [
+      "ActorSpawn | set:actorSaid"
+    ]
+  },
+  {
+    "en": "{0} actors at most.",
+    "zh": "最多 {0} 个召唤角色。",
+    "holes": [
+      "ActorsMost"
+    ],
+    "where": [
+      "ActorSpawn | set:actorSaid"
+    ]
+  },
+  {
+    "en": "The game has no room for one right now.",
+    "zh": "游戏现在没有空位再放一个。",
+    "where": [
+      "ActorSpawn | set:actorSaid"
+    ]
+  },
+  {
+    "en": "No free slot for an actor.",
+    "zh": "没有空位放召唤角色。",
+    "where": [
+      "ActorSpawn | set:actorSaid"
+    ]
+  },
+  {
+    "en": "The game made no character.",
+    "zh": "游戏没能创建角色。",
+    "where": [
+      "ActorSpawn | set:actorSaid"
+    ]
+  },
+  {
+    "en": "A clone of you - it follows your look (Penumbra didn't say what you're drawn with).",
+    "zh": "你的分身，外观会跟着你变（Penumbra 没有给出你当前所用的文件）。",
+    "where": [
+      "SpawnActorClone | set:linked.Note"
+    ]
+  },
+  {
+    "en": "Penumbra didn't say what you're drawn with - left as it is.",
+    "zh": "Penumbra 没有给出你当前所用的文件，外观保持不变。",
+    "where": [
+      "ActorLookRenew | set:actor.Note"
+    ]
+  },
+  {
+    "en": "That file isn't there.",
+    "zh": "找不到这个文件。",
+    "where": [
+      "SpawnActorFromFile | set:actorSaid"
+    ]
+  },
+  {
+    "en": "Reading the file...",
+    "zh": "正在读取文件…",
+    "where": [
+      "SpawnActorFromFile | set:actor.Note"
+    ]
+  },
+  {
+    "en": "T{0} R{1} K{2}/{3}",
+    "zh": null,
+    "holes": [
+      "flagsWere:X2",
+      "(int)obj->RenderFlags:X",
+      "(int)obj->ObjectKind",
+      "obj->SubKind"
+    ],
+    "where": [
+      "UpdateActors | set:a.GameSays"
+    ]
+  },
+  {
+    "en": "No animation of yours to copy.",
+    "zh": "你当前没有可复制的动画。",
+    "where": [
+      "ActorCopyAnim | set:actor.Note"
+    ]
+  },
+  {
+    "en": "it couldn't be read",
+    "zh": "无法读取",
+    "where": [
+      "UpdateActorLook | set:why"
+    ]
+  },
+  {
+    "en": "That file couldn't be read: {0}",
+    "zh": "无法读取该文件：{0}",
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "UpdateActorLook | set:actor.Note"
+    ]
+  },
+  {
+    "en": "Couldn't set it up for a look of its own - shown as you.",
+    "zh": "无法为它设置独立外观，按你的样子显示。",
+    "where": [
+      "UpdateActorLook | set:actor.Note"
+    ]
+  },
+  {
+    "en": "Penumbra didn't take its mods ({0}/{1}).",
+    "zh": "Penumbra 没有接受它的模组（{0}/{1}）。",
+    "holes": [
+      "added",
+      "assigned"
+    ],
+    "where": [
+      "UpdateActorLook | set:actor.Note"
+    ]
+  },
+  {
+    "en": "Penumbra isn't there - shown without the file's mods.",
+    "zh": "未检测到 Penumbra，显示时不含该文件的模组。",
+    "where": [
+      "UpdateActorLook | set:actor.Note"
+    ]
+  },
+  {
+    "en": "Glamourer wouldn't take its look ({0})",
+    "zh": "Glamourer 没有接受它的外观（{0}）",
+    "holes": [
+      "answer"
+    ],
+    "where": [
+      "UpdateActorLook | call:said.Add"
+    ]
+  },
+  {
+    "en": "Glamourer isn't there",
+    "zh": "未检测到 Glamourer",
+    "where": [
+      "UpdateActorLook | call:said.Add"
+    ]
+  },
+  {
+    "en": "Customize+ took it for you - its sizes left off",
+    "zh": "Customize+ 把它当成了你，未套用它的体型数据",
+    "where": [
+      "UpdateActorLook | call:said.Add"
+    ]
+  },
+  {
+    "en": "Actors",
+    "zh": "召唤角色",
+    "where": [
+      "DrawActorDrawer | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "CONTROLLING ACTOR!",
+    "zh": "正在操控角色！",
+    "where": [
+      "DrawActorDrawer | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Characters beside you, on your screen only.\nGrab one, hold its hand, leash or carry it - it walks along with you.",
+    "zh": "在你身边的角色，只在你的画面中显示。\n可以抓握、牵手、系上牵绳或抱起，它会跟着你走。",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Spawn actor##actor",
+    "zh": "召唤新角色##actor",
+    "where": [
+      "DrawActorDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "A clone of you",
+    "zh": "你的分身",
+    "where": [
+      "DrawActorDrawer | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "From an MCDF file...",
+    "zh": "从 MCDF 文件…",
+    "where": [
+      "DrawActorDrawer | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Pick an MCDF file",
+    "zh": "选择 MCDF 文件",
+    "where": [
+      "DrawActorDrawer | call:actorFiles.OpenFileDialog"
+    ]
+  },
+  {
+    "en": "MCDF{{.mcdf}}",
+    "zh": null,
+    "where": [
+      "DrawActorDrawer | call:actorFiles.OpenFileDialog"
+    ]
+  },
+  {
+    "en": "Use this actor for poses, grabs, kisses and settings.",
+    "zh": "用这个角色摆姿势、抓握、亲吻和调整设置。",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Return to yourself",
+    "zh": "切换回自己",
+    "where": [
+      "DrawActorDrawer | tuple"
+    ]
+  },
+  {
+    "en": "Pose as this actor",
+    "zh": "以这个角色摆姿势",
+    "where": [
+      "DrawActorDrawer | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawActorDrawer | tuple"
+    ]
+  },
+  {
+    "en": "x##actorgoneg{0}",
+    "zh": null,
+    "holes": [
+      "address"
+    ],
+    "where": [
+      "DrawActorDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "{0} (reading...)",
+    "zh": "{0}（读取中…）",
+    "holes": [
+      "a.Label"
+    ],
+    "where": [
+      "DrawActorDrawer | set:label"
+    ]
+  },
+  {
+    "en": "Settings appear below.",
+    "zh": "设置显示在下方。",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Settings appear below. The game won't target this actor ({0}).",
+    "zh": "设置显示在下方。游戏无法选中这个角色（{0}）。",
+    "holes": [
+      "a.GameSays"
+    ],
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Release actor",
+    "zh": "取消选择角色",
+    "where": [
+      "DrawActorDrawer | tuple"
+    ]
+  },
+  {
+    "en": "Select and target",
+    "zh": "选择并设为目标",
+    "where": [
+      "DrawActorDrawer | tuple"
+    ]
+  },
+  {
+    "en": "Select actor",
+    "zh": "选择角色",
+    "where": [
+      "DrawActorDrawer | tuple"
+    ]
+  },
+  {
+    "en": "x##actorgone{0}",
+    "zh": null,
+    "holes": [
+      "a.Address"
+    ],
+    "where": [
+      "DrawActorDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Free Anim##actor",
+    "zh": "解除动画##actor",
+    "where": [
+      "DrawActorDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Set Anim##actor",
+    "zh": "固定动画##actor",
+    "where": [
+      "DrawActorDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Select an actor above first.",
+    "zh": "请先在上方选择一个角色。",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Restore original animation",
+    "zh": "恢复原来的动画",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Keep actor in your current animation",
+    "zh": "让角色保持你当前的动画",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Untarget you##actor",
+    "zh": "不再看你##actor",
+    "where": [
+      "DrawActorDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Target you##actor",
+    "zh": "看向你##actor",
+    "where": [
+      "DrawActorDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Stop tracking you",
+    "zh": "不再注视你",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Follow you with head and eyes",
+    "zh": "头部和视线跟随你",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Actor Controls##actor",
+    "zh": "操控角色##actor",
+    "where": [
+      "DrawActorDrawer | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Grabs, slaps and kisses with the mouse are this actor's, not yours, while it's picked - and the\nclimax heart is its own: Cum, Aimed cum, Clean up, Push out.\nYour own hands stay as they are. On your screen only - your pairs never see it.",
+    "zh": "选中期间，鼠标的抓握、拍打和亲吻都由这个角色来做，而不是你；\n高潮爱心也归它：射精、瞄准射精、清理、排出。\n你自己的双手保持不变。只在你的画面中显示，配对玩家看不到。",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Update Look##actor",
+    "zh": "更新外观##actor",
+    "where": [
+      "DrawActorDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Your look as it is now put on this clone.\nOtherwise it stays as you were when it was made.",
+    "zh": "把你现在的外观套用到这个分身上。\n否则它会保持创建时的样子。",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Actor Offset##actoroffset",
+    "zh": "角色偏移##actoroffset",
+    "where": [
+      "DrawActorDrawer | call:ImGui.TreeNodeEx"
+    ]
+  },
+  {
+    "en": "Moves and crouches the one picked where it stands.\nHeld by the hand, leashed or carried, it goes back to none.",
+    "zh": "让选中的角色在原地移动或蹲下。\n被牵手、系着牵绳或被抱着时，偏移会归零。",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Down / up",
+    "zh": "上下",
+    "where": [
+      "DrawActorDrawer | call:Row"
+    ]
+  },
+  {
+    "en": "Back / forward",
+    "zh": "前后",
+    "where": [
+      "DrawActorDrawer | call:Row"
+    ]
+  },
+  {
+    "en": "Left / right",
+    "zh": "左右",
+    "where": [
+      "DrawActorDrawer | call:Row"
+    ]
+  },
+  {
+    "en": "Turn",
+    "zh": "水平旋转",
+    "where": [
+      "DrawActorDrawer | call:Row"
+    ]
+  },
+  {
+    "en": "Crouch##actorcrouch",
+    "zh": "蹲下##actorcrouch",
+    "where": [
+      "DrawActorDrawer | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Return to standing",
+    "zh": "恢复站立",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "DPS Scene##actorscene",
+    "zh": "DPS 场景##actorscene",
+    "where": [
+      "DrawActorDrawer | call:ImGui.TreeNodeEx"
+    ]
+  },
+  {
+    "en": "Who gives, who receives, and where - between you and your actors.",
+    "zh": "在你和召唤角色之间，设置谁给予、谁接受以及部位。",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "You",
+    "zh": "你",
+    "where": [
+      "DrawActorDrawer | tuple"
+    ]
+  },
+  {
+    "en": "Receiver",
+    "zh": "接受方",
+    "where": [
+      "Pick | call:ImGui.CalcTextSize",
+      "DrawActorDrawer | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Giver##actorscene",
+    "zh": "给予方##actorscene",
+    "where": [
+      "DrawActorDrawer | call:Pick"
+    ]
+  },
+  {
+    "en": "Receiver##actorscene",
+    "zh": "接受方##actorscene",
+    "where": [
+      "DrawActorDrawer | call:Pick"
+    ]
+  },
+  {
+    "en": "Spot##actorscene",
+    "zh": "部位##actorscene",
+    "where": [
+      "DrawActorDrawer | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "Add##actorscene",
+    "zh": "添加##actorscene",
+    "where": [
+      "DrawActorDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "The giver's goes into the receiver's spot.\nA hand: the receiver's hand on the giver's.",
+    "zh": "给予方的阴茎进入接受方的对应部位。\n手：接受方的手放在给予方的阴茎上。",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Clear all##actorscene",
+    "zh": "全部清除##actorscene",
+    "where": [
+      "DrawActorDrawer | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Auto align##actorscene",
+    "zh": "自动对齐##actorscene",
+    "where": [
+      "DrawActorDrawer | call:UiToggle"
+    ]
+  },
+  {
+    "en": "A pussy or a butthole added: the giver is moved and turned onto it (it can't be - it's you, out of GPose: the receiver).\nThe align nudge moves it from there, in GPose.",
+    "zh": "添加小穴或后穴时，给予方会移动并转向对准（如果给予方是你且不在集体动作中，则改为移动接受方）。\n在集体动作中，可用对齐微调继续移动。",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "x##actorscenex{0}",
+    "zh": null,
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawActorDrawer | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Put the actors' panel away",
+    "zh": "收起召唤角色面板",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Actors: clones of you, or looks from MCDF files, beside you",
+    "zh": "召唤角色：在你身边放置你的分身，或使用 MCDF 文件外观的角色",
+    "where": [
+      "DrawActorDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Description",
+    "zh": null,
+    "where": [
+      "Load | call:Text"
+    ]
+  }
+]

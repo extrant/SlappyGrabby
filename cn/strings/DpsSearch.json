@@ -1,0 +1,58 @@
+[
+  {
+    "en": "DPS test toy prop speed size length depth position",
+    "zh": "DPS test toy prop speed size length depth position 测试玩具 道具 速度 大小 长度 深度 位置",
+    "where": [
+      "FindDps | call:Matches"
+    ]
+  },
+  {
+    "en": "Search DPS settings...",
+    "zh": "搜索 DPS 设置…",
+    "where": [
+      "DpsSearchBox | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "Clear search",
+    "zh": "清除搜索",
+    "where": [
+      "DpsSearchBox | call:IconButton"
+    ]
+  },
+  {
+    "en": "Show all settings",
+    "zh": "显示全部设置",
+    "where": [
+      "DpsSearchBox | call:IconButton"
+    ]
+  },
+  {
+    "en": "Show modified settings",
+    "zh": "显示已修改的设置",
+    "where": [
+      "DpsSearchBox | call:IconButton"
+    ]
+  },
+  {
+    "en": "Test Toy###dpstoysettings",
+    "zh": "测试玩具###dpstoysettings",
+    "where": [
+      "DpsResults | call:SettingsWindow.DpsHazardHeader"
+    ]
+  },
+  {
+    "en": "No modified DPS settings match.",
+    "zh": "没有符合条件的已修改 DPS 设置。",
+    "where": [
+      "DpsResults | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "No matching DPS settings.",
+    "zh": "没有符合条件的 DPS 设置。",
+    "where": [
+      "DpsResults | call:ImGui.TextDisabled"
+    ]
+  }
+]

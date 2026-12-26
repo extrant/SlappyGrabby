@@ -1,0 +1,694 @@
+[
+  {
+    "en": "Brown",
+    "zh": "棕色",
+    "where": [
+      "HandleColors | tuple"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "HandleColors | tuple"
+    ]
+  },
+  {
+    "en": "Tan",
+    "zh": "棕褐色",
+    "where": [
+      "HandleColors | tuple"
+    ]
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "HandleColors | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "HandleColors | tuple"
+    ]
+  },
+  {
+    "en": "Purple",
+    "zh": "紫色",
+    "where": [
+      "HandleColors | tuple"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "HandleColors | tuple"
+    ]
+  },
+  {
+    "en": "White",
+    "zh": "白色",
+    "where": [
+      "HandleColors | tuple"
+    ]
+  },
+  {
+    "en": "Which leash?###GrabbySlappyLeashPick",
+    "zh": "选择哪条牵绳？###GrabbySlappyLeashPick",
+    "where": [
+      "LeashPickWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Type",
+    "zh": "类型",
+    "where": [
+      "DrawBody | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Metal",
+    "zh": "金属",
+    "where": [
+      "DrawBody | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Handle/Leather",
+    "zh": "握把/皮绳",
+    "where": [
+      "DrawBody | call:ImGui.TextUnformatted",
+      "DrawHands | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "Any colour",
+    "zh": "任意颜色",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Unequip",
+    "zh": "收起",
+    "where": [
+      "DrawBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Equip",
+    "zh": "拿出",
+    "where": [
+      "DrawBody | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} is off your leash.",
+    "zh": "[Slappy & Grabby] 已解下 {0} 的牵绳。",
+    "holes": [
+      "NameOf(line.Actor)"
+    ],
+    "where": [
+      "TakeLeashOff | call:Say"
+    ]
+  },
+  {
+    "en": "Balloons###GrabbySlappyBalloons",
+    "zh": "气球###GrabbySlappyBalloons",
+    "where": [
+      "LeashWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Leashes###GrabbySlappyLeashes",
+    "zh": "牵绳###GrabbySlappyLeashes",
+    "where": [
+      "LeashWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "GPose",
+    "zh": "集体动作",
+    "where": [
+      "DrawPose | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Two characters are needed in GPose.",
+    "zh": "集体动作中需要有两名角色。",
+    "where": [
+      "DrawPose | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Target them in GPose.",
+    "zh": "在集体动作中选中对方。",
+    "where": [
+      "Pick | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Leasher##poseleash",
+    "zh": "牵绳方##poseleash",
+    "where": [
+      "DrawPose | call:Pick"
+    ]
+  },
+  {
+    "en": "Leashed##poseleash",
+    "zh": "被牵方##poseleash",
+    "where": [
+      "DrawPose | call:Pick"
+    ]
+  },
+  {
+    "en": "Left hand##poseleash",
+    "zh": "左手##poseleash",
+    "where": [
+      "DrawPose | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Right hand##poseleash",
+    "zh": "右手##poseleash",
+    "where": [
+      "DrawPose | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Type##poseleash",
+    "zh": "类型##poseleash",
+    "where": [
+      "DrawPose | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "Look##poseleash",
+    "zh": "外观##poseleash",
+    "where": [
+      "DrawPose | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "+ Add Leash##poseleash",
+    "zh": "+ 添加牵绳##poseleash",
+    "where": [
+      "DrawPose | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "A leash from the leasher's hand to the leashed one. Between the same two again: that one changed to this.",
+    "zh": "从牵绳方的手连到被牵方的牵绳。对同样两人再次添加，则把原来那条改成现在的设置。",
+    "where": [
+      "DrawPose | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Chain Length",
+    "zh": "锁链长度",
+    "where": [
+      "DrawPose | call:ImGui.SliderInt",
+      "DrawBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "How much of the chain hangs between them - the rest is taken up into the hand.",
+    "zh": "两人之间垂着的锁链长度，其余部分收在手里。",
+    "where": [
+      "DrawPose | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Chain Scale",
+    "zh": "锁链缩放",
+    "where": [
+      "DrawPose | call:ImGui.SliderInt",
+      "DrawBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Keeps off the body",
+    "zh": "与身体的间隔",
+    "where": [
+      "DrawPose | call:ImGui.SliderInt",
+      "DrawBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "%d cm",
+    "zh": null,
+    "where": [
+      "DrawPose | call:ImGui.SliderInt",
+      "DrawBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "x##poseleashx{0}",
+    "zh": null,
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawPose | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Left",
+    "zh": "左",
+    "where": [
+      "DrawPose | hole"
+    ]
+  },
+  {
+    "en": "Right",
+    "zh": "右",
+    "where": [
+      "DrawPose | hole"
+    ]
+  },
+  {
+    "en": "Switch hands",
+    "zh": "换手",
+    "where": [
+      "DrawPose | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Clip back##poseleashclip{0}",
+    "zh": "扣环复位##poseleashclip{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawPose | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "The clip's on a spot you picked - this puts it back where it goes.",
+    "zh": "扣环现在位于你选的位置，点此放回原位。",
+    "where": [
+      "DrawPose | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Ctrl + click / drag on the leashed one: where it's clipped on.\nCtrl + the mouse wheel: the clip out of their skin / in closer.",
+    "zh": "在被牵方身上 Ctrl + 点击 / 拖动：选择扣环的位置。\nCtrl + 鼠标滚轮：让扣环离皮肤更远 / 更近。",
+    "where": [
+      "DrawPose | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "No balloons in GPose.",
+    "zh": "集体动作中不能使用气球。",
+    "where": [
+      "DrawBody | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Pulled behind",
+    "zh": "牵在身后",
+    "where": [
+      "DrawBody | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Walked in front",
+    "zh": "走在前面",
+    "where": [
+      "DrawBody | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Free Mode",
+    "zh": "自由模式",
+    "where": [
+      "DrawBody | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Nobody's walked along, pulled or slowed down - you both move as you like.",
+    "zh": "不会带着、拉着任何人走，也不会减速，双方都可以随意移动。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "How much of the chain hangs between you - the rest is taken up into your hand.\nOne leash alone: the mouse wheel over them below.",
+    "zh": "你们之间垂着的锁链长度，其余部分收在你手里。\n只调一条牵绳：在下方对方的名字上滚动鼠标滚轮。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "How much of the chain hangs between you - the rest is taken up into your hand - and they walk that much closer.\nOne leash alone: the mouse wheel over them below.",
+    "zh": "你们之间垂着的锁链长度，其余部分收在你手里，对方也会相应走得更近。\n只调一条牵绳：在下方对方的名字上滚动鼠标滚轮。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "The chain's links bigger or smaller, on top of the size they already have (the handle stays as it is).\nBigger links make the same chain longer.",
+    "zh": "在原有尺寸的基础上放大或缩小链环（握把不变）。\n链环越大，同一条锁链就越长。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "How far the chain keeps away from their chest and belly, so it doesn't hang into them.",
+    "zh": "锁链与对方胸部和腹部保持的距离，避免垂进身体里。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "How far from you",
+    "zh": "与你的距离",
+    "where": [
+      "DrawBody | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "All their spots nearer to you (100%: as set up).",
+    "zh": "让所有位置都离你更近（100%：原始设置）。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Yank on click",
+    "zh": "点击拽绳",
+    "where": [
+      "DrawBody | call:UiToggle",
+      "DrawBalloonSettings | call:UiToggle"
+    ]
+  },
+  {
+    "en": "When enabled, clicking the player or their name yanks the leash. When disabled, clicking the player grabs or slaps.",
+    "zh": "开启时，点击玩家或其名字会拽绳。关闭时，点击玩家则是抓握或拍打。",
+    "where": [
+      "DrawBody | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Open yank menu on name",
+    "zh": "在名字上打开拽绳菜单",
+    "where": [
+      "DrawBody | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DrawBody | tuple",
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Left hand",
+    "zh": "左手",
+    "where": [
+      "DrawHands | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "Right hand",
+    "zh": "右手",
+    "where": [
+      "DrawHands | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "  (asking)",
+    "zh": "  （请求中）",
+    "where": [
+      "DrawHands | set:name"
+    ]
+  },
+  {
+    "en": "Yank",
+    "zh": "拽绳",
+    "where": [
+      "DrawHands | tuple",
+      "DrawHands | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Adjust length",
+    "zh": "调整长度",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Move or swap spots",
+    "zh": "移动或交换位置",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Drag",
+    "zh": "拖动",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Colours and release",
+    "zh": "颜色与松开",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Unclip",
+    "zh": "解下",
+    "where": [
+      "DrawHands | tuple",
+      "DrawHands | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Leash##len",
+    "zh": "牵绳长度##len",
+    "where": [
+      "DrawHands | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Adjust how far out the clip sits.",
+    "zh": "调整扣环向外的距离。",
+    "where": [
+      "DrawHands | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Adjust over player",
+    "zh": "在玩家身上调整",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Ctrl + Wheel",
+    "zh": "Ctrl + 滚轮",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Clip back where it goes",
+    "zh": "把扣环放回原位",
+    "where": [
+      "DrawHands | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "You selected a custom clip position.",
+    "zh": "你选择了自定义的扣环位置。",
+    "where": [
+      "DrawHands | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Pick on player",
+    "zh": "在玩家身上选取",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Ctrl + LMB",
+    "zh": "Ctrl + 左键",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Restore default here",
+    "zh": "在此恢复默认",
+    "where": [
+      "DrawHands | tuple"
+    ]
+  },
+  {
+    "en": "Leash: {0}",
+    "zh": "牵绳：{0}",
+    "holes": [
+      "LeashSkinName(line.Skin)"
+    ],
+    "where": [
+      "DrawHands | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "Type: {0}",
+    "zh": "类型：{0}",
+    "holes": [
+      "LeashTypeName(line.Skin)"
+    ],
+    "where": [
+      "DrawHands | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "Let go",
+    "zh": "松开",
+    "where": [
+      "DrawHands | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "x##off{0}{1}",
+    "zh": null,
+    "holes": [
+      "side",
+      "slot"
+    ],
+    "where": [
+      "DrawHands | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Let go of {0} - off they float",
+    "zh": "松开 {0}，让对方飘走",
+    "holes": [
+      "plugin.NameOf(line.Actor)"
+    ],
+    "where": [
+      "DrawHands | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Unleash {0}",
+    "zh": "解下 {0} 的牵绳",
+    "holes": [
+      "plugin.NameOf(line.Actor)"
+    ],
+    "where": [
+      "DrawHands | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "+ Add Balloon",
+    "zh": "+ 添加气球",
+    "where": [
+      "DrawHands | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "+ Add Leash",
+    "zh": "+ 添加牵绳",
+    "where": [
+      "DrawHands | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Six is all your hands can hold.",
+    "zh": "你的双手最多只能拿六条。",
+    "where": [
+      "DrawHands | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "You've one out already - clip it on someone.",
+    "zh": "你已经拿出一条了，先给某人扣上。",
+    "where": [
+      "DrawHands | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Target someone first.",
+    "zh": "请先选中一个目标。",
+    "where": [
+      "DrawHands | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Your target made a balloon.",
+    "zh": "把你的目标变成气球。",
+    "where": [
+      "DrawHands | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Take another leash out (to clip on someone).",
+    "zh": "再拿出一条牵绳（用来给某人扣上）。",
+    "where": [
+      "DrawHands | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Rope scale",
+    "zh": "绳子缩放",
+    "where": [
+      "DrawBalloonSettings | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "The string thicker or thinner.",
+    "zh": "让细绳更粗或更细。",
+    "where": [
+      "DrawBalloonSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Yank via balloon or name",
+    "zh": "通过气球或名字拽绳",
+    "where": [
+      "DrawBalloonSettings | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "balloon",
+    "zh": "气球",
+    "where": [
+      "DrawTakenElsewhere | hole"
+    ]
+  },
+  {
+    "en": "leash",
+    "zh": "牵绳",
+    "where": [
+      "DrawTakenElsewhere | hole"
+    ]
+  }
+]

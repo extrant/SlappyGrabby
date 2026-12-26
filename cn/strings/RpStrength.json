@@ -1,0 +1,37 @@
+[
+  {
+    "en": "No alcohol",
+    "zh": "无酒精",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Light",
+    "zh": "低度",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Medium",
+    "zh": "中度",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Strong",
+    "zh": "高度",
+    "where": [
+      "Name | switch"
+    ]
+  },
+  {
+    "en": "Very strong",
+    "zh": "极烈",
+    "where": [
+      "Name | switch"
+    ]
+  }
+]

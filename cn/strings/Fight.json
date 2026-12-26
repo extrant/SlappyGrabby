@@ -1,0 +1,247 @@
+[
+  {
+    "en": "Punch",
+    "zh": "出拳",
+    "where": [
+      "FightMoves | tuple"
+    ]
+  },
+  {
+    "en": "Kick",
+    "zh": "踢击",
+    "where": [
+      "FightMoves | tuple"
+    ]
+  },
+  {
+    "en": "Heavy Punch",
+    "zh": "重拳",
+    "where": [
+      "FightMoves | tuple"
+    ]
+  },
+  {
+    "en": "Heavy Kick",
+    "zh": "重踢",
+    "where": [
+      "FightMoves | tuple"
+    ]
+  },
+  {
+    "en": "F",
+    "zh": null,
+    "where": [
+      "FightKeyNames | set:FightKeyNames"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] you're knocked out - get up first.",
+    "zh": "[Slappy & Grabby] 你已被击倒，请先起身。",
+    "where": [
+      "FightCommand | call:Say"
+    ]
+  },
+  {
+    "en": "you left the fight.",
+    "zh": "你退出了打架。",
+    "where": [
+      "FightCommand | call:FightEnd"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] you aren't in a fight.",
+    "zh": "[Slappy & Grabby] 你没有在打架。",
+    "where": [
+      "FightCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] no fights in a duty, PvP, combat or GPose.",
+    "zh": "[Slappy & Grabby] 副本、PvP、战斗或集体动作中不能打架。",
+    "where": [
+      "FightCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] target the pair to fight first.",
+    "zh": "[Slappy & Grabby] 请先选中要打架的配对玩家。",
+    "where": [
+      "FightCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] that isn't a player - only your pairs can be invited to a fight.",
+    "zh": "[Slappy & Grabby] 那不是玩家，只能邀请你的配对玩家打架。",
+    "where": [
+      "FightCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] can't invite {0}: {1}",
+    "zh": "[Slappy & Grabby] 无法邀请{0}：{1}",
+    "holes": [
+      "NameOf(who)",
+      "why"
+    ],
+    "where": [
+      "FightCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} is in your fight already.",
+    "zh": "[Slappy & Grabby] {0}已经在和你打架了。",
+    "holes": [
+      "NameOf(who)"
+    ],
+    "where": [
+      "FightCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] the fight is full.",
+    "zh": "[Slappy & Grabby] 打架人数已满。",
+    "where": [
+      "FightCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] invited {0} to {1} fight.",
+    "zh": "[Slappy & Grabby] 已邀请{0}加入{1}打架。",
+    "holes": [
+      "NameOf(who)",
+      "(fightGroup.Count > 0 ? \"the\" : \"a\")"
+    ],
+    "where": [
+      "FightCommand | call:Say"
+    ]
+  },
+  {
+    "en": "the",
+    "zh": "这场",
+    "where": [
+      "FightCommand | hole"
+    ]
+  },
+  {
+    "en": "a",
+    "zh": "一场",
+    "where": [
+      "FightCommand | hole"
+    ]
+  },
+  {
+    "en": "you aren't connected to sync (the settings' Sync section).",
+    "zh": "你没有连接同步（见设置中的“同步”部分）。",
+    "where": [
+      "PairUidHere | set:why"
+    ]
+  },
+  {
+    "en": "none of your pairs is online with you here. Both of you need the other's code added (or auto-pair on both sides), sync connected, and to be in the same place.",
+    "zh": "这里没有与你同时在线的配对玩家。双方都需要添加对方的同步码（或都开启自动配对）、连接同步，并处于同一地点。",
+    "where": [
+      "PairUidHere | set:why"
+    ]
+  },
+  {
+    "en": "sync has pairs of yours here, but not on this character. They may not have added your code, be paused, or have only just arrived - give it a few seconds.",
+    "zh": "同步中有你的配对玩家在这里，但不是这个角色。对方可能没有添加你的同步码、已暂停，或刚刚到达，请稍等几秒。",
+    "where": [
+      "PairUidHere | set:why"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}",
+    "zh": null,
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "FightEnd | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] make the test copy first (the dev window).",
+    "zh": "[Slappy & Grabby] 请先制作测试分身（在开发窗口中）。",
+    "where": [
+      "FightDummyStart | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] fighting your test copy - keys 1-5 and F, or the fight bar. /slappy fight leave ends it.",
+    "zh": "[Slappy & Grabby] 正在与你的测试分身打架：使用 1-5 和 F 键，或打架栏。输入 /slappy fight leave 结束。",
+    "where": [
+      "FightDummyStart | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your copy is knocked out! (It gets up again in a moment.)",
+    "zh": "[Slappy & Grabby] 你的分身被击倒了！（稍后会自己起身。）",
+    "where": [
+      "UpdateFightDummy | call:Say"
+    ]
+  },
+  {
+    "en": "Staggered!",
+    "zh": "硬直！",
+    "where": [
+      "UpdateFightDummy | call:FightNumber",
+      "FightTakeHit | call:FightNumber"
+    ]
+  },
+  {
+    "en": "the fight's over - not in a duty, PvP, combat or GPose.",
+    "zh": "打架结束：副本、PvP、战斗或集体动作中不能打架。",
+    "where": [
+      "UpdateFight | call:FightEnd"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} left the fight.",
+    "zh": "[Slappy & Grabby] {0}退出了打架。",
+    "holes": [
+      "NameOf(left.Owner)"
+    ],
+    "where": [
+      "UpdateFight | call:Say"
+    ]
+  },
+  {
+    "en": "you won the fight - everyone else is knocked out!",
+    "zh": "你打赢了，其他人都被击倒了！",
+    "where": [
+      "UpdateFight | call:FightEnd"
+    ]
+  },
+  {
+    "en": "the fight's over - nobody's left in it.",
+    "zh": "打架结束，已经没有其他人了。",
+    "where": [
+      "UpdateFight | call:FightEnd"
+    ]
+  },
+  {
+    "en": "you're back on your feet - the fight's over for you.",
+    "zh": "你重新站了起来，你的打架到此结束。",
+    "where": [
+      "UpdateFight | call:FightEnd"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] you're knocked out!",
+    "zh": "[Slappy & Grabby] 你被击倒了！",
+    "where": [
+      "FightTakeHit | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} is knocked out!",
+    "zh": "[Slappy & Grabby] {0}被击倒了！",
+    "holes": [
+      "NameOf(remote.Owner)"
+    ],
+    "where": [
+      "ReceiveFight | call:Say"
+    ]
+  }
+]

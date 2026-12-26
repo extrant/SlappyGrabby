@@ -1,0 +1,158 @@
+[
+  {
+    "file": "SettingsCatalog.cs",
+    "why": "搜索结果的标题直接显示页面的枚举名（英文），改用页面的显示名；搜索时中英文页面名都能搜到",
+    "find": "            internal readonly string Index = $\"{Page} {Group} {Title} {Description} {Keywords} {Tip} {Warning}\";\n            internal readonly string Heading = $\"{Page}  /  {Group}\";",
+    "replace": "            internal readonly string Index = $\"{Page} {Pages[(int)Page].Label} {Group} {Title} {Description} {Keywords} {Tip} {Warning}\";\n            internal readonly string Heading = $\"{Pages[(int)Page].Label}  /  {Group}\";"
+  },
+  {
+    "file": "PairSettingsMenu.cs",
+    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
+    "find": "\"Hands\" =>",
+    "replace": "\"Hands\" or \"牵手\" =>"
+  },
+  {
+    "file": "PairSettingsMenu.cs",
+    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
+    "find": "\"Leash\" =>",
+    "replace": "\"Leash\" or \"牵绳\" =>"
+  },
+  {
+    "file": "PairSettingsMenu.cs",
+    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
+    "find": "\"Carry\" =>",
+    "replace": "\"Carry\" or \"抱起\" =>"
+  },
+  {
+    "file": "PairSettingsMenu.cs",
+    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
+    "find": "\"Kiss\" =>",
+    "replace": "\"Kiss\" or \"亲吻\" =>"
+  },
+  {
+    "file": "PairSettingsMenu.cs",
+    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
+    "find": "\"Undress\" =>",
+    "replace": "\"Undress\" or \"脱衣\" =>"
+  },
+  {
+    "file": "PairSettingsMenu.cs",
+    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
+    "find": "\"Pair Emotes\" =>",
+    "replace": "\"Pair Emotes\" or \"PairEmotes\" or \"双人动作\" =>"
+  },
+  {
+    "file": "PairSettingsMenu.cs",
+    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
+    "find": "\"Animation Sync\" =>",
+    "replace": "\"Animation Sync\" or \"AnimSync\" or \"动画同步\" =>"
+  },
+  {
+    "file": "PairSettingsMenu.cs",
+    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
+    "find": "\"Touch\" =>",
+    "replace": "\"Touch\" or \"触碰\" =>"
+  },
+  {
+    "file": "IpcFields.cs",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
+    "find": "            var name = JiggleNames[part];",
+    "replace": "            var name = JiggleNames[part];\n            var key = \"Breasts Butt Thighs Belly\".Split(' ')[part];"
+  },
+  {
+    "file": "IpcFields.cs",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
+    "find": "$\"jiggle{name}\",",
+    "replace": "$\"jiggle{key}\","
+  },
+  {
+    "file": "IpcFields.cs",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
+    "find": "$\"jiggle{name}Strength\"",
+    "replace": "$\"jiggle{key}Strength\""
+  },
+  {
+    "file": "IpcFields.cs",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
+    "find": "$\"jiggle{name}Style\"",
+    "replace": "$\"jiggle{key}Style\""
+  },
+  {
+    "file": "IpcFields.cs",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
+    "find": "            var slot = System.Numerics.BitOperations.TrailingZeroCount(bit);\n            list.Add(IpcFlag<Settings>(group, $\"dangle{name}\",",
+    "replace": "            var slot = System.Numerics.BitOperations.TrailingZeroCount(bit);\n            var key = (bit switch { LooseHead => nameof(LooseHead), LooseTorso => nameof(LooseTorso), LooseHips => nameof(LooseHips), LooseArms => nameof(LooseArms), LooseHands => nameof(LooseHands), LooseFingers => nameof(LooseFingers), LooseLegs => nameof(LooseLegs), LooseFeet => nameof(LooseFeet), LooseTail => nameof(LooseTail), _ => nameof(LoosePenis) })[\"Loose\".Length..];\n            list.Add(IpcFlag<Settings>(group, $\"dangle{key}\","
+  },
+  {
+    "file": "IpcFields.cs",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
+    "find": "$\"dangle{name}Strength\"",
+    "replace": "$\"dangle{key}Strength\""
+  },
+  {
+    "file": "IpcFields.cs",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
+    "find": "$\"dangle{name}Left\"",
+    "replace": "$\"dangle{key}Left\""
+  },
+  {
+    "file": "IpcFields.cs",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
+    "find": "$\"dangle{name}Right\"",
+    "replace": "$\"dangle{key}Right\""
+  },
+  {
+    "file": "IpcFields.cs",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
+    "find": "IpcNumber<Settings>(group, Key(hand) + \"Hand\"",
+    "replace": "IpcNumber<Settings>(group, (side == 0 ? \"left\" : \"right\") + \"Hand\""
+  },
+  {
+    "file": "IpcFields.cs",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
+    "find": "IpcChoice<Settings>(group, Key(hand) + \"Hand\"",
+    "replace": "IpcChoice<Settings>(group, (side == 0 ? \"left\" : \"right\") + \"Hand\""
+  },
+  {
+    "file": "IpcGpose.cs",
+    "why": "同上：给别的插件的穴名保持英文",
+    "find": "w.WriteStringValue(DpsNames[i])",
+    "replace": "w.WriteStringValue(\"pussy butthole mouth\".Split(' ')[i])"
+  },
+  {
+    "file": "RpRecipes.cs",
+    "why": "酒单分类有几个直接显示枚举名",
+    "find": "Shelf.House => \"House specials\",",
+    "replace": "Shelf.House => \"House specials\", Shelf.Cocktails => \"鸡尾酒\", Shelf.Shots => \"子弹杯酒\", Shelf.Coffee => \"咖啡\", Shelf.Tea => \"茶\", Shelf.Milkshakes => \"奶昔\", Shelf.Sodas => \"汽水\","
+  },
+  {
+    "file": "Cages.cs",
+    "why": "国服客户端没有英文物品表，按国服译名认“皇帝的新……”系列",
+    "find": "Data.GetExcelSheet<Lumina.Excel.Sheets.Item>(Dalamud.Game.ClientLanguage.English)",
+    "replace": "Data.GetExcelSheet<Lumina.Excel.Sheets.Item>()"
+  },
+  {
+    "file": "Cages.cs",
+    "why": "国服客户端没有英文物品表，按国服译名认“皇帝的新……”系列",
+    "find": "StartsWith(\"The Emperor's New \", StringComparison.Ordinal)",
+    "replace": "StartsWith(\"皇帝的新\", StringComparison.Ordinal)"
+  },
+  {
+    "file": "PhonePoses.cs",
+    "why": "按名字找：中文名一两个字就够；手势也仍认英文名",
+    "find": "if(found == 0 && own.StartsWith(key, StringComparison.Ordinal) && key.Length >= 3)",
+    "replace": "if(found == 0 && own.StartsWith(key, StringComparison.Ordinal) && key.Length >= (key.Length > 0 && key[0] > 0x7F ? 1 : 3))"
+  },
+  {
+    "file": "PhonePoses.cs",
+    "why": "按名字找：中文名一两个字就够；手势也仍认英文名",
+    "find": "            if(own == key) { found = kind; break; }",
+    "replace": "            if(own == key || NameKey(kind.ToString()) == key) { found = kind; break; }"
+  },
+  {
+    "file": "PhonePoses.cs",
+    "why": "按名字找：中文名一两个字就够；手势也仍认英文名",
+    "find": "if(found == Gesture.None && own.StartsWith(key, StringComparison.Ordinal) && key.Length >= 3)",
+    "replace": "if(found == Gesture.None && own.StartsWith(key, StringComparison.Ordinal) && key.Length >= (key.Length > 0 && key[0] > 0x7F ? 1 : 3))"
+  }
+]

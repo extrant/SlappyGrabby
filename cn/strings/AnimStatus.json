@@ -1,0 +1,274 @@
+[
+  {
+    "en": "Animation",
+    "zh": "动画",
+    "where": [
+      "Animation | set:Animation"
+    ]
+  },
+  {
+    "en": "You asked",
+    "zh": "你的邀请",
+    "where": [
+      "Animation | set:YouAsked"
+    ]
+  },
+  {
+    "en": "playing",
+    "zh": "播放中",
+    "where": [
+      "Rows | new:"
+    ]
+  },
+  {
+    "en": "An animation",
+    "zh": "动画",
+    "where": [
+      "Rows | set:name"
+    ]
+  },
+  {
+    "en": "{0} didn't start",
+    "zh": "{0} 未能开始",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "Rows | new:"
+    ]
+  },
+  {
+    "en": "{0}: playing with {1}{2}",
+    "zh": "{0}：正在与 {1}{2} 一起播放",
+    "holes": [
+      "name",
+      "names",
+      "More(host.People - 2)"
+    ],
+    "where": [
+      "Rows | new:"
+    ]
+  },
+  {
+    "en": "looking for it in your mods",
+    "zh": "正在你的模组里查找",
+    "where": [
+      "Rows | switch"
+    ]
+  },
+  {
+    "en": "not in your mods, waiting for {0} to send it",
+    "zh": "你的模组里没有，等待 {0} 发送",
+    "holes": [
+      "names"
+    ],
+    "where": [
+      "Rows | switch"
+    ]
+  },
+  {
+    "en": "getting you into place",
+    "zh": "正在让你就位",
+    "where": [
+      "Rows | switch"
+    ]
+  },
+  {
+    "en": "you're ready, waiting for {0} to start it",
+    "zh": "你已准备好，等待 {0} 开始",
+    "holes": [
+      "names"
+    ],
+    "where": [
+      "Rows | switch"
+    ]
+  },
+  {
+    "en": "{0}: playing with {1}",
+    "zh": "{0}：正在与 {1} 一起播放",
+    "holes": [
+      "name",
+      "names"
+    ],
+    "where": [
+      "Rows | new:"
+    ]
+  },
+  {
+    "en": "{0}: {1} with {2}",
+    "zh": "{0}：与 {2} {1}",
+    "holes": [
+      "name",
+      "(held ? \"on\" : \"getting ready\")",
+      "names"
+    ],
+    "where": [
+      "Rows | new:"
+    ]
+  },
+  {
+    "en": "on",
+    "zh": "进行中",
+    "where": [
+      "Rows | hole"
+    ]
+  },
+  {
+    "en": "getting ready",
+    "zh": "准备中",
+    "where": [
+      "Rows | hole"
+    ]
+  },
+  {
+    "en": "{0}: {1} {2} ready, getting you into place",
+    "zh": "{0}：{1} 已准备好，正在让你就位",
+    "holes": [
+      "name",
+      "names",
+      "(people.Count == 1 ? \"is\" : \"are\")"
+    ],
+    "where": [
+      "Rows | new:"
+    ]
+  },
+  {
+    "en": "is",
+    "zh": null,
+    "where": [
+      "Rows | hole"
+    ]
+  },
+  {
+    "en": "are",
+    "zh": null,
+    "where": [
+      "Rows | hole"
+    ]
+  },
+  {
+    "en": "{0}: {1} of {2} said yes",
+    "zh": "{0}：{2} 人中有 {1} 人已同意",
+    "holes": [
+      "name",
+      "people.Count - unanswered",
+      "people.Count"
+    ],
+    "where": [
+      "Rows | new:"
+    ]
+  },
+  {
+    "en": "{0}: {1} of {2} ready",
+    "zh": "{0}：{2} 人中有 {1} 人已准备好",
+    "holes": [
+      "name",
+      "people.Count(p => p.Says?.Step == AnimStep.Ready)",
+      "people.Count"
+    ],
+    "where": [
+      "Rows | new:"
+    ]
+  },
+  {
+    "en": "can't answer: Plappy hasn't been seen on their side",
+    "zh": "无法回应：未检测到对方有 Plappy",
+    "where": [
+      "Theirs | tuple"
+    ]
+  },
+  {
+    "en": "hasn't answered yet",
+    "zh": "还没有回应",
+    "where": [
+      "Theirs | tuple"
+    ]
+  },
+  {
+    "en": "said yes, looking for it in their mods",
+    "zh": "已同意，正在自己的模组里查找",
+    "where": [
+      "Theirs | tuple"
+    ]
+  },
+  {
+    "en": "said yes, waiting for the file from you",
+    "zh": "已同意，等待你发送文件",
+    "where": [
+      "Theirs | tuple"
+    ]
+  },
+  {
+    "en": "is ready",
+    "zh": "已准备好",
+    "where": [
+      "Theirs | tuple"
+    ]
+  },
+  {
+    "en": "couldn't start it",
+    "zh": "未能开始",
+    "where": [
+      "Theirs | tuple"
+    ]
+  },
+  {
+    "en": "said yes, getting ready",
+    "zh": "已同意，准备中",
+    "where": [
+      "Theirs | tuple"
+    ]
+  },
+  {
+    "en": "none (sync isn't connected, so only alone)",
+    "zh": "无（同步未连接，只能独自播放）",
+    "where": [
+      "Idle | return"
+    ]
+  },
+  {
+    "en": "none (nobody near you to invite)",
+    "zh": "无（附近没有可以邀请的人）",
+    "where": [
+      "Idle | return"
+    ]
+  },
+  {
+    "en": "none (you can invite {0})",
+    "zh": "无（可以邀请 {0}）",
+    "holes": [
+      "Names(names)"
+    ],
+    "where": [
+      "Idle | return"
+    ]
+  },
+  {
+    "en": "someone",
+    "zh": "某人",
+    "where": [
+      "Names | switch"
+    ]
+  },
+  {
+    "en": "{0} and {1}",
+    "zh": "{0} 和 {1}",
+    "holes": [
+      "names[0]",
+      "names[1]"
+    ],
+    "where": [
+      "Names | switch"
+    ]
+  },
+  {
+    "en": " and {0} more",
+    "zh": " 等另外 {0} 人",
+    "holes": [
+      "count"
+    ],
+    "where": [
+      "More | return"
+    ]
+  }
+]

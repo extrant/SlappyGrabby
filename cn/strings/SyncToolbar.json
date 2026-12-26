@@ -1,0 +1,267 @@
+[
+  {
+    "en": "Permissions",
+    "zh": "权限",
+    "where": [
+      "DrawSyncToolbar | call:ImGui.CalcTextSize",
+      "DrawSyncToolbar | call:SyncTile"
+    ]
+  },
+  {
+    "en": "Pair Sounds",
+    "zh": "配对音效",
+    "where": [
+      "DrawSyncToolbar | call:ImGui.CalcTextSize",
+      "DrawSyncToolbar | call:SyncTile",
+      "DrawSyncToolbar | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Sync",
+    "zh": "同步",
+    "where": [
+      "DrawSyncToolbar | call:SyncTile",
+      "DrawSyncToolbar | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Reconnect in {0}s.",
+    "zh": "{0} 秒后可重新连接。",
+    "holes": [
+      "syncWait"
+    ],
+    "where": [
+      "DrawSyncToolbar | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Disconnecting keeps your pairs.",
+    "zh": "断开连接不会删除你的配对玩家。",
+    "where": [
+      "DrawSyncToolbar | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Disconnect",
+    "zh": "断开连接",
+    "where": [
+      "DrawSyncToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Connect",
+    "zh": "连接",
+    "where": [
+      "DrawSyncToolbar | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawSyncToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Auto-Pair",
+    "zh": "自动配对",
+    "where": [
+      "DrawSyncToolbar | call:SyncTile",
+      "DrawSyncToolbar | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Enable Sync to use Auto-Pair.",
+    "zh": "请先开启同步再使用自动配对。",
+    "where": [
+      "DrawSyncToolbar | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Enable Auto-Pair in {0}s.",
+    "zh": "{0} 秒后可开启自动配对。",
+    "holes": [
+      "autoWait"
+    ],
+    "where": [
+      "DrawSyncToolbar | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "None detected",
+    "zh": "未检测到",
+    "where": [
+      "DrawSyncToolbar | set:detected"
+    ]
+  },
+  {
+    "en": "Both players must enable Auto-Pair and share a supported sync plugin. Direct pairs are unchanged.{0}",
+    "zh": "双方都必须开启自动配对，并使用同一款受支持的同步插件。直接配对不受影响。{0}",
+    "holes": [
+      "(config.AutoPair ? $\"\\nDetected plugins: {detected}\" : \"\")"
+    ],
+    "where": [
+      "DrawSyncToolbar | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "\nDetected plugins: {0}",
+    "zh": "\n检测到的插件：{0}",
+    "holes": [
+      "detected"
+    ],
+    "where": [
+      "DrawSyncToolbar | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Disable",
+    "zh": "关闭",
+    "where": [
+      "DrawSyncToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Enable",
+    "zh": "开启",
+    "where": [
+      "DrawSyncToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Mutes all pairs for this character until you turn sound back on. Personal and group settings are kept.",
+    "zh": "将该角色的所有配对玩家静音，直到你重新开启音效。单独设置和分组设置会保留。",
+    "where": [
+      "DrawSyncToolbar | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Restore pair sounds",
+    "zh": "恢复配对音效",
+    "where": [
+      "DrawSyncToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Mute all pairs",
+    "zh": "将所有配对玩家静音",
+    "where": [
+      "DrawSyncToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Plugin sound settings",
+    "zh": "插件音效设置",
+    "where": [
+      "DrawSyncToolbar | tuple",
+      "DrawSyncToolbar | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DrawSyncToolbar | tuple"
+    ]
+  },
+  {
+    "en": "Open default permissions and requests",
+    "zh": "打开默认权限和请求设置",
+    "where": [
+      "DrawSyncToolbar | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "XXXXX-XXXXX",
+    "zh": null,
+    "where": [
+      "DrawPairEntry | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Add",
+    "zh": "添加",
+    "where": [
+      "DrawPairEntry | call:ImGui.CalcTextSize",
+      "DrawPairEntry | call:SyncAction"
+    ]
+  },
+  {
+    "en": "Your code",
+    "zh": "你的同步码",
+    "where": [
+      "DrawPairEntry | set:code"
+    ]
+  },
+  {
+    "en": "Your code will appear after connecting.",
+    "zh": "连接后会显示你的同步码。",
+    "where": [
+      "DrawPairEntry | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Copied!",
+    "zh": "已复制！",
+    "where": [
+      "DrawPairEntry | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Copy your sync code",
+    "zh": "复制你的同步码",
+    "where": [
+      "DrawPairEntry | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Other player's sync code",
+    "zh": "对方的同步码",
+    "where": [
+      "DrawPairEntry | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "Both players need to add each other.",
+    "zh": "双方都需要添加对方。",
+    "where": [
+      "DrawPairEntry | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Add pair",
+    "zh": "添加配对玩家",
+    "where": [
+      "DrawPairEntry | tuple",
+      "DrawPairEntry | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Enter",
+    "zh": null,
+    "where": [
+      "DrawPairEntry | tuple"
+    ]
+  },
+  {
+    "en": "Search pairs by name, note or code",
+    "zh": "按名字、备注或同步码搜索配对玩家",
+    "where": [
+      "DrawPairSearch | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "clearSearch",
+    "zh": null,
+    "where": [
+      "DrawPairSearch | call:PairButton"
+    ]
+  },
+  {
+    "en": "Clear search",
+    "zh": "清除搜索",
+    "where": [
+      "DrawPairSearch | call:PluginTip.Action"
+    ]
+  }
+]

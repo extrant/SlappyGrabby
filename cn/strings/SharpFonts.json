@@ -1,0 +1,27 @@
+[
+  {
+    "en": "{0} at {1} px",
+    "zh": null,
+    "holes": [
+      "(icon ? \"icons\" : \"text\")",
+      "px:0.#"
+    ],
+    "where": [
+      "Font | set:unlogged[handle]"
+    ]
+  },
+  {
+    "en": "icons",
+    "zh": null,
+    "where": [
+      "Font | hole"
+    ]
+  },
+  {
+    "en": "text",
+    "zh": null,
+    "where": [
+      "Font | hole"
+    ]
+  }
+]

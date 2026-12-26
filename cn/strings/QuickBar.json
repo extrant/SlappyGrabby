@@ -1,0 +1,155 @@
+[
+  {
+    "en": "Icon size: {0}%",
+    "zh": "图标大小：{0}%",
+    "holes": [
+      "MathF.Round(bar.Size * 100)"
+    ],
+    "where": [
+      "DrawQuickBar | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "DrawQuickBar | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "DrawQuickBar | tuple"
+    ]
+  },
+  {
+    "en": "Resize",
+    "zh": "调整大小",
+    "where": [
+      "DrawQuickBar | tuple"
+    ]
+  },
+  {
+    "en": "Ctrl + Scroll",
+    "zh": "Ctrl + 滚轮",
+    "where": [
+      "DrawQuickBar | tuple"
+    ]
+  },
+  {
+    "en": "Settings",
+    "zh": "设置",
+    "where": [
+      "DrawQuickBar | tuple",
+      "SlotTip | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DrawQuickBar | tuple",
+      "SlotTip | tuple"
+    ]
+  },
+  {
+    "en": "Slot {0}",
+    "zh": "第 {0} 格",
+    "holes": [
+      "slot + 1"
+    ],
+    "where": [
+      "SlotTip | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Or drag a button here from the main, Signs or RP Props window.",
+    "zh": "也可以从主窗口、手势窗口或 RP 道具窗口把按钮拖到这里。",
+    "where": [
+      "SlotTip | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Add",
+    "zh": "添加",
+    "where": [
+      "SlotTip | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "SlotTip | tuple"
+    ]
+  },
+  {
+    "en": "Not available right now.",
+    "zh": "现在无法使用。",
+    "where": [
+      "SlotTip | call:PluginTip.Show",
+      "SlotTip | switch"
+    ]
+  },
+  {
+    "en": "Change",
+    "zh": "更换",
+    "where": [
+      "SlotTip | tuple"
+    ]
+  },
+  {
+    "en": "{0} - Target: {1}",
+    "zh": "{0} - 目标：{1}",
+    "holes": [
+      "action.Label",
+      "target.Name.TextValue"
+    ],
+    "where": [
+      "SlotTip | set:title"
+    ]
+  },
+  {
+    "en": "Waiting for a response.",
+    "zh": "正在等待回应。",
+    "where": [
+      "SlotTip | switch"
+    ]
+  },
+  {
+    "en": "Select a target first.",
+    "zh": "先选中一个目标。",
+    "where": [
+      "SlotTip | switch"
+    ]
+  },
+  {
+    "en": "Stop",
+    "zh": "停止",
+    "where": [
+      "SlotTip | tuple"
+    ]
+  },
+  {
+    "en": "Shift + LMB",
+    "zh": "Shift + 左键",
+    "where": [
+      "SlotTip | tuple"
+    ]
+  },
+  {
+    "en": "Shift + RMB",
+    "zh": "Shift + 右键",
+    "where": [
+      "SlotTip | tuple"
+    ]
+  },
+  {
+    "en": "Keybind",
+    "zh": "键位",
+    "where": [
+      "SlotTip | tuple"
+    ]
+  }
+]

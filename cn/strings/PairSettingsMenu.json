@@ -1,0 +1,235 @@
+[
+  {
+    "en": "Pair Emotes",
+    "zh": "双人动作",
+    "where": [
+      "PairEmoteOverride | call:ImGui.TextDisabled",
+      "PairEmoteOverride | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Pair Emotes (default)",
+    "zh": "双人动作（默认）",
+    "where": [
+      "PairEmoteOverride | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Only applies to invitations from this player.",
+    "zh": "只对该玩家发来的邀请生效。",
+    "where": [
+      "PairEmoteOverride | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Set permission",
+    "zh": "设置权限",
+    "where": [
+      "PairEmoteOverride | tuple",
+      "AnimSyncOverride | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "PairEmoteOverride | tuple",
+      "AnimSyncOverride | tuple"
+    ]
+  },
+  {
+    "en": "Use default",
+    "zh": "使用默认",
+    "where": [
+      "PairEmoteOverride | tuple",
+      "AnimSyncOverride | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "PairEmoteOverride | tuple",
+      "AnimSyncOverride | tuple"
+    ]
+  },
+  {
+    "en": "Animation Sync",
+    "zh": "动画同步",
+    "where": [
+      "AnimSyncOverride | call:ImGui.TextDisabled",
+      "AnimSyncOverride | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Animation Sync (default)",
+    "zh": "动画同步（默认）",
+    "where": [
+      "AnimSyncOverride | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Partner animations this player starts with you through Plappy.{0}",
+    "zh": "该玩家通过 Plappy 与你开始的双人动画。{0}",
+    "holes": [
+      "(AnimReadyFor(key) switch { true => \"\\nThey have Plappy.\", false => \"\\nPlappy hasn't been seen on their side.\", _ => string.Empty })"
+    ],
+    "where": [
+      "AnimSyncOverride | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "\nThey have Plappy.",
+    "zh": "\n对方有 Plappy。",
+    "where": [
+      "AnimSyncOverride | switch"
+    ]
+  },
+  {
+    "en": "\nPlappy hasn't been seen on their side.",
+    "zh": "\n未检测到对方有 Plappy。",
+    "where": [
+      "AnimSyncOverride | switch"
+    ]
+  },
+  {
+    "en": "settings",
+    "zh": null,
+    "where": [
+      "PairSettingsMenu | call:PairButton"
+    ]
+  },
+  {
+    "en": "Open pair settings",
+    "zh": "打开配对设置",
+    "where": [
+      "PairSettingsMenu | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Reset to defaults",
+    "zh": "恢复默认",
+    "where": [
+      "PairSettingsMenu | set:resetLabel"
+    ]
+  },
+  {
+    "en": "Disable Undress",
+    "zh": "关闭 脱衣",
+    "where": [
+      "PairSettingsMenu | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Unpair Permanently",
+    "zh": "永久取消配对",
+    "where": [
+      "PairSettingsMenu | set:removal"
+    ]
+  },
+  {
+    "en": "Forget Settings",
+    "zh": "清除设置",
+    "where": [
+      "PairSettingsMenu | set:removal"
+    ]
+  },
+  {
+    "en": "Ctrl + LMB",
+    "zh": "Ctrl + 左键",
+    "where": [
+      "PairSettingsMenu | set:shortcut"
+    ]
+  },
+  {
+    "en": "Allow without asking",
+    "zh": "允许且不询问",
+    "where": [
+      "PairSettingsMenu | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": "牵手",
+    "where": [
+      "PairSettingsMenu | call:Toggle"
+    ]
+  },
+  {
+    "en": "Leash",
+    "zh": "牵绳",
+    "where": [
+      "PairSettingsMenu | call:Toggle"
+    ]
+  },
+  {
+    "en": "Carry",
+    "zh": "抱起",
+    "where": [
+      "PairSettingsMenu | call:Toggle"
+    ]
+  },
+  {
+    "en": "Kiss",
+    "zh": "亲吻",
+    "where": [
+      "PairSettingsMenu | call:Toggle"
+    ]
+  },
+  {
+    "en": "Undress",
+    "zh": "脱衣",
+    "where": [
+      "PairSettingsMenu | call:Toggle"
+    ]
+  },
+  {
+    "en": "DPS",
+    "zh": null,
+    "where": [
+      "PairSettingsMenu | call:Toggle"
+    ]
+  },
+  {
+    "en": "Touch",
+    "zh": "触碰",
+    "where": [
+      "PairSettingsMenu | call:Toggle"
+    ]
+  },
+  {
+    "en": "Restore default permissions and sound",
+    "zh": "恢复默认的权限和音效",
+    "where": [
+      "PairSettingsMenu | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "You will need to exchange codes again.",
+    "zh": "之后需要重新交换同步码。",
+    "where": [
+      "PairSettingsMenu | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Clear saved permissions, mute and pause for this auto-pair.",
+    "zh": "清除该自动配对玩家已保存的权限、静音和暂停设置。",
+    "where": [
+      "PairSettingsMenu | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Disable ",
+    "zh": "关闭 ",
+    "where": [
+      "Toggle | call:Row"
+    ]
+  },
+  {
+    "en": "Enable ",
+    "zh": "开启 ",
+    "where": [
+      "Toggle | call:Row"
+    ]
+  }
+]

@@ -1,0 +1,91 @@
+[
+  {
+    "en": "Speeding up",
+    "zh": "加速",
+    "where": [
+      "TestSequence | set:Name"
+    ]
+  },
+  {
+    "en": "Hard",
+    "zh": "用力",
+    "where": [
+      "TestSequence | set:Name"
+    ]
+  },
+  {
+    "en": "Faster",
+    "zh": "更快",
+    "where": [
+      "TestSequence | set:Name"
+    ]
+  },
+  {
+    "en": "About to come",
+    "zh": "快要射精",
+    "where": [
+      "TestSequence | set:Name"
+    ]
+  },
+  {
+    "en": "Came",
+    "zh": "射精",
+    "where": [
+      "TestSequence | set:Name"
+    ]
+  },
+  {
+    "en": "Rest",
+    "zh": "休息",
+    "where": [
+      "TestSequence | set:Name"
+    ]
+  },
+  {
+    "en": "Back at it",
+    "zh": "再次开始",
+    "where": [
+      "TestSequence | set:Name"
+    ]
+  },
+  {
+    "en": "Stop sequence",
+    "zh": "停止序列",
+    "where": [
+      "DrawSequenceRow | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "{0}   ({1} / {2} s)",
+    "zh": "{0}   （{1} / {2} 秒）",
+    "holes": [
+      "SequencePartName",
+      "clock.Elapsed.TotalSeconds - seqAt:0.0",
+      "total:0"
+    ],
+    "where": [
+      "DrawSequenceRow | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Play the test sequence",
+    "zh": "播放测试序列",
+    "where": [
+      "DrawSequenceRow | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "This loop, at other speeds: slow, building, hard, bursts, flat out - held deep to come, rest, back at it.",
+    "zh": "以不同速度播放这个循环：慢速、渐快、用力、阵发、全速，然后深入停住射精、休息、再次开始。",
+    "where": [
+      "DrawSequenceRow | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "(record it first for the deep hold)",
+    "zh": "（需先记录才能深入停住）",
+    "where": [
+      "DrawSequenceRow | call:ImGui.TextDisabled"
+    ]
+  }
+]
