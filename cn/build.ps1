@@ -1,10 +1,11 @@
 # 国服汉化版构建：source/ + 译文表 → source-cn/（生成的，不提交）→ cn/out/
 #   pwsh cn/build.ps1              只构建，不改 source/ 里的任何文件
+#   pwsh cn/build.ps1 -Out 文件夹   编到别处（游戏正从 cn/out 加载插件时用）
 #   pwsh cn/build.ps1 -Update      同步上游之后先跑这个：把新文本收进译文表
-param([switch]$Update, [string]$Dalamud = "$env:APPDATA\XIVLauncherCN\addon\Hooks\dev")
+param([switch]$Update, [string]$Dalamud = "$env:APPDATA\XIVLauncherCN\addon\Hooks\dev", [string]$Out = "$PSScriptRoot\out")
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot
-$source = "$root\source"; $stage = "$root\source-cn"; $out = "$PSScriptRoot\out"; $strings = "$PSScriptRoot\strings"
+$source = "$root\source"; $stage = "$root\source-cn"; $packs = "$Out-packs"; $strings = "$PSScriptRoot\strings"
 function Invoke-Checked { param([scriptblock]$Run) & $Run; if($LASTEXITCODE) { throw "失败（$LASTEXITCODE）：$Run" } }
 
 Invoke-Checked { dotnet build "$PSScriptRoot\Localizer" -c Release -v q -nologo }
@@ -31,6 +32,11 @@ if(-not (Test-Path $stamp) -or (Get-Content $stamp -Raw).Trim() -ne $hash) {
     Set-Content $stamp $hash
 }
 
+# 音效和 RP 道具不进安装包，各打成一个分包，进游戏后再下载
+Copy-Item "$PSScriptRoot\分包\*.cs" $stage -Force
+Invoke-Checked { & $tool packs $stage "$PSScriptRoot\分包\分包.json" $packs }
+if(Test-Path "$Out\GrabbySlappy.RpProps.zip") { Remove-Item "$Out\GrabbySlappy.RpProps.zip" }   # 分包之前的版本留下的
+
 $env:DALAMUD_HOME = $Dalamud
-Invoke-Checked { dotnet build "$stage\GrabbySlappy.csproj" -c Release -p:Platform=x64 -v q -nologo -o $out }
-Write-Host "完成：$version → $out"
+Invoke-Checked { dotnet build "$stage\GrabbySlappy.csproj" -c Release -p:Platform=x64 -v q -nologo -o $Out }
+Write-Host "完成：$version → $Out（分包：$packs）"

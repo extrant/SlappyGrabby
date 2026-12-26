@@ -12,7 +12,8 @@
 | `补收.tsv` | 提取时会跳过全小写的单词（多半是内部标识）；其中真会显示给玩家的列在这里 |
 | `补丁.json` | 少数光换文字解决不了的地方 |
 | `GrabbySlappy.json` | 插件清单 |
-| `Localizer/` | 提取、套用译文的工具 |
+| `分包/` | 音效、RP 道具的下载器和下载窗口（国服版自己加的代码），下载地址和镜像在 `分包.json` |
+| `Localizer/` | 提取、套用译文、打分包的工具 |
 
 构建（需要 .NET 10 SDK 和装好的国服 Dalamud）：
 
@@ -20,6 +21,32 @@
 pwsh cn/build.ps1
 ```
 
-同步上游：合并 `upstream/main`、更新子模块，运行 `pwsh cn/build.ps1 -Update`，翻译新出现的条目（`zh` 为空的），再构建。译文里漏了占位符、改了控件 ID、比较文本没交代，构建都会报错。
+游戏正从 `cn/out` 加载插件时，构建会让它自动重载。只想试编译就换个输出位置：`pwsh cn/build.ps1 -Out 文件夹`。
 
-上游仓库不含音效、牵绳模型和 RP 道具包，构建时从同版本的 `latest.zip` 里取出，只留在生成目录 `source-cn/`，不提交。
+## 分包
+
+完整安装包有 96.5 MB，在游戏里下载容易超时，所以拆成三份：
+
+| 内容 | 大小 | 没有它会怎样 |
+|---|---|---|
+| 插件本体 `cn/out/GrabbySlappy/latest.zip` | 约 18 MB | |
+| 音效包 `cn/out-packs/GrabbySlappy.Sounds.*.zip` | 约 11 MB | 功能照常，没有声音 |
+| RP 道具包 `cn/out-packs/GrabbySlappy.RpProps.*.zip` | 约 68 MB | 拿不出、看不到 RP 道具，其余照常 |
+
+- 首次进游戏会弹窗询问，选了“以后再说”就不再自动弹；`/slappy packs`、主窗口顶部和 RP 道具窗口都能再打开。
+- 下载依次尝试 GitHub 和各镜像，断点续传，SHA-256 校验通过才解压；也可以用浏览器下载后导入。
+- 文件名带校验值，插件里写死了它要的是哪一个。内容没变的分包，更新插件后不用重新下载。
+
+**发布顺序：先传分包，再发本体**，否则用户点下载会失败。分包都放在 `packs` 这个 Release 里，旧文件留着，没更新插件的人还要用：
+
+```powershell
+gh release upload packs (Get-ChildItem cn/out-packs/*.zip) --repo extrant/SlappyGrabby
+```
+
+同名文件已经在上面，说明内容没变，不用再传。
+
+## 同步上游
+
+合并 `upstream/main`、更新子模块，运行 `pwsh cn/build.ps1 -Update`，翻译新出现的条目（`zh` 为空的），再构建。译文里漏了占位符、改了控件 ID、比较文本没交代，构建都会报错。
+
+上游仓库不含音效、牵绳模型和 RP 道具包，构建时从同版本的 `latest.zip` 里取出，只留在生成目录 `source-cn/` 和 `cn/out-packs/`，不提交。

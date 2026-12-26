@@ -154,5 +154,143 @@
     "why": "按名字找：中文名一两个字就够；手势也仍认英文名",
     "find": "if(found == Gesture.None && own.StartsWith(key, StringComparison.Ordinal) && key.Length >= 3)",
     "replace": "if(found == Gesture.None && own.StartsWith(key, StringComparison.Ordinal) && key.Length >= (key.Length > 0 && key[0] > 0x7F ? 1 : 3))"
+  },
+  {
+    "file": "Plugin.cs",
+    "why": "分包：启动时检查资源包",
+    "find": "        introWindow = new IntroWindow(this);\n        windows.AddWindow(introWindow);",
+    "replace": "        introWindow = new IntroWindow(this);\n        windows.AddWindow(introWindow);\n        CnPacksStart();"
+  },
+  {
+    "file": "Plugin.cs",
+    "why": "分包：卸载时停止下载",
+    "find": "        Step(RpDispose);",
+    "replace": "        Step(RpDispose);\n        Step(CnPacksStop);"
+  },
+  {
+    "file": "Plugin.cs",
+    "why": "分包：每帧看下载好没有、首次进游戏弹窗",
+    "find": "        if(!GameGui.GameUiHidden) windows.Draw();",
+    "replace": "        Step(\"cn packs\", CnPacksStep);\n        if(!GameGui.GameUiHidden) windows.Draw();"
+  },
+  {
+    "file": "Plugin.cs",
+    "why": "分包：/slappy packs 打开下载窗口",
+    "find": "else if(arg.Equals(\"intro\", StringComparison.OrdinalIgnoreCase)",
+    "replace": "else if(arg.Equals(\"packs\", StringComparison.OrdinalIgnoreCase) || arg == \"分包\") cnPackWindow.Show();\n                else if(arg.Equals(\"intro\", StringComparison.OrdinalIgnoreCase)"
+  },
+  {
+    "file": "SettingsWindow.cs",
+    "why": "分包：主窗口提示没有音效、显示下载进度",
+    "find": "            // (a key being set from a button's right-click: caught here,",
+    "replace": "            plugin.CnPackNotice(layout);\n            // (a key being set from a button's right-click: caught here,"
+  },
+  {
+    "file": "Sounds.cs",
+    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "        if(slapTakes >= 0) return slapTakes;\n        var names = new HashSet<string>(typeof(Plugin).Assembly.GetManifestResourceNames());",
+    "replace": "        if(slapTakes >= 0) return slapTakes;\n        if(!CnSoundsReady) return 0;\n        var names = CnSoundNames();"
+  },
+  {
+    "file": "Sounds.cs",
+    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "        if(soundClips.TryGetValue(name, out var known)) return known;\n",
+    "replace": "        if(soundClips.TryGetValue(name, out var known)) return known;\n        if(!CnSoundsReady) return null;\n"
+  },
+  {
+    "file": "Sounds.cs",
+    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "typeof(Plugin).Assembly.GetManifestResourceStream($\"GrabbySlappy.Sounds.{name}.wav\")",
+    "replace": "CnSound($\"{name}.wav\")"
+  },
+  {
+    "file": "Sounds.cs",
+    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "typeof(Plugin).Assembly.GetManifestResourceStream($\"GrabbySlappy.Sounds.{name}.ogg\")",
+    "replace": "CnSound($\"{name}.ogg\")"
+  },
+  {
+    "file": "Plaps.cs",
+    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "        var names = new HashSet<string>(typeof(Plugin).Assembly.GetManifestResourceNames());",
+    "replace": "        if(!CnSoundsReady) return 0;\n        var names = CnSoundNames();"
+  },
+  {
+    "file": "Moans.cs",
+    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "        if(moanLevels.ContainsKey(family)) return true;",
+    "replace": "        if(moanLevels.ContainsKey(family)) return true;\n        if(!CnSoundsReady) return false;"
+  },
+  {
+    "file": "SoundDemo.cs",
+    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "        demoLoaded[sound.Id] = null;\n",
+    "replace": "        if(!CnSoundsReady) return null;\n        demoLoaded[sound.Id] = null;\n"
+  },
+  {
+    "file": "SoundDemo.cs",
+    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "typeof(Plugin).Assembly.GetManifestResourceStream($\"GrabbySlappy.Sounds.{name}.ogg\")",
+    "replace": "CnSound($\"{name}.ogg\")"
+  },
+  {
+    "file": "SoundDemo.cs",
+    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "typeof(Plugin).Assembly.GetManifestResourceStream($\"GrabbySlappy.Sounds.{name}.txt\")",
+    "replace": "CnSound($\"{name}.txt\")"
+  },
+  {
+    "file": "RpProps.cs",
+    "why": "分包：道具包由分包下载器解压好，这里直接用",
+    "find": "                using var packed = RpPack() ?? throw new FileNotFoundException(\"the props are missing from the plugin\");\n                var id = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(packed))[..12].ToLowerInvariant();\n                var folder = Path.Combine(root, id);\n                var done = Path.Combine(folder, \"unpacked\");\n                if(!File.Exists(done)) {\n                    if(Directory.Exists(folder)) Directory.Delete(folder, true);\n                    packed.Position = 0;\n                    using(var zip = new ZipArchive(packed, ZipArchiveMode.Read)) RpUnpack(zip, folder);\n                    File.WriteAllText(done, string.Empty);\n                }\n",
+    "replace": "                var id = CnProps.Pack.Key;\n                var folder = CnProps.Folder;\n"
+  },
+  {
+    "file": "RpProps.cs",
+    "why": "分包：道具包没下载时不去加载，下载好了再加载",
+    "find": "        if(rpLoading != null) return false;\n",
+    "replace": "        if(rpLoading != null || CnPropsMissing) return false;\n"
+  },
+  {
+    "file": "RpProps.cs",
+    "why": "分包：没有道具包也能撑扶墙面和桌椅：先用空的道具场景，道具包装好后换成真的",
+    "find": "        if(rpScene != null) return rpScene;\n",
+    "replace": "        if(rpScene != null && (rpRigs == null || !cnBareScene)) return rpScene;\n        cnBareScene = rpRigs == null;\n"
+  },
+  {
+    "file": "RpProps.cs",
+    "why": "分包：没有道具包也能撑扶墙面和桌椅：先用空的道具场景，道具包装好后换成真的",
+    "find": "new PropScene(rpRigs!)",
+    "replace": "new PropScene(rpRigs ?? CnNoProps)"
+  },
+  {
+    "file": "RpProps.cs",
+    "why": "分包：说明道具包没下载",
+    "find": "if(!RpReady()) { why = rpProblem.Length > 0 ?",
+    "replace": "if(!RpReady()) { why = CnPropsMissing ? CnPropsSay : rpProblem.Length > 0 ?"
+  },
+  {
+    "file": "QuickBarCatalog.cs",
+    "why": "分包：说明道具包没下载",
+    "find": "return new(QuickState.Unavailable, rpProblem.Length > 0 ?",
+    "replace": "return new(QuickState.Unavailable, CnPropsMissing ? CnPropsSay : rpProblem.Length > 0 ?"
+  },
+  {
+    "file": "RpWindow.cs",
+    "why": "分包：道具窗口里给出下载入口",
+    "find": "            if(!p.RpReady()) {\n",
+    "replace": "            if(!p.RpReady()) {\n                if(p.CnPropsMissing) { p.CnPropsNotice(); return; }\n"
+  },
+  {
+    "file": "SurfaceHands.cs",
+    "why": "分包：没有道具包也能撑扶墙面和桌椅",
+    "find": "|| !Root(me.Address, out var rootAt, out _, out _) || !RpReady()) return;\n        RpSceneNow();",
+    "replace": "|| !Root(me.Address, out var rootAt, out _, out _) || !RpReady() && !CnPropsMissing) return;\n        RpSceneNow();"
+  },
+  {
+    "file": "SurfaceHands.cs",
+    "why": "分包：没有道具包也能看到配对玩家撑扶墙面和桌椅",
+    "find": "                if(!RpReady()) continue;",
+    "replace": "                if(!RpReady() && !CnPropsMissing) continue;"
   }
 ]
