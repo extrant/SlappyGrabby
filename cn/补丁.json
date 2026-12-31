@@ -270,5 +270,12 @@
     "why": "中文名次不用 st、nd、rd、th",
     "find": "internal static string RaceNth(int n) => n + (",
     "replace": "internal static string RaceNth(int n) => true ? n.ToString() : n + ("
+  },
+  {
+    "group": "声音设置",
+    "file": "GposeProfiles.cs",
+    "why": "集体动作里改的 DPS 声音设置，退出时会被还原，重启后像没保存一样：声音的开关、音色和音量照常保存，其余的仍只在集体动作里有效",
+    "find": "GposeOnlyFields = DpsPreset.DpsPresetFields.Concat(new[] {",
+    "replace": "GposeOnlyFields = DpsPreset.DpsPresetFields.Where(n => !(n is \"RoomEcho\" or \"OralLickVolume\" || n.StartsWith(\"Plap\") || n.StartsWith(\"Moan\") || n.StartsWith(\"Snd\") || n.StartsWith(\"Bj\"))).Concat(new[] {"
   }
 ]

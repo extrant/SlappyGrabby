@@ -43,7 +43,7 @@
   },
   {
     "en": "Changes made in GPose are put back when it ends.\nA preset you load or save for yourself stays; save an actor's while it's picked.",
-    "zh": "在集体动作中做的更改会在结束时还原。\n为你自己载入或保存的预设会保留；角色的设置请在选中该角色时保存。",
+    "zh": "在集体动作中做的更改会在结束时还原，声音设置除外。\n为你自己载入或保存的预设会保留；角色的设置请在选中该角色时保存。",
     "where": [
       "DrawGposeProfilePicker | call:PluginTip.Text"
     ]
