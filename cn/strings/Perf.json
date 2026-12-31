@@ -56,6 +56,13 @@
     ]
   },
   {
+    "en": "processor's speed",
+    "zh": null,
+    "where": [
+      "PerfFrameNow | call:Background.Run"
+    ]
+  },
+  {
     "en": "[spike] {0} ms (usually {1}), while {2}: {3}. Ours {4} ms (bones {5}, UI {6}, update {7}, graphics {8}), not ours {9}, measuring {10}; garbage pause {11} (GC {12}/{13}/{14}), compiling {15} (ours {16}), main thread {17} busy; our most: {18} {19}, {20} {21}, {22} {23}",
     "zh": null,
     "holes": [
@@ -89,38 +96,186 @@
     ]
   },
   {
-    "en": "{0}shafts tracked {1}, leg stances {2}, kisses {3}, dps {4}, strokes {5}, carries {6} (posed: {7}), skins read {8}, C+ measured {9}+{10}, kept cum groups {11}",
+    "en": "{0}shafts tracked {1}, leg stances {2}, kisses {3}, dps {4}, strokes {5}, carries {6} (posed: {7}), skins read {8}, C+ measured {9} (for the liquids {10}), kept cum groups {11}",
     "zh": null,
     "holes": [
-      "FormattableString.Invariant($\"players drawn {players}, pairs {pairs} (hands on: {pairHands} - posed a frame: {perfPairsFull / (double)Math.Max(frames, 1):0.0} in full, {perfPairsCheap / (double)Math.Max(frames, 1):0.0} plain), \")",
-      "softStates.Count",
-      "kissStances.Count",
-      "kissWeight.Count",
-      "dpsNow.Length",
-      "handStrokesNow.Length",
-      "carries.Count",
-      "carryNow.Length",
-      "skins.Count",
-      "deltaActors.Length",
-      "fluidDeltaActors.Length",
-      "keptGroups.Count"
+      "FormattableString.Invariant($\"players drawn {c.Players}, pairs {c.Pairs} (hands on: {c.PairHands} - posed a frame: {perfPairsFull / (double)Math.Max(frames, 1):0.0} in full, {perfPairsCheap / (double)Math.Max(frames, 1):0.0} plain), \")",
+      "c.Shafts",
+      "c.Stances",
+      "c.Kisses",
+      "c.Dps",
+      "c.Strokes",
+      "c.Carries",
+      "c.Posed",
+      "c.Skins",
+      "c.Measured",
+      "c.Liquids",
+      "c.Groups"
     ],
     "where": [
-      "PerfScene | return"
+      "PerfScene | set:about"
     ]
   },
   {
     "en": "players drawn {0}, pairs {1} (hands on: {2} - posed a frame: {3} in full, {4} plain), ",
     "zh": null,
     "holes": [
-      "players",
-      "pairs",
-      "pairHands",
+      "c.Players",
+      "c.Pairs",
+      "c.PairHands",
       "perfPairsFull / (double)Math.Max(frames, 1):0.0",
       "perfPairsCheap / (double)Math.Max(frames, 1):0.0"
     ],
     "where": [
       "PerfScene | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "{0}, props out {1}, toys out {2}{3}",
+    "zh": null,
+    "holes": [
+      "about",
+      "c.Props",
+      "c.Toys",
+      "(c.Actors is { } actors ? $\", GPose with {actors} actors\" : \"\")"
+    ],
+    "where": [
+      "PerfScene | return"
+    ]
+  },
+  {
+    "en": ", GPose with {0} actors",
+    "zh": null,
+    "holes": [
+      "actors"
+    ],
+    "where": [
+      "PerfScene | return"
+    ]
+  },
+  {
+    "en": "==== {0} frames in {1} s: {2} fps. Frame: usually {3} ms, 1 in 100 over {4}, worst {5}. ",
+    "zh": null,
+    "holes": [
+      "all.Count",
+      "seconds:0.0",
+      "all.Count / Math.Max(seconds, 0.01):0.0",
+      "PerfPercentile(sorted, 0.5f):0.0",
+      "PerfPercentile(sorted, 0.99f):0.0",
+      "sorted[^1]:0.0"
+    ],
+    "where": [
+      "PerfSay | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "Ours {0} ms ({1}%): bones {2}, UI {3}, update {4}, graphics {5}. ",
+    "zh": null,
+    "holes": [
+      "ours:0.00",
+      "ours / mean * 100:0",
+      "all.Average(f => f.Bones):0.00",
+      "all.Average(f => f.Ui):0.00",
+      "all.Average(f => f.Update):0.00",
+      "all.Average(f => f.Graphics):0.00"
+    ],
+    "where": [
+      "PerfSay | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "Main thread {0} busy. Garbage a frame: ours {1} KB of {2} KB",
+    "zh": null,
+    "holes": [
+      "(busy < 0 ? \"?\" : $\"{busy * 100:0}%\")",
+      "all.Average(f => f.OurKb):0.0",
+      "all.Average(f => f.AllKb):0"
+    ],
+    "where": [
+      "PerfSay | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "by what you did: {0}",
+    "zh": null,
+    "holes": [
+      "string.Join(\"; \", all.GroupBy(f => f.Doing).OrderBy(g => g.Key).Select(g => FormattableString.Invariant($\"{PerfDoingNames[(int)g.Key]} {1000 / g.Average(f => f.Ms):0} fps, ours {g.Average(f => f.Ours):0.00} ms ({g.Count()} frames)\")))"
+    ],
+    "where": [
+      "PerfSay | call:Say"
+    ]
+  },
+  {
+    "en": "{0} {1} fps, ours {2} ms ({3} frames)",
+    "zh": null,
+    "holes": [
+      "PerfDoingNames[(int)g.Key]",
+      "1000 / g.Average(f => f.Ms):0",
+      "g.Average(f => f.Ours):0.00",
+      "g.Count()"
+    ],
+    "where": [
+      "PerfSay | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "spikes: {0} - {1}",
+    "zh": null,
+    "holes": [
+      "spikes.Count",
+      "string.Join(\"; \", spikes.GroupBy(f => f.Cause).OrderByDescending(g => g.Count()).Select(g => FormattableString.Invariant($\"{g.Count()}x {PerfCauseSay(g.Key)}, worst {g.Max(f => f.Ms):0.0} ms\")))"
+    ],
+    "where": [
+      "PerfSay | call:Say"
+    ]
+  },
+  {
+    "en": "{0}x {1}, worst {2} ms",
+    "zh": null,
+    "holes": [
+      "g.Count()",
+      "PerfCauseSay(g.Key)",
+      "g.Max(f => f.Ms):0.0"
+    ],
+    "where": [
+      "PerfSay | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "our steps, own ms a frame (worst frame): {0}",
+    "zh": null,
+    "holes": [
+      "string.Join(\", \", rows.Select(r => FormattableString.Invariant($\"{r.Name} {r.Own:0.00} ({r.Worst:0.0}){(r.Calls > 1.5 ? $\" x{r.Calls:0}\" : r.Calls < 0.9 ? $\" in {r.Calls * 100:0}% of frames\" : \"\")}\")))"
+    ],
+    "where": [
+      "PerfSay | call:Say"
+    ]
+  },
+  {
+    "en": " x{0}",
+    "zh": null,
+    "holes": [
+      "r.Calls:0"
+    ],
+    "where": [
+      "PerfSay | hole"
+    ]
+  },
+  {
+    "en": " in {0}% of frames",
+    "zh": null,
+    "holes": [
+      "r.Calls * 100:0"
+    ],
+    "where": [
+      "PerfSay | hole"
+    ]
+  },
+  {
+    "en": " (the first)",
+    "zh": null,
+    "where": [
+      "PerfSay | hole"
     ]
   }
 ]

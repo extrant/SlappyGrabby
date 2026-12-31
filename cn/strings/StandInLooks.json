@@ -1,0 +1,36 @@
+[
+  {
+    "en": "the Wind-Up Leviathan's model wasn't found",
+    "zh": null,
+    "where": [
+      "WriteOwn | new:"
+    ]
+  },
+  {
+    "en": "{0} missing from the plugin",
+    "zh": null,
+    "holes": [
+      "resource"
+    ],
+    "where": [
+      "WriteOwn | new:"
+    ]
+  },
+  {
+    "en": "Slappy Leash",
+    "zh": null,
+    "where": [
+      "Ready | call:PenumbraFunc<string, string, (int, Guid)>"
+    ]
+  },
+  {
+    "en": "Slappy Leash ({0})",
+    "zh": null,
+    "holes": [
+      "skin"
+    ],
+    "where": [
+      "Prepare | call:PenumbraFunc<string, string, (int, Guid)>"
+    ]
+  }
+]

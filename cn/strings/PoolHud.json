@@ -1,0 +1,451 @@
+[
+  {
+    "en": "Scratch. Ball in hand",
+    "zh": "母球落袋，自由球",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "Wrong ball first: ball in hand",
+    "zh": "先碰错球，自由球",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "Nothing hit: ball in hand",
+    "zh": "没有碰到球，自由球",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "Groups are set",
+    "zh": "球组已定",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "8-ball respotted",
+    "zh": "黑 8 已复位",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "8-ball pocketed early",
+    "zh": "黑 8 提前落袋",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "8-ball pocketed",
+    "zh": "黑 8 落袋",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "Again",
+    "zh": "继续击球",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "Potted",
+    "zh": "进球",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "Missed",
+    "zh": "没进",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "Dry break",
+    "zh": "开球未进",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "Turn skipped",
+    "zh": "已跳过回合",
+    "where": [
+      "PoolWords | switch"
+    ]
+  },
+  {
+    "en": "Pool",
+    "zh": "台球",
+    "where": [
+      "PoolJoinPill | call:GamePanels.TableHalf",
+      "PoolJoinPill | call:GamePanels.TablePrompt"
+    ]
+  },
+  {
+    "en": "2 against 2",
+    "zh": "2 对 2",
+    "where": [
+      "PoolJoinPill | call:PoolText"
+    ]
+  },
+  {
+    "en": "1 against 1",
+    "zh": "1 对 1",
+    "where": [
+      "PoolJoinPill | call:PoolText"
+    ]
+  },
+  {
+    "en": "Nobody",
+    "zh": "无人",
+    "where": [
+      "PoolName | return"
+    ]
+  },
+  {
+    "en": "You",
+    "zh": "你",
+    "where": [
+      "PoolName | return"
+    ]
+  },
+  {
+    "en": "Someone",
+    "zh": "某人",
+    "where": [
+      "PoolName | return"
+    ]
+  },
+  {
+    "en": "Victory",
+    "zh": "胜利",
+    "where": [
+      "PoolBoard | call:GamePanels.Result"
+    ]
+  },
+  {
+    "en": "Defeat",
+    "zh": "失败",
+    "where": [
+      "PoolBoard | call:GamePanels.Result"
+    ]
+  },
+  {
+    "en": "Waiting for a player. Practice while you wait.",
+    "zh": "正在等待玩家加入。可以先练习。",
+    "where": [
+      "PoolBoard | set:says"
+    ]
+  },
+  {
+    "en": "Place the cue ball",
+    "zh": "请摆放母球",
+    "where": [
+      "PoolBoard | set:says"
+    ]
+  },
+  {
+    "en": "Walking to shot",
+    "zh": "正在走向击球位",
+    "where": [
+      "PoolBoard | set:says"
+    ]
+  },
+  {
+    "en": "Move to the ring",
+    "zh": "请走到光圈处",
+    "where": [
+      "PoolBoard | set:says"
+    ]
+  },
+  {
+    "en": "Release to shoot",
+    "zh": "松开即可击球",
+    "where": [
+      "PoolBoard | set:says"
+    ]
+  },
+  {
+    "en": "Your shot",
+    "zh": "轮到你击球",
+    "where": [
+      "PoolBoard | set:says"
+    ]
+  },
+  {
+    "en": "{0}'s shot",
+    "zh": "轮到 {0} 击球",
+    "holes": [
+      "PoolName(g.Who[g.Turn])"
+    ],
+    "where": [
+      "PoolBoard | set:says"
+    ]
+  },
+  {
+    "en": "Use the close button to leave the table",
+    "zh": "请用关闭按钮离开球桌",
+    "where": [
+      "PoolBoard | set:line"
+    ]
+  },
+  {
+    "en": "Leave",
+    "zh": "离开",
+    "where": [
+      "PoolBoard | call:PoolSmall"
+    ]
+  },
+  {
+    "en": "Play again",
+    "zh": "再来一局",
+    "where": [
+      "PoolBoard | call:PoolSmall"
+    ]
+  },
+  {
+    "en": "Along the cue: click for another view",
+    "zh": "沿球杆视角：点击切换视角",
+    "where": [
+      "PoolBoard | switch"
+    ]
+  },
+  {
+    "en": "From above: click for another view",
+    "zh": "俯视视角：点击切换视角",
+    "where": [
+      "PoolBoard | switch"
+    ]
+  },
+  {
+    "en": "On the plan: click for another view",
+    "zh": "平面图：点击切换视角",
+    "where": [
+      "PoolBoard | switch"
+    ]
+  },
+  {
+    "en": "Hide rules",
+    "zh": "隐藏规则",
+    "where": [
+      "PoolBoard | call:PoolSmall"
+    ]
+  },
+  {
+    "en": "Show rules",
+    "zh": "显示规则",
+    "where": [
+      "PoolBoard | call:PoolSmall"
+    ]
+  },
+  {
+    "en": "Skip inactive player",
+    "zh": "跳过无操作的玩家",
+    "where": [
+      "PoolBoard | call:PoolSmall"
+    ]
+  },
+  {
+    "en": "Free play. Pot any ball.",
+    "zh": "自由练习。任意球都可以打进。",
+    "where": [
+      "PoolHelp | set:tip"
+    ]
+  },
+  {
+    "en": "{0} Miss, and it's their shot. Pot the white ball or hit a wrong ball first, and they place it anywhere.{1}",
+    "zh": "{0}没进则轮到对方。母球落袋或先碰错球时，对方可以把母球摆在任意位置。{1}",
+    "holes": [
+      "(g.Aims(side) == 2 ? \"Pot the black ball to win.\" : g.GroupOf(side) switch { 0 => \"Pot the solids, then the black ball.\", 1 => \"Pot the stripes, then the black ball.\", _ => \"The first ball potted decides solids or stripes. Clear your group, then pot black.\" })",
+      "(g.Aims(side) == 2 ? \"\" : \" Pot black too early, and you lose.\")"
+    ],
+    "where": [
+      "PoolHelp | set:tip"
+    ]
+  },
+  {
+    "en": "Pot the black ball to win.",
+    "zh": "打进黑 8 即可获胜。",
+    "where": [
+      "PoolHelp | set:tip"
+    ]
+  },
+  {
+    "en": "Pot the solids, then the black ball.",
+    "zh": "先打进全色球，再打黑 8。",
+    "where": [
+      "PoolHelp | switch"
+    ]
+  },
+  {
+    "en": "Pot the stripes, then the black ball.",
+    "zh": "先打进花色球，再打黑 8。",
+    "where": [
+      "PoolHelp | switch"
+    ]
+  },
+  {
+    "en": "The first ball potted decides solids or stripes. Clear your group, then pot black.",
+    "zh": "第一颗进袋的球决定全色或花色。清完自己的球组，再打黑 8。",
+    "where": [
+      "PoolHelp | switch"
+    ]
+  },
+  {
+    "en": " Pot black too early, and you lose.",
+    "zh": "过早打进黑 8 会判负。",
+    "where": [
+      "PoolHelp | set:tip"
+    ]
+  },
+  {
+    "en": "Pool controls",
+    "zh": "台球操作",
+    "where": [
+      "PoolHelp | call:GamePanels.Controls"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Mouse",
+    "zh": "鼠标",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Drag to aim",
+    "zh": "拖动瞄准",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Aim on table",
+    "zh": "在球桌上瞄准",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Aim on plan",
+    "zh": "在平面图上瞄准",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Scroll",
+    "zh": "滚动",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Turn",
+    "zh": "转动",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Closer / further",
+    "zh": "拉近 / 拉远",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Fine aim",
+    "zh": "微调瞄准",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Shift + scroll",
+    "zh": "Shift + 滚轮",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Place cue ball",
+    "zh": "摆放母球",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Pull back, release to shoot",
+    "zh": "向后拉，松开击球",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Cancel shot",
+    "zh": "取消击球",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Switch view on scoreboard",
+    "zh": "在计分板上切换视角",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Options on scoreboard",
+    "zh": "在计分板上打开选项",
+    "where": [
+      "PoolHelp | tuple"
+    ]
+  },
+  {
+    "en": "Spin",
+    "zh": "旋转",
+    "where": [
+      "PoolPlan | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "drag the dot",
+    "zh": "拖动圆点",
+    "where": [
+      "PoolPlan | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "Aim high for topspin or low for backspin",
+    "zh": "打上方为高杆，打下方为低杆",
+    "where": [
+      "PoolPlan | call:GamePanels.Hint"
+    ]
+  }
+]

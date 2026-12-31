@@ -1,0 +1,334 @@
+[
+  {
+    "en": "None",
+    "zh": "无",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Wave",
+    "zh": "波浪",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Peace",
+    "zh": "剪刀手",
+    "where": [
+      "GestureNames | set:GestureNames",
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Thumbs up",
+    "zh": "肯定",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Horns",
+    "zh": "金属礼",
+    "where": [
+      "GestureNames | set:GestureNames",
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Erm Actually",
+    "zh": "呃，其实…",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "High five",
+    "zh": "击掌",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Rock",
+    "zh": "石头",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Fist pump",
+    "zh": "振作精神",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Middle finger",
+    "zh": "竖中指",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Heart",
+    "zh": "爱心",
+    "where": [
+      "GestureNames | set:GestureNames",
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Diamond",
+    "zh": "菱形",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Prayer",
+    "zh": "祈祷",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "In & out",
+    "zh": "进进出出",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Mouth stroke",
+    "zh": "嘴边撸动",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Lip tease",
+    "zh": "撩拨嘴唇",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Lip V",
+    "zh": "V 字抵唇",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Salute",
+    "zh": "敬礼",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Finger Guns",
+    "zh": "手枪手势",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Point",
+    "zh": "指向",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Okay",
+    "zh": "OK 手势",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Fingers Crossed",
+    "zh": "交叉手指",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Thumbs Down",
+    "zh": "拇指向下",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Finger Heart",
+    "zh": "手指比心",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Call Me",
+    "zh": "打给我",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Shush",
+    "zh": "嘘",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Thinking",
+    "zh": "思考",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Facepalm",
+    "zh": "捂脸",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Chef's Kiss",
+    "zh": "厨师之吻",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Beckon",
+    "zh": "招手",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Blow Kiss",
+    "zh": "飞吻",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Pinky Promise",
+    "zh": "拉钩",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Crossed Arms",
+    "zh": "双臂交叉",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Cat Paws",
+    "zh": "猫爪",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Bunny Ears",
+    "zh": "兔耳",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Keep Watching",
+    "zh": "盯着你",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Finger Frame",
+    "zh": "手指取景框",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Shrug",
+    "zh": "耸肩",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Tiny",
+    "zh": "一点点",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Money",
+    "zh": "数钱",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Dramatic Gasp",
+    "zh": "夸张惊呼",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "Cheek Hook",
+    "zh": "勾脸颊",
+    "where": [
+      "GestureNames | set:GestureNames"
+    ]
+  },
+  {
+    "en": "OK",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Middle",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "L",
+    "zh": "左",
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Crossed",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  },
+  {
+    "en": "Flex",
+    "zh": null,
+    "where": [
+      "SignLabels | set:SignLabels"
+    ]
+  }
+]

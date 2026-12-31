@@ -1,0 +1,37 @@
+[
+  {
+    "en": "They said no",
+    "zh": "对方拒绝了",
+    "where": [
+      "Theirs | set:said"
+    ]
+  },
+  {
+    "en": "Asking...",
+    "zh": "请求中…",
+    "where": [
+      "Theirs | set:said"
+    ]
+  },
+  {
+    "en": "Grab key + scroll to squeeze",
+    "zh": "抓握键 + 滚轮：收紧",
+    "where": [
+      "Theirs | set:said"
+    ]
+  },
+  {
+    "en": "Click: no more",
+    "zh": "点击：到此为止",
+    "where": [
+      "Yours | call:BubbleWords"
+    ]
+  },
+  {
+    "en": "Click to get free",
+    "zh": "点击挣脱",
+    "where": [
+      "Yours | call:BubbleWords"
+    ]
+  }
+]

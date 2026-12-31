@@ -1,0 +1,37 @@
+[
+  {
+    "en": "Off",
+    "zh": "关闭",
+    "where": [
+      "DpsRestNames | set:DpsRestNames"
+    ]
+  },
+  {
+    "en": "Hips",
+    "zh": "髋部",
+    "where": [
+      "DpsRestNames | set:DpsRestNames"
+    ]
+  },
+  {
+    "en": "Thighs",
+    "zh": "大腿",
+    "where": [
+      "DpsRestNames | set:DpsRestNames"
+    ]
+  },
+  {
+    "en": "Butt",
+    "zh": "臀部",
+    "where": [
+      "DpsRestNames | set:DpsRestNames"
+    ]
+  },
+  {
+    "en": "Breasts",
+    "zh": "胸部",
+    "where": [
+      "DpsRestNames | set:DpsRestNames"
+    ]
+  }
+]

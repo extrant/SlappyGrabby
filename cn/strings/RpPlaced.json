@@ -1,9 +1,19 @@
 [
   {
+    "en": "Only {0} can do that: it's theirs.",
+    "zh": "只有 {0} 能这么做，这是对方的东西。",
+    "holes": [
+      "Pairs.FirstName(pairNames((nint)item.P.Owner))"
+    ],
+    "where": [
+      "RpAdopt | call:propDoings.Say"
+    ]
+  },
+  {
     "en": "That one's not to be shared.",
     "zh": "那个不能共享。",
     "where": [
-      "RpAdopt | set:rpSaid"
+      "RpAdopt | call:propDoings.Say"
     ]
   },
   {
@@ -13,128 +23,14 @@
       "RpMost"
     ],
     "where": [
-      "RpAdopt | set:rpSaid"
+      "RpAdopt | call:propDoings.Say"
     ]
   },
   {
     "en": "Your hands are full.",
     "zh": "你的双手都拿着东西。",
     "where": [
-      "RpTakeUp | set:rpSaid",
-      "RpPlacedHover | call:PluginTip.Show",
-      "RpPlacedHover | set:rpSaid"
-    ]
-  },
-  {
-    "en": "Pour into it",
-    "zh": "倒进去",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "Hold LMB",
-    "zh": "按住左键",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "More",
-    "zh": "更多",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "RMB",
-    "zh": "右键",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "LMB",
-    "zh": "左键",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "Slide",
-    "zh": "滑动",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "LMB + drag",
-    "zh": "左键拖动",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "Move",
-    "zh": "移动",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "Turn",
-    "zh": "水平旋转",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "Wheel while moving",
-    "zh": "移动时滚动滚轮",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "Take",
-    "zh": "拿起",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "Lift",
-    "zh": "提起",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "Shift + drag",
-    "zh": "Shift + 拖动",
-    "where": [
-      "RpPlacedHover | tuple"
-    ]
-  },
-  {
-    "en": "Take in left hand",
-    "zh": "用左手拿起",
-    "where": [
-      "RpPlacedMenu | call:ImGui.Selectable"
-    ]
-  },
-  {
-    "en": "Take in right hand",
-    "zh": "用右手拿起",
-    "where": [
-      "RpPlacedMenu | call:ImGui.Selectable"
-    ]
-  },
-  {
-    "en": "Put away",
-    "zh": "收起",
-    "where": [
-      "RpPlacedMenu | call:ImGui.Selectable"
+      "RpTakeUp | call:Say"
     ]
   }
 ]

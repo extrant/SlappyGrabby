@@ -1,0 +1,9 @@
+[
+  {
+    "en": "Get up first.",
+    "zh": "请先起身。",
+    "where": [
+      "GetIn | set:rpSaid"
+    ]
+  }
+]

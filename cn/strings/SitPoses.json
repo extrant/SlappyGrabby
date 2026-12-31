@@ -1,0 +1,13 @@
+[
+  {
+    "en": "Sit another way ({0} of {1})",
+    "zh": "换个坐姿（{0}/{1}）",
+    "holes": [
+      "config.RpSitPose % n + 1",
+      "n"
+    ],
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  }
+]

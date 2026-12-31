@@ -1,0 +1,115 @@
+[
+  {
+    "en": "Slappy & Grabby",
+    "zh": null,
+    "where": [
+      "PartialSource | set:PartialSource"
+    ]
+  },
+  {
+    "en": "Glamourer (Automation)",
+    "zh": null,
+    "where": [
+      "PartialOwners | set:PartialOwners"
+    ]
+  },
+  {
+    "en": "Glamourer (Manually)",
+    "zh": null,
+    "where": [
+      "PartialOwners | set:PartialOwners"
+    ]
+  },
+  {
+    "en": "Glamourer",
+    "zh": null,
+    "where": [
+      "PartialOwners | set:PartialOwners"
+    ]
+  },
+  {
+    "en": "{0} e{1} v{2} race {3}, {4} mods on, game's own IMC {5}",
+    "zh": null,
+    "holes": [
+      "piece.Equip",
+      "piece.Id:D4",
+      "piece.Variant",
+      "piece.Race",
+      "mods.Count",
+      "vanilla?.ToString() ?? \"-\""
+    ],
+    "where": [
+      "ExplainMiss | set:parts"
+    ]
+  },
+  {
+    "en": "{0} p{1}{2}{3}{4}",
+    "zh": null,
+    "holes": [
+      "meta.Name",
+      "priority",
+      "(temporary ? \" temp\" : \"\")",
+      "(locked.Contains(dir) ? \" LEFT ALONE\" : \"\")",
+      "(meta.Unsure ? \" UNSURE\" : \"\")"
+    ],
+    "where": [
+      "Seen | return"
+    ]
+  },
+  {
+    "en": " temp",
+    "zh": null,
+    "where": [
+      "Seen | hole"
+    ]
+  },
+  {
+    "en": " LEFT ALONE",
+    "zh": null,
+    "where": [
+      "Seen | hole"
+    ]
+  },
+  {
+    "en": " UNSURE",
+    "zh": null,
+    "where": [
+      "Seen | hole"
+    ]
+  },
+  {
+    "en": "{0} says {1}",
+    "zh": null,
+    "holes": [
+      "Seen(dir)",
+      "(says.TryGetValue(dir, out var say) ? say.Imc?.ToString() ?? string.Join(\"\", say.Atr.Select(a => a switch { true => '1', false => '0', _ => '-' })) : \"-\")"
+    ],
+    "where": [
+      "ExplainMiss | call:mods.Keys.Where(dir => mods[dir].Meta.Mentions(piece, attribute))"
+    ]
+  },
+  {
+    "en": "{0}: hidden now {1} (mask {2}), mods naming it: {3}",
+    "zh": null,
+    "holes": [
+      "attribute",
+      "hiddenNow",
+      "maskNow?.ToString() ?? \"-\"",
+      "string.Join(\", \", naming)"
+    ],
+    "where": [
+      "ExplainMiss | call:parts.Add"
+    ]
+  },
+  {
+    "en": "e{0} elsewhere: {1}",
+    "zh": null,
+    "holes": [
+      "piece.Id:D4",
+      "string.Join(\", \", elsewhere.Select(Seen))"
+    ],
+    "where": [
+      "ExplainMiss | call:parts.Add"
+    ]
+  }
+]

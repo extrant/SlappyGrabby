@@ -1,28 +1,28 @@
 [
   {
-    "en": "Click where squirting comes out (Esc: cancel)",
-    "zh": "点击潮吹喷出的位置（Esc：取消）",
+    "en": "Click the squirt origin point (Esc to cancel)",
+    "zh": "点击潮吹的起点（Esc 取消）",
     "where": [
       "UpdateFluidPick | set:hint"
     ]
   },
   {
-    "en": "Click where milk comes out - a nipple (Esc: cancel)",
-    "zh": "点击乳汁流出的位置，即一侧乳头（Esc：取消）",
+    "en": "Click a nipple to set the milk origin point (Esc to cancel)",
+    "zh": "点击乳头以设置乳汁的起点（Esc 取消）",
     "where": [
       "UpdateFluidPick | set:hint"
     ]
   },
   {
-    "en": "[Slappy & Grabby] squirting comes out there now.",
-    "zh": "[Slappy & Grabby] 潮吹现在会从那里喷出。",
+    "en": "[Slappy & Grabby] Squirt origin point set.",
+    "zh": "[Slappy & Grabby] 潮吹起点已设置。",
     "where": [
       "UpdateFluidPick | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] milk comes out there now - and the same spot on the other breast.",
-    "zh": "[Slappy & Grabby] 乳汁现在会从那里流出，另一侧乳房的相同位置也一样。",
+    "en": "[Slappy & Grabby] Milk origin point set (mirrored to the other breast).",
+    "zh": "[Slappy & Grabby] 乳汁起点已设置（已镜像到另一侧）。",
     "where": [
       "UpdateFluidPick | call:Say"
     ]

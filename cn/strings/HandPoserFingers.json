@@ -1,0 +1,23 @@
+[
+  {
+    "en": "hands: fingers wrap",
+    "zh": null,
+    "where": [
+      "WrapFingers | call:perf.Time"
+    ]
+  },
+  {
+    "en": "wrap: hand skin",
+    "zh": null,
+    "where": [
+      "WrapFingers | call:perf.Time"
+    ]
+  },
+  {
+    "en": "wrap: touch search",
+    "zh": null,
+    "where": [
+      "WrapFingers | call:perf.Time"
+    ]
+  }
+]

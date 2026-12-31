@@ -1,0 +1,23 @@
+[
+  {
+    "en": "Get off first.",
+    "zh": "请先下来。",
+    "where": [
+      "Click | set:rpSaid"
+    ]
+  },
+  {
+    "en": "You can't sit down now.",
+    "zh": "你现在不能坐下。",
+    "where": [
+      "Click | set:rpSaid"
+    ]
+  },
+  {
+    "en": "There's no room left.",
+    "zh": "没有空位了。",
+    "where": [
+      "Click | set:rpSaid"
+    ]
+  }
+]

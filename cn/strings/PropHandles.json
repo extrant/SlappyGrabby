@@ -1,0 +1,182 @@
+[
+  {
+    "en": "Pour into it",
+    "zh": "倒进去",
+    "where": [
+      "PourActions | tuple"
+    ]
+  },
+  {
+    "en": "Hold LMB",
+    "zh": "按住左键",
+    "where": [
+      "PourActions | tuple"
+    ]
+  },
+  {
+    "en": "More",
+    "zh": "更多",
+    "where": [
+      "PourActions | tuple",
+      "MoveActions | tuple",
+      "TakeActions | tuple",
+      "firstActions | tuple",
+      "MoreActions | tuple",
+      "gameActions | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "PourActions | tuple",
+      "MoveActions | tuple",
+      "TakeActions | tuple",
+      "firstActions | tuple",
+      "MoreActions | tuple",
+      "gameActions | tuple"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "MoveActions | tuple"
+    ]
+  },
+  {
+    "en": "Shift + drag",
+    "zh": "Shift + 拖动",
+    "where": [
+      "MoveActions | tuple",
+      "TakeActions | tuple"
+    ]
+  },
+  {
+    "en": "Turn",
+    "zh": "水平旋转",
+    "where": [
+      "MoveActions | tuple"
+    ]
+  },
+  {
+    "en": "Wheel while moving",
+    "zh": "移动时滚动滚轮",
+    "where": [
+      "MoveActions | tuple"
+    ]
+  },
+  {
+    "en": "Take",
+    "zh": "拿起",
+    "where": [
+      "TakeActions | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "TakeActions | tuple",
+      "firstActions | tuple",
+      "gameActions | tuple"
+    ]
+  },
+  {
+    "en": "Slide",
+    "zh": "滑动",
+    "where": [
+      "TakeActions | tuple",
+      "firstActions | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "TakeActions | tuple",
+      "firstActions | tuple"
+    ]
+  },
+  {
+    "en": "Lift",
+    "zh": "抬起",
+    "where": [
+      "TakeActions | tuple"
+    ]
+  },
+  {
+    "en": "{0}'s. Only they can move it.",
+    "zh": "{0} 的，只有对方能移动。",
+    "holes": [
+      "propOffers.FirstNameOf((nint)here.P.Owner)"
+    ],
+    "where": [
+      "RpPlacedHover | set:stays"
+    ]
+  },
+  {
+    "en": "Locked while there's a game on.",
+    "zh": "对局进行中，已锁定。",
+    "where": [
+      "RpPlacedHover | set:stays"
+    ]
+  },
+  {
+    "en": "Locked.",
+    "zh": "已锁定。",
+    "where": [
+      "RpPlacedHover | set:stays"
+    ]
+  },
+  {
+    "en": "Your hands are full.",
+    "zh": "你的双手都拿着东西。",
+    "where": [
+      "RpPlacedHover | call:PluginTip.Show",
+      "RpPlacedHover | call:propDoings.Say"
+    ]
+  },
+  {
+    "en": "Locked during play",
+    "zh": "对局时锁定",
+    "where": [
+      "RpPlacedMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Lock position",
+    "zh": "锁定位置",
+    "where": [
+      "RpPlacedMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Show controls",
+    "zh": "显示操作提示",
+    "where": [
+      "RpPlacedMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Put away",
+    "zh": "收起",
+    "where": [
+      "RpPlacedMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Take in left hand",
+    "zh": "用左手拿起",
+    "where": [
+      "RpPlacedMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Take in right hand",
+    "zh": "用右手拿起",
+    "where": [
+      "RpPlacedMenu | call:ImGui.Selectable"
+    ]
+  }
+]

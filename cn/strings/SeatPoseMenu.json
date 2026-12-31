@@ -1,0 +1,79 @@
+[
+  {
+    "en": "Way to sit",
+    "zh": "坐姿",
+    "where": [
+      "Draw | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Where",
+    "zh": "位置",
+    "where": [
+      "Draw | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "In the water",
+    "zh": "在水中",
+    "where": [
+      "Draw | call:Choice"
+    ]
+  },
+  {
+    "en": "On the rim",
+    "zh": "搭在边缘",
+    "where": [
+      "Draw | call:Choice"
+    ]
+  },
+  {
+    "en": "Arms",
+    "zh": "手臂",
+    "where": [
+      "Draw | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Free",
+    "zh": "自由",
+    "where": [
+      "Draw | call:Choice"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": "手臂",
+    "where": [
+      "Draw | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "On the edge",
+    "zh": "搭在边缘",
+    "where": [
+      "Draw | call:Choice"
+    ]
+  },
+  {
+    "en": "Your body",
+    "zh": "你的身体",
+    "where": [
+      "Draw | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Held in place",
+    "zh": "固定不动",
+    "where": [
+      "Draw | call:Choice"
+    ]
+  },
+  {
+    "en": "The animation plays just as it is, hips, legs, arms and all. Only where you sit stays.",
+    "zh": "动画原样播放，臀部、腿和手臂都照动画来，只固定你坐的位置。",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  }
+]

@@ -145,7 +145,7 @@
     "en": "Floaty",
     "zh": "漂浮",
     "files": [
-      "Balloon"
+      "Dangle"
     ],
     "from": [
       "Dangle"
@@ -351,5 +351,110 @@
     ],
     "from": [],
     "why": "OnlineCount 的“{0} online”按结尾认，译文结尾必须相同"
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "files": [
+      "CardWheel"
+    ],
+    "from": [
+      "Wheel"
+    ],
+    "why": "轮盘：红、黑两格画成色块，不写字"
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "files": [
+      "CardWheel"
+    ],
+    "from": [
+      "Wheel"
+    ],
+    "why": "轮盘：红、黑两格画成色块，不写字"
+  },
+  {
+    "en": "Someone",
+    "zh": "某人",
+    "files": [
+      "PropMakers",
+      "TablePeople"
+    ],
+    "from": [
+      "Pairs"
+    ],
+    "why": "配对玩家没有名字时 Pairs 给出的词，别处据此另找名字"
+  },
+  {
+    "en": "None",
+    "zh": null,
+    "why": "身体测量里的枚举或内部名"
+  },
+  {
+    "en": "hands",
+    "zh": null,
+    "why": "性能记录的步骤名"
+  },
+  {
+    "en": "Commands",
+    "zh": null,
+    "why": "预先编译的清单：C# 名字"
+  },
+  {
+    "en": "Arms",
+    "zh": null,
+    "why": "预先编译的清单：C# 名字"
+  },
+  {
+    "en": "Props",
+    "zh": null,
+    "why": "预先编译的清单：C# 名字"
+  },
+  {
+    "en": "Carrying",
+    "zh": null,
+    "why": "预先编译的清单：C# 名字"
+  },
+  {
+    "en": "Choke",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": "Thrown items",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": "18+ fluids",
+    "zh": null,
+    "why": "补丁.json 已让这里中英文都认"
+  },
+  {
+    "en": "pairs",
+    "zh": null,
+    "why": "同步协议里的字段"
+  },
+  {
+    "en": "Fireworks",
+    "zh": null,
+    "why": "预先编译的清单：C# 名字"
+  },
+  {
+    "en": "Grips",
+    "zh": null,
+    "why": "预先编译的清单：C# 名字"
+  },
+  {
+    "en": "1st 12",
+    "zh": "第一打",
+    "files": [
+      "Wheel"
+    ],
+    "from": [
+      "Wheel"
+    ],
+    "why": "轮盘：按名字找到第一打的位置"
   }
 ]

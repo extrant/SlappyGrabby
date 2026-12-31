@@ -1,0 +1,51 @@
+[
+  {
+    "en": "Shift + drag moves it: onto another table, and it's only its top. Click it to play.",
+    "zh": "Shift + 拖动可移动；移到别的桌子上时，只保留桌面。点击即可开始。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Play",
+    "zh": "玩",
+    "where": [
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "In the billiard table's place, as big as that.",
+    "zh": "放在原有台球桌的位置，大小与其相同。",
+    "where": [
+      "MenuOfYours | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Placement",
+    "zh": "摆放方式",
+    "where": [
+      "MenuOfYours | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Full table",
+    "zh": "整张球桌",
+    "where": [
+      "MenuOfYours | call:Look.PanelChoice"
+    ]
+  },
+  {
+    "en": "Tabletop",
+    "zh": "仅桌面",
+    "where": [
+      "MenuOfYours | call:Look.PanelChoice"
+    ]
+  },
+  {
+    "en": "Size",
+    "zh": "大小",
+    "where": [
+      "MenuOfYours | call:ImGui.SliderFloat"
+    ]
+  }
+]

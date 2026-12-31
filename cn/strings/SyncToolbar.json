@@ -1,5 +1,152 @@
 [
   {
+    "en": "Follow a pair who leads me by the hand",
+    "zh": "跟随牵着我的手带路的配对玩家",
+    "where": [
+      "DrawSyncDevSettings | call:UiToggle"
+    ]
+  },
+  {
+    "en": "When a pair holding your hand walks off, your game follows them (/follow).",
+    "zh": "牵着你的手的配对玩家走开时，你的游戏会跟随对方（/follow）。",
+    "where": [
+      "DrawSyncDevSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Walk with a pair who leads me by the hand (instead of /follow)",
+    "zh": "与牵着我的手带路的配对玩家同行（代替 /follow）",
+    "where": [
+      "DrawSyncDevSettings | call:UiToggle"
+    ]
+  },
+  {
+    "en": "A pair leading you by the hand: your character walks beside them, through the game's own movement input.",
+    "zh": "配对玩家牵着你的手带路时，你的角色会通过游戏自身的移动输入走在对方身边。",
+    "where": [
+      "DrawSyncDevSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Slow-walk while holding hands",
+    "zh": "牵手时慢走",
+    "where": [
+      "DrawSyncDevSettings | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Holding someone's hand: your walk toggle goes on (back as it was once you let go).",
+    "zh": "牵着别人的手时会自动切换为步行（松开后恢复原状）。",
+    "where": [
+      "DrawSyncDevSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Trail behind",
+    "zh": "落后程度",
+    "where": [
+      "DrawSyncDevSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How far someone you lead by the hand walks behind your shoulder, once they've got going.",
+    "zh": "被你牵着手带路的人走起来之后，会落在你肩后多远。",
+    "where": [
+      "DrawSyncDevSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Catch up start",
+    "zh": "起步跟随",
+    "where": [
+      "DrawSyncDevSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "The trail and drag they start with as you set off.",
+    "zh": "你刚起步时，对方的落后程度和迟滞程度。",
+    "where": [
+      "DrawSyncDevSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Catch up time",
+    "zh": "跟上时间",
+    "where": [
+      "DrawSyncDevSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.1f s",
+    "zh": "%.1f 秒",
+    "where": [
+      "DrawSyncDevSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How long they take to ease from the catch up start to the trail / drag.",
+    "zh": "对方从“起步跟随”过渡到“落后程度 / 迟滞程度”所需的时间。",
+    "where": [
+      "DrawSyncDevSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Drag",
+    "zh": "拖动",
+    "where": [
+      "DrawSyncDevSettings | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "How sluggishly they take your steps.",
+    "zh": "对方跟上你脚步的迟缓程度。",
+    "where": [
+      "DrawSyncDevSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Pairs walking with me: their real character (held and placed - no copy)",
+    "zh": "与我同行的配对玩家：使用其真实角色（固定并放置，不用分身）",
+    "where": [
+      "DrawSyncDevSettings | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Show a pair I lead as a copy (smooth)",
+    "zh": "把我带路的配对玩家显示为分身（更流畅）",
+    "where": [
+      "DrawSyncDevSettings | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Keep facing while walking (strafe / backpedal)",
+    "zh": "行走时保持朝向（横移 / 后退）",
+    "where": [
+      "DrawSyncDevSettings | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Server",
+    "zh": "服务器",
+    "where": [
+      "DrawSyncDevSettings | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Leave empty for the default. Only use a relay you trust. It receives your sync key.",
+    "zh": "留空则使用默认服务器。请只使用你信任的中继服务器，它会收到你的同步密钥。",
+    "where": [
+      "DrawSyncDevSettings | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "Apply and reconnect",
+    "zh": "应用并重新连接",
+    "where": [
+      "DrawSyncDevSettings | call:ImGui.Button"
+    ]
+  },
+  {
     "en": "Permissions",
     "zh": "权限",
     "where": [
@@ -95,8 +242,8 @@
     ]
   },
   {
-    "en": "Both players must enable Auto-Pair and share a supported sync plugin. Direct pairs are unchanged.{0}",
-    "zh": "双方都必须开启自动配对，并使用同一款受支持的同步插件。直接配对不受影响。{0}",
+    "en": "Both players must enable Auto-Pair and share a supported sync plugin. Never with anyone on your blacklist or mute list. Direct pairs are unchanged.{0}",
+    "zh": "双方都必须开启自动配对，并使用同一款受支持的同步插件。绝不会与你黑名单或静音名单中的人配对。直接配对不受影响。{0}",
     "holes": [
       "(config.AutoPair ? $\"\\nDetected plugins: {detected}\" : \"\")"
     ],
@@ -254,7 +401,7 @@
     "en": "clearSearch",
     "zh": null,
     "where": [
-      "DrawPairSearch | call:PairButton"
+      "DrawPairSearch | call:Look.PairButton"
     ]
   },
   {

@@ -10,304 +10,294 @@
     "en": "Slaps given",
     "zh": "拍打次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} slaps given",
     "zh": "拍打了 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Slaps taken",
     "zh": "被拍打次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Slapped {{count}} times",
     "zh": "被拍打 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Hands held",
     "zh": "牵手次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Held hands {{count}} times",
     "zh": "牵手 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Leashes clipped on",
     "zh": "系上牵绳次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} leashes clipped on",
     "zh": "系上牵绳 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Times leashed",
     "zh": "被系上牵绳次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Leashed {{count}} times",
     "zh": "被系上牵绳 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Kisses given",
     "zh": "亲吻次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} kisses given",
     "zh": "亲吻了 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Kisses received",
     "zh": "被亲吻次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Kissed {{count}} times",
     "zh": "被亲吻 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Hugs given",
     "zh": "拥抱次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} hugs given",
     "zh": "拥抱了 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Hugs received",
     "zh": "被拥抱次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Hugged {{count}} times",
     "zh": "被拥抱 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Kills",
     "zh": "击杀次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} kills",
     "zh": "击杀 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Deaths",
     "zh": "死亡次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} deaths",
     "zh": "死亡 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Impacts given",
     "zh": "撞击次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} impacts given",
     "zh": "撞击了 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Impacts taken",
     "zh": "被撞击次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} impacts taken",
     "zh": "被撞击 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Sucks given",
     "zh": "吮吸次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} sucks given",
     "zh": "吮吸了 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Sucks taken",
     "zh": "被吮吸次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} sucks taken",
     "zh": "被吮吸 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Strokes given",
     "zh": "撸动次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} strokes given",
     "zh": "撸动了 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Strokes received",
     "zh": "被撸动次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "{{count}} strokes received",
     "zh": "被撸动 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Undressed",
     "zh": "脱衣次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Undressed {{count}} times",
     "zh": "脱衣 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Filled",
     "zh": "被射满次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Filled {{count}} times",
     "zh": "被射满 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Came",
     "zh": "射精次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Came {{count}} times",
     "zh": "射精 {{count}} 次",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Climaxes",
     "zh": "高潮次数",
     "where": [
-      "TitleStats | new:"
+      "TitleChoices | new:"
     ]
   },
   {
     "en": "Climaxed {{count}} times",
     "zh": "高潮 {{count}} 次",
     "where": [
-      "TitleStats | new:"
-    ]
-  },
-  {
-    "en": "{0}.Ready",
-    "zh": null,
-    "holes": [
-      "Honorific"
-    ],
-    "where": [
-      "HonorificListen | call:Interface.GetIpcSubscriber<object?>"
+      "TitleChoices | new:"
     ]
   },
   {
@@ -338,90 +328,6 @@
     ],
     "where": [
       "TakeTitleOff | call:Interface.GetIpcSubscriber<int, object?>"
-    ]
-  },
-  {
-    "en": "Needs the Honorific plugin. See Dependencies.",
-    "zh": "需要 Honorific 插件，见“依赖插件”。",
-    "where": [
-      "HonorificRequired | return"
-    ]
-  },
-  {
-    "en": "Enable Show stats as your title.",
-    "zh": "请先开启“将统计显示为称号”。",
-    "where": [
-      "TitleRequired | return"
-    ]
-  },
-  {
-    "en": "Enable Honorific supporter.",
-    "zh": "请先开启“Honorific 赞助者”。",
-    "where": [
-      "GradientRequired | return"
-    ]
-  },
-  {
-    "en": "SFW",
-    "zh": null,
-    "where": [
-      "HonorificEditor | call:ToolButton"
-    ]
-  },
-  {
-    "en": "NSFW",
-    "zh": null,
-    "where": [
-      "HonorificEditor | call:ToolButton"
-    ]
-  },
-  {
-    "en": "18+ titles are seen by everyone synced with you, by any sync plugin, even without Slappy & Grabby.",
-    "zh": "所有与你同步的人都会看到 18+ 称号，无论用的是哪个同步插件，即使对方没有安装 Slappy & Grabby。",
-    "where": [
-      "HonorificEditor | call:ImGui.TextColored"
-    ]
-  },
-  {
-    "en": "{{count}} is the stat's number.",
-    "zh": "{{count}} 代表该项统计的数字。",
-    "where": [
-      "HonorificEditor | call:ImGui.TextColored"
-    ]
-  },
-  {
-    "en": "Turn it off",
-    "zh": "关闭",
-    "where": [
-      "TitleRow | call:PluginTip.Action"
-    ]
-  },
-  {
-    "en": "Show it as your title",
-    "zh": "显示为你的称号",
-    "where": [
-      "TitleRow | call:PluginTip.Action"
-    ]
-  },
-  {
-    "en": "Restore its own message",
-    "zh": "恢复默认文字",
-    "where": [
-      "TitleRow | call:IconButton"
-    ]
-  },
-  {
-    "en": "Your name",
-    "zh": "你的名字",
-    "where": [
-      "TitlePreview | set:name"
-    ]
-  },
-  {
-    "en": "Turn on a stat below.",
-    "zh": "请在下方开启一项统计。",
-    "where": [
-      "TitlePreview | set:none"
     ]
   }
 ]

@@ -14,73 +14,19 @@
     ]
   },
   {
-    "en": "M:SndStrokeFar",
+    "en": "M:{0}",
     "zh": null,
+    "holes": [
+      "nameof(Settings.SndStrokeFar)"
+    ],
     "where": [
-      "DpsSectionResets | set:[17]"
-    ]
-  },
-  {
-    "en": "M:SndFingerFar",
-    "zh": null,
-    "where": [
-      "DpsSectionResets | set:[17]"
-    ]
-  },
-  {
-    "en": "M:SndTitsFar",
-    "zh": null,
-    "where": [
-      "DpsSectionResets | set:[17]"
-    ]
-  },
-  {
-    "en": "M:SndSquelchFar",
-    "zh": null,
-    "where": [
-      "DpsSectionResets | set:[17]"
-    ]
-  },
-  {
-    "en": "M:SndThrobFar",
-    "zh": null,
-    "where": [
-      "DpsSectionResets | set:[17]"
-    ]
-  },
-  {
-    "en": "M:PlapFar",
-    "zh": null,
-    "where": [
-      "DpsSectionResets | set:[17]"
-    ]
-  },
-  {
-    "en": "M:MoanFar",
-    "zh": null,
-    "where": [
-      "DpsSectionResets | set:[17]"
-    ]
-  },
-  {
-    "en": "M:MouthFar",
-    "zh": null,
-    "where": [
-      "DpsSectionResets | set:[17]"
-    ]
-  },
-  {
-    "en": "IHavePussy",
-    "zh": null,
-    "where": [
-      "DpsSectionResets | set:[7]"
-    ]
-  },
-  {
-    "en": "IHavePenis",
-    "zh": null,
-    "where": [
-      "DpsSectionResets | set:[13]"
+      "DpsSectionResets | set:[17]",
+      "DpsSectionResets | set:[6]",
+      "DpsSectionResets | set:[7]",
+      "DpsSectionResets | set:[14]",
+      "DpsSectionResets | set:[12]",
+      "DpsSectionResets | set:[13]",
+      "DpsSectionResets | set:[18]"
     ]
   }
 ]

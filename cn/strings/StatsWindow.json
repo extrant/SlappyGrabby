@@ -3,7 +3,7 @@
     "en": "Slappy & Grabby - Stats###GrabbySlappyStats",
     "zh": "Slappy & Grabby - 统计###GrabbySlappyStats",
     "where": [
-      "StatsWindow.ctor | new:base"
+      "StatsWindow | "
     ]
   },
   {
@@ -186,8 +186,8 @@
     ]
   },
   {
-    "en": "Counted on your own game only - never sent anywhere.",
-    "zh": "只在你自己的游戏中统计，不会发送到任何地方。",
+    "en": "Tracked locally only - never sent anywhere.",
+    "zh": "仅在本地统计，不会发送到任何地方。",
     "where": [
       "DrawBody | call:ImGui.TextColored"
     ]

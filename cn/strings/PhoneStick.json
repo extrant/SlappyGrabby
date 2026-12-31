@@ -14,8 +14,8 @@
     ]
   },
   {
-    "en": "Press keys... (Esc: cancel)",
-    "zh": "请按键…（Esc：取消）",
+    "en": "Press keys... (Esc to cancel)",
+    "zh": "请按键…（按 Esc 取消）",
     "where": [
       "DrawAimNote | set:key"
     ]
@@ -28,8 +28,8 @@
     ]
   },
   {
-    "en": "Click to set the key.",
-    "zh": "点击设置按键。",
+    "en": "Click to bind a key.",
+    "zh": "点击绑定按键。",
     "where": [
       "DrawAimNote | call:PluginTip.Text"
     ]

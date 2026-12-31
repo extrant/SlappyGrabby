@@ -1,0 +1,51 @@
+[
+  {
+    "en": "preview: all UI",
+    "zh": null,
+    "where": [
+      "Update | call:perf.Time"
+    ]
+  },
+  {
+    "en": "preview: IK",
+    "zh": null,
+    "where": [
+      "SolveHandPreview | call:perf.Time"
+    ]
+  },
+  {
+    "en": "preview: plan",
+    "zh": null,
+    "where": [
+      "Solve | call:perf.Time"
+    ]
+  },
+  {
+    "en": "preview: pose copy",
+    "zh": null,
+    "where": [
+      "Solve | call:perf.Time"
+    ]
+  },
+  {
+    "en": "preview: prepare",
+    "zh": null,
+    "where": [
+      "Solve | call:perf.Time"
+    ]
+  },
+  {
+    "en": "preview: apply",
+    "zh": null,
+    "where": [
+      "Solve | call:perf.Time"
+    ]
+  },
+  {
+    "en": "preview: publish",
+    "zh": null,
+    "where": [
+      "SolveHandPreview | call:perf.Time"
+    ]
+  }
+]

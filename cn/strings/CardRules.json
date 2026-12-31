@@ -1,0 +1,299 @@
+[
+  {
+    "en": "A",
+    "zh": null,
+    "where": [
+      "Ranks | set:Ranks"
+    ]
+  },
+  {
+    "en": "J",
+    "zh": null,
+    "where": [
+      "Ranks | set:Ranks"
+    ]
+  },
+  {
+    "en": "Q",
+    "zh": null,
+    "where": [
+      "Ranks | set:Ranks"
+    ]
+  },
+  {
+    "en": "K",
+    "zh": null,
+    "where": [
+      "Ranks | set:Ranks",
+      "Short | call:Cut"
+    ]
+  },
+  {
+    "en": "High card",
+    "zh": "高牌",
+    "where": [
+      "Kinds | set:Kinds"
+    ]
+  },
+  {
+    "en": "Pair",
+    "zh": "一对",
+    "where": [
+      "Kinds | set:Kinds"
+    ]
+  },
+  {
+    "en": "Two pair",
+    "zh": "两对",
+    "where": [
+      "Kinds | set:Kinds"
+    ]
+  },
+  {
+    "en": "Three of a kind",
+    "zh": "三条",
+    "where": [
+      "Kinds | set:Kinds"
+    ]
+  },
+  {
+    "en": "Straight",
+    "zh": "顺子",
+    "where": [
+      "Kinds | set:Kinds"
+    ]
+  },
+  {
+    "en": "Flush",
+    "zh": "同花",
+    "where": [
+      "Kinds | set:Kinds"
+    ]
+  },
+  {
+    "en": "Full house",
+    "zh": "葫芦",
+    "where": [
+      "Kinds | set:Kinds"
+    ]
+  },
+  {
+    "en": "Four of a kind",
+    "zh": "四条",
+    "where": [
+      "Kinds | set:Kinds"
+    ]
+  },
+  {
+    "en": "Straight flush",
+    "zh": "同花顺",
+    "where": [
+      "Kinds | set:Kinds"
+    ]
+  },
+  {
+    "en": "aces",
+    "zh": "A",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "twos",
+    "zh": "2",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "threes",
+    "zh": "3",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "fours",
+    "zh": "4",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "fives",
+    "zh": "5",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "sixes",
+    "zh": "6",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "sevens",
+    "zh": "7",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "eights",
+    "zh": "8",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "nines",
+    "zh": "9",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "tens",
+    "zh": "10",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "jacks",
+    "zh": "J",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "queens",
+    "zh": "Q",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "kings",
+    "zh": "K",
+    "where": [
+      "Many | set:Many"
+    ]
+  },
+  {
+    "en": "Royal flush",
+    "zh": "皇家同花顺",
+    "where": [
+      "Called | switch"
+    ]
+  },
+  {
+    "en": "Straight flush, {0} high",
+    "zh": "同花顺，最大 {0}",
+    "holes": [
+      "one(v)"
+    ],
+    "where": [
+      "Called | switch"
+    ]
+  },
+  {
+    "en": "Four {0}",
+    "zh": "四条 {0}",
+    "holes": [
+      "all(v / 15)"
+    ],
+    "where": [
+      "Called | switch"
+    ]
+  },
+  {
+    "en": "Full house, {0} over {1}",
+    "zh": "葫芦，{0} 带 {1}",
+    "holes": [
+      "all(v / 15)",
+      "all(v % 15)"
+    ],
+    "where": [
+      "Called | switch"
+    ]
+  },
+  {
+    "en": "Flush, {0} high",
+    "zh": "同花，最大 {0}",
+    "holes": [
+      "one(v / 50625)"
+    ],
+    "where": [
+      "Called | switch"
+    ]
+  },
+  {
+    "en": "Straight, {0} high",
+    "zh": "顺子，最大 {0}",
+    "holes": [
+      "one(v)"
+    ],
+    "where": [
+      "Called | switch"
+    ]
+  },
+  {
+    "en": "Three {0}",
+    "zh": "三条 {0}",
+    "holes": [
+      "all(v / 225)"
+    ],
+    "where": [
+      "Called | switch"
+    ]
+  },
+  {
+    "en": "Two pair, {0} and {1}",
+    "zh": "两对，{0} 和 {1}",
+    "holes": [
+      "all(v / 225)",
+      "all(v / 15 % 15)"
+    ],
+    "where": [
+      "Called | switch"
+    ]
+  },
+  {
+    "en": "Pair of {0}",
+    "zh": "一对 {0}",
+    "holes": [
+      "all(v / 3375)"
+    ],
+    "where": [
+      "Called | switch"
+    ]
+  },
+  {
+    "en": "{0}{1} high",
+    "zh": "高牌 {0}{1}",
+    "holes": [
+      "char.ToUpperInvariant(one(v / 50625)[0])",
+      "one(v / 50625)[1..]"
+    ],
+    "where": [
+      "Called | switch"
+    ]
+  },
+  {
+    "en": "M",
+    "zh": null,
+    "where": [
+      "Short | call:Cut"
+    ]
+  },
+  {
+    "en": "B",
+    "zh": null,
+    "where": [
+      "Short | call:Cut"
+    ]
+  }
+]

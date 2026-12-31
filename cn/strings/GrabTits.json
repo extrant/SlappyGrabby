@@ -35,8 +35,8 @@
     ]
   },
   {
-    "en": "You, on yourself",
-    "zh": "你（对自己）",
+    "en": "You (self)",
+    "zh": "你（自己）",
     "where": [
       "GrabTitsWho | return"
     ]
@@ -45,7 +45,7 @@
     "en": "You  →  {0}",
     "zh": "你  →  {0}",
     "holes": [
-      "ShownNameOf(grabTitsOf)"
+      "dpsActors.ShownNameOf(grabTitsOf)"
     ],
     "where": [
       "GrabTitsWho | return"
@@ -73,17 +73,17 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] only your pairs (and your test copy).",
-    "zh": "[Slappy & Grabby] 只能对你的配对玩家（和测试分身）使用。",
+    "en": "[Slappy & Grabby] Only pairs (and your test copy) can be targeted.",
+    "zh": "[Slappy & Grabby] 只能选配对玩家（和你的测试分身）作为目标。",
     "where": [
       "ToggleGrabTits | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] {0} has Touch off for you - no hand of yours lands on them.",
-    "zh": "[Slappy & Grabby] {0} 对你关闭了“触碰”权限，你的手无法碰到对方。",
+    "en": "[Slappy & Grabby] {0} has Touch disabled for you.",
+    "zh": "[Slappy & Grabby] {0} 没有对你开放“触碰”权限。",
     "holes": [
-      "NameOf(who)"
+      "pairs.NameOf(who)"
     ],
     "where": [
       "ToggleGrabTits | call:Say"
@@ -100,7 +100,7 @@
     "en": "[Slappy & Grabby] {0} breasts can't be found (their body needs breast bones).",
     "zh": "[Slappy & Grabby] 找不到{0}胸部（身体需要有胸部骨骼）。",
     "holes": [
-      "(who == me.Address ? \"your\" : NameOf(who) + \"'s\")"
+      "(who == me.Address ? \"your\" : pairs.NameOf(who) + \"'s\")"
     ],
     "where": [
       "ToggleGrabTits | call:Say"
@@ -118,11 +118,18 @@
     "en": "{0}'s",
     "zh": "{0}的",
     "holes": [
-      "NameOf(who)"
+      "pairs.NameOf(who)"
     ],
     "where": [
       "ToggleGrabTits | hole",
       "UpdateGrabTits | hole"
+    ]
+  },
+  {
+    "en": "over.",
+    "zh": "已结束。",
+    "where": [
+      "UpdateGrabTits | call:StopGrabTits"
     ]
   },
   {
@@ -143,7 +150,7 @@
     "en": "[Slappy & Grabby] {0} breasts are out of reach.",
     "zh": "[Slappy & Grabby] 够不着{0}胸部。",
     "holes": [
-      "(who == me ? \"your\" : NameOf(who) + \"'s\")"
+      "(who == me ? \"your\" : pairs.NameOf(who) + \"'s\")"
     ],
     "where": [
       "UpdateGrabTits | call:Say"

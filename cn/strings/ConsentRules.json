@@ -1,0 +1,30 @@
+[
+  {
+    "en": "wants to carry you upside down (18+).",
+    "zh": "想把你倒着抱起来（18+）。",
+    "where": [
+      "DrawCarryPrompt | call:ConsentPrompt"
+    ]
+  },
+  {
+    "en": "wants to drag you along by your tail.",
+    "zh": "想拽着你的尾巴拖着你走。",
+    "where": [
+      "DrawCarryPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants to pick you up and carry you.",
+    "zh": "想把你抱起来带着走。",
+    "where": [
+      "DrawCarryPrompt | set:message"
+    ]
+  },
+  {
+    "en": "wants to kiss you.",
+    "zh": "想亲吻你。",
+    "where": [
+      "DrawKissPrompt | set:message"
+    ]
+  }
+]

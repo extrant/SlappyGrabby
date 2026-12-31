@@ -1,0 +1,517 @@
+[
+  {
+    "en": "Vibrator",
+    "zh": "振动棒",
+    "where": [
+      "RemoteToyNames | set:RemoteToyNames"
+    ]
+  },
+  {
+    "en": "Butt plug",
+    "zh": "肛塞",
+    "where": [
+      "RemoteToyNames | set:RemoteToyNames"
+    ]
+  },
+  {
+    "en": "Penis ring",
+    "zh": "阴茎环",
+    "where": [
+      "RemoteToyNames | set:RemoteToyNames"
+    ]
+  },
+  {
+    "en": "Nipple clamps",
+    "zh": "乳夹",
+    "where": [
+      "RemoteToyNames | set:RemoteToyNames"
+    ]
+  },
+  {
+    "en": "Head",
+    "zh": "头部",
+    "where": [
+      "RemoteSlotNames | set:RemoteSlotNames"
+    ]
+  },
+  {
+    "en": "Body",
+    "zh": "身体",
+    "where": [
+      "RemoteSlotNames | set:RemoteSlotNames"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": "手臂",
+    "where": [
+      "RemoteSlotNames | set:RemoteSlotNames"
+    ]
+  },
+  {
+    "en": "Legs",
+    "zh": "腿部",
+    "where": [
+      "RemoteSlotNames | set:RemoteSlotNames"
+    ]
+  },
+  {
+    "en": "Feet",
+    "zh": "脚部",
+    "where": [
+      "RemoteSlotNames | set:RemoteSlotNames"
+    ]
+  },
+  {
+    "en": "Earrings",
+    "zh": "耳饰",
+    "where": [
+      "RemoteSlotNames | set:RemoteSlotNames"
+    ]
+  },
+  {
+    "en": "Necklace",
+    "zh": "项链",
+    "where": [
+      "RemoteSlotNames | set:RemoteSlotNames"
+    ]
+  },
+  {
+    "en": "Bracelets",
+    "zh": "手镯",
+    "where": [
+      "RemoteSlotNames | set:RemoteSlotNames"
+    ]
+  },
+  {
+    "en": "Right ring",
+    "zh": "右指",
+    "where": [
+      "RemoteSlotNames | set:RemoteSlotNames"
+    ]
+  },
+  {
+    "en": "Left ring",
+    "zh": "左指",
+    "where": [
+      "RemoteSlotNames | set:RemoteSlotNames"
+    ]
+  },
+  {
+    "en": "Pussy",
+    "zh": "小穴",
+    "where": [
+      "RemoteSpotNames | set:RemoteSpotNames"
+    ]
+  },
+  {
+    "en": "Butthole",
+    "zh": "后穴",
+    "where": [
+      "RemoteSpotNames | set:RemoteSpotNames"
+    ]
+  },
+  {
+    "en": "Left / right",
+    "zh": "左右",
+    "where": [
+      "RemotePositionNames | set:RemotePositionNames"
+    ]
+  },
+  {
+    "en": "Up / down",
+    "zh": "上下",
+    "where": [
+      "RemotePositionNames | set:RemotePositionNames"
+    ]
+  },
+  {
+    "en": "Deeper",
+    "zh": "更深",
+    "where": [
+      "RemotePositionNames | set:RemotePositionNames"
+    ]
+  },
+  {
+    "en": "Along the shaft",
+    "zh": "沿茎身",
+    "where": [
+      "RemotePositionNames | set:RemotePositionNames"
+    ]
+  },
+  {
+    "en": "Wider",
+    "zh": "间距",
+    "where": [
+      "RemotePositionNames | set:RemotePositionNames"
+    ]
+  },
+  {
+    "en": "Out",
+    "zh": "向外",
+    "where": [
+      "RemotePositionNames | set:RemotePositionNames"
+    ]
+  },
+  {
+    "en": "Toy remote###GrabbySlappyRemoteToy",
+    "zh": "玩具遥控器###GrabbySlappyRemoteToy",
+    "where": [
+      "RemoteToyWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "stopped.",
+    "zh": "已停止。",
+    "where": [
+      "RemoteToyCommand | call:toys.Stop",
+      "DrawRemoteTab | call:toys.Stop"
+    ]
+  },
+  {
+    "en": "wants remote control of your toys (none enabled yet - set them up in /slappy remote > My toys).",
+    "zh": "想要遥控你的玩具（你还没有启用任何玩具，请在 /slappy remote >“我的玩具”中设置）。",
+    "where": [
+      "DrawRemoteToyPrompt | call:consents.ConsentPrompt"
+    ]
+  },
+  {
+    "en": "wants remote control of your toys.",
+    "zh": "想要遥控你的玩具。",
+    "where": [
+      "DrawRemoteToyPrompt | call:consents.ConsentPrompt"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} now controls your toys. Click Stop in /slappy remote > My toys to end it.",
+    "zh": "[Slappy & Grabby] {0} 正在遥控你的玩具。在 /slappy remote >“我的玩具”中点击“停止”即可结束。",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "DrawRemoteToyPrompt | call:Say"
+    ]
+  },
+  {
+    "en": "asking...",
+    "zh": "请求中…",
+    "where": [
+      "DrawRemotePhone | set:label"
+    ]
+  },
+  {
+    "en": "Remote##remotetab",
+    "zh": "遥控器##remotetab",
+    "where": [
+      "DrawRemoteToyWindow | call:ImGui.BeginTabItem"
+    ]
+  },
+  {
+    "en": "My toys##remotemine",
+    "zh": "我的玩具##remotemine",
+    "where": [
+      "DrawRemoteToyWindow | call:ImGui.BeginTabItem"
+    ]
+  },
+  {
+    "en": "Control a pair's toys from your phone. Target a pair (or your test copy), or clear your target to test on your own toys. Pairs are asked for consent first, just like DPS.",
+    "zh": "用手机遥控配对玩家的玩具。选中一名配对玩家（或你的测试分身）为目标，不选目标则用自己的玩具测试。和 DPS 一样，会先征得配对玩家的许可。",
+    "where": [
+      "DrawRemoteTab | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "Connect to {0}##remoteconnect",
+    "zh": "连接到{0}##remoteconnect",
+    "holes": [
+      "label"
+    ],
+    "where": [
+      "DrawRemoteTab | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Connected to {0}",
+    "zh": "已连接 {0}",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "DrawRemoteTab | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Asking {0}...",
+    "zh": "正在询问：{0}…",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "DrawRemoteTab | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "No toys set up.",
+    "zh": "没有设置玩具。",
+    "where": [
+      "DrawRemoteTab | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Pattern##remotepattern",
+    "zh": "模式##remotepattern",
+    "where": [
+      "DrawRemoteTab | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Speed##remotespeed",
+    "zh": "速度##remotespeed",
+    "where": [
+      "DrawRemoteTab | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Link all toys##remotelinked",
+    "zh": "所有玩具联动##remotelinked",
+    "where": [
+      "DrawRemoteTab | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Strength %.0f%%",
+    "zh": "强度 %.0f%%",
+    "where": [
+      "DrawRemoteTab | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Hold to buzz##remoteburst",
+    "zh": "按住振动##remoteburst",
+    "where": [
+      "DrawRemoteTab | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Runs all toys at full strength while held.",
+    "zh": "按住期间所有玩具以最大强度运行。",
+    "where": [
+      "DrawRemoteTab | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "All off##remotealloff",
+    "zh": "全部关闭##remotealloff",
+    "where": [
+      "DrawRemoteTab | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Disconnect##remotestop",
+    "zh": "断开连接##remotestop",
+    "where": [
+      "DrawRemoteTab | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Hold phone while active##remotephone",
+    "zh": "遥控期间手持手机##remotephone",
+    "where": [
+      "DrawRemoteTab | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Holds out your phone with the remote screen while connected (visible to pairs) and puts it away when done.",
+    "zh": "连接期间拿出显示遥控界面的手机（配对玩家可见），结束后收起。",
+    "where": [
+      "DrawRemoteTab | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": " - own item",
+    "zh": " - 自己的物品",
+    "where": [
+      "RemoteToyLabel | return"
+    ]
+  },
+  {
+    "en": "Set up toys a pair can control with the remote - either Slappy's models or your own worn gear. Pairs must ask for consent first, just like DPS.",
+    "zh": "设置配对玩家可以遥控的玩具，可以用 Slappy 的模型，也可以用你自己穿戴的装备。和 DPS 一样，配对玩家必须先征得许可。",
+    "where": [
+      "DrawMyToysTab | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "Slappy's##remoteslappy{0}",
+    "zh": "Slappy 自带##remoteslappy{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "My own item##remoteown{0}",
+    "zh": "我自己的物品##remoteown{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Uses a worn modded item as this toy: the remote activates it and your character reacts normally.\nShakes on its own bones if the model has any; otherwise moves with your body.",
+    "zh": "把穿戴的模组物品当作这个玩具：遥控器会启动它，你的角色也会正常作出反应。\n如果模型自带骨骼，它会独立振动，否则随你的身体移动。",
+    "where": [
+      "DrawMyToysTab | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Gear slot##remoteslot{0}",
+    "zh": "装备部位##remoteslot{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Size##remotesize{0}",
+    "zh": "大小##remotesize{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Position##remotepos{0}",
+    "zh": "位置##remotepos{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.TreeNode"
+    ]
+  },
+  {
+    "en": "%.1f cm",
+    "zh": null,
+    "where": [
+      "DrawMyToysTab | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Rotate##remotespin{0}",
+    "zh": "旋转##remotespin{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.0f deg",
+    "zh": "%.0f°",
+    "where": [
+      "DrawMyToysTab | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Reset##remoteposreset{0}",
+    "zh": "重置##remoteposreset{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Placement##remotespot{0}",
+    "zh": "放入部位##remotespot{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Depth##remotedepth{0}",
+    "zh": "深度##remotedepth{0}",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Preview on character##remotepreview",
+    "zh": "在角色身上预览##remotepreview",
+    "where": [
+      "DrawMyToysTab | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Shows your enabled toys on your character without vibration (visible only to you).",
+    "zh": "在你的角色身上显示已启用的玩具，不振动（仅你自己可见）。",
+    "where": [
+      "DrawMyToysTab | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "When buzzing",
+    "zh": "振动时",
+    "where": [
+      "DrawMyToysTab | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Reach for toy at high intensity##remotehands",
+    "zh": "高强度时伸手去碰玩具##remotehands",
+    "where": [
+      "DrawMyToysTab | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Body tremble##remoteshake",
+    "zh": "身体颤抖##remoteshake",
+    "where": [
+      "DrawMyToysTab | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Expressions, moans, and devices (Devices tab > Remote) use their own settings.",
+    "zh": "表情、呻吟和设备（“设备”页 >“遥控器”）使用各自的设置。",
+    "where": [
+      "DrawMyToysTab | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "{0} has your remote",
+    "zh": "{0} 正拿着你的遥控器",
+    "holes": [
+      "pairs.NameOf(r.Owner)"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Stop##remoteend{0}",
+    "zh": "停止##remoteend{0}",
+    "holes": [
+      "uid"
+    ],
+    "where": [
+      "DrawMyToysTab | call:ImGui.Button"
+    ]
+  }
+]

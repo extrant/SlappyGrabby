@@ -3,29 +3,29 @@
     "en": "That isn't flat enough.",
     "zh": "那里不够平。",
     "where": [
-      "RpSpotFor | switch",
-      "RpSpotFor | set:why"
+      "SpotFor | set:why",
+      "SaidOf | switch"
     ]
   },
   {
     "en": "Too close to the edge.",
     "zh": "太靠近边缘了。",
     "where": [
-      "RpSpotFor | switch"
+      "SaidOf | switch"
     ]
   },
   {
     "en": "Something's in the way.",
     "zh": "有东西挡着。",
     "where": [
-      "RpSpotFor | switch"
+      "SaidOf | switch"
     ]
   },
   {
     "en": "Not on someone.",
     "zh": "不能放在别人身上。",
     "where": [
-      "RpSpotFor | set:why"
+      "SaidOf | set:why"
     ]
   }
 ]

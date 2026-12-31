@@ -1,5 +1,12 @@
 [
   {
+    "en": "Permissions###SlappyPairPermissions",
+    "zh": "权限###SlappyPairPermissions",
+    "where": [
+      "PairPermissionsWindow | "
+    ]
+  },
+  {
     "en": "Slappy - Resume",
     "zh": "Slappy - 恢复",
     "where": [
@@ -18,13 +25,6 @@
     "zh": "Slappy - 更改权限",
     "where": [
       "OnPairMenuOpened | set:Name"
-    ]
-  },
-  {
-    "en": "Permissions###SlappyPairPermissions",
-    "zh": "权限###SlappyPairPermissions",
-    "where": [
-      "PairPermissionsWindow.ctor | new:base"
     ]
   },
   {
@@ -87,7 +87,7 @@
     "en": "Pause Sync",
     "zh": "暂停同步",
     "where": [
-      "Draw | call:PermissionCheck"
+      "Draw | call:Look.PermissionCheck"
     ]
   },
   {
@@ -101,7 +101,7 @@
     "en": "Mute Sounds",
     "zh": "静音",
     "where": [
-      "Draw | call:PermissionCheck"
+      "Draw | call:Look.PermissionCheck"
     ]
   },
   {
@@ -175,6 +175,13 @@
     ]
   },
   {
+    "en": "Always allow 18+ carry and leashes",
+    "zh": "始终允许 18+ 抱起和牵绳",
+    "where": [
+      "Draw | call:Look.PermissionCheck"
+    ]
+  },
+  {
     "en": "Kiss",
     "zh": "亲吻",
     "where": [
@@ -196,8 +203,29 @@
     ]
   },
   {
+    "en": "Choke",
+    "zh": "掐脖子",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
     "en": "Touch",
     "zh": "触碰",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "Thrown items",
+    "zh": "投掷物品",
+    "where": [
+      "Draw | call:Option"
+    ]
+  },
+  {
+    "en": "18+ fluids",
+    "zh": "18+ 体液",
     "where": [
       "Draw | call:Option"
     ]

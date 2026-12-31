@@ -1,0 +1,107 @@
+[
+  {
+    "en": "pick: bones",
+    "zh": null,
+    "where": [
+      "SurfaceCover | call:perf.Time"
+    ]
+  },
+  {
+    "en": "pick: skin",
+    "zh": null,
+    "where": [
+      "SurfaceCover | call:perf.Time",
+      "SurfacePickBeside | call:perf.Time"
+    ]
+  },
+  {
+    "en": "pick: on screen",
+    "zh": null,
+    "where": [
+      "SurfaceCover | call:perf.Time",
+      "SurfacePickAll | call:perf.Time",
+      "SurfacePickBeside | call:perf.Time",
+      "SurfaceCovered | call:perf.Time"
+    ]
+  },
+  {
+    "en": "hands: landing on skin",
+    "zh": null,
+    "where": [
+      "AnchorSurface | call:perf.Time"
+    ]
+  },
+  {
+    "en": "landing: flood",
+    "zh": null,
+    "where": [
+      "AnchorSurface | call:perf.Time"
+    ]
+  },
+  {
+    "en": "landing: nearest",
+    "zh": null,
+    "where": [
+      "AnchorSurface | call:perf.Time"
+    ]
+  },
+  {
+    "en": "slid by the wheel, the surface nearest",
+    "zh": null,
+    "where": [
+      "AnchorSurface | set:how"
+    ]
+  },
+  {
+    "en": "the spot clicked",
+    "zh": null,
+    "where": [
+      "AnchorSurface | set:how"
+    ]
+  },
+  {
+    "en": "the clicked point's surface vertex",
+    "zh": null,
+    "where": [
+      "AnchorSurface | set:how"
+    ]
+  },
+  {
+    "en": "the surface nearest",
+    "zh": null,
+    "where": [
+      "AnchorSurface | set:how"
+    ]
+  },
+  {
+    "en": ", out from under the cloth",
+    "zh": null,
+    "where": [
+      "AnchorSurface | set:how"
+    ]
+  },
+  {
+    "en": "surface ({0})",
+    "zh": null,
+    "holes": [
+      "how"
+    ],
+    "where": [
+      "AnchorSurface | set:hold.Spot.LandedHow"
+    ]
+  },
+  {
+    "en": "hands: skin under hand",
+    "zh": null,
+    "where": [
+      "SurfaceAnchorNow | call:perf.Time"
+    ]
+  },
+  {
+    "en": "hands: seat",
+    "zh": null,
+    "where": [
+      "SeatHand | call:perf.Time"
+    ]
+  }
+]

@@ -1,0 +1,169 @@
+[
+  {
+    "en": "Take the cuffs off",
+    "zh": "解下手铐",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Hands in front",
+    "zh": "双手在身前",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Hands behind",
+    "zh": "双手在身后",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Reset hands",
+    "zh": "重置双手",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Get off",
+    "zh": "下来",
+    "where": [
+      "Draw | tuple",
+      "Sat | tuple"
+    ]
+  },
+  {
+    "en": "Eat it: {0}",
+    "zh": "吃掉：{0}",
+    "holes": [
+      "how"
+    ],
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Put the stick away",
+    "zh": "收起签子",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Get out",
+    "zh": "离开",
+    "where": [
+      "Sat | tuple",
+      "Swims | tuple"
+    ]
+  },
+  {
+    "en": "Get up",
+    "zh": "起来",
+    "where": [
+      "Sat | tuple"
+    ]
+  },
+  {
+    "en": "Lie another way",
+    "zh": "换个躺姿",
+    "where": [
+      "Sat | tuple"
+    ]
+  },
+  {
+    "en": "Water on the stones",
+    "zh": "往石头上浇水",
+    "where": [
+      "Sat | tuple"
+    ]
+  },
+  {
+    "en": "Move over",
+    "zh": "挪个位置",
+    "where": [
+      "Sat | tuple"
+    ]
+  },
+  {
+    "en": "Sit on a lap",
+    "zh": "坐到腿上",
+    "where": [
+      "Sat | tuple"
+    ]
+  },
+  {
+    "en": "Adjust",
+    "zh": "调整",
+    "where": [
+      "Sat | tuple"
+    ]
+  },
+  {
+    "en": "Options",
+    "zh": "选项",
+    "where": [
+      "Sat | tuple",
+      "Swims | tuple"
+    ]
+  },
+  {
+    "en": "Swim again",
+    "zh": "继续游泳",
+    "where": [
+      "Swims | tuple"
+    ]
+  },
+  {
+    "en": "Float on your back",
+    "zh": "仰面漂浮",
+    "where": [
+      "Swims | tuple"
+    ]
+  },
+  {
+    "en": "Swim when you move",
+    "zh": "移动时游泳",
+    "where": [
+      "Swims | tuple"
+    ]
+  },
+  {
+    "en": "Stay on your feet",
+    "zh": "保持站立",
+    "where": [
+      "Swims | tuple"
+    ]
+  },
+  {
+    "en": "Splash",
+    "zh": "水花",
+    "where": [
+      "Swims | tuple"
+    ]
+  },
+  {
+    "en": "Into the water",
+    "zh": "下水",
+    "where": [
+      "Swims | tuple"
+    ]
+  },
+  {
+    "en": "Sit on the side",
+    "zh": "坐到池边",
+    "where": [
+      "Swims | tuple"
+    ]
+  },
+  {
+    "en": "Pose",
+    "zh": "姿势",
+    "where": [
+      "Pose | set:Pose"
+    ]
+  }
+]

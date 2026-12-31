@@ -25,7 +25,7 @@
     "zh": "日常",
     "where": [
       "SignGroups | tuple",
-      "PickFaceList | switch"
+      "Faces | switch"
     ]
   },
   {
@@ -57,8 +57,8 @@
     ]
   },
   {
-    "en": "Wear the expression that comes with each sign.",
-    "zh": "使用每个手势自带的表情。",
+    "en": "Use each sign's matching expression.",
+    "zh": "使用与每个手势搭配的表情。",
     "where": [
       "SignOptions | call:PluginTip.Text"
     ]
@@ -82,47 +82,47 @@
     "en": "Search...",
     "zh": "搜索…",
     "where": [
-      "PickSearch | call:ImGui.InputTextWithHint"
+      "Search | call:ImGui.InputTextWithHint"
     ]
   },
   {
     "en": "No sign",
     "zh": "无手势",
     "where": [
-      "PickSignList | call:PickRow"
+      "Signs | call:Row"
     ]
   },
   {
     "en": "Favorites",
     "zh": "收藏",
     "where": [
-      "PickFaceList | switch"
+      "Faces | switch"
     ]
   },
   {
     "en": "Expressions",
     "zh": "表情",
     "where": [
-      "PickFaceList | switch"
+      "Faces | switch"
     ]
   },
   {
     "en": "More expressions",
     "zh": "更多表情",
     "where": [
-      "PickFaceList | switch"
+      "Faces | switch"
     ]
   },
   {
-    "en": "Set the upper face, mouth and cheeks apart.",
-    "zh": "分别设置上半脸、嘴和脸颊。",
+    "en": "Adjust upper face, mouth, and cheeks separately.",
+    "zh": "分别调整上半脸、嘴和脸颊。",
     "where": [
       "FaceTuning | call:PluginTip.Text"
     ]
   },
   {
-    "en": "One strength for the whole face.",
-    "zh": "整张脸使用同一强度。",
+    "en": "Use one strength slider for the whole face.",
+    "zh": "整张脸使用同一个强度滑块。",
     "where": [
       "FaceTuning | call:PluginTip.Text"
     ]
@@ -198,15 +198,15 @@
     ]
   },
   {
-    "en": "Then click on the face where it should drip from.",
-    "zh": "然后点击脸上要滴下口水的位置。",
+    "en": "Click on the face to set where drool drips from.",
+    "zh": "点击脸部，设置口水滴落的位置。",
     "where": [
       "FaceTuning | call:PluginTip.Text"
     ]
   },
   {
-    "en": "Back to the usual spot.",
-    "zh": "恢复到平常的位置。",
+    "en": "Reset to default spot.",
+    "zh": "重置为默认位置。",
     "where": [
       "FaceTuning | call:PluginTip.Text"
     ]

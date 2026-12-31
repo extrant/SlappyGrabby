@@ -1,9 +1,16 @@
 [
   {
+    "en": "drunk sound loaded",
+    "zh": null,
+    "where": [
+      "Step | call:Background.Run"
+    ]
+  },
+  {
     "en": "its last mix isn't where it's looked for",
     "zh": null,
     "where": [
-      "UpdateEars | "
+      "GameStep | "
     ]
   }
 ]

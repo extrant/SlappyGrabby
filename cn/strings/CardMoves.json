@@ -1,0 +1,314 @@
+[
+  {
+    "en": "Resume",
+    "zh": "回到牌局",
+    "where": [
+      "CardActsAt | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Not enough chips",
+    "zh": "筹码不足",
+    "where": [
+      "CardActsAt | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Bring {0} more",
+    "zh": "再买入 {0}",
+    "holes": [
+      "CardRules.Short(more)"
+    ],
+    "where": [
+      "CardActsAt | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Folded",
+    "zh": "已弃牌",
+    "where": [
+      "CardPoker | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Pot {0}",
+    "zh": "底池 {0}",
+    "holes": [
+      "CardRules.Short(g.Pot)"
+    ],
+    "where": [
+      "CardPoker | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "'s turn",
+    "zh": "的回合",
+    "where": [
+      "CardPoker | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Fold",
+    "zh": "弃牌",
+    "where": [
+      "CardPoker | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Check",
+    "zh": "过牌",
+    "where": [
+      "CardPoker | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "All in {0}",
+    "zh": "全下 {0}",
+    "holes": [
+      "CardRules.Short(c.Call)"
+    ],
+    "where": [
+      "CardPoker | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Call {0}",
+    "zh": "跟注 {0}",
+    "holes": [
+      "CardRules.Short(c.Call)"
+    ],
+    "where": [
+      "CardPoker | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Raise to ",
+    "zh": "加注到",
+    "where": [
+      "CardPoker | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Bet ",
+    "zh": "下注",
+    "where": [
+      "CardPoker | call:Games.Cards.Buttons.CardPill",
+      "CardJack | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "½ pot",
+    "zh": "半池",
+    "where": [
+      "CardPoker | tuple"
+    ]
+  },
+  {
+    "en": "Pot",
+    "zh": "底池",
+    "where": [
+      "CardPoker | tuple"
+    ]
+  },
+  {
+    "en": "{0} s",
+    "zh": "{0} 秒",
+    "holes": [
+      "Math.Max(0, (int)MathF.Ceiling(left))"
+    ],
+    "where": [
+      "CardTime | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "You bet {0}",
+    "zh": "你下注了 {0}",
+    "holes": [
+      "CardRules.Short(has)"
+    ],
+    "where": [
+      "CardJack | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Your bet",
+    "zh": "你的下注",
+    "where": [
+      "CardJack | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Change to ",
+    "zh": "改为",
+    "where": [
+      "CardJack | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Take it back",
+    "zh": "收回",
+    "where": [
+      "CardJack | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Blackjack",
+    "zh": "黑杰克",
+    "where": [
+      "CardJack | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "{0}, too many",
+    "zh": "{0}，爆牌",
+    "holes": [
+      "t"
+    ],
+    "where": [
+      "CardJack | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "{0} or {1}",
+    "zh": "{0} 或 {1}",
+    "holes": [
+      "t - 10",
+      "t"
+    ],
+    "where": [
+      "CardJack | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "first of two",
+    "zh": "第一手，共两手",
+    "where": [
+      "CardJack | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "second of two",
+    "zh": "第二手，共两手",
+    "where": [
+      "CardJack | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Hit",
+    "zh": "要牌",
+    "where": [
+      "CardJack | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Stand",
+    "zh": "停牌",
+    "where": [
+      "CardJack | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Surrender",
+    "zh": "投降",
+    "where": [
+      "CardJack | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Double, +{0}",
+    "zh": "加倍，+{0}",
+    "holes": [
+      "CardRules.Short(s.Bets[h])"
+    ],
+    "where": [
+      "CardJack | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Split",
+    "zh": "分牌",
+    "where": [
+      "CardJack | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Skip {0}",
+    "zh": "跳过 {0}",
+    "holes": [
+      "Games.Cards.CardNamed(who)"
+    ],
+    "where": [
+      "CardSkips | set:says"
+    ]
+  },
+  {
+    "en": "They stand, and sit out until they're back",
+    "zh": "对方停牌，回来前视为暂离",
+    "where": [
+      "CardSkips | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Deal",
+    "zh": "发牌",
+    "where": [
+      "CardDeals | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Next round",
+    "zh": "下一局",
+    "where": [
+      "CardDeals | set:says"
+    ]
+  },
+  {
+    "en": "Spin it",
+    "zh": "转动轮盘",
+    "where": [
+      "CardDeals | set:says"
+    ]
+  },
+  {
+    "en": "Deal the flop",
+    "zh": "发翻牌",
+    "where": [
+      "CardDeals | switch"
+    ]
+  },
+  {
+    "en": "Deal the turn",
+    "zh": "发转牌",
+    "where": [
+      "CardDeals | switch"
+    ]
+  },
+  {
+    "en": "Deal the river",
+    "zh": "发河牌",
+    "where": [
+      "CardDeals | switch"
+    ]
+  },
+  {
+    "en": "Show the cards",
+    "zh": "亮牌",
+    "where": [
+      "CardDeals | switch"
+    ]
+  },
+  {
+    "en": "Next hand",
+    "zh": "下一手",
+    "where": [
+      "CardDeals | switch"
+    ]
+  },
+  {
+    "en": "or it goes on by itself",
+    "zh": "或者等它自动继续",
+    "where": [
+      "CardDeals | call:CardButtons.CardText"
+    ]
+  }
+]

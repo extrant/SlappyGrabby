@@ -1,0 +1,44 @@
+[
+  {
+    "en": "Give the winner a compliment",
+    "zh": "夸赞赢家一句",
+    "where": [
+      "UsualDares | set:UsualDares"
+    ]
+  },
+  {
+    "en": "Buy the winner a drink",
+    "zh": "请赢家喝一杯",
+    "where": [
+      "UsualDares | set:UsualDares"
+    ]
+  },
+  {
+    "en": "Dance for one minute",
+    "zh": "跳一分钟舞",
+    "where": [
+      "UsualDares | set:UsualDares"
+    ]
+  },
+  {
+    "en": "Tell a secret",
+    "zh": "说一个秘密",
+    "where": [
+      "UsualDares | set:UsualDares"
+    ]
+  },
+  {
+    "en": "Sit on the floor for a round",
+    "zh": "坐在地上玩一轮",
+    "where": [
+      "UsualDares | set:UsualDares"
+    ]
+  },
+  {
+    "en": "Do the winner's favourite emote",
+    "zh": "做赢家最喜欢的情感动作",
+    "where": [
+      "UsualDares | set:UsualDares"
+    ]
+  }
+]

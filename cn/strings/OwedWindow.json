@@ -1,0 +1,141 @@
+[
+  {
+    "en": "Settle up###GrabbySlappyOwed",
+    "zh": "结账###GrabbySlappyOwed",
+    "where": [
+      "OwedWindow | "
+    ]
+  },
+  {
+    "en": "Nobody owes anybody.",
+    "zh": "没有人欠账。",
+    "where": [
+      "Body | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "You owe {0}",
+    "zh": "你欠 {0}",
+    "holes": [
+      "o.Name"
+    ],
+    "where": [
+      "Body | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "{0} owes you",
+    "zh": "{0} 欠你",
+    "holes": [
+      "o.Name"
+    ],
+    "where": [
+      "Body | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "They say it's paid.",
+    "zh": "对方说已经付了。",
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "Waiting for them to say they've got it.",
+    "zh": "正在等待对方确认收款。",
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "{0} since: {1}.",
+    "zh": "此后{0}：{1}。",
+    "holes": [
+      "(o.Mine ? \"Gone from you\" : \"Come to you\")",
+      "CardRules.Short(moved)"
+    ],
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "Gone from you",
+    "zh": "你已付出",
+    "where": [
+      "Body | hole"
+    ]
+  },
+  {
+    "en": "Come to you",
+    "zh": "你已收到",
+    "where": [
+      "Body | hole"
+    ]
+  },
+  {
+    "en": "As their plugin has it, from while you were gone.",
+    "zh": "这是对方插件的记录，在你离开期间产生。",
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "{0} trades of a million.",
+    "zh": "需要 {0} 次交易，每次 100 万。",
+    "holes": [
+      "trades"
+    ],
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "One trade.",
+    "zh": "一次交易即可。",
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "Forget it",
+    "zh": "不再记录",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "Send a trade",
+    "zh": "发起交易",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "They aren't here.",
+    "zh": "对方不在这里。",
+    "where": [
+      "Body | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "I've paid",
+    "zh": "我已付款",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "I've got it",
+    "zh": "我已收到",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "Trades hold a million each. For more, use your free company's chest or sell each other something.",
+    "zh": "每次交易最多 100 万金币。金额更大时，可以使用部队箱，或互相出售物品。",
+    "where": [
+      "Body | call:Note"
+    ]
+  }
+]

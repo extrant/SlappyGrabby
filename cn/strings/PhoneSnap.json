@@ -1,84 +1,77 @@
 [
   {
-    "en": "[Slappy & Grabby] The photo: {0}",
-    "zh": "[Slappy & Grabby] 照片：{0}",
+    "en": "[Slappy & Grabby] {0}",
+    "zh": null,
     "holes": [
       "why"
     ],
     "where": [
-      "StepPhoneSnap | call:Say"
+      "Step | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] Photo copied, and saved in your Pictures, in the SlappyGrabby folder. (Right-click Capture to open it.)",
-    "zh": "[Slappy & Grabby] 照片已复制，并保存到“图片”中的 SlappyGrabby 文件夹。（右键“拍照”可以打开。）",
+    "en": "[Slappy & Grabby] Photo copied to clipboard and saved to Pictures\\SlappyGrabby. (Right-click Capture to open the folder.)",
+    "zh": "[Slappy & Grabby] 照片已复制到剪贴板，并保存到“图片”\\SlappyGrabby。（右键“拍照”可打开文件夹。）",
     "where": [
-      "StepPhoneSnap | call:Say"
+      "Step | call:Say"
     ]
   },
   {
     "en": "phone photo",
     "zh": null,
     "where": [
-      "StepPhoneSnap | call:Textures.CreateFromImGuiViewportAsync"
+      "Step | call:Textures.CreateFromImGuiViewportAsync"
     ]
   },
   {
-    "en": "couldn't be taken - {0}",
-    "zh": "无法拍摄：{0}",
+    "en": "Couldn't take photo: {0}",
+    "zh": "无法拍照：{0}",
     "holes": [
       "ex.GetBaseException().Message"
     ],
     "where": [
-      "StepPhoneSnap | set:snapFailed"
+      "Step | set:failed"
     ]
   },
   {
     "en": "phone photo white",
     "zh": null,
     "where": [
-      "PhotoWithText | call:Textures.CreateFromRaw"
+      "WithText | call:Textures.CreateFromRaw"
     ]
   },
   {
     "en": "phone photo with text",
     "zh": null,
     "where": [
-      "PhotoWithText | call:Textures.CreateDrawListTexture"
+      "WithText | call:Textures.CreateDrawListTexture"
     ]
   },
   {
-    "en": "it's saved, but couldn't be copied - {0}",
-    "zh": "已保存，但无法复制：{0}",
+    "en": "photo saved",
+    "zh": null,
+    "where": [
+      "Save | call:Background.Surely"
+    ]
+  },
+  {
+    "en": "Couldn't save photo: {0}",
+    "zh": "无法保存照片：{0}",
     "holes": [
       "ex.GetBaseException().Message"
     ],
     "where": [
-      "SavePhoto | set:snapFailed"
+      "Save | set:failed"
     ]
   },
   {
-    "en": "couldn't be saved - {0}",
-    "zh": "无法保存：{0}",
+    "en": "Photo saved, but couldn't copy to clipboard: {0}",
+    "zh": "照片已保存，但无法复制到剪贴板：{0}",
     "holes": [
       "ex.GetBaseException().Message"
     ],
     "where": [
-      "SavePhoto | set:snapFailed"
-    ]
-  },
-  {
-    "en": "Capture",
-    "zh": "拍照",
-    "where": [
-      "DrawPhotoButton | set:text"
-    ]
-  },
-  {
-    "en": "Hold Space to capture. The photo is saved and copied.\nRight-click for the folder.",
-    "zh": "按住空格键拍照。照片会自动保存并复制。\n右键打开文件夹。",
-    "where": [
-      "DrawPhotoButton | call:PluginTip.Text"
+      "Save | set:failed"
     ]
   }
 ]

@@ -3,28 +3,28 @@
     "en": "Could not read one of the character poses.",
     "zh": "无法读取其中一名角色的姿势。",
     "where": [
-      "PoseBoth | set:reply.StartProblem"
+      "PoseBoth | call:reply.MissedPose"
     ]
   },
   {
     "en": "Move closer together (under 2 m).",
     "zh": "请靠近一些（2 m 以内）。",
     "where": [
-      "PoseBoth | set:reply.StartProblem"
+      "PoseBoth | call:reply.MissedPose"
     ]
   },
   {
     "en": "A required hand was busy.",
     "zh": "需要用到的手正被占用。",
     "where": [
-      "PoseBoth | set:reply.StartProblem"
+      "PoseBoth | call:reply.MissedPose"
     ]
   },
   {
     "en": "Could not apply the hand pose.",
     "zh": "无法应用手部姿势。",
     "where": [
-      "PoseBoth | set:reply.StartProblem"
+      "PoseBoth | call:reply.MissedPose"
     ]
   }
 ]

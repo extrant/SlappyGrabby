@@ -7,8 +7,8 @@
     ]
   },
   {
-    "en": "On your shaft: at the opening it's held a moment - then it pops in.\nPairs see it on yours.",
-    "zh": "位于你的茎身上：到达穴口时会先卡住片刻，然后一下滑入。\n配对玩家能看到你的结。",
+    "en": "Catches briefly at the opening before popping in.\nVisible to pairs.",
+    "zh": "滑入前会在穴口短暂卡住。\n配对玩家能看到。",
     "where": [
       "DrawKnot | call:PluginTip.Text"
     ]
@@ -21,7 +21,7 @@
     ]
   },
   {
-    "en": "From the base##knotat",
+    "en": "From base##knotat",
     "zh": "距根部##knotat",
     "where": [
       "DrawKnot | call:ImGui.SliderFloat"
@@ -49,8 +49,8 @@
     ]
   },
   {
-    "en": "How much further it's pushed, held at the opening, before it pops in - more: a longer squeeze.",
-    "zh": "卡在穴口时，还要再推进多少才会滑入。数值越大，挤压的时间越长。",
+    "en": "How much further it must push past the opening before popping in. Higher values hold longer.",
+    "zh": "在穴口还要再推进多少才会滑入。数值越大，卡住的时间越长。",
     "where": [
       "DrawKnot | call:PluginTip.Text"
     ]

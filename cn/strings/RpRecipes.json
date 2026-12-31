@@ -584,6 +584,45 @@
     ]
   },
   {
+    "en": "Tomato soup",
+    "zh": "番茄汤",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Chicken broth",
+    "zh": "鸡汤",
+    "where": [
+      "Things | new:"
+    ]
+  },
+  {
+    "en": "Pumpkin soup",
+    "zh": "南瓜汤",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Mushroom soup",
+    "zh": "蘑菇汤",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Pea soup",
+    "zh": "豌豆汤",
+    "where": [
+      "Things | new:",
+      "All | new:"
+    ]
+  },
+  {
     "en": "Soda water",
     "zh": "苏打水",
     "where": [
@@ -857,6 +896,20 @@
     ]
   },
   {
+    "en": "Mead",
+    "zh": "蜂蜜酒",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Dark ale",
+    "zh": "深色艾尔",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
     "en": "Macchiato",
     "zh": "玛奇朵",
     "where": [
@@ -1111,6 +1164,20 @@
   {
     "en": "Mint chocolate",
     "zh": "薄荷巧克力",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Chicken noodle soup",
+    "zh": "鸡汤面",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Cereal and milk",
+    "zh": "牛奶麦片",
     "where": [
       "All | new:"
     ]

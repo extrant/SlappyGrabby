@@ -1,0 +1,805 @@
+[
+  {
+    "en": "Min: {0} cm",
+    "zh": "最小：{0} cm",
+    "holes": [
+      "least * 100f:0.0"
+    ],
+    "where": [
+      "DepthMarks | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Max: {0} cm",
+    "zh": "最大：{0} cm",
+    "holes": [
+      "most * 100f:0.0"
+    ],
+    "where": [
+      "DepthMarks | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Speed",
+    "zh": "速度",
+    "where": [
+      "DpsSpeedSlider | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Speed##dpsspeed",
+    "zh": "速度##dpsspeed",
+    "where": [
+      "DpsSpeedSlider | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Adjust by 5%",
+    "zh": "每次调整 5%",
+    "where": [
+      "DpsSpeedSlider | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "DpsSpeedSlider | tuple",
+      "DrawNow | tuple"
+    ]
+  },
+  {
+    "en": "Reset to 100%",
+    "zh": "重置为 100%",
+    "where": [
+      "DpsSpeedSlider | tuple",
+      "DrawNow | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DpsSpeedSlider | tuple",
+      "DrawNow | tuple"
+    ]
+  },
+  {
+    "en": "P",
+    "zh": "穴",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "Pussy",
+    "zh": "小穴",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "A",
+    "zh": "后",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "Anus",
+    "zh": "后穴",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "O",
+    "zh": "口",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "Oral",
+    "zh": "口交",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "T",
+    "zh": "乳",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "Titjob",
+    "zh": "乳交",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "Tits",
+    "zh": "乳房",
+    "where": [
+      "spots | new:",
+      "DpsPartPicker | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "L",
+    "zh": "左",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "Left hand",
+    "zh": "左手",
+    "where": [
+      "spots | new:",
+      "Cog | hole"
+    ]
+  },
+  {
+    "en": "L Hand",
+    "zh": "左手",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "R",
+    "zh": "右",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "Right hand",
+    "zh": "右手",
+    "where": [
+      "spots | new:",
+      "Cog | hole",
+      "DrawNow | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "R Hand",
+    "zh": "右手",
+    "where": [
+      "spots | new:"
+    ]
+  },
+  {
+    "en": "Grab Tits##titsgrab",
+    "zh": "抓握乳房##titsgrab",
+    "where": [
+      "DpsPartPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Let go.",
+    "zh": "松开。",
+    "where": [
+      "DpsPartPicker | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Place both hands on your target's breasts (or your own with no target)\nto squeeze, roll, pull, and lift them.",
+    "zh": "把双手放在目标的胸部上（没有目标则为你自己的），\n可以揉捏、打圈、拉扯和托起。",
+    "where": [
+      "DpsPartPicker | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Titjob##titsjob",
+    "zh": "乳交##titsjob",
+    "where": [
+      "DpsPartPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Mouth on",
+    "zh": "嘴的部位",
+    "where": [
+      "DpsPartPicker | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Left hand on",
+    "zh": "左手的部位",
+    "where": [
+      "DpsPartPicker | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Right hand on",
+    "zh": "右手的部位",
+    "where": [
+      "DpsPartPicker | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Tapping##parttap",
+    "zh": "轻拍##parttap",
+    "where": [
+      "DpsPartPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Tap with your hand instead of stroking.",
+    "zh": "用手轻拍，而不是撸动。",
+    "where": [
+      "DpsPartPicker | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Anus##partback",
+    "zh": "后穴##partback",
+    "where": [
+      "DpsPartPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Stop##partstop",
+    "zh": "停止##partstop",
+    "where": [
+      "DpsPartPicker | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Hide the climax heart controls (/slappy climax)",
+    "zh": "隐藏高潮爱心控件（/slappy climax）",
+    "where": [
+      "HeartRound | call:Tip"
+    ]
+  },
+  {
+    "en": "Show the climax heart controls: Cum, Clean up, and more (/slappy climax)",
+    "zh": "显示高潮爱心控件：射精、清理等（/slappy climax）",
+    "where": [
+      "HeartRound | call:Tip"
+    ]
+  },
+  {
+    "en": "Give",
+    "zh": "给予",
+    "where": [
+      "DpsRoleSwitch | set:word"
+    ]
+  },
+  {
+    "en": "Receive",
+    "zh": "接受",
+    "where": [
+      "DpsRoleSwitch | set:word"
+    ]
+  },
+  {
+    "en": "Give (top): yours into your target's - /slappy top <spot>",
+    "zh": "给予（攻方）：你的进入目标的部位 - /slappy top <spot>",
+    "where": [
+      "DpsRoleSwitch | call:Tip"
+    ]
+  },
+  {
+    "en": "Receive (bottom): your target's into yours - /slappy bot <spot>",
+    "zh": "接受（受方）：目标的进入你的部位 - /slappy bot <spot>",
+    "where": [
+      "DpsRoleSwitch | call:Tip"
+    ]
+  },
+  {
+    "en": "The Dynamic Penetration System isn't available for Lalafell.",
+    "zh": "动态插入系统不适用于拉拉菲尔族。",
+    "where": [
+      "Draw | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Toy remote",
+    "zh": "玩具遥控器",
+    "where": [
+      "Rows | new:"
+    ]
+  },
+  {
+    "en": "{0} (self)",
+    "zh": "{0}（自己）",
+    "holes": [
+      "dpsActors.ShownNameOf(from)"
+    ],
+    "where": [
+      "AddDps | set:who"
+    ]
+  },
+  {
+    "en": "You (self)",
+    "zh": "你（自己）",
+    "where": [
+      "AddDps | set:who"
+    ]
+  },
+  {
+    "en": "You  →  {0}",
+    "zh": "你  →  {0}",
+    "holes": [
+      "dpsActors.ShownNameOf(other)"
+    ],
+    "where": [
+      "AddDps | set:who"
+    ]
+  },
+  {
+    "en": "{0}  →  You",
+    "zh": "{0}  →  你",
+    "holes": [
+      "dpsActors.ShownNameOf(other)"
+    ],
+    "where": [
+      "AddDps | set:who"
+    ]
+  },
+  {
+    "en": "fingering {0} / min",
+    "zh": "指交 {0} 次/分",
+    "holes": [
+      "speed:0"
+    ],
+    "where": [
+      "AddDps | new:"
+    ]
+  },
+  {
+    "en": "{0} / min",
+    "zh": "{0} 次/分",
+    "holes": [
+      "speed:0"
+    ],
+    "where": [
+      "AddDps | new:",
+      "AddTestToy | new:"
+    ]
+  },
+  {
+    "en": "Test Toy  →  You",
+    "zh": "测试玩具  →  你",
+    "where": [
+      "AddTestToy | new:"
+    ]
+  },
+  {
+    "en": "You  →  Test Toy",
+    "zh": "你  →  测试玩具",
+    "where": [
+      "AddTestToy | new:"
+    ]
+  },
+  {
+    "en": "both hands",
+    "zh": null,
+    "where": [
+      "AddTestToy | new:"
+    ]
+  },
+  {
+    "en": "Grab Tits",
+    "zh": "抓握乳房",
+    "where": [
+      "AddGrabTits | new:"
+    ]
+  },
+  {
+    "en": "Position offset",
+    "zh": "位置偏移",
+    "where": [
+      "Cog | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Left / right##scx",
+    "zh": "左右##scx",
+    "where": [
+      "Cog | call:Slide"
+    ]
+  },
+  {
+    "en": "Up / down##scy",
+    "zh": "上下##scy",
+    "where": [
+      "Cog | call:Slide"
+    ]
+  },
+  {
+    "en": "Forward / back##scz",
+    "zh": "前后##scz",
+    "where": [
+      "Cog | call:Slide"
+    ]
+  },
+  {
+    "en": "Rotation",
+    "zh": "旋转",
+    "where": [
+      "Cog | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Tip fwd / back##scrx",
+    "zh": "前后倾斜##scrx",
+    "where": [
+      "Cog | call:Slide"
+    ]
+  },
+  {
+    "en": "Turn##scry",
+    "zh": "水平旋转##scry",
+    "where": [
+      "Cog | call:Slide"
+    ]
+  },
+  {
+    "en": "Roll##scrz",
+    "zh": "翻滚##scrz",
+    "where": [
+      "Cog | call:Slide"
+    ]
+  },
+  {
+    "en": "Reset##screset",
+    "zh": "重置##screset",
+    "where": [
+      "Cog | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Carry",
+    "zh": "抱起",
+    "where": [
+      "AddCarries | new:"
+    ]
+  },
+  {
+    "en": "Hand hold",
+    "zh": "牵手",
+    "where": [
+      "AddHandHolds | new:"
+    ]
+  },
+  {
+    "en": "String length##plen",
+    "zh": "绳子长度##plen",
+    "where": [
+      "Cog | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Chain length##plen",
+    "zh": "锁链长度##plen",
+    "where": [
+      "Cog | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Switch hands",
+    "zh": "换手",
+    "where": [
+      "Cog | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Look##plook",
+    "zh": "外观##plook",
+    "where": [
+      "Cog | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "Clip back##pclip",
+    "zh": "扣回原位##pclip",
+    "where": [
+      "Cog | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "String scale##pscale",
+    "zh": "绳子缩放##pscale",
+    "where": [
+      "Cog | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Chain scale##pscale",
+    "zh": "锁链缩放##pscale",
+    "where": [
+      "Cog | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Body clearance##pclear",
+    "zh": "身体间距##pclear",
+    "where": [
+      "Cog | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "%d cm",
+    "zh": null,
+    "where": [
+      "Cog | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Ctrl + click or drag on the leashed character to move the clip point.",
+    "zh": "在被牵的角色上 Ctrl + 点击或拖动，可移动扣接点。",
+    "where": [
+      "Cog | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Balloon",
+    "zh": "气球",
+    "where": [
+      "AddLeashes | new:"
+    ]
+  },
+  {
+    "en": "Leash",
+    "zh": "牵绳",
+    "where": [
+      "AddLeashes | new:"
+    ]
+  },
+  {
+    "en": "Switch to another spot immediately.",
+    "zh": "立即切换到其他部位。",
+    "where": [
+      "DrawNow | call:Tip"
+    ]
+  },
+  {
+    "en": "Settings",
+    "zh": "设置",
+    "where": [
+      "DrawNow | call:Tip",
+      "DrawSettings | set:word"
+    ]
+  },
+  {
+    "en": "Stop",
+    "zh": "停止",
+    "where": [
+      "DrawNow | call:Tip"
+    ]
+  },
+  {
+    "en": "Choose hand motion (Cycle rotates through all modes).",
+    "zh": "选择手部动作（“循环”会依次切换所有模式）。",
+    "where": [
+      "DrawNow | call:Tip"
+    ]
+  },
+  {
+    "en": "Speed 300%",
+    "zh": "速度 300%",
+    "where": [
+      "DrawNow | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Speed %.0f%%",
+    "zh": "速度 %.0f%%",
+    "where": [
+      "DrawNow | set:speedFormat"
+    ]
+  },
+  {
+    "en": "Hand speed",
+    "zh": "手部速度",
+    "where": [
+      "DrawNow | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "{0} cm",
+    "zh": null,
+    "holes": [
+      "bobbed * 100f:0.0"
+    ],
+    "where": [
+      "DrawNow | set:label"
+    ]
+  },
+  {
+    "en": "{0}%.0f / min",
+    "zh": "{0}%.0f 次/分",
+    "holes": [
+      "word"
+    ],
+    "where": [
+      "DrawNow | set:format"
+    ]
+  },
+  {
+    "en": "Both hands use the left hand's speed.",
+    "zh": "双手都使用左手的速度。",
+    "where": [
+      "DrawNow | set:note"
+    ]
+  },
+  {
+    "en": "Both partners can adjust the speed.",
+    "zh": "双方都可以调整速度。",
+    "where": [
+      "DrawNow | set:note"
+    ]
+  },
+  {
+    "en": "Adjust speed",
+    "zh": "调整速度",
+    "where": [
+      "DrawNow | tuple"
+    ]
+  },
+  {
+    "en": "Restore default",
+    "zh": "恢复默认",
+    "where": [
+      "DrawNow | tuple"
+    ]
+  },
+  {
+    "en": "Toys",
+    "zh": "玩具",
+    "where": [
+      "DrawStart | call:ImGui.CalcTextSize",
+      "DrawStart | call:ToyButton"
+    ]
+  },
+  {
+    "en": "STOP",
+    "zh": "停止",
+    "where": [
+      "DrawStart | call:ImGui.CalcTextSize",
+      "DrawStart | call:DpsPill"
+    ]
+  },
+  {
+    "en": "Align",
+    "zh": "对齐",
+    "where": [
+      "DrawStart | call:ImGui.CalcTextSize",
+      "DrawAlign | call:DpsSwitch"
+    ]
+  },
+  {
+    "en": "dpstoybox",
+    "zh": null,
+    "where": [
+      "DrawStart | call:ToyButton"
+    ]
+  },
+  {
+    "en": "Toys to hold in either hand",
+    "zh": "可拿在任意一只手中的玩具",
+    "where": [
+      "DrawStart | call:Tip"
+    ]
+  },
+  {
+    "en": "Stop all active DPS interactions involving you.",
+    "zh": "停止所有与你有关的 DPS 互动。",
+    "where": [
+      "DrawStart | call:Tip"
+    ]
+  },
+  {
+    "en": "r",
+    "zh": null,
+    "where": [
+      "DrawStart | hole"
+    ]
+  },
+  {
+    "en": "g",
+    "zh": null,
+    "where": [
+      "DrawStart | hole"
+    ]
+  },
+  {
+    "en": "Playback speed for you and your partner",
+    "zh": "你和对方的播放速度",
+    "where": [
+      "DrawStart | call:buttons.DpsSpeedSlider"
+    ]
+  },
+  {
+    "en": "Align with your partner via SimpleHeels and sync animations before starting.",
+    "zh": "开始前通过 SimpleHeels 与对方对齐，并同步动画。",
+    "where": [
+      "DrawAlign | call:Tip"
+    ]
+  },
+  {
+    "en": "When adding a pussy or anus interaction, moves and turns the giver to line up with the receiver.\nYou can fine-tune the position with the align nudge.",
+    "zh": "添加小穴或后穴互动时，移动并转动给予方，使其与接受方对齐。\n可以用“对位微调”细调位置。",
+    "where": [
+      "DrawAlign | call:Tip"
+    ]
+  },
+  {
+    "en": "Auto open",
+    "zh": "自动打开",
+    "where": [
+      "DrawSettings | call:DpsSwitch",
+      "DrawSettings | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Open this window automatically when DPS starts.",
+    "zh": "DPS 开始时自动打开此窗口。",
+    "where": [
+      "DrawSettings | call:Tip"
+    ]
+  },
+  {
+    "en": "Sync Animations",
+    "zh": "同步动画",
+    "where": [
+      "DrawSettings | set:syncLabel"
+    ]
+  },
+  {
+    "en": "Restart nearby DPS animations together on your screen.",
+    "zh": "在你的屏幕上让附近的 DPS 动画一起重新开始。",
+    "where": [
+      "DrawSettings | call:Tip"
+    ]
+  },
+  {
+    "en": "Configure Holes",
+    "zh": "穴设置",
+    "where": [
+      "DrawSettings | set:setupLabel"
+    ]
+  },
+  {
+    "en": "Test Toy",
+    "zh": "测试玩具",
+    "where": [
+      "DrawSettings | set:toyLabel"
+    ]
+  },
+  {
+    "en": "Configure spot positions and entry paths.",
+    "zh": "设置各部位的位置和进入路径。",
+    "where": [
+      "DrawSettings | call:Tip"
+    ]
+  },
+  {
+    "en": "dpstoy",
+    "zh": null,
+    "where": [
+      "DrawSettings | call:ToyButton"
+    ]
+  },
+  {
+    "en": "Hide test toy",
+    "zh": "隐藏测试玩具",
+    "where": [
+      "DrawSettings | call:Tip"
+    ]
+  },
+  {
+    "en": "A test toy that moves by itself, visible only to you. You react to it as to a pair's.",
+    "zh": "会自己动的测试玩具，只有你能看到。你会像对配对玩家那样对它作出反应。",
+    "where": [
+      "DrawSettings | call:Tip"
+    ]
+  }
+]

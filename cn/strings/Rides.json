@@ -1,0 +1,44 @@
+[
+  {
+    "en": "Get off first.",
+    "zh": "请先下来。",
+    "where": [
+      "Click | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Somebody's on it.",
+    "zh": "上面已经有人了。",
+    "where": [
+      "Click | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Not now.",
+    "zh": "现在不行。",
+    "where": [
+      "WhyNot | return"
+    ]
+  },
+  {
+    "en": "You're out cold.",
+    "zh": "你正昏迷不醒。",
+    "where": [
+      "WhyNot | return"
+    ]
+  },
+  {
+    "en": "You can't get on now.",
+    "zh": "你现在上不去。",
+    "where": [
+      "WhyNot | return"
+    ]
+  },
+  {
+    "en": "Get up first.",
+    "zh": "请先起身。",
+    "where": [
+      "WhyNot | return"
+    ]
+  }
+]

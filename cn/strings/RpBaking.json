@@ -1,0 +1,16 @@
+[
+  {
+    "en": "a prop's plain model",
+    "zh": null,
+    "where": [
+      "RpBakeNew | call:Background.Run"
+    ]
+  },
+  {
+    "en": "a prop's plain model away",
+    "zh": null,
+    "where": [
+      "RpBakeForget | call:Background.Surely"
+    ]
+  }
+]

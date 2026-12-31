@@ -1,0 +1,233 @@
+[
+  {
+    "en": "actor's look read",
+    "zh": null,
+    "where": [
+      "Put | call:Background.Run"
+    ]
+  },
+  {
+    "en": "Loading file...",
+    "zh": "正在读取文件…",
+    "where": [
+      "Put | call:Begin"
+    ]
+  },
+  {
+    "en": "Couldn't read active mods from Penumbra; look unchanged.",
+    "zh": "无法从 Penumbra 读取当前启用的模组，外观未改变。",
+    "where": [
+      "Renew | set:actor.Note"
+    ]
+  },
+  {
+    "en": "Clone of you",
+    "zh": "你的分身",
+    "where": [
+      "LookOfYou | set:Description"
+    ]
+  },
+  {
+    "en": "what you're drawn with couldn't be asked",
+    "zh": null,
+    "where": [
+      "LookOfYou | call:penumbra.Failed"
+    ]
+  },
+  {
+    "en": "your mods' other changes couldn't be asked",
+    "zh": null,
+    "where": [
+      "LookOfYou | call:penumbra.Failed"
+    ]
+  },
+  {
+    "en": "what you wear couldn't be asked",
+    "zh": null,
+    "where": [
+      "LookOfYou | call:glamourer.Failed"
+    ]
+  },
+  {
+    "en": "your sizes couldn't be asked",
+    "zh": null,
+    "where": [
+      "LookOfYou | call:customize.Failed"
+    ]
+  },
+  {
+    "en": "yes",
+    "zh": null,
+    "where": [
+      "LookOfYou | hole"
+    ]
+  },
+  {
+    "en": "none",
+    "zh": "无",
+    "where": [
+      "LookOfYou | hole"
+    ]
+  },
+  {
+    "en": "actor's look deleted",
+    "zh": null,
+    "where": [
+      "TakeOff | call:Background.Surely"
+    ]
+  },
+  {
+    "en": "; {0} {1} ms, {2} compiling",
+    "zh": null,
+    "holes": [
+      "what",
+      "Stopwatch.GetElapsedTime(from, now).TotalMilliseconds:0.0",
+      "(jit - compiling).TotalMilliseconds:0.0"
+    ],
+    "where": [
+      "Done | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "unknown error",
+    "zh": "未知错误",
+    "where": [
+      "Update | set:why"
+    ]
+  },
+  {
+    "en": "Couldn't read file: {0}",
+    "zh": "无法读取文件：{0}",
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "Update | set:actor.Note"
+    ]
+  },
+  {
+    "en": "Couldn't isolate actor appearance; showing your look instead.",
+    "zh": "无法为角色单独设置外观，改为显示你的外观。",
+    "where": [
+      "Update | set:actor.Note"
+    ]
+  },
+  {
+    "en": "Penumbra didn't give it \"{0}\".",
+    "zh": "Penumbra 没有把“{0}”分配给它。",
+    "holes": [
+      "wanted.Name"
+    ],
+    "where": [
+      "Update | set:actor.Note"
+    ]
+  },
+  {
+    "en": "given to it",
+    "zh": null,
+    "where": [
+      "Update | call:took.Done"
+    ]
+  },
+  {
+    "en": "Penumbra rejected the actor's mods ({0}/{1}).",
+    "zh": "Penumbra 拒绝了该角色的模组（{0}/{1}）。",
+    "holes": [
+      "added",
+      "assigned"
+    ],
+    "where": [
+      "Update | set:actor.Note"
+    ]
+  },
+  {
+    "en": "it couldn't take the look's mods",
+    "zh": null,
+    "where": [
+      "Update | call:penumbra.Failed"
+    ]
+  },
+  {
+    "en": "Penumbra isn't available; showing actor without mods.",
+    "zh": "Penumbra 不可用，角色将不带模组显示。",
+    "where": [
+      "Update | set:actor.Note"
+    ]
+  },
+  {
+    "en": "its look",
+    "zh": null,
+    "where": [
+      "Update | call:took.Done"
+    ]
+  },
+  {
+    "en": "Glamourer couldn't apply appearance ({0})",
+    "zh": "Glamourer 无法应用外观（{0}）",
+    "holes": [
+      "answer"
+    ],
+    "where": [
+      "Update | call:said.Add"
+    ]
+  },
+  {
+    "en": "Glamourer isn't available",
+    "zh": "Glamourer 不可用",
+    "where": [
+      "Update | call:said.Add"
+    ]
+  },
+  {
+    "en": "the look couldn't be put on",
+    "zh": null,
+    "where": [
+      "Update | call:glamourer.Failed"
+    ]
+  },
+  {
+    "en": "Couldn't put on the design \"{0}\"",
+    "zh": "无法应用设计“{0}”",
+    "holes": [
+      "design.Name"
+    ],
+    "where": [
+      "Update | call:said.Add"
+    ]
+  },
+  {
+    "en": "Customize+ targeted you instead; skipped scaling",
+    "zh": "Customize+ 误选了你，已跳过体型缩放",
+    "where": [
+      "Update | call:said.Add"
+    ]
+  },
+  {
+    "en": "the look's sizes couldn't be put on",
+    "zh": null,
+    "where": [
+      "Update | call:customize.Failed"
+    ]
+  },
+  {
+    "en": "whose mods an actor has couldn't be asked",
+    "zh": null,
+    "where": [
+      "MakeSure | call:penumbra.Failed"
+    ]
+  },
+  {
+    "en": "the look couldn't be put on again",
+    "zh": null,
+    "where": [
+      "MakeSure | call:glamourer.Failed"
+    ]
+  },
+  {
+    "en": "Description",
+    "zh": null,
+    "where": [
+      "Load | call:Text"
+    ]
+  }
+]

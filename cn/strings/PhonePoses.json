@@ -1,201 +1,116 @@
 [
   {
-    "en": "[Slappy & Grabby] face: none.",
-    "zh": "[Slappy & Grabby] 表情：无。",
-    "where": [
-      "FaceByName | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] no face called \"{0}\" - /slappy faces lists them.",
-    "zh": "[Slappy & Grabby] 没有叫“{0}”的表情，可用 /slappy faces 查看列表。",
-    "holes": [
-      "name"
-    ],
-    "where": [
-      "FaceByName | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] face: {0}.",
-    "zh": "[Slappy & Grabby] 表情：{0}。",
-    "holes": [
-      "IdleLooks.Value[found].Style.Name"
-    ],
-    "where": [
-      "FaceByName | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] no sign called \"{0}\" - /slappy signs lists them.",
-    "zh": "[Slappy & Grabby] 没有叫“{0}”的手势，可用 /slappy signs 查看列表。",
-    "holes": [
-      "name"
-    ],
-    "where": [
-      "SignByName | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] {0} takes both hands - put the phone away first.",
-    "zh": "[Slappy & Grabby] {0}需要双手，请先收起手机。",
-    "holes": [
-      "GestureNames[(int)found]"
-    ],
-    "where": [
-      "SignByName | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] sign: {0}.",
-    "zh": "[Slappy & Grabby] 手势：{0}。",
-    "holes": [
-      "GestureNames[(int)found]"
-    ],
-    "where": [
-      "SignByName | call:Say"
-    ]
-  },
-  {
     "en": "signBack",
     "zh": null,
     "where": [
-      "DrawPhonePoses | call:PickArrow"
+      "Draw | call:PickList.Arrow"
     ]
   },
   {
     "en": "Previous hand sign",
     "zh": "上一个手势",
     "where": [
-      "DrawPhonePoses | call:PluginTip.Text"
+      "Draw | call:PluginTip.Text"
     ]
   },
   {
     "en": "Hand signs",
     "zh": "手势",
     "where": [
-      "DrawPhonePoses | call:BeginPick",
-      "DrawPhonePoses | call:PluginTip.Text"
+      "Draw | call:PickList.Begin",
+      "Draw | call:PluginTip.Text"
     ]
   },
   {
     "en": "signNext",
     "zh": null,
     "where": [
-      "DrawPhonePoses | call:PickArrow"
+      "Draw | call:PickList.Arrow"
     ]
   },
   {
     "en": "Next hand sign",
     "zh": "下一个手势",
     "where": [
-      "DrawPhonePoses | call:PluginTip.Text"
+      "Draw | call:PluginTip.Text"
     ]
   },
   {
     "en": "faceBack",
     "zh": null,
     "where": [
-      "DrawPhonePoses | call:PickArrow"
+      "Draw | call:PickList.Arrow"
     ]
   },
   {
     "en": "Previous expression",
     "zh": "上一个表情",
     "where": [
-      "DrawPhonePoses | call:PluginTip.Text"
+      "Draw | call:PluginTip.Text"
     ]
   },
   {
     "en": "Faces",
     "zh": "表情",
     "where": [
-      "DrawPhonePoses | call:BeginPick",
-      "DrawPhonePoses | call:PluginTip.Show"
+      "Draw | call:PickList.Begin",
+      "Draw | call:PluginTip.Show"
     ]
   },
   {
     "en": "Combine and save...",
     "zh": "组合并保存…",
     "where": [
-      "DrawPhonePoses | call:PhoneButton"
+      "Draw | call:PhoneButton"
     ]
   },
   {
     "en": "No face",
     "zh": "无表情",
     "where": [
-      "DrawPhonePoses | call:PickFaceList"
+      "Draw | call:lists.Faces"
     ]
   },
   {
     "en": "Pick one",
     "zh": "选择一个",
     "where": [
-      "DrawPhonePoses | tuple"
+      "Draw | tuple"
     ]
   },
   {
     "en": "LMB",
     "zh": "左键",
     "where": [
-      "DrawPhonePoses | tuple"
+      "Draw | tuple"
     ]
   },
   {
     "en": "Face window",
     "zh": "表情窗口",
     "where": [
-      "DrawPhonePoses | tuple"
+      "Draw | tuple"
     ]
   },
   {
     "en": "RMB",
     "zh": "右键",
     "where": [
-      "DrawPhonePoses | tuple"
+      "Draw | tuple"
     ]
   },
   {
     "en": "faceNext",
     "zh": null,
     "where": [
-      "DrawPhonePoses | call:PickArrow"
+      "Draw | call:PickList.Arrow"
     ]
   },
   {
     "en": "Next expression",
     "zh": "下一个表情",
     "where": [
-      "DrawPhonePoses | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Expressions",
-    "zh": "表情",
-    "where": [
-      "DrawPhoneFaceChoice | call:ImGui.RadioButton"
-    ]
-  },
-  {
-    "en": "Vanilla",
-    "zh": "游戏原版",
-    "where": [
-      "DrawPhoneFaceChoice | call:ImGui.RadioButton"
-    ]
-  },
-  {
-    "en": "Clear",
-    "zh": "清除",
-    "where": [
-      "DrawPhoneFaceChoice | call:ImGui.Button"
-    ]
-  },
-  {
-    "en": "Replay",
-    "zh": "重新播放",
-    "where": [
-      "DrawPhoneFaceChoice | call:ImGui.Button"
+      "Draw | call:PluginTip.Text"
     ]
   }
 ]

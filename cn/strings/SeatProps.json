@@ -1,0 +1,40 @@
+[
+  {
+    "en": "Click it to sit down. Shift + drag moves it.",
+    "zh": "点击即可坐下。Shift + 拖动可移动它。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Get up",
+    "zh": "起来",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Get in",
+    "zh": "下水",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Sit down",
+    "zh": "坐下",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Get out",
+    "zh": "离开",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  }
+]

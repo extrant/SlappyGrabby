@@ -1,0 +1,31 @@
+[
+  {
+    "en": "They aren't here.",
+    "zh": "对方不在这里。",
+    "where": [
+      "Trade | return"
+    ]
+  },
+  {
+    "en": "While you were gone: you owe {0} {1}.",
+    "zh": "你不在的时候：你欠 {0} {1}。",
+    "holes": [
+      "people.Named(who)",
+      "CardRules.Short(Math.Abs(much))"
+    ],
+    "where": [
+      "New | set:news"
+    ]
+  },
+  {
+    "en": "While you were gone: {0} owes you {1}.",
+    "zh": "你不在的时候：{0} 欠你 {1}。",
+    "holes": [
+      "people.Named(who)",
+      "CardRules.Short(Math.Abs(much))"
+    ],
+    "where": [
+      "New | set:news"
+    ]
+  }
+]

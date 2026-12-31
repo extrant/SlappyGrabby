@@ -13,7 +13,7 @@
     "en": "No penis found: {0} models, {1} read, {2} with shaft bones, {3} meshes on them, {4} points - using the thickness setting.{5}",
     "zh": null,
     "holes": [
-      "files.Count",
+      "files",
       "loaded",
       "withBones",
       "meshesUsing",
@@ -21,7 +21,7 @@
       "(firstProblem.Length > 0 ? $\"\\nFirst problem: {firstProblem}\" : string.Empty)"
     ],
     "where": [
-      "Measure | set:measureNote"
+      "Measure | new:"
     ]
   },
   {
@@ -31,7 +31,7 @@
       "firstProblem"
     ],
     "where": [
-      "Measure | set:measureNote"
+      "Measure | new:"
     ]
   },
   {
@@ -41,7 +41,7 @@
       "radius * 200:0.0"
     ],
     "where": [
-      "Measure | set:measureNote"
+      "Measure | new:"
     ]
   },
   {
@@ -52,14 +52,14 @@
       "distances.Count"
     ],
     "where": [
-      "Measure | set:measureNote"
+      "Measure | new:"
     ]
   },
   {
     "en": "Couldn't read the model - using the thickness setting.",
     "zh": null,
     "where": [
-      "Measure | set:measureNote"
+      "Measure | new:"
     ]
   }
 ]

@@ -1,30 +1,58 @@
 [
   {
-    "en": "Drag: move round the shaft  -  wheel: thicker / thinner  -  Ctrl: the other hand mirrored",
-    "zh": "拖动：绕茎身移动  -  滚轮：变粗 / 变细  -  Ctrl：另一只手镜像",
+    "en": "Drag: move around shaft  |  Scroll: thickness  |  Ctrl: mirror other hand",
+    "zh": "拖动：绕茎身移动  |  滚轮：粗细  |  Ctrl：另一只手镜像",
     "where": [
       "DrawDpsHandGizmos | switch"
     ]
   },
   {
-    "en": "Drag: move the fingers  -  wheel: nearer / further  -  Ctrl: the other hand mirrored",
-    "zh": "拖动：移动手指  -  滚轮：靠近 / 远离  -  Ctrl：另一只手镜像",
+    "en": "Drag: move fingers  |  Scroll: depth  |  Ctrl: mirror other hand",
+    "zh": "拖动：移动手指  |  滚轮：深度  |  Ctrl：另一只手镜像",
     "where": [
       "DrawDpsHandGizmos | switch"
     ]
   },
   {
-    "en": "Left drag: move  -  right drag: turn (Shift: roll)  -  wheel: nearer / further  -  Ctrl: the other hand mirrored",
-    "zh": "左键拖动：移动  -  右键拖动：旋转（Shift：翻滚）  -  滚轮：靠近 / 远离  -  Ctrl：另一只手镜像",
+    "en": "LMB drag: move  |  RMB drag: rotate (Shift: roll)  |  Scroll: depth  |  Ctrl: mirror other hand",
+    "zh": "左键拖动：移动  |  右键拖动：旋转（Shift：翻滚）  |  滚轮：深度  |  Ctrl：另一只手镜像",
     "where": [
       "DrawDpsHandGizmos | switch"
     ]
   },
   {
-    "en": "Drag: swing the elbow round  -  Ctrl: the other arm mirrored",
-    "zh": "拖动：转动手肘  -  Ctrl：另一只手臂镜像",
+    "en": "Drag: swing elbow  |  Ctrl: mirror other arm",
+    "zh": "拖动：转动手肘  |  Ctrl：另一只手臂镜像",
     "where": [
       "ElbowHandle | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Automatic grip",
+    "zh": "自动握持",
+    "where": [
+      "GripSettings | call:ImGui.Checkbox"
+    ]
+  },
+  {
+    "en": "Turn off to choose the grip and thumb direction manually. Your choices stay saved.",
+    "zh": "关闭后可手动选择握持方向和拇指朝向。你的选择会一直保留。",
+    "where": [
+      "GripSettings | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Grip from",
+    "zh": "握持方向",
+    "where": [
+      "GripSettings | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Thumb toward",
+    "zh": "拇指朝向",
+    "where": [
+      "GripSettings | call:ImGui.Combo"
     ]
   }
 ]

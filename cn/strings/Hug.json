@@ -1,44 +1,72 @@
 [
   {
-    "en": "[Slappy & Grabby] the plugin's turned off.",
+    "en": "[Slappy & Grabby] The plugin is turned off.",
     "zh": "[Slappy & Grabby] 插件已关闭。",
     "where": [
-      "HugCommand | call:Say"
+      "Start | call:Say"
     ]
   },
   {
     "en": "[Slappy & Grabby] target someone right by you to hug them.",
     "zh": "[Slappy & Grabby] 请选中身边的目标来拥抱。",
     "where": [
-      "HugCommand | call:Say"
+      "Start | call:Say"
     ]
   },
   {
     "en": "[Slappy & Grabby] you can't hug them.",
     "zh": "[Slappy & Grabby] 你不能拥抱对方。",
     "where": [
-      "HugCommand | call:Say"
+      "Start | call:Say"
     ]
   },
   {
     "en": "[Slappy & Grabby] get right by them to hug them.",
     "zh": "[Slappy & Grabby] 请走到对方身边再拥抱。",
     "where": [
-      "HugCommand | call:Say"
+      "Start | call:Say"
     ]
   },
   {
     "en": "[Slappy & Grabby] couldn't hug them (their body couldn't be read).",
     "zh": "[Slappy & Grabby] 无法拥抱对方（读取不到对方的身体）。",
     "where": [
-      "UpdateHug | call:Say"
+      "Update | call:Say"
     ]
   },
   {
     "en": "[Slappy & Grabby] couldn't find where to put your arms round them.",
     "zh": "[Slappy & Grabby] 找不到可以环抱对方的位置。",
     "where": [
-      "UpdateHug | call:Say"
+      "Update | call:Say"
+    ]
+  },
+  {
+    "en": "from behind",
+    "zh": null,
+    "where": [
+      "HugStart | hole"
+    ]
+  },
+  {
+    "en": "face on",
+    "zh": null,
+    "where": [
+      "HugStart | hole"
+    ]
+  },
+  {
+    "en": "waist",
+    "zh": null,
+    "where": [
+      "HugStart | hole"
+    ]
+  },
+  {
+    "en": "upper back",
+    "zh": null,
+    "where": [
+      "HugStart | hole"
     ]
   }
 ]

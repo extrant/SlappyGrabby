@@ -3,7 +3,7 @@
     "en": "Quick Bar###SlappyQuickBar",
     "zh": "快捷栏###SlappyQuickBar",
     "where": [
-      "QuickBarWindow.ctor | new:base"
+      "QuickBarWindow | "
     ]
   },
   {
@@ -340,7 +340,7 @@
     "en": "All",
     "zh": "全部",
     "where": [
-      "Categories | call:SettingsWindow.ActionButton"
+      "Categories | call:Look.ActionButton"
     ]
   },
   {

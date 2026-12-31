@@ -93,7 +93,7 @@
     "en": "Toss when done",
     "zh": "抽完就丢",
     "where": [
-      "RpBurnSettings | call:PanelChoice"
+      "RpBurnSettings | call:Look.PanelChoice"
     ]
   },
   {
@@ -107,7 +107,7 @@
     "en": "In my packs",
     "zh": "烟盒取出的也会",
     "where": [
-      "RpBurnSettings | call:PanelChoice"
+      "RpBurnSettings | call:Look.PanelChoice"
     ]
   },
   {

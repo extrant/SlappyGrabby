@@ -1,0 +1,51 @@
+[
+  {
+    "en": "hands: landing on skin",
+    "zh": null,
+    "where": [
+      "AnchorHand | call:perf.Time"
+    ]
+  },
+  {
+    "en": "landing: skin now",
+    "zh": null,
+    "where": [
+      "AnchorHand | call:perf.Time"
+    ]
+  },
+  {
+    "en": "landing: sort",
+    "zh": null,
+    "where": [
+      "AnchorHand | call:perf.Time"
+    ]
+  },
+  {
+    "en": "landing: index",
+    "zh": null,
+    "where": [
+      "AnchorHand | call:perf.Time"
+    ]
+  },
+  {
+    "en": "landing: edges, near",
+    "zh": null,
+    "where": [
+      "AnchorHand | call:perf.Time"
+    ]
+  },
+  {
+    "en": "landing: facings",
+    "zh": null,
+    "where": [
+      "AnchorHand | call:perf.Time"
+    ]
+  },
+  {
+    "en": "hands: skin under hand",
+    "zh": null,
+    "where": [
+      "AnchorNow | call:perf.Time"
+    ]
+  }
+]

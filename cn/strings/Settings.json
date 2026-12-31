@@ -1,0 +1,23 @@
+[
+  {
+    "en": "General",
+    "zh": "通用",
+    "where": [
+      "SettingsPage | set:SettingsPage"
+    ]
+  },
+  {
+    "en": "Lalafell F",
+    "zh": null,
+    "where": [
+      "PhoneCamRace | set:PhoneCamRace"
+    ]
+  },
+  {
+    "en": "Lalafell M",
+    "zh": null,
+    "where": [
+      "PhoneCamRace | set:PhoneCamRace"
+    ]
+  }
+]

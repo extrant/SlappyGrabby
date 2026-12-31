@@ -1,0 +1,106 @@
+[
+  {
+    "en": "The table's rules have changed: {0}, {1}.",
+    "zh": "牌桌规则已变更：{0}，{1}。",
+    "holes": [
+      "CardHud.CardStakes(g)",
+      "(g.Timed ? $\"{g.Secs} s to think\" : \"no time limit\")"
+    ],
+    "where": [
+      "Reads | call:Games.Cards.Stay.CardNews"
+    ]
+  },
+  {
+    "en": "{0} s to think",
+    "zh": "思考时间 {0} 秒",
+    "holes": [
+      "g.Secs"
+    ],
+    "where": [
+      "Reads | hole"
+    ]
+  },
+  {
+    "en": "no time limit",
+    "zh": "不限时",
+    "where": [
+      "Reads | hole"
+    ]
+  },
+  {
+    "en": "The dealer has blackjack. Your insurance pays 2 to 1.",
+    "zh": "庄家是黑杰克。你的保险按 2 赔 1 赔付。",
+    "where": [
+      "Reads | call:Games.Cards.Stay.CardNews"
+    ]
+  },
+  {
+    "en": "No blackjack. The insurance is the dealer's.",
+    "zh": "不是黑杰克。保险金归庄家。",
+    "where": [
+      "Reads | call:Games.Cards.Stay.CardNews"
+    ]
+  },
+  {
+    "en": "Your dare",
+    "zh": "你的大冒险",
+    "where": [
+      "DrawDare | set:title"
+    ]
+  },
+  {
+    "en": "Dare for {0}",
+    "zh": "{0} 的大冒险",
+    "holes": [
+      "Games.Cards.CardNamed(x.DareWho)"
+    ],
+    "where": [
+      "DrawDare | set:title"
+    ]
+  },
+  {
+    "en": "Only if you'd like to",
+    "zh": "愿意才做",
+    "where": [
+      "DrawDare | set:free"
+    ]
+  },
+  {
+    "en": "Hide",
+    "zh": "隐藏",
+    "where": [
+      "DrawDare | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "The dealer shows an ace",
+    "zh": "庄家亮出 A",
+    "where": [
+      "DrawInsure | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Insurance pays 2 to 1 if it's blackjack",
+    "zh": "若是黑杰克，保险 2 赔 1",
+    "where": [
+      "DrawInsure | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Insure for {0}",
+    "zh": "买保险 {0}",
+    "holes": [
+      "CardRules.Short(much)"
+    ],
+    "where": [
+      "DrawInsure | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "No thanks",
+    "zh": "不用了",
+    "where": [
+      "DrawInsure | call:Games.Cards.Buttons.CardPill"
+    ]
+  }
+]

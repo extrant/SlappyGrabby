@@ -35,47 +35,25 @@
     ]
   },
   {
-    "en": "Slappy & Grabby",
-    "zh": null,
-    "where": [
-      "PartialSource | set:PartialSource"
-    ]
-  },
-  {
-    "en": "Glamourer (Automation)",
-    "zh": null,
-    "where": [
-      "PartialOwners | set:PartialOwners"
-    ]
-  },
-  {
-    "en": "Glamourer (Manually)",
-    "zh": null,
-    "where": [
-      "PartialOwners | set:PartialOwners"
-    ]
-  },
-  {
-    "en": "Glamourer",
-    "zh": null,
-    "where": [
-      "PartialOwners | set:PartialOwners"
-    ]
-  },
-  {
     "en": "you",
     "zh": "你",
     "where": [
-      "UpdatePartialUndress | call:SwitchPart",
-      "UpdatePartialUndress | call:TakeOff"
+      "UpdatePartialUndress | call:undressing.TakeOff",
+      "UpdatePartialUndress | call:FinishPartial"
     ]
   },
   {
-    "en": "{0} ({1} p{2}, '{3}' {4}{5})",
+    "en": "[Slappy & Grabby] your outfit changed meanwhile - nothing came off.",
+    "zh": "[Slappy & Grabby] 你的装备在此期间发生了变化，没有脱下任何衣物。",
+    "where": [
+      "OutfitChanged | call:Say"
+    ]
+  },
+  {
+    "en": "{0} (p{1}, '{2}' {3}{4})",
     "zh": null,
     "holes": [
       "dir",
-      "(s.Item1 ? \"on\" : \"off\")",
       "s.Item2",
       "holder",
       "queried",
@@ -83,20 +61,6 @@
     ],
     "where": [
       "StartPartial | call:temporary.Add"
-    ]
-  },
-  {
-    "en": "on",
-    "zh": null,
-    "where": [
-      "StartPartial | hole"
-    ]
-  },
-  {
-    "en": "off",
-    "zh": null,
-    "where": [
-      "StartPartial | hole"
     ]
   },
   {
@@ -118,102 +82,17 @@
     ]
   },
   {
+    "en": "undressing looked up",
+    "zh": null,
+    "where": [
+      "StartPartial | call:Background.Run"
+    ]
+  },
+  {
     "en": "main piece",
     "zh": null,
     "where": [
       "FindPartial | hole"
-    ]
-  },
-  {
-    "en": "{0} e{1} v{2} race {3}, {4} mods on, game's own IMC {5}",
-    "zh": null,
-    "holes": [
-      "piece.Equip",
-      "piece.Id:D4",
-      "piece.Variant",
-      "piece.Race",
-      "mods.Count",
-      "vanilla?.ToString() ?? \"-\""
-    ],
-    "where": [
-      "ExplainMiss | set:parts"
-    ]
-  },
-  {
-    "en": "{0} p{1}{2}{3}{4}",
-    "zh": null,
-    "holes": [
-      "meta.Name",
-      "priority",
-      "(temporary ? \" temp\" : \"\")",
-      "(locked.Contains(dir) ? \" LEFT ALONE\" : \"\")",
-      "(meta.Unsure ? \" UNSURE\" : \"\")"
-    ],
-    "where": [
-      "Seen | return"
-    ]
-  },
-  {
-    "en": " temp",
-    "zh": null,
-    "where": [
-      "Seen | hole"
-    ]
-  },
-  {
-    "en": " LEFT ALONE",
-    "zh": null,
-    "where": [
-      "Seen | hole"
-    ]
-  },
-  {
-    "en": " UNSURE",
-    "zh": null,
-    "where": [
-      "Seen | hole"
-    ]
-  },
-  {
-    "en": "{0} says {1}",
-    "zh": null,
-    "holes": [
-      "Seen(dir)",
-      "(says.TryGetValue(dir, out var say) ? say.Imc?.ToString() ?? string.Join(\"\", say.Atr.Select(a => a switch { true => '1', false => '0', _ => '-' })) : \"-\")"
-    ],
-    "where": [
-      "ExplainMiss | call:mods.Keys.Where(dir => mods[dir].Meta.Mentions(piece, attribute))"
-    ]
-  },
-  {
-    "en": "{0}: hidden now {1} (mask {2}), mods naming it: {3}",
-    "zh": null,
-    "holes": [
-      "attribute",
-      "hiddenNow",
-      "maskNow?.ToString() ?? \"-\"",
-      "string.Join(\", \", naming)"
-    ],
-    "where": [
-      "ExplainMiss | call:parts.Add"
-    ]
-  },
-  {
-    "en": "e{0} elsewhere: {1}",
-    "zh": null,
-    "holes": [
-      "piece.Id:D4",
-      "string.Join(\", \", elsewhere.Select(Seen))"
-    ],
-    "where": [
-      "ExplainMiss | call:parts.Add"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] your character isn't there right now - nothing came off.",
-    "zh": "[Slappy & Grabby] 你的角色当前不在，没有脱下任何衣物。",
-    "where": [
-      "SwitchPart | call:Say"
     ]
   },
   {
@@ -290,27 +169,6 @@
     ],
     "where": [
       "PutPartsBack | call:Say"
-    ]
-  },
-  {
-    "en": "Condition",
-    "zh": null,
-    "where": [
-      "ReadModMeta | call:MetaHas"
-    ]
-  },
-  {
-    "en": "Files",
-    "zh": null,
-    "where": [
-      "ReadModMeta | call:MetaNotEmpty"
-    ]
-  },
-  {
-    "en": "Entry",
-    "zh": null,
-    "where": [
-      "ReadEdits | call:MetaFlag"
     ]
   }
 ]

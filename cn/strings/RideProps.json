@@ -1,0 +1,25 @@
+[
+  {
+    "en": "Click it to get on. Shift + drag moves it.",
+    "zh": "点击即可坐上去。Shift + 拖动可移动。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Get off",
+    "zh": "下来",
+    "where": [
+      "First | tuple",
+      "Menu | call:Dalamud.Bindings.ImGui.ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Ride it",
+    "zh": "骑上去",
+    "where": [
+      "First | tuple",
+      "Menu | call:Dalamud.Bindings.ImGui.ImGui.Selectable"
+    ]
+  }
+]

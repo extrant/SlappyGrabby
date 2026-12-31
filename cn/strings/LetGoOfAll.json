@@ -1,0 +1,9 @@
+[
+  {
+    "en": "let go key",
+    "zh": null,
+    "where": [
+      "UpdateKey | call:Now"
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "en": "Nothing here to eat with that.",
+    "zh": "这里没有能用它吃的东西。",
+    "where": [
+      "Dine | call:doings.Say"
+    ]
+  },
+  {
+    "en": "It's all gone.",
+    "zh": "已经吃完了。",
+    "where": [
+      "Dine | call:doings.Say"
+    ]
+  },
+  {
+    "en": "Hold a bowl, or put one down by the pot.",
+    "zh": "拿一个碗，或在锅旁放一个。",
+    "where": [
+      "Ladle | call:doings.Say"
+    ]
+  },
+  {
+    "en": "Put a pot of soup down in reach.",
+    "zh": "在够得着的地方放一锅汤。",
+    "where": [
+      "Ladle | call:doings.Say"
+    ]
+  },
+  {
+    "en": "You need your other hand for that.",
+    "zh": "另一只手要空着才行。",
+    "where": [
+      "WithLent | call:doings.Say"
+    ]
+  }
+]

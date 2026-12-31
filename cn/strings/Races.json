@@ -1,0 +1,199 @@
+[
+  {
+    "en": "On the floor",
+    "zh": "放在地上",
+    "where": [
+      "RpRacePoses | set:RpRacePoses"
+    ]
+  },
+  {
+    "en": "Ground",
+    "zh": "地面",
+    "where": [
+      "RpRacePoses | set:RpRaceDyes"
+    ]
+  },
+  {
+    "en": "Road",
+    "zh": "路面",
+    "where": [
+      "RpRacePoses | set:RpRaceDyes"
+    ]
+  },
+  {
+    "en": "Kerbs",
+    "zh": "路肩",
+    "where": [
+      "RpRacePoses | set:RpRaceDyes"
+    ]
+  },
+  {
+    "en": "Rails",
+    "zh": "护栏",
+    "where": [
+      "RpRacePoses | set:RpRaceDyes"
+    ]
+  },
+  {
+    "en": "Eight karts. Get in, and you're as small as it takes.",
+    "zh": "共八辆卡丁车。上车后你会缩小到合适的大小。",
+    "where": [
+      "RpRaceTips | set:RpRaceTips"
+    ]
+  },
+  {
+    "en": "Ice cream",
+    "zh": "冰淇淋",
+    "where": [
+      "RpRaceSets | tuple"
+    ]
+  },
+  {
+    "en": "Seaside",
+    "zh": "海滨",
+    "where": [
+      "RpRaceSets | tuple"
+    ]
+  },
+  {
+    "en": "Arcade",
+    "zh": "街机",
+    "where": [
+      "RpRaceSets | tuple"
+    ]
+  },
+  {
+    "en": "Garden",
+    "zh": "花园",
+    "where": [
+      "RpRaceSets | tuple"
+    ]
+  },
+  {
+    "en": "Snow",
+    "zh": "雪地",
+    "where": [
+      "RpRaceSets | tuple"
+    ]
+  },
+  {
+    "en": "Desert",
+    "zh": "沙漠",
+    "where": [
+      "RpRaceSets | tuple"
+    ]
+  },
+  {
+    "en": "Night",
+    "zh": "夜晚",
+    "where": [
+      "RpRaceSets | tuple"
+    ]
+  },
+  {
+    "en": "Pumpkin",
+    "zh": "南瓜",
+    "where": [
+      "RpRaceSets | tuple"
+    ]
+  },
+  {
+    "en": "Come up to the track.",
+    "zh": "请走到赛道旁。",
+    "where": [
+      "RaceJoin | set:rpSaid"
+    ]
+  },
+  {
+    "en": "All eight karts are taken.",
+    "zh": "八辆卡丁车都有人了。",
+    "where": [
+      "RaceJoin | set:rpSaid",
+      "RaceMineStep | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Not while you're out.",
+    "zh": "昏迷时无法进行。",
+    "where": [
+      "RaceNot | return"
+    ]
+  },
+  {
+    "en": "Get off your mount first.",
+    "zh": "请先下坐骑。",
+    "where": [
+      "RaceNot | return"
+    ]
+  },
+  {
+    "en": "Not in a duty.",
+    "zh": "副本中无法进行。",
+    "where": [
+      "RaceNot | return"
+    ]
+  },
+  {
+    "en": "Not in the middle of a fight.",
+    "zh": "战斗中无法进行。",
+    "where": [
+      "RaceNot | return"
+    ]
+  },
+  {
+    "en": "Not now.",
+    "zh": "现在不行。",
+    "where": [
+      "RaceNot | return"
+    ]
+  },
+  {
+    "en": "You're in a game of pool. Leave that first.",
+    "zh": "你正在打台球，请先退出。",
+    "where": [
+      "RaceNot | return"
+    ]
+  },
+  {
+    "en": "You're at a card table. Get up from that first.",
+    "zh": "你正坐在牌桌旁，请先起身。",
+    "where": [
+      "RaceNot | return"
+    ]
+  },
+  {
+    "en": "You're at a board. Get up from that first.",
+    "zh": "你正在下棋，请先起身离开。",
+    "where": [
+      "RaceNot | return"
+    ]
+  },
+  {
+    "en": "Stop the race",
+    "zh": "停止比赛",
+    "where": [
+      "RaceMenu | call:ImGui.MenuItem"
+    ]
+  },
+  {
+    "en": "Leave race",
+    "zh": "退出比赛",
+    "where": [
+      "RaceMenu | call:ImGui.MenuItem"
+    ]
+  },
+  {
+    "en": "Drivers",
+    "zh": "车手",
+    "where": [
+      "RaceMenu | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Head size",
+    "zh": "头部大小",
+    "where": [
+      "RaceMenu | call:ImGui.SliderFloat"
+    ]
+  }
+]

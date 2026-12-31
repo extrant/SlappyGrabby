@@ -1,5 +1,40 @@
 [
   {
+    "en": "you aren't connected to sync (the settings' Sync section).",
+    "zh": "你没有连接同步（见设置中的“同步”部分）。",
+    "where": [
+      "UidHere | set:why"
+    ]
+  },
+  {
+    "en": "none of your pairs is online with you here. Both of you need the other's code added (or auto-pair on both sides), sync connected, and to be in the same place.",
+    "zh": "这里没有与你同时在线的配对玩家。双方都需要添加对方的同步码（或都开启自动配对）、连接同步，并处于同一地点。",
+    "where": [
+      "UidHere | set:why"
+    ]
+  },
+  {
+    "en": "sync has pairs of yours here, but not on this character. They may not have added your code, be paused, or have only just arrived - give it a few seconds.",
+    "zh": "同步中有你的配对玩家在这里，但不是这个角色。对方可能没有添加你的同步码、已暂停，或刚刚到达，请稍等几秒。",
+    "where": [
+      "UidHere | set:why"
+    ]
+  },
+  {
+    "en": "Can't read this character's sync file right now - retrying.",
+    "zh": "暂时无法读取该角色的同步文件，正在重试。",
+    "where": [
+      "LoadSyncFile | set:problem"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Someone claimed to be a character that has a different sync code - ignored.",
+    "zh": "[Slappy & Grabby] 有人冒充一名同步码不同的角色，已忽略。",
+    "where": [
+      "PinnedIdent | call:Say"
+    ]
+  },
+  {
     "en": "Invalid sync server",
     "zh": "同步服务器无效",
     "where": [
@@ -14,360 +49,112 @@
     ]
   },
   {
-    "en": "This character's sync file can't be read right now - trying again.",
-    "zh": "暂时无法读取该角色的同步文件，正在重试。",
-    "where": [
-      "ReadSyncFile | set:syncProblem"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] Someone claimed to be a character that has a different sync code - ignored.",
-    "zh": "[Slappy & Grabby] 有人冒充一名同步码不同的角色，已忽略。",
-    "where": [
-      "PinnedIdent | call:Say"
-    ]
-  },
-  {
-    "en": "Connected",
-    "zh": "已连接",
-    "where": [
-      "HandleSync | set:sync.Status"
-    ]
-  },
-  {
-    "en": "pause",
+    "en": "online",
     "zh": null,
     "where": [
-      "PairPauseButton | call:PairButton"
+      "ReceivePairs | hole"
     ]
   },
   {
-    "en": "Name",
-    "zh": "名字",
-    "where": [
-      "BeginPairsTable | call:ImGui.TableSetupColumn"
-    ]
-  },
-  {
-    "en": "Code",
-    "zh": "同步码",
-    "where": [
-      "BeginPairsTable | call:ImGui.TableSetupColumn"
-    ]
-  },
-  {
-    "en": "WWWWW-WWWWW",
+    "en": "offline",
     "zh": null,
     "where": [
-      "BeginPairsTable | call:ImGui.CalcTextSize"
+      "ReceivePairs | hole"
     ]
   },
   {
-    "en": "Status",
-    "zh": "状态",
+    "en": "around you",
+    "zh": null,
     "where": [
-      "BeginPairsTable | call:ImGui.TableSetupColumn"
+      "ReceiveHere | hole"
     ]
   },
   {
-    "en": "Follow a pair who leads me by the hand",
-    "zh": "跟随牵着我的手带路的配对玩家",
+    "en": "not around you",
+    "zh": null,
     "where": [
-      "DrawSyncDevSettings | call:UiToggle"
+      "ReceiveHere | hole"
     ]
   },
   {
-    "en": "When a pair holding your hand walks off, your game follows them (/follow).",
-    "zh": "牵着你的手的配对玩家走开时，你的游戏会跟随对方（/follow）。",
+    "en": "Invalid sync code (must be 10 letters/digits).",
+    "zh": "同步码无效（应为 10 位字母/数字）。",
     "where": [
-      "DrawSyncDevSettings | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Walk with a pair who leads me by the hand (instead of /follow)",
-    "zh": "与牵着我的手带路的配对玩家同行（代替 /follow）",
-    "where": [
-      "DrawSyncDevSettings | call:UiToggle"
-    ]
-  },
-  {
-    "en": "A pair leading you by the hand: your character walks beside them, through the game's own movement input.",
-    "zh": "配对玩家牵着你的手带路时，你的角色会通过游戏自身的移动输入走在对方身边。",
-    "where": [
-      "DrawSyncDevSettings | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Slow-walk while holding hands",
-    "zh": "牵手时慢走",
-    "where": [
-      "DrawSyncDevSettings | call:UiToggle"
-    ]
-  },
-  {
-    "en": "Holding someone's hand: your walk toggle goes on (back as it was once you let go).",
-    "zh": "牵着别人的手时会自动切换为步行（松开后恢复原状）。",
-    "where": [
-      "DrawSyncDevSettings | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Trail behind",
-    "zh": "落后程度",
-    "where": [
-      "DrawSyncDevSettings | call:ImGui.SliderFloat"
-    ]
-  },
-  {
-    "en": "How far someone you lead by the hand walks behind your shoulder, once they've got going.",
-    "zh": "被你牵着手带路的人走起来之后，会落在你肩后多远。",
-    "where": [
-      "DrawSyncDevSettings | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Catch up start",
-    "zh": "起步跟随",
-    "where": [
-      "DrawSyncDevSettings | call:ImGui.SliderFloat"
-    ]
-  },
-  {
-    "en": "The trail and drag they start with as you set off.",
-    "zh": "你刚起步时，对方的落后程度和迟滞程度。",
-    "where": [
-      "DrawSyncDevSettings | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Catch up time",
-    "zh": "跟上时间",
-    "where": [
-      "DrawSyncDevSettings | call:ImGui.SliderFloat"
-    ]
-  },
-  {
-    "en": "%.1f s",
-    "zh": "%.1f 秒",
-    "where": [
-      "DrawSyncDevSettings | call:ImGui.SliderFloat"
-    ]
-  },
-  {
-    "en": "How long they take to ease from the catch up start to the trail / drag.",
-    "zh": "对方从“起步跟随”过渡到“落后程度 / 迟滞程度”所需的时间。",
-    "where": [
-      "DrawSyncDevSettings | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Drag",
-    "zh": "迟滞程度",
-    "where": [
-      "DrawSyncDevSettings | call:ImGui.SliderFloat"
-    ]
-  },
-  {
-    "en": "How sluggishly they take your steps.",
-    "zh": "对方跟上你脚步的迟缓程度。",
-    "where": [
-      "DrawSyncDevSettings | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Pairs walking with me: their real character (held and placed - no copy)",
-    "zh": "与我同行的配对玩家：使用其真实角色（固定并放置，不用分身）",
-    "where": [
-      "DrawSyncDevSettings | call:UiToggle"
-    ]
-  },
-  {
-    "en": "Show a pair I lead as a copy (smooth)",
-    "zh": "把我带路的配对玩家显示为分身（更流畅）",
-    "where": [
-      "DrawSyncDevSettings | call:UiToggle"
-    ]
-  },
-  {
-    "en": "Keep facing while walking (strafe / backpedal)",
-    "zh": "行走时保持朝向（横移 / 后退）",
-    "where": [
-      "DrawSyncDevSettings | call:UiToggle"
-    ]
-  },
-  {
-    "en": "Server",
-    "zh": "服务器",
-    "where": [
-      "DrawSyncDevSettings | call:ImGui.TextDisabled"
-    ]
-  },
-  {
-    "en": "Leave empty for the default. Only use a relay you trust. It receives your sync key.",
-    "zh": "留空则使用默认服务器。请只使用你信任的中继服务器，它会收到你的同步密钥。",
-    "where": [
-      "DrawSyncDevSettings | call:ImGui.TextWrapped"
-    ]
-  },
-  {
-    "en": "Apply and reconnect",
-    "zh": "应用并重新连接",
-    "where": [
-      "DrawSyncDevSettings | call:ImGui.Button"
-    ]
-  },
-  {
-    "en": "That isn't a sync code (10 letters / digits).",
-    "zh": "这不是同步码（应为 10 位字母 / 数字）。",
-    "where": [
-      "DrawSyncSettings | set:addPairProblem"
+      "AddDirectPair | return"
     ]
   },
   {
     "en": "That's your own code.",
     "zh": "这是你自己的同步码。",
     "where": [
-      "DrawSyncSettings | set:addPairProblem"
+      "AddDirectPair | return"
     ]
   },
   {
     "en": "Already added.",
     "zh": "已经添加过了。",
     "where": [
-      "DrawSyncSettings | set:addPairProblem"
+      "AddDirectPair | return"
     ]
   },
   {
-    "en": "That's the most pairs (200).",
-    "zh": "配对玩家已达上限（200）。",
+    "en": "Maximum number of pairs reached (200).",
+    "zh": "配对玩家已达上限（200 名）。",
     "where": [
-      "DrawSyncSettings | set:addPairProblem"
+      "AddDirectPair | return"
     ]
   },
   {
-    "en": "Add note",
-    "zh": "添加备注",
+    "en": "paused",
+    "zh": null,
     "where": [
-      "PairName | call:ImGui.GetWindowDrawList().AddText"
+      "SetDirectPaused | hole"
     ]
   },
   {
-    "en": "Edit note",
-    "zh": "编辑备注",
+    "en": "resumed",
+    "zh": null,
     "where": [
-      "DirectPairName | tuple"
-    ]
-  },
-  {
-    "en": "Double LMB",
-    "zh": "双击左键",
-    "where": [
-      "DirectPairName | tuple"
-    ]
-  },
-  {
-    "en": "Note for {0}",
-    "zh": "{0} 的备注",
-    "holes": [
-      "FormatUid(pair.Uid)"
-    ],
-    "where": [
-      "DirectPairName | call:ImGui.TextDisabled"
-    ]
-  },
-  {
-    "en": "Name or note",
-    "zh": "名字或备注",
-    "where": [
-      "DirectPairName | call:ImGui.InputTextWithHint"
-    ]
-  },
-  {
-    "en": "Save",
-    "zh": "保存",
-    "where": [
-      "DirectPairName | call:ImGui.Button"
-    ]
-  },
-  {
-    "en": "Cancel",
-    "zh": "取消",
-    "where": [
-      "DirectPairName | call:ImGui.Button"
-    ]
-  },
-  {
-    "en": "Copied!",
-    "zh": "已复制！",
-    "where": [
-      "PairCode | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Copy sync code",
-    "zh": "复制同步码",
-    "where": [
-      "PairCode | call:PluginTip.Action"
-    ]
-  },
-  {
-    "en": "Pausing stops sync in both directions and keeps the pair.",
-    "zh": "暂停会停止双向同步，但保留配对。",
-    "where": [
-      "DirectPairControls | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Resume",
-    "zh": "恢复",
-    "where": [
-      "DirectPairControls | tuple"
-    ]
-  },
-  {
-    "en": "Pause",
-    "zh": "暂停",
-    "where": [
-      "DirectPairControls | tuple"
-    ]
-  },
-  {
-    "en": "LMB",
-    "zh": "左键",
-    "where": [
-      "DirectPairControls | tuple"
+      "SetDirectPaused | hole"
     ]
   },
   {
     "en": "Connecting...",
     "zh": "正在连接…",
     "where": [
-      "Status | set:Status",
-      "Loop | set:Status"
+      "status | set:status",
+      "Loop | set:status"
+    ]
+  },
+  {
+    "en": "Connected",
+    "zh": "已连接",
+    "where": [
+      "Connected | tuple"
     ]
   },
   {
     "en": "Off",
     "zh": "关闭",
     "where": [
-      "Dispose | set:Status"
+      "Dispose | set:status"
     ]
   },
   {
     "en": "Signing in...",
     "zh": "正在登录…",
     "where": [
-      "Loop | set:Status"
+      "Loop | set:status"
     ]
   },
   {
-    "en": "Not connected - trying again in {0} s",
-    "zh": "未连接，{0} 秒后重试",
+    "en": "Disconnected - retrying in {0} s",
+    "zh": "已断开，{0} 秒后重试",
     "holes": [
       "seconds:0"
     ],
     "where": [
-      "Loop | set:Status"
+      "Loop | set:status"
     ]
   }
 ]

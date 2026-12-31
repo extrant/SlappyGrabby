@@ -1,0 +1,65 @@
+[
+  {
+    "en": "set: ready",
+    "zh": null,
+    "where": [
+      "ReadyHandSet | call:perf.Time"
+    ]
+  },
+  {
+    "en": "set: 0 start, legs, body",
+    "zh": null,
+    "where": [
+      "ApplyHandSet | call:perf.Time"
+    ]
+  },
+  {
+    "en": "yes",
+    "zh": null,
+    "where": [
+      "ReadyBody | hole"
+    ]
+  },
+  {
+    "en": "no",
+    "zh": null,
+    "where": [
+      "ReadyBody | hole"
+    ]
+  },
+  {
+    "en": "hands: told arm",
+    "zh": null,
+    "where": [
+      "StepHold | call:perf.Time"
+    ]
+  },
+  {
+    "en": "hands: grasp",
+    "zh": null,
+    "where": [
+      "SwingAndTurn | call:perf.Time"
+    ]
+  },
+  {
+    "en": "preview: rebuilt arm",
+    "zh": null,
+    "where": [
+      "SwingAndTurn | call:perf.Time"
+    ]
+  },
+  {
+    "en": "hands: rebuilt arm",
+    "zh": null,
+    "where": [
+      "SwingAndTurn | call:perf.Time"
+    ]
+  },
+  {
+    "en": "preview: mesh capture",
+    "zh": null,
+    "where": [
+      "FinishHand | call:perf.Time"
+    ]
+  }
+]

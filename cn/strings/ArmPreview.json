@@ -1,0 +1,9 @@
+[
+  {
+    "en": "arm preview",
+    "zh": null,
+    "where": [
+      "PreviewNewArm | call:Background.Run"
+    ]
+  }
+]

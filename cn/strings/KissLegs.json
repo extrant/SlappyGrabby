@@ -1,0 +1,16 @@
+[
+  {
+    "en": "legs: stance",
+    "zh": null,
+    "where": [
+      "KissLegsApply | call:time"
+    ]
+  },
+  {
+    "en": "hands: legs",
+    "zh": null,
+    "where": [
+      "HandsLegs | call:time"
+    ]
+  }
+]

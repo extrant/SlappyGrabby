@@ -1,0 +1,148 @@
+[
+  {
+    "en": "Edit presets...",
+    "zh": "编辑预设…",
+    "where": [
+      "DrawMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Actor presets##slappyactorpresets",
+    "zh": "召唤角色预设##slappyactorpresets",
+    "where": [
+      "Draw | call:ImGui.Begin"
+    ]
+  },
+  {
+    "en": "Edit",
+    "zh": "编辑",
+    "where": [
+      "Draw | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Delete",
+    "zh": "删除",
+    "where": [
+      "Draw | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Hold Ctrl and click to delete.",
+    "zh": "按住 Ctrl 并点击即可删除。",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Copy",
+    "zh": "复制",
+    "where": [
+      "Draw | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "Yours to change here, without changing it in {0}.",
+    "zh": "复制一份供你在这里修改，不影响 {0} 中的原预设。",
+    "holes": [
+      "from"
+    ],
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Add a preset",
+    "zh": "添加预设",
+    "where": [
+      "Draw | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Name",
+    "zh": "名称",
+    "where": [
+      "DrawEditor | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "First Last",
+    "zh": null,
+    "where": [
+      "DrawEditor | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "Collection",
+    "zh": "合集",
+    "where": [
+      "DrawEditor | call:Pick"
+    ]
+  },
+  {
+    "en": "As Penumbra assigns",
+    "zh": "按 Penumbra 的分配",
+    "where": [
+      "DrawEditor | call:Pick"
+    ]
+  },
+  {
+    "en": "Design",
+    "zh": "设计",
+    "where": [
+      "DrawEditor | call:Pick"
+    ]
+  },
+  {
+    "en": "None",
+    "zh": "无",
+    "where": [
+      "DrawEditor | call:Pick"
+    ]
+  },
+  {
+    "en": "Profile",
+    "zh": "配置",
+    "where": [
+      "DrawEditor | call:Pick"
+    ]
+  },
+  {
+    "en": "Save##preset",
+    "zh": "保存##preset",
+    "where": [
+      "DrawEditor | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Cancel##preset",
+    "zh": "取消##preset",
+    "where": [
+      "DrawEditor | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "A preset's collection is assigned to its name in Penumbra\nwhile its actor is here, and taken back when it goes.",
+    "zh": "召唤角色在场时，预设的合集会在 Penumbra 中分配给它的名字，\n角色离开后收回。",
+    "where": [
+      "DrawEditor | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "{0} (gone)",
+    "zh": "{0}（已不存在）",
+    "holes": [
+      "now.Name"
+    ],
+    "where": [
+      "Pick | set:shown"
+    ]
+  },
+  {
+    "en": "Search",
+    "zh": "搜索",
+    "where": [
+      "Pick | call:ImGui.InputTextWithHint"
+    ]
+  }
+]

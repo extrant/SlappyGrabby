@@ -1,0 +1,22 @@
+[
+  {
+    "en": "{0} - /slappy caffeine 300 (milligrams; a coffee is about 100), or off",
+    "zh": "{0} - /slappy caffeine 300（毫克，一杯咖啡约 100），或 off",
+    "holes": [
+      "Feels()"
+    ],
+    "where": [
+      "Command | return"
+    ]
+  },
+  {
+    "en": " ({0} mg)",
+    "zh": "（{0} mg）",
+    "holes": [
+      "caffeine.Mg:0"
+    ],
+    "where": [
+      "Feels | call:FormattableString.Invariant"
+    ]
+  }
+]

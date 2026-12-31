@@ -1,0 +1,58 @@
+[
+  {
+    "en": "Hand",
+    "zh": "手",
+    "where": [
+      "LeanHandHandle | call:showTip"
+    ]
+  },
+  {
+    "en": "It stays on what it's touching.",
+    "zh": "保持放在当前接触的位置。",
+    "where": [
+      "LeanHandHandle | call:showTip"
+    ]
+  },
+  {
+    "en": "Slide",
+    "zh": "滑动",
+    "where": [
+      "LeanHandHandle | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "LeanHandHandle | tuple"
+    ]
+  },
+  {
+    "en": "Turn while sliding",
+    "zh": "滑动时旋转",
+    "where": [
+      "LeanHandHandle | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "LeanHandHandle | tuple"
+    ]
+  },
+  {
+    "en": "Take it off",
+    "zh": "拿开",
+    "where": [
+      "LeanHandHandle | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "LeanHandHandle | tuple"
+    ]
+  }
+]

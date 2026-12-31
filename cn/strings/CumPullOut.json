@@ -1,0 +1,16 @@
+[
+  {
+    "en": "full: the rope",
+    "zh": null,
+    "where": [
+      "ApplyPullOut | hole"
+    ]
+  },
+  {
+    "en": "not full yet",
+    "zh": null,
+    "where": [
+      "ApplyPullOut | hole"
+    ]
+  }
+]

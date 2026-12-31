@@ -80,6 +80,13 @@
     ]
   },
   {
+    "en": "a pair",
+    "zh": "某位配对玩家",
+    "where": [
+      "KeptSyncOff | new:Someone"
+    ]
+  },
+  {
     "en": "someone new near",
     "zh": null,
     "where": [

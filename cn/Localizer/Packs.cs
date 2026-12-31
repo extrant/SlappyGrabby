@@ -4,7 +4,7 @@ using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 
-// 分包：把音效和 RP 道具从插件本体里拿出来，各打成一个包，并写出 CnPackList.cs（文件名、大小、校验值）。
+// 分包：把音效从插件本体里拿出来打成一个包，并写出 CnPackList.cs（文件名、大小、校验值）。
 static class Packs {
     record Pack(string Id, string Name, string About);
     record Config(string Address, string MirrorList, Pack[] Packs);
@@ -22,7 +22,6 @@ static class Packs {
         foreach(var pack in c.Packs) {
             var bytes = pack.Id switch {
                 "Sounds" => Zip(Path.Combine(stage, "Sounds")),
-                "RpProps" => File.ReadAllBytes(Path.Combine(stage, "RpProps", "GrabbySlappy.RpProps.zip")),
                 _ => throw new InvalidDataException($"不认识的分包：{pack.Id}"),
             };
             var hash = Convert.ToHexStringLower(SHA256.HashData(bytes));
@@ -33,10 +32,10 @@ static class Packs {
         }
         File.WriteAllText(Path.Combine(stage, "CnPackList.cs"), code.Append("}\n").ToString());
 
-        // 本体不再带这两样
+        // 本体不再带音效
         var project = Path.Combine(stage, "GrabbySlappy.csproj");
         var text = File.ReadAllText(project);
-        foreach(var (line, count) in new[] { (@"^.*<EmbeddedResource Include=""Sounds\\.*\r?\n", 3), (@"^.*<None Include=""RpProps\\.*\r?\n", 1) }) {
+        foreach(var (line, count) in new[] { (@"^.*<EmbeddedResource Include=""Sounds\\.*\r?\n", 3) }) {
             var found = Regex.Matches(text, line, RegexOptions.Multiline).Count;
             if(found != count) throw new InvalidDataException($"csproj 里应有 {count} 行 {line}，找到 {found} 行：上游改了资源的打包方式");
             text = Regex.Replace(text, line, "", RegexOptions.Multiline);

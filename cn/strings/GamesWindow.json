@@ -1,0 +1,338 @@
+[
+  {
+    "en": "Games###GrabbySlappyGames",
+    "zh": "游戏###GrabbySlappyGames",
+    "where": [
+      "GamesWindow | "
+    ]
+  },
+  {
+    "en": "Racing",
+    "zh": "竞速",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Pinball Pass",
+    "zh": "弹珠山道",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Up to eight of you, in little karts inside a pinball table.",
+    "zh": "最多八人，开着小卡丁车在弹珠台里比赛。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "At a table",
+    "zh": "桌上游戏",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Pool table",
+    "zh": "台球桌",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "8-ball for two or four.",
+    "zh": "黑八，两人或四人。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Poker",
+    "zh": "德州扑克",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Two to six, for gil you settle yourselves.",
+    "zh": "二到六人，赌注是金币，由你们自行结账。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Blackjack",
+    "zh": "黑杰克",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Against whoever's the bank.",
+    "zh": "和庄家对战。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Roulette",
+    "zh": "轮盘",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Up to five against the bank.",
+    "zh": "最多五人，对战庄家。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Chess",
+    "zh": "国际象棋",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "One against one.",
+    "zh": "一对一。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Checkers",
+    "zh": "西洋跳棋",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Ball and darts",
+    "zh": "球类和飞镖",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Hoop",
+    "zh": "篮球架",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Put it up, then take a basketball.",
+    "zh": "先摆出来，再拿一个篮球。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Basketball",
+    "zh": "篮球",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "In your hand: throw it, dribble it.",
+    "zh": "拿在手里：可以投掷、运球。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Volleyball",
+    "zh": "排球",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "In your hand: throw it.",
+    "zh": "拿在手里：可以投掷。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Dart board",
+    "zh": "飞镖盘",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Put it up by a wall, then take a dart.",
+    "zh": "先摆在墙边，再拿一支飞镖。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Dart",
+    "zh": "飞镖",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "In your hand: aim and throw.",
+    "zh": "拿在手里：瞄准并投掷。",
+    "where": [
+      "GameList | tuple"
+    ]
+  },
+  {
+    "en": "Your hands are full.",
+    "zh": "你的双手都拿着东西。",
+    "where": [
+      "GamePress | call:its.Doings.Say"
+    ]
+  },
+  {
+    "en": "Enable Slappy to play.",
+    "zh": "启用 Slappy 后才能玩。",
+    "where": [
+      "Body | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "The games couldn't be loaded. See /xllog.",
+    "zh": "游戏加载失败，详见 /xllog。",
+    "where": [
+      "Body | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Getting the games ready...",
+    "zh": "正在准备游戏…",
+    "where": [
+      "Body | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "There's a game on at yours.",
+    "zh": "你这边正有一局在进行。",
+    "where": [
+      "Body | call:its.Doings.Say"
+    ]
+  },
+  {
+    "en": "Yours is locked where it is.",
+    "zh": "你的已锁定在原位。",
+    "where": [
+      "Body | call:its.Doings.Say"
+    ]
+  },
+  {
+    "en": "Put it up",
+    "zh": "摆出来",
+    "where": [
+      "Body | tuple"
+    ]
+  },
+  {
+    "en": "Take it",
+    "zh": "接过",
+    "where": [
+      "Body | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "Body | tuple"
+    ]
+  },
+  {
+    "en": "In front of you",
+    "zh": "放到你面前",
+    "where": [
+      "Body | tuple"
+    ]
+  },
+  {
+    "en": "Put away",
+    "zh": "收起",
+    "where": [
+      "Body | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "Body | tuple"
+    ]
+  },
+  {
+    "en": "Fight",
+    "zh": "打架",
+    "where": [
+      "Body | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "You're in a fight",
+    "zh": "你正在打架",
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Fight your target",
+    "zh": "和目标打架",
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Invites whoever you target. /slappy fight leave ends it for you.",
+    "zh": "邀请你选中的目标加入。输入 /slappy fight leave 可退出。",
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Target one of your pairs first. They're asked. (/slappy fight)",
+    "zh": "请先选中一位配对玩家，会先询问对方。（/slappy fight）",
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Hide the game's bars while I play",
+    "zh": "游玩时隐藏游戏界面",
+    "where": [
+      "Body | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Health, targets, hot bars and such, while you're in a kart or at a table. Never the chat.",
+    "zh": "在卡丁车上或桌旁时，隐藏体力、目标、热键栏等。聊天栏始终保留。",
+    "where": [
+      "Body | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Show the controls in games",
+    "zh": "在游戏中显示操作说明",
+    "where": [
+      "Body | call:UiToggle"
+    ]
+  },
+  {
+    "en": "A small panel with the keys. Each game's own can be hidden with its cross, and shown again in that game's menu.",
+    "zh": "显示按键的小面板。每个游戏的面板都可以点叉隐藏，并在该游戏的菜单中重新显示。",
+    "where": [
+      "Body | call:PluginTip.Text"
+    ]
+  }
+]

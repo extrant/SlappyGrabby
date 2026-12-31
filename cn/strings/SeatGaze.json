@@ -1,0 +1,16 @@
+[
+  {
+    "en": "48 89 7C 24 ?? 55 48 8D 6C 24 ?? 48 81 EC ?? ?? ?? ?? 80 B9 ?? ?? ?? ?? 01 48 8B F9 74 13 32 C0",
+    "zh": null,
+    "where": [
+      "Signature | set:Signature"
+    ]
+  },
+  {
+    "en": "which way somebody looks",
+    "zh": null,
+    "where": [
+      "hook | new:"
+    ]
+  }
+]

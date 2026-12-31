@@ -1,0 +1,88 @@
+[
+  {
+    "en": "{0} of {1} MB",
+    "zh": "{0} / {1} MB",
+    "holes": [
+      "s.Got / 1048576.0:0",
+      "Math.Max(s.Size / 1048576.0, 1):0"
+    ],
+    "where": [
+      "Much | call:string.Create"
+    ]
+  },
+  {
+    "en": "Paused, {0} of {1} props",
+    "zh": "已暂停，道具 {0} / {1}",
+    "holes": [
+      "s.Done",
+      "s.Of"
+    ],
+    "where": [
+      "Says | switch"
+    ]
+  },
+  {
+    "en": "Waiting, {0} of {1} props",
+    "zh": "等待中，道具 {0} / {1}",
+    "holes": [
+      "s.Done",
+      "s.Of"
+    ],
+    "where": [
+      "Says | switch"
+    ]
+  },
+  {
+    "en": "{0} Trying again in {1} s",
+    "zh": "{0} {1} 秒后重试",
+    "holes": [
+      "s.Why",
+      "Math.Ceiling(s.Again):0"
+    ],
+    "where": [
+      "Says | call:string.Create"
+    ]
+  },
+  {
+    "en": "Downloading {0}",
+    "zh": "正在下载{0}",
+    "holes": [
+      "PropNames.RpName(s.Type)"
+    ],
+    "where": [
+      "Says | switch"
+    ]
+  },
+  {
+    "en": "Downloading props, {0} of {1}",
+    "zh": "正在下载道具，{0} / {1}",
+    "holes": [
+      "s.Done",
+      "s.Of"
+    ],
+    "where": [
+      "Says | switch"
+    ]
+  },
+  {
+    "en": "Try again now.",
+    "zh": "立即重试。",
+    "where": [
+      "Strip | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Go on.",
+    "zh": "继续。",
+    "where": [
+      "Strip | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Pause. What you or others use still comes.",
+    "zh": "暂停。你或其他人用到的道具仍会下载。",
+    "where": [
+      "Strip | call:PluginTip.Text"
+    ]
+  }
+]

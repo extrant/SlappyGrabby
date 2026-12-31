@@ -3,7 +3,7 @@
     "en": "nothing worn follows it",
     "zh": null,
     "where": [
-      "BulgeBoneWorn | set:why"
+      "BulgeBonesWorn | set:why"
     ]
   },
   {
@@ -15,7 +15,7 @@
       "torn"
     ],
     "where": [
-      "BulgeBoneWorn | set:why"
+      "FollowsBelly | set:why"
     ]
   }
 ]

@@ -1,0 +1,263 @@
+[
+  {
+    "en": "Leave",
+    "zh": "离开",
+    "where": [
+      "PoolJoinSays | tuple"
+    ]
+  },
+  {
+    "en": "Full {0}/{1}",
+    "zh": "已满 {0}/{1}",
+    "holes": [
+      "g.In",
+      "g.Room"
+    ],
+    "where": [
+      "PoolJoinSays | tuple"
+    ]
+  },
+  {
+    "en": "Join {0}/{1}",
+    "zh": "加入 {0}/{1}",
+    "holes": [
+      "g.In",
+      "g.Room"
+    ],
+    "where": [
+      "PoolJoinSays | tuple"
+    ]
+  },
+  {
+    "en": "{0}/{1}  Come closer",
+    "zh": "{0}/{1}  走近些",
+    "holes": [
+      "g.In",
+      "g.Room"
+    ],
+    "where": [
+      "PoolJoinSays | tuple"
+    ]
+  },
+  {
+    "en": "Come up to the table.",
+    "zh": "请走到桌旁。",
+    "where": [
+      "PoolJoin | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Your {0} hand's full: it's for the cue.",
+    "zh": "你的{0}手拿着东西，需要空出来拿球杆。",
+    "holes": [
+      "(config.RpPoolLeft ? \"left\" : \"right\")"
+    ],
+    "where": [
+      "PoolJoin | set:rpSaid"
+    ]
+  },
+  {
+    "en": "left",
+    "zh": "左",
+    "where": [
+      "PoolJoin | hole"
+    ]
+  },
+  {
+    "en": "right",
+    "zh": "右",
+    "where": [
+      "PoolJoin | hole"
+    ]
+  },
+  {
+    "en": "You're at a card table. Get up from that first.",
+    "zh": "你正坐在牌桌旁，请先起身。",
+    "where": [
+      "PoolJoin | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "You're at a board. Get up from that first.",
+    "zh": "你正在下棋，请先起身离开。",
+    "where": [
+      "PoolJoin | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "You're in a race. Get out of the kart first.",
+    "zh": "你正在比赛，请先离开卡丁车。",
+    "where": [
+      "PoolJoin | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "They're full.",
+    "zh": "人数已满。",
+    "where": [
+      "PoolJoin | set:rpSaid",
+      "PoolStep | set:rpSaid"
+    ]
+  },
+  {
+    "en": "a shot worked out",
+    "zh": null,
+    "where": [
+      "PoolWorks | call:Background.Run"
+    ]
+  },
+  {
+    "en": "The whole table",
+    "zh": "整张球桌",
+    "where": [
+      "RpPoolPoses | set:RpPoolPoses"
+    ]
+  },
+  {
+    "en": "Only the top",
+    "zh": "仅桌面",
+    "where": [
+      "RpPoolPoses | set:RpPoolPoses"
+    ]
+  },
+  {
+    "en": "On its own legs.",
+    "zh": "自带桌腿。",
+    "where": [
+      "RpPoolTips | set:RpPoolTips"
+    ]
+  },
+  {
+    "en": "To lay on a table that's there already.",
+    "zh": "铺在已有的桌子上。",
+    "where": [
+      "RpPoolTips | set:RpPoolTips"
+    ]
+  },
+  {
+    "en": "Cloth",
+    "zh": "布面",
+    "where": [
+      "RpPoolDyes | set:RpPoolDyes"
+    ]
+  },
+  {
+    "en": "Wood",
+    "zh": "木质",
+    "where": [
+      "RpPoolDyes | set:RpPoolDyes"
+    ]
+  },
+  {
+    "en": "Underneath",
+    "zh": "下方",
+    "where": [
+      "RpPoolDyes | set:RpPoolDyes"
+    ]
+  },
+  {
+    "en": "Metal",
+    "zh": "金属",
+    "where": [
+      "RpPoolDyes | set:RpPoolDyes"
+    ]
+  },
+  {
+    "en": "Green",
+    "zh": "绿色",
+    "where": [
+      "RpPoolSets | tuple"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "RpPoolSets | tuple"
+    ]
+  },
+  {
+    "en": "Wine",
+    "zh": "酒红",
+    "where": [
+      "RpPoolSets | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "RpPoolSets | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "RpPoolSets | tuple"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "RpPoolSets | tuple"
+    ]
+  },
+  {
+    "en": "Sand",
+    "zh": "沙色",
+    "where": [
+      "RpPoolSets | tuple"
+    ]
+  },
+  {
+    "en": "Rules",
+    "zh": "规则",
+    "where": [
+      "PoolMenu | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Doubles (2 vs 2)",
+    "zh": "双打（2 对 2）",
+    "where": [
+      "PoolMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Free play",
+    "zh": "自由练习",
+    "where": [
+      "PoolMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Player",
+    "zh": "玩家",
+    "where": [
+      "PoolMenu | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Walk to shot",
+    "zh": "走到击球位",
+    "where": [
+      "PoolMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Hide players inside table",
+    "zh": "隐藏球桌内的玩家",
+    "where": [
+      "PoolMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Left-handed",
+    "zh": "左手持杆",
+    "where": [
+      "PoolMenu | call:UiToggle"
+    ]
+  }
+]

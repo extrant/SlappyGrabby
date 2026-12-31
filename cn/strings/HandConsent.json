@@ -7,8 +7,8 @@
     ]
   },
   {
-    "en": "Hand holding.\nTicked: they can take your hand and walk with you without asking.\nUnticked: you get asked each time.",
-    "zh": "牵手。\n勾选：对方可以直接牵你的手并带着你走，无需询问。\n不勾选：每次都会先询问你。",
+    "en": "Hand holding.\nOn: they can take your hand and walk with you without asking.\nOff: you get asked each time.",
+    "zh": "牵手。\n开启：对方可以直接牵你的手并带着你走，无需询问。\n关闭：每次都会先询问你。",
     "where": [
       "consentTips | set:[\"Hands\"]"
     ]
@@ -21,8 +21,8 @@
     ]
   },
   {
-    "en": "Leash.\nTicked: they can put you on their leash without asking.\nUnticked: you get asked each time.",
-    "zh": "牵绳。\n勾选：对方可以直接给你系上牵绳，无需询问。\n不勾选：每次都会先询问你。",
+    "en": "Leash.\nOn: they can put you on their leash without asking.\nOff: you'll be asked each time.",
+    "zh": "牵绳。\n开启：对方可以直接给你系上牵绳，无需询问。\n关闭：每次都会先询问你。",
     "where": [
       "consentTips | set:[\"Leash\"]"
     ]
@@ -35,10 +35,17 @@
     ]
   },
   {
-    "en": "Carry - and being dragged along by your tail.\nTicked: they can pick you up and carry you, or drag you along by your tail, without asking.\nUnticked: you get asked each time.",
-    "zh": "抱起，以及被拽着尾巴拖着走。\n勾选：对方可以直接抱起你带着走，或拽着你的尾巴拖着走，无需询问。\n不勾选：每次都会先询问你。",
+    "en": "Carry (and tail drag).\nOn: they can carry you or drag you by the tail without asking.\nOff: you'll be asked each time.",
+    "zh": "抱起（以及拽尾巴）。\n开启：对方可以直接抱起你，或拽着你的尾巴拖着走，无需询问。\n关闭：每次都会先询问你。",
     "where": [
       "consentTips | set:[\"Carry\"]"
+    ]
+  },
+  {
+    "en": "Allows upside-down carrying and crotch, nipple, plug and ring leashes without a second question.\nThey still need your permission for Carry or Leash. Allowing DPS also covers these 18+ options.",
+    "zh": "允许倒着抱起，以及扣在胯部、乳头、肛塞和环上的牵绳，不再另行询问。\n对方仍需要你的“抱起”或“牵绳”许可。允许 DPS 时也包含这些 18+ 选项。",
+    "where": [
+      "consentTips | set:[\"18+\"]"
     ]
   },
   {
@@ -49,8 +56,8 @@
     ]
   },
   {
-    "en": "Kissing.\nTicked: they can kiss you without asking.\nUnticked: you get asked first - Accept Once, Always Accept or Deny.",
-    "zh": "亲吻。\n勾选：对方可以直接亲吻你，无需询问。\n不勾选：会先询问你：接受一次、始终接受或拒绝。",
+    "en": "Kissing.\nOn: they can kiss you without asking.\nOff: you'll be asked for each kiss. Accept Once lasts until they let go or change targets.",
+    "zh": "亲吻。\n开启：对方可以直接亲吻你，无需询问。\n关闭：每次亲吻都会先询问你。“接受一次”在对方松开或更换目标前有效。",
     "where": [
       "consentTips | set:[\"Kiss\"]"
     ]
@@ -63,8 +70,8 @@
     ]
   },
   {
-    "en": "Undress.\nTicked: with a hand on you, their undress key takes that piece of your outfit off without asking.\nUnticked: you get asked first.\nIt happens in your own game through Glamourer; /slappy redress puts everything back.",
-    "zh": "脱衣。\n勾选：对方的手放在你身上时，按下脱衣键就会脱下该处的装备，无需询问。\n不勾选：会先询问你。\n脱衣通过 Glamourer 在你自己的游戏里进行；/slappy redress 可以全部穿回。",
+    "en": "Undress.\nOn: while grabbing you, their undress key removes that outfit piece without asking.\nOff: you'll be asked first.\nApplies locally via Glamourer; use /slappy redress to restore everything.",
+    "zh": "脱衣。\n开启：对方抓握你时，按下脱衣键就会脱下该处的装备，无需询问。\n关闭：会先询问你。\n通过 Glamourer 在你的游戏里生效；使用 /slappy redress 可全部穿回。",
     "where": [
       "consentTips | set:[\"Undress\"]"
     ]
@@ -77,10 +84,24 @@
     ]
   },
   {
-    "en": "DPS.\nTicked: they can start DPS with you without asking.\nUnticked: you get asked each time.",
-    "zh": "DPS。\n勾选：对方可以直接与你开始 DPS，无需询问。\n不勾选：每次都会先询问你。",
+    "en": "DPS.\nOn: they can start DPS with you without asking.\nOff: you'll be asked each time.",
+    "zh": "DPS。\n开启：对方可以直接与你开始 DPS，无需询问。\n关闭：每次都会先询问你。",
     "where": [
       "consentTips | set:[\"DPS\"]"
+    ]
+  },
+  {
+    "en": "Choke",
+    "zh": "掐脖子",
+    "where": [
+      "consentTips | set:consentTips"
+    ]
+  },
+  {
+    "en": "Choke (18+).\nOn: a hand of theirs on your throat can squeeze without asking.\nOff: you'll be asked each time.\nWith no breath left you pass out, if passing out is on.",
+    "zh": "掐脖（18+）。\n开启：对方放在你喉咙上的手可以直接掐紧，无需询问。\n关闭：每次都会先询问你。\n如果开启了昏迷，喘不上气时你会昏过去。",
+    "where": [
+      "consentTips | set:[\"Choke\"]"
     ]
   },
   {
@@ -91,30 +112,38 @@
     ]
   },
   {
-    "en": "Touch.\nTicked: their grabs and slaps can land on you.\nUnticked: they can't grab or slap you at all, on anyone's screen.\nHand holding has its own setting.",
-    "zh": "触碰。\n勾选：对方可以抓握和拍打你。\n不勾选：对方完全无法抓握或拍打你，在任何人的画面上都不行。\n牵手有单独的设置。",
+    "en": "Touch.\nOn: their grabs and slaps can land on you.\nOff: they can't grab or slap you at all, on anyone's screen.\nHand holding, kissing, thrown items and 18+ fluids have their own settings.",
+    "zh": "触碰。\n开启：对方可以抓握和拍打你。\n关闭：对方完全无法抓握或拍打你，在任何人的画面上都不行。\n牵手、亲吻、投掷物和 18+ 体液有各自的设置。",
     "where": [
       "consentTips | set:[\"Touch\"]"
     ]
   },
   {
-    "en": "[Slappy & Grabby] {0} said no to holding hands.",
-    "zh": "[Slappy & Grabby] {0} 拒绝了牵手。",
-    "holes": [
-      "NameOf(real)"
-    ],
+    "en": "Thrown items",
+    "zh": "投掷物品",
     "where": [
-      "ReceiveHandConsent | call:Say"
+      "consentTips | set:consentTips"
     ]
   },
   {
-    "en": "[Slappy & Grabby] {0} said no to holding hands a moment ago.",
-    "zh": "[Slappy & Grabby] {0} 刚刚拒绝过牵手。",
-    "holes": [
-      "NameOf(remote.Owner)"
-    ],
+    "en": "Thrown items.\nOn: things they throw can hit you and knock you back.\nOff: nothing they throw hits you.\nA ball can still be passed to your hands.",
+    "zh": "投掷物。\n开启：对方扔出的东西可以砸中你并把你击退。\n关闭：对方扔出的东西都不会砸中你。\n球仍然可以传到你手里。",
     "where": [
-      "UpdateHandConsent | call:Say"
+      "consentTips | set:[\"Thrown items\"]"
+    ]
+  },
+  {
+    "en": "18+ fluids",
+    "zh": "18+ 体液",
+    "where": [
+      "consentTips | set:consentTips"
+    ]
+  },
+  {
+    "en": "18+ fluids.\nOn: theirs can land on you.\nOff: nothing of theirs lands on you, on anyone's screen.",
+    "zh": "18+ 体液。\n开启：对方的体液可以落在你身上。\n关闭：对方的体液不会落在你身上，在任何人的画面上都不会。",
+    "where": [
+      "consentTips | set:[\"18+ fluids\"]"
     ]
   },
   {
@@ -122,13 +151,6 @@
     "zh": "想和你牵手。",
     "where": [
       "DrawHandsPrompt | set:message"
-    ]
-  },
-  {
-    "en": "Someone",
-    "zh": "某人",
-    "where": [
-      "NameOf | return"
     ]
   }
 ]

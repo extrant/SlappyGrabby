@@ -1,0 +1,23 @@
+[
+  {
+    "en": "the smoke's drawing",
+    "zh": null,
+    "where": [
+      "makingEffects | new:"
+    ]
+  },
+  {
+    "en": "the pours' drawing",
+    "zh": null,
+    "where": [
+      "makingScreen | new:"
+    ]
+  },
+  {
+    "en": "the fireworks' drawing",
+    "zh": null,
+    "where": [
+      "makingFire | new:"
+    ]
+  }
+]

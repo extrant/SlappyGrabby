@@ -3,56 +3,56 @@
     "en": "In front, facing you",
     "zh": "前方，面对你",
     "where": [
-      "TestCloneSpots | set:TestCloneSpots"
+      "Spots | set:Spots"
     ]
   },
   {
     "en": "In front, back to you",
     "zh": "前方，背对你",
     "where": [
-      "TestCloneSpots | set:TestCloneSpots"
+      "Spots | set:Spots"
     ]
   },
   {
     "en": "On your left, facing you",
     "zh": "左侧，面对你",
     "where": [
-      "TestCloneSpots | set:TestCloneSpots"
+      "Spots | set:Spots"
     ]
   },
   {
     "en": "On your right, facing you",
     "zh": "右侧，面对你",
     "where": [
-      "TestCloneSpots | set:TestCloneSpots"
+      "Spots | set:Spots"
     ]
   },
   {
     "en": "Standing",
     "zh": "站立",
     "where": [
-      "TestCloneLyings | set:TestCloneLyings"
+      "LyingOptions | set:LyingOptions"
     ]
   },
   {
     "en": "On its back",
     "zh": "仰卧",
     "where": [
-      "TestCloneLyings | set:TestCloneLyings"
+      "LyingOptions | set:LyingOptions"
     ]
   },
   {
     "en": "On its stomach",
     "zh": "俯卧",
     "where": [
-      "TestCloneLyings | set:TestCloneLyings"
+      "LyingOptions | set:LyingOptions"
     ]
   },
   {
     "en": "no animation of yours to copy",
     "zh": "你当前没有可复制的动画",
     "where": [
-      "LockTestCloneAnim | set:testCloneNote"
+      "LockAnimation | set:Note"
     ]
   },
   {
@@ -62,63 +62,46 @@
       "mine"
     ],
     "where": [
-      "LockTestCloneAnim | set:testCloneNote"
+      "LockAnimation | set:Note"
     ]
   },
   {
     "en": "animation let go",
     "zh": "已解除动画",
     "where": [
-      "FreeTestCloneAnim | set:testCloneNote"
+      "FreeAnimation | set:Note"
     ]
   },
   {
     "en": "no character",
     "zh": "没有角色",
     "where": [
-      "SpawnTestClone | set:testCloneNote"
-    ]
-  },
-  {
-    "en": "no client object manager",
-    "zh": "没有客户端对象管理器",
-    "where": [
-      "SpawnTestClone | set:testCloneNote"
+      "Spawn | set:Note"
     ]
   },
   {
     "en": "no free slot for a copy",
     "zh": "没有空位放置分身",
     "where": [
-      "SpawnTestClone | set:testCloneNote"
-    ]
-  },
-  {
-    "en": "copy #{0} made but not found",
-    "zh": "已创建分身 #{0}，但找不到它",
-    "holes": [
-      "index"
-    ],
-    "where": [
-      "SpawnTestClone | set:testCloneNote"
+      "Spawn | set:Note"
     ]
   },
   {
     "en": "copy #{0} made (object {1})",
     "zh": "已创建分身 #{0}（对象 {1}）",
     "holes": [
-      "index",
+      "own.Index",
       "copy->ObjectIndex"
     ],
     "where": [
-      "SpawnTestClone | set:testCloneNote"
+      "Spawn | set:Note"
     ]
   },
   {
     "en": "the copy's gone",
     "zh": "分身已不在",
     "where": [
-      "UpdateTestClone | set:testCloneNote"
+      "Update | set:Note"
     ]
   }
 ]

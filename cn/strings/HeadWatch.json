@@ -3,18 +3,18 @@
     "en": " (as left last frame - not posed again)",
     "zh": null,
     "where": [
-      "HeadTrace | call:track.Line.Append"
+      "Trace | call:track.Line.Append"
     ]
   },
   {
     "en": "buzz: back and forth {0} frames running, {1} mm this frame",
     "zh": null,
     "holes": [
-      "HeadBuzzRun + 1",
+      "BuzzRun + 1",
       "move.Length() * 1000f:0.0"
     ],
     "where": [
-      "HeadWatchEnd | call:FormattableString.Invariant"
+      "End | call:FormattableString.Invariant"
     ]
   },
   {
@@ -25,7 +25,7 @@
       "track.Move.Length() * 1000f:0.0"
     ],
     "where": [
-      "HeadWatchEnd | call:FormattableString.Invariant"
+      "End | call:FormattableString.Invariant"
     ]
   },
   {
@@ -35,13 +35,13 @@
       "renderFrame",
       "dt * 1000f:0.0",
       "Mm(rootAt)",
-      "HeadOralState(actor, rootAt)",
+      "OralState(actor, rootAt)",
       "frozen",
       "frozenAfter",
       "track.Line"
     ],
     "where": [
-      "HeadWatchEnd | call:FormattableString.Invariant"
+      "End | call:FormattableString.Invariant"
     ]
   },
   {
@@ -49,40 +49,40 @@
     "zh": null,
     "holes": [
       "(run.Lick ? run.Rim ? \"rim\" : \"lick\" : \"bob\")",
-      "NameOf(key.From)",
+      "people.Pairs.NameOf(run.From)",
       "run.Weight:0.00",
       "run.Phase:0.00"
     ],
     "where": [
-      "HeadOralState | call:FormattableString.Invariant"
+      "OralState | call:FormattableString.Invariant"
     ]
   },
   {
     "en": "rim",
     "zh": null,
     "where": [
-      "HeadOralState | hole"
+      "OralState | hole"
     ]
   },
   {
     "en": "lick",
     "zh": null,
     "where": [
-      "HeadOralState | hole"
+      "OralState | hole"
     ]
   },
   {
     "en": "bob",
     "zh": null,
     "where": [
-      "HeadOralState | hole"
+      "OralState | hole"
     ]
   },
   {
     "en": " (not going)",
     "zh": null,
     "where": [
-      "HeadOralState | call:said.Append"
+      "OralState | call:said.Append"
     ]
   },
   {
@@ -92,7 +92,7 @@
       "run.Pace:0.00"
     ],
     "where": [
-      "HeadOralState | call:FormattableString.Invariant"
+      "OralState | call:FormattableString.Invariant"
     ]
   },
   {
@@ -102,7 +102,7 @@
       "run.Come:0.00"
     ],
     "where": [
-      "HeadOralState | call:FormattableString.Invariant"
+      "OralState | call:FormattableString.Invariant"
     ]
   },
   {
@@ -114,7 +114,7 @@
       "run.Leant"
     ],
     "where": [
-      "HeadOralState | call:FormattableString.Invariant"
+      "OralState | call:FormattableString.Invariant"
     ]
   },
   {
@@ -125,18 +125,18 @@
       "run.Settled:0.0"
     ],
     "where": [
-      "HeadOralState | call:FormattableString.Invariant"
+      "OralState | call:FormattableString.Invariant"
     ]
   },
   {
     "en": " shaft {0} (measured {1})",
     "zh": null,
     "holes": [
-      "(dpsShaftMetres.TryGetValue(key.From, out var eased) ? eased * 1000f : -1f):0.0",
-      "(dpsShaftRaw.TryGetValue(key.From, out var raw) ? raw * 1000f : -1f):0.0"
+      "(oral.Metres(run.From) is { } eased ? eased * 1000f : -1f):0.0",
+      "(oral.MetresRaw(run.From) is { } raw ? raw * 1000f : -1f):0.0"
     ],
     "where": [
-      "HeadOralState | call:FormattableString.Invariant"
+      "OralState | call:FormattableString.Invariant"
     ]
   },
   {
@@ -144,11 +144,11 @@
     "zh": null,
     "holes": [
       "m.Open:0.00",
-      "m.Want:0.00",
-      "m.LastIn * 100f:0.0"
+      "m.Wants:0.00",
+      "m.In * 100f:0.0"
     ],
     "where": [
-      "HeadOralState | call:FormattableString.Invariant"
+      "OralState | call:FormattableString.Invariant"
     ]
   },
   {
@@ -159,24 +159,24 @@
       "stance.KneelShown:0.00"
     ],
     "where": [
-      "HeadOralState | call:FormattableString.Invariant"
+      "OralState | call:FormattableString.Invariant"
     ]
   },
   {
     "en": "crouch {0}",
     "zh": null,
     "holes": [
-      "CrouchLevelOf(actor):0.00"
+      "crouching.Level(actor):0.00"
     ],
     "where": [
-      "HeadOralState | call:FormattableString.Invariant"
+      "OralState | call:FormattableString.Invariant"
     ]
   },
   {
     "en": "C+ ",
     "zh": null,
     "where": [
-      "HeadPosedBy | return"
+      "PosedBy | return"
     ]
   },
   {
@@ -186,7 +186,7 @@
       "dps"
     ],
     "where": [
-      "HeadPosedBy | return"
+      "PosedBy | return"
     ]
   }
 ]

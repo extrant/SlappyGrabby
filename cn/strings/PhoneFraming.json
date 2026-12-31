@@ -80,7 +80,7 @@
     "en": "Stick {0} m",
     "zh": "自拍杆 {0} m",
     "holes": [
-      "SelfieStickLength:0.00"
+      "phone.SelfieStickLength:0.00"
     ],
     "where": [
       "DrawPhoneFraming | call:FormattableString.Invariant"

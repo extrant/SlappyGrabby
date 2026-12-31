@@ -1,0 +1,23 @@
+[
+  {
+    "en": "E8 ?? ?? ?? ?? 48 81 C3 ?? ?? ?? ?? BF ?? ?? ?? ?? 33 ED",
+    "zh": null,
+    "where": [
+      "RenderSignature | set:RenderSignature"
+    ]
+  },
+  {
+    "en": "Couldn't hook into the game's rendering.\nRestart the game to fix it. If this is still here after that, a game update may have moved it.",
+    "zh": "无法挂接游戏的渲染。\n请重启游戏以修复。如果重启后仍出现此提示，可能是游戏更新改变了相关位置。",
+    "where": [
+      "Problem | return"
+    ]
+  },
+  {
+    "en": "the bone update",
+    "zh": null,
+    "where": [
+      "HookRender | new:RenderHook"
+    ]
+  }
+]

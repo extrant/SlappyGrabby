@@ -1,0 +1,48 @@
+[
+  {
+    "en": "[Slappy & Grabby] counting every monster skeleton's bones - a moment...",
+    "zh": null,
+    "where": [
+      "Command | call:Say"
+    ]
+  },
+  {
+    "en": "skeletons counted",
+    "zh": null,
+    "where": [
+      "Command | call:Background.Run"
+    ]
+  },
+  {
+    "en": "  minion: {0}",
+    "zh": null,
+    "holes": [
+      "f.Minion"
+    ],
+    "where": [
+      "Command | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} skeletons counted - the most bones: {1}. Minions with the most: {2}. The list: skeleton_bones.txt in the plugin's folder.",
+    "zh": null,
+    "holes": [
+      "found.Count",
+      "found.FirstOrDefault().Bones",
+      "string.Join(\", \", minionsOnly)"
+    ],
+    "where": [
+      "Command | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] couldn't count them: {0}",
+    "zh": null,
+    "holes": [
+      "ex.Message"
+    ],
+    "where": [
+      "Command | call:Say"
+    ]
+  }
+]

@@ -1,54 +1,5 @@
 [
   {
-    "en": "Together",
-    "zh": "双人",
-    "where": [
-      "QuickSources | call:QuickTiles"
-    ]
-  },
-  {
-    "en": "Fun",
-    "zh": "娱乐",
-    "where": [
-      "QuickSources | call:QuickTiles"
-    ]
-  },
-  {
-    "en": "Character",
-    "zh": "角色",
-    "where": [
-      "QuickSources | call:QuickTiles"
-    ]
-  },
-  {
-    "en": "Props",
-    "zh": "道具",
-    "where": [
-      "QuickSources | new:QuickSource"
-    ]
-  },
-  {
-    "en": "Signs",
-    "zh": "手势",
-    "where": [
-      "QuickSources | new:QuickSource"
-    ]
-  },
-  {
-    "en": "Faces",
-    "zh": "表情",
-    "where": [
-      "QuickSources | new:QuickSource"
-    ]
-  },
-  {
-    "en": "DPS",
-    "zh": null,
-    "where": [
-      "QuickSources | new:QuickSource"
-    ]
-  },
-  {
     "en": "Slappy is switched off.",
     "zh": "Slappy 已关闭。",
     "where": [
@@ -56,10 +7,31 @@
     ]
   },
   {
-    "en": "Take photo",
-    "zh": "拍照",
+    "en": "Together",
+    "zh": "双人",
     "where": [
-      "Make | set:OtherName"
+      "Sources | call:Row"
+    ]
+  },
+  {
+    "en": "Fun",
+    "zh": "娱乐",
+    "where": [
+      "Sources | call:Row"
+    ]
+  },
+  {
+    "en": "Character",
+    "zh": "角色",
+    "where": [
+      "Sources | call:Row"
+    ]
+  },
+  {
+    "en": "Props",
+    "zh": "道具",
+    "where": [
+      "Source | new:"
     ]
   },
   {
@@ -94,12 +66,19 @@
     ]
   },
   {
+    "en": "Downloading it.",
+    "zh": "正在下载。",
+    "where": [
+      "QuickPropNow | new:"
+    ]
+  },
+  {
     "en": "Both hands are full.",
     "zh": "两只手都拿着东西。",
     "where": [
       "QuickPropNow | new:",
-      "QuickPropPress | set:rpSaid",
-      "QuickPropOther | set:rpSaid"
+      "QuickPropPress | call:propDoings.Say",
+      "QuickPropOther | call:propDoings.Say"
     ]
   },
   {
@@ -127,7 +106,7 @@
     "en": "[Slappy & Grabby] {0}",
     "zh": null,
     "holes": [
-      "rpSaid"
+      "propDoings.Said"
     ],
     "where": [
       "QuickPropPress | call:Say",
@@ -138,7 +117,7 @@
     "en": "Hold an open glass with room in your other hand, or put one down in reach.",
     "zh": "另一只手拿一个没装满的敞口杯，或在够得着的地方放一个。",
     "where": [
-      "QuickPropUse | set:rpSaid"
+      "QuickPropUse | call:propDoings.Say"
     ]
   },
   {
@@ -180,6 +159,13 @@
     ]
   },
   {
+    "en": "Signs",
+    "zh": "手势",
+    "where": [
+      "Source | new:"
+    ]
+  },
+  {
     "en": "It takes both hands - put the phone away first.",
     "zh": "需要用到双手，先收起手机。",
     "where": [
@@ -198,6 +184,13 @@
     "zh": "做出手势",
     "where": [
       "QuickSign | set:PressName"
+    ]
+  },
+  {
+    "en": "Faces",
+    "zh": "表情",
+    "where": [
+      "Source | new:"
     ]
   },
   {
@@ -221,6 +214,13 @@
     "zh": "这个收藏已被删除。",
     "where": [
       "QuickFavorite | new:"
+    ]
+  },
+  {
+    "en": "DPS",
+    "zh": null,
+    "where": [
+      "Source | new:"
     ]
   },
   {

@@ -1,0 +1,160 @@
+[
+  {
+    "en": "Free Anim",
+    "zh": "解除动画",
+    "where": [
+      "DrawButtons | call:Button"
+    ]
+  },
+  {
+    "en": "Set Anim",
+    "zh": "固定动画",
+    "where": [
+      "DrawButtons | call:Button"
+    ]
+  },
+  {
+    "en": "Restore original animation",
+    "zh": "恢复原来的动画",
+    "where": [
+      "DrawButtons | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Keep actor in your current animation",
+    "zh": "让角色保持你当前的动画",
+    "where": [
+      "DrawButtons | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Untarget you",
+    "zh": "不再看你",
+    "where": [
+      "DrawButtons | call:Button"
+    ]
+  },
+  {
+    "en": "Target you",
+    "zh": "看向你",
+    "where": [
+      "DrawButtons | call:Button"
+    ]
+  },
+  {
+    "en": "Stop tracking you",
+    "zh": "不再注视你",
+    "where": [
+      "DrawButtons | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Follow you with head and eyes",
+    "zh": "头部和视线跟随你",
+    "where": [
+      "DrawButtons | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Update Look",
+    "zh": "更新外观",
+    "where": [
+      "DrawButtons | call:Button"
+    ]
+  },
+  {
+    "en": "Copy your current appearance onto this clone.\nOtherwise it keeps the look it was spawned with.",
+    "zh": "把你当前的外观复制到这个分身上。\n否则它会保持召唤时的外观。",
+    "where": [
+      "DrawButtons | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Remove",
+    "zh": "移除",
+    "where": [
+      "DrawButtons | call:ButtonWidth",
+      "DrawButtons | call:Button"
+    ]
+  },
+  {
+    "en": "Left / right",
+    "zh": "左右",
+    "where": [
+      "DrawFields | call:ImGui.CalcTextSize",
+      "DrawFields | call:Drag"
+    ]
+  },
+  {
+    "en": "Actor Controls",
+    "zh": "操控角色",
+    "where": [
+      "DrawFields | call:ImGui.CalcTextSize",
+      "DrawFields | call:Cell"
+    ]
+  },
+  {
+    "en": "Moves the actor where it stands.\nResets if you hold its hand, leash, or carry it.",
+    "zh": "在原地移动角色。\n与它牵手、系上牵绳或抱起它时会重置。",
+    "where": [
+      "Drag | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Reset",
+    "zh": "重置",
+    "where": [
+      "Drag | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "Drag | tuple",
+      "DrawFields | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Down / up",
+    "zh": "上下",
+    "where": [
+      "DrawFields | call:Drag"
+    ]
+  },
+  {
+    "en": "Back / forward",
+    "zh": "前后",
+    "where": [
+      "DrawFields | call:Drag"
+    ]
+  },
+  {
+    "en": "Turn",
+    "zh": "水平旋转",
+    "where": [
+      "DrawFields | call:Drag"
+    ]
+  },
+  {
+    "en": "Crouch",
+    "zh": "蹲下",
+    "where": [
+      "DrawFields | call:Cell"
+    ]
+  },
+  {
+    "en": "Return to standing",
+    "zh": "恢复站立",
+    "where": [
+      "DrawFields | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "While selected, mouse grabs, slaps, kisses, and climax heart actions\n(Cum, Aimed cum, Clean up, Push out) control this actor instead of you.\nYour own hands stay as they are. Visible only on your screen.",
+    "zh": "选中期间，鼠标的抓握、拍打、亲吻和高潮爱心的操作\n（射精、瞄准射精、清理、排出）由这个角色执行，而不是你。\n你自己的手保持不变。仅在你的屏幕上可见。",
+    "where": [
+      "DrawFields | call:PluginTip.Text"
+    ]
+  }
+]

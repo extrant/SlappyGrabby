@@ -107,6 +107,28 @@
     ]
   },
   {
+    "en": "Light it",
+    "zh": "点燃",
+    "where": [
+      "BubbleMainOf | tuple",
+      "BubbleTogether | new:"
+    ]
+  },
+  {
+    "en": "Your other hand has to be free for that.",
+    "zh": "需要空出另一只手。",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
+    "en": "Blow it out",
+    "zh": "吹灭",
+    "where": [
+      "BubbleMainOf | tuple"
+    ]
+  },
+  {
     "en": "Put down",
     "zh": "放下",
     "where": [
@@ -293,13 +315,6 @@
     ]
   },
   {
-    "en": "Offer",
-    "zh": "递出",
-    "where": [
-      "BubbleFill | new:"
-    ]
-  },
-  {
     "en": "Put away",
     "zh": "收起",
     "where": [
@@ -309,13 +324,6 @@
   {
     "en": "Pour it in",
     "zh": "倒进去",
-    "where": [
-      "BubbleTogether | new:"
-    ]
-  },
-  {
-    "en": "Light it",
-    "zh": "点燃",
     "where": [
       "BubbleTogether | new:"
     ]
@@ -373,7 +381,7 @@
     "en": "Your other hand has to be free: it pours.",
     "zh": "另一只手要空着，用来倒。",
     "where": [
-      "BubbleMake | set:rpSaid"
+      "BubbleMake | call:propDoings.Say"
     ]
   }
 ]

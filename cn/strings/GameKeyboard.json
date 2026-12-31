@@ -1,0 +1,58 @@
+[
+  {
+    "en": "Z",
+    "zh": null,
+    "where": [
+      "GasLabel | return"
+    ]
+  },
+  {
+    "en": "W",
+    "zh": null,
+    "where": [
+      "GasLabel | return"
+    ]
+  },
+  {
+    "en": "Q D",
+    "zh": null,
+    "where": [
+      "SteerLabel | return"
+    ]
+  },
+  {
+    "en": "A D",
+    "zh": null,
+    "where": [
+      "SteerLabel | return"
+    ]
+  },
+  {
+    "en": "A",
+    "zh": null,
+    "where": [
+      "ItemLabel | return"
+    ]
+  },
+  {
+    "en": "Q",
+    "zh": null,
+    "where": [
+      "ItemLabel | return"
+    ]
+  },
+  {
+    "en": "A E",
+    "zh": null,
+    "where": [
+      "ItemsLabel | return"
+    ]
+  },
+  {
+    "en": "Q E",
+    "zh": null,
+    "where": [
+      "ItemsLabel | return"
+    ]
+  }
+]

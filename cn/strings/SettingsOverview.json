@@ -17,7 +17,7 @@
     "en": "Copy version {0}",
     "zh": "复制版本号 {0}",
     "holes": [
-      "SettingsWindow.BuildVersion"
+      "PluginInfo.BuildVersion"
     ],
     "where": [
       "VersionHint | set:VersionHint"
@@ -66,6 +66,7 @@
     "zh": "离线",
     "where": [
       "UpdateOverview | set:integrations",
+      "Summary | set:state",
       "ProviderStatus | call:ImGui.TextWrapped",
       "Overview | set:state"
     ]
@@ -134,7 +135,7 @@
     "en": "Slappy & Grabby {0}\nSync: {1}\nAuto-Pair: {2}\nDetected integrations: {3}",
     "zh": "Slappy & Grabby {0}\n同步：{1}\n自动配对：{2}\n检测到的同步插件：{3}",
     "holes": [
-      "SettingsWindow.BuildVersion",
+      "PluginInfo.BuildVersion",
       "status",
       "(autoPair ? \"On\" : \"Off\")",
       "detected"
@@ -155,6 +156,90 @@
     "zh": "关闭",
     "where": [
       "Diagnostics | hole"
+    ]
+  },
+  {
+    "en": "Slappy is off",
+    "zh": "Slappy 已关闭",
+    "where": [
+      "Summary | set:state",
+      "Overview | set:state"
+    ]
+  },
+  {
+    "en": "Send this file with a bug report. It has what you and others did with Slappy, errors, and the settings you changed. It has no character names, pair codes or keys: people are \"pair 1\" or \"NPC 2\".",
+    "zh": "反馈问题时请附上此文件。其中包含你和其他人使用 Slappy 的操作、错误信息，以及你改过的设置。不含角色名、配对码或密钥：人物以“pair 1”或“NPC 2”代称。",
+    "where": [
+      "Support | call:ImGui.TextWrapped"
+    ]
+  },
+  {
+    "en": "Save support log",
+    "zh": "保存支持日志",
+    "where": [
+      "Support | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Saves one file and shows it in its folder",
+    "zh": "保存为一个文件，并在文件夹中显示",
+    "where": [
+      "Support | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Saving...",
+    "zh": "正在保存…",
+    "where": [
+      "Support | set:supportSaved"
+    ]
+  },
+  {
+    "en": "There's no support log right now.",
+    "zh": "现在没有支持日志。",
+    "where": [
+      "Support | set:supportSaved"
+    ]
+  },
+  {
+    "en": "Couldn't save it: {0}",
+    "zh": "无法保存：{0}",
+    "holes": [
+      "ex?.Message"
+    ],
+    "where": [
+      "Support | set:supportSaved"
+    ]
+  },
+  {
+    "en": "Saved as {0}.",
+    "zh": "已保存为 {0}。",
+    "holes": [
+      "System.IO.Path.GetFileName(path)"
+    ],
+    "where": [
+      "Support | set:supportSaved"
+    ]
+  },
+  {
+    "en": "Copy summary",
+    "zh": "复制摘要",
+    "where": [
+      "Support | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Copies version, sync status, Auto-Pair and sync plugins",
+    "zh": "复制版本、同步状态、自动配对和同步插件信息",
+    "where": [
+      "Support | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Copied.",
+    "zh": "已复制。",
+    "where": [
+      "Support | set:supportSaved"
     ]
   },
   {
@@ -204,13 +289,6 @@
     "zh": "没有响应。该插件可能未安装、正在启动或不兼容。",
     "where": [
       "ProviderStatus | call:SummaryLine"
-    ]
-  },
-  {
-    "en": "Slappy is off",
-    "zh": "Slappy 已关闭",
-    "where": [
-      "Overview | set:state"
     ]
   },
   {
@@ -305,13 +383,6 @@
     ]
   },
   {
-    "en": "Copied",
-    "zh": "已复制",
-    "where": [
-      "Overview | call:ToolButton"
-    ]
-  },
-  {
     "en": "Diagnostics",
     "zh": "诊断信息",
     "where": [
@@ -319,8 +390,8 @@
     ]
   },
   {
-    "en": "Copy diagnostics: version, sync status, Auto-Pair and detected integrations",
-    "zh": "复制诊断信息：版本、同步状态、自动配对和检测到的同步插件",
+    "en": "The support log, for a bug report",
+    "zh": "支持日志，用于反馈问题",
     "where": [
       "Overview | call:ToolButton"
     ]

@@ -1,44 +1,23 @@
 [
   {
-    "en": "Natural",
+    "en": "soft: 1 who, touches",
     "zh": null,
     "where": [
-      "SwingProfiles | new:"
+      "ApplyPenisSoft | call:perf.Time"
     ]
   },
   {
-    "en": "Heavy",
+    "en": "on",
     "zh": null,
     "where": [
-      "SwingProfiles | new:"
+      "SoftActors | hole"
     ]
   },
   {
-    "en": "Bouncy",
-    "zh": null,
+    "en": "off",
+    "zh": "关闭",
     "where": [
-      "SwingProfiles | new:"
-    ]
-  },
-  {
-    "en": "Tight",
-    "zh": null,
-    "where": [
-      "SwingProfiles | new:"
-    ]
-  },
-  {
-    "en": "Floppy",
-    "zh": null,
-    "where": [
-      "SwingProfiles | new:"
-    ]
-  },
-  {
-    "en": "Old (floaty)",
-    "zh": null,
-    "where": [
-      "SwingProfiles | new:"
+      "SoftActors | hole"
     ]
   }
 ]

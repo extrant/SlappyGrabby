@@ -3,7 +3,7 @@ using System.Reflection.Metadata;
 using System.Reflection.PortableExecutable;
 
 static class Assets {
-    const string Dll = "GrabbySlappy.dll", Props = "GrabbySlappy.RpProps.zip";
+    const string Dll = "GrabbySlappy.dll";
 
     /// <summary>zip：官方包；to：源码副本。副本里已有的（仓库自带的 PropUi）不动。</summary>
     public static int Take(string zip, string to) {
@@ -30,9 +30,7 @@ static class Assets {
             File.WriteAllBytes(file, reader.ReadBytes(reader.ReadInt32()));
             taken++;
         }
-        Directory.CreateDirectory(Path.Combine(to, "RpProps"));
-        pack.GetEntry(Props)!.ExtractToFile(Path.Combine(to, "RpProps", Props), true);
-        Console.WriteLine($"从官方包取出 {taken} 个资源和 {Props}");
+        Console.WriteLine($"从官方包取出 {taken} 个资源");
         return unknown == 0 ? 0 : 1;
     }
 }

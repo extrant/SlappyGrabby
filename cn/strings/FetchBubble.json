@@ -1,0 +1,48 @@
+[
+  {
+    "en": "Your props are ready",
+    "zh": "你的道具已准备好",
+    "where": [
+      "Words | call:BubblePill"
+    ]
+  },
+  {
+    "en": "{0}. Click: {1}. Right click: hide",
+    "zh": "{0}。点击：{1}。右键：隐藏",
+    "holes": [
+      "FetchMarks.Much(s)",
+      "(s.Doing == PropFetch.Doing.Stuck ? \"try now\" : pack.Fetch.Paused ? \"go on\" : \"pause\")"
+    ],
+    "where": [
+      "Words | set:text"
+    ]
+  },
+  {
+    "en": "try now",
+    "zh": "立即重试",
+    "where": [
+      "Words | hole"
+    ]
+  },
+  {
+    "en": "go on",
+    "zh": "继续",
+    "where": [
+      "Words | hole"
+    ]
+  },
+  {
+    "en": "pause",
+    "zh": null,
+    "where": [
+      "Words | hole"
+    ]
+  },
+  {
+    "en": "on its way",
+    "zh": "马上就来",
+    "where": [
+      "Wished | call:BubbleWords"
+    ]
+  }
+]

@@ -1,16 +1,143 @@
 [
   {
+    "en": "Ice",
+    "zh": "冰块",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Marshmallows",
+    "zh": "棉花糖",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Straw",
+    "zh": "吸管",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Whipped cream",
+    "zh": "鲜奶油",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Cherry",
+    "zh": "樱桃",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Mint",
+    "zh": "薄荷绿",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Slices in it",
+    "zh": "杯中果片",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "On the rim",
+    "zh": "杯沿装饰",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Umbrella",
+    "zh": "小纸伞",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Salt rim",
+    "zh": "盐边",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Cinnamon",
+    "zh": "肉桂棒",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Pearls",
+    "zh": "珍珠",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Lid",
+    "zh": "杯盖",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Vegetables",
+    "zh": "蔬菜",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Croutons",
+    "zh": "面包丁",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Noodles",
+    "zh": "面条",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Herbs",
+    "zh": "香草",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
+    "en": "Cereal",
+    "zh": "麦片",
+    "where": [
+      "RpTopNames | tuple"
+    ]
+  },
+  {
     "en": "Your other hand has to be free: it pours.",
     "zh": "另一只手要空着，用来倒。",
     "where": [
-      "RpMakePicked | set:rpSaid"
+      "RpMakePicked | call:propDoings.Say"
     ]
   },
   {
     "en": "Finish what you're doing with it first.",
     "zh": "先完成手上这个动作。",
     "where": [
-      "RpMakeIn | set:rpSaid"
+      "RpMakeIt | call:propDoings.Say",
+      "RpMakeIn | call:propDoings.Say"
     ]
   },
   {
@@ -27,7 +154,7 @@
     "en": "Too far from the glass.",
     "zh": "离杯子太远了。",
     "where": [
-      "RpMakingOn | set:rpSaid"
+      "RpMakingOn | call:propDoings.Say"
     ]
   },
   {
@@ -37,7 +164,7 @@
       "m.R.Name"
     ],
     "where": [
-      "RpMakingOn | set:rpSaid"
+      "RpMakingOn | call:propDoings.Say"
     ]
   }
 ]

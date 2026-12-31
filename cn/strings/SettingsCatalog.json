@@ -74,7 +74,6 @@
     "zh": "脱衣",
     "where": [
       "Pages | tuple",
-      "Catalog | call:Binding",
       "Catalog | call:Permission"
     ]
   },
@@ -93,10 +92,11 @@
     ]
   },
   {
-    "en": "Toys",
-    "zh": "玩具",
+    "en": "Devices",
+    "zh": "设备",
     "where": [
-      "Pages | tuple"
+      "Pages | tuple",
+      "Catalog | new:"
     ]
   },
   {
@@ -123,6 +123,13 @@
   {
     "en": "Dependencies",
     "zh": "依赖插件",
+    "where": [
+      "Pages | tuple"
+    ]
+  },
+  {
+    "en": "Diagnostics",
+    "zh": "诊断信息",
     "where": [
       "Pages | tuple"
     ]
@@ -157,6 +164,13 @@
     ]
   },
   {
+    "en": "Enable Draw in the game's picture.",
+    "zh": "请启用“在游戏画面中绘制”。",
+    "where": [
+      "PictureNeeded | set:PictureNeeded"
+    ]
+  },
+  {
     "en": "Keybind status",
     "zh": "键位状态",
     "where": [
@@ -172,33 +186,48 @@
     ]
   },
   {
+    "en": "sync pair auto accept allow ask deny block",
+    "zh": "同步 配对 自动 接受 允许 询问 拒绝 屏蔽 sync pair auto accept allow ask deny block",
+    "where": [
+      "PermissionTags | set:PermissionTags"
+    ]
+  },
+  {
+    "en": " For an auto-pair, what's set the same as here isn't kept as a choice of its own: it changes with this.",
+    "zh": "自动配对玩家的设置如果与此处相同，就不会单独保留，而是随此处一起更改。",
+    "where": [
+      "AutoPairsFollow | set:AutoPairsFollow"
+    ]
+  },
+  {
     "en": "Default permissions",
     "zh": "默认权限",
     "where": [
       "Permission | new:",
+      "Unasked | new:",
       "EmoteOption | new:",
       "AnimOption | new:"
     ]
   },
   {
-    "en": "sync pair auto accept allow ask deny block",
-    "zh": "同步 配对 自动 接受 允许 询问 拒绝 屏蔽 sync pair auto accept allow ask deny block",
+    "en": "Allow skips the prompt. Ask shows a request. Deny declines requests automatically. Existing pair permissions still apply.{0}",
+    "zh": "“允许”会跳过询问，“询问”会显示请求，“拒绝”会自动拒绝请求。已为配对玩家单独设置的权限仍然有效。{0}",
+    "holes": [
+      "AutoPairsFollow"
+    ],
     "where": [
       "Permission | new:"
     ]
   },
   {
-    "en": "Touch has no request prompt. Hand holding is controlled separately.",
-    "zh": "触碰不会弹出请求。牵手由单独的选项控制。",
+    "en": "{0} There is no request prompt for this.{1}",
+    "zh": "{0}此项不会弹出请求询问。{1}",
+    "holes": [
+      "description",
+      "AutoPairsFollow"
+    ],
     "where": [
-      "Permission | new:"
-    ]
-  },
-  {
-    "en": "Allow skips the prompt. Ask shows a request. Deny declines requests automatically. Existing pair permissions still apply.",
-    "zh": "“允许”会跳过询问，“询问”会显示请求，“拒绝”会自动拒绝请求。已为配对玩家单独设置的权限仍然有效。",
-    "where": [
-      "Permission | new:"
+      "Unasked | new:"
     ]
   },
   {
@@ -272,8 +301,8 @@
     ]
   },
   {
-    "en": "Allow joins automatically. Ask shows a request. Deny declines silently. Needs the Plappy plugin on both sides. Individual permissions take priority.",
-    "zh": "“允许”会自动加入，“询问”会显示请求，“拒绝”会静默拒绝。双方都需要安装 Plappy 插件。单独设置的权限优先。",
+    "en": "Allow joins automatically, but still asks if that would end an animation you're already in. Ask shows a request. Deny declines silently. Needs the Plappy plugin on both sides. Individual permissions take priority.",
+    "zh": "“允许”会自动加入，但如果会中断你正在进行的动画，仍会询问。“询问”会显示请求，“拒绝”会静默拒绝。双方都需要安装 Plappy 插件。单独设置的权限优先。",
     "where": [
       "AnimOption | new:"
     ]
@@ -330,6 +359,34 @@
   {
     "en": "camera photo",
     "zh": "镜头 拍照 照片 camera photo",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "GPose",
+    "zh": "集体动作",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Auto-target new actors",
+    "zh": "自动选中新角色",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Make a newly spawned clone or MCDF actor the GPose camera target.",
+    "zh": "将新召唤的分身或 MCDF 角色设为集体动作的镜头目标。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "gpose camera target clone mcdf actor",
+    "zh": "集体动作 镜头 目标 分身 角色 gpose camera target clone mcdf actor",
     "where": [
       "Catalog | call:Toggle"
     ]
@@ -394,7 +451,8 @@
     "en": "Game interface",
     "zh": "游戏界面",
     "where": [
-      "Catalog | call:Toggle"
+      "Catalog | call:Toggle",
+      "Catalog | new:"
     ]
   },
   {
@@ -422,6 +480,174 @@
   {
     "en": "Click the entry to open or close the main window.",
     "zh": "点击该条目可打开或关闭主窗口。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Statuses",
+    "zh": "状态",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Show pairs' statuses",
+    "zh": "显示配对玩家的状态",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Show the status a pair picked over their name.",
+    "zh": "在配对玩家的名字上方显示对方选择的状态。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "nameplate name plate afk status line",
+    "zh": "名牌 名字 离开 状态 nameplate name plate afk status line",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Your own is always shown. Pick one with the main window's Status button.",
+    "zh": "你自己的状态始终显示。可用主窗口的“状态”按钮选择。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Show 18+ statuses",
+    "zh": "显示 18+ 状态",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Show pairs' 18+ statuses too.",
+    "zh": "同时显示配对玩家的 18+ 状态。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "nameplate name plate adult nsfw status line",
+    "zh": "名牌 名字 成人 状态 nameplate name plate adult nsfw status line",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "A status is not consent: it changes no permission.",
+    "zh": "状态不等于许可：它不会改变任何权限。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Enable Show pairs' statuses.",
+    "zh": "请启用“显示配对玩家的状态”。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "18+ options",
+    "zh": "18+ 选项",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Show 18+ options",
+    "zh": "显示 18+ 选项",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "DPS, undressing and toys in the windows and menus.",
+    "zh": "在窗口和菜单中显示 DPS、脱衣和玩具。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "adult nsfw sfw hide dps undress toys",
+    "zh": "成人 隐藏 脱衣 玩具 adult nsfw sfw hide dps undress toys",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Off: requests for DPS, undressing, toys, 18+ leashes and being carried upside down are declined too, unless you allow them for that pair. Permissions, questions and stop buttons stay. Others look the same.",
+    "zh": "关闭时：DPS、脱衣、玩具、18+ 牵绳以及被倒着抱起的请求也会被拒绝，除非你已为该配对玩家允许。权限、询问和停止按钮会保留。其他人的样子不变。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Minigame keyboard layout",
+    "zh": "小游戏键盘布局",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "Auto follows Windows. Choose QWERTY (WASD) or AZERTY (ZQSD) to fix the race controls and hints.",
+    "zh": "“自动”会跟随 Windows。如果赛车操作和按键提示不对，请选择 QWERTY（WASD）或 AZERTY（ZQSD）。",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "keyboard layout minigames kart race keys fight movement qwerty azerty wasd zqsd",
+    "zh": "键盘 布局 小游戏 卡丁车 赛车 按键 打架 移动 keyboard layout minigames kart race keys fight movement qwerty azerty wasd zqsd",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "Auto",
+    "zh": "自动",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "QWERTY",
+    "zh": null,
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "AZERTY",
+    "zh": null,
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "Hide the game's bars while playing",
+    "zh": "游玩时隐藏游戏界面",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Health, targets and hot bars are out of the way while you race or sit at a table. Never the chat.",
+    "zh": "赛车或坐在桌边时，隐藏体力、目标和热键栏。聊天栏不会隐藏。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "games hud ui race kart pool poker chess minigame",
+    "zh": "小游戏 界面 赛车 卡丁车 台球 扑克 国际象棋 games hud ui race kart pool poker chess minigame",
     "where": [
       "Catalog | call:Toggle"
     ]
@@ -543,6 +769,48 @@
   {
     "en": "rp prop model weapon character slot invisible toy leash phone liquid",
     "zh": "道具 模型 武器 角色 栏位 隐形 不显示 玩具 牵绳 手机 液体 rp prop model weapon character slot invisible toy leash phone liquid",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Download props ahead",
+    "zh": "提前下载道具",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Off: each one the first time you or someone near you uses it.",
+    "zh": "关闭时：在你或附近的人第一次使用某个道具时才下载。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "rp prop model download fetch internet data github",
+    "zh": "道具 模型 下载 网络 数据 rp prop model download fetch internet data github",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Download bubble",
+    "zh": "下载气泡",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Shows when props are being downloaded. Drag to move it.",
+    "zh": "下载道具时显示。拖动可移动。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "rp prop model download progress fetch",
+    "zh": "道具 模型 下载 进度 rp prop model download progress fetch",
     "where": [
       "Catalog | call:Toggle"
     ]
@@ -806,29 +1074,8 @@
     ]
   },
   {
-    "en": "Left hand",
-    "zh": "左手",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
     "en": "Use with the grab key.",
     "zh": "与抓握键一起使用。",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
-    "en": "Right hand",
-    "zh": "右手",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
-    "en": "Slide",
-    "zh": "滑动",
     "where": [
       "Catalog | call:Binding"
     ]
@@ -841,22 +1088,8 @@
     ]
   },
   {
-    "en": "Grab or slap",
-    "zh": "抓握或拍打",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
     "en": "Hold and click to slap. Keep holding to grab.",
     "zh": "按住并点击为拍打，持续按住为抓握。",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
-    "en": "Group grab",
-    "zh": "双侧抓握",
     "where": [
       "Catalog | call:Binding"
     ]
@@ -869,13 +1102,6 @@
     ]
   },
   {
-    "en": "Hand lock",
-    "zh": "手部锁定",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
     "en": "Keep holding after releasing the mouse.",
     "zh": "松开鼠标后继续抓握。",
     "where": [
@@ -883,22 +1109,8 @@
     ]
   },
   {
-    "en": "Mirror hands",
-    "zh": "双手镜像",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
     "en": "Move both hands in opposite directions.",
     "zh": "让双手向相反方向移动。",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
-    "en": "Let go of all",
-    "zh": "全部松开",
     "where": [
       "Catalog | call:Binding"
     ]
@@ -916,14 +1128,6 @@
     "where": [
       "Catalog | call:Binding",
       "Catalog | call:Toggle"
-    ]
-  },
-  {
-    "en": "Kiss",
-    "zh": "亲吻",
-    "where": [
-      "Catalog | call:Binding",
-      "Catalog | call:Permission"
     ]
   },
   {
@@ -948,13 +1152,6 @@
     ]
   },
   {
-    "en": "Target lip kiss",
-    "zh": "吻唇目标",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
     "en": "Kiss your target or the nearest player.",
     "zh": "亲吻你的目标或最近的玩家。",
     "where": [
@@ -969,22 +1166,8 @@
     ]
   },
   {
-    "en": "Hug",
-    "zh": "拥抱",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
     "en": "Hug your target.",
     "zh": "拥抱你的目标。",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
-    "en": "Crouch",
-    "zh": "蹲下",
     "where": [
       "Catalog | call:Binding"
     ]
@@ -1011,25 +1194,10 @@
     ]
   },
   {
-    "en": "Hold hands",
-    "zh": "牵手",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
     "en": "Hold with your target or a nearby allowed pair.",
     "zh": "与你的目标或附近已允许的配对玩家牵手。",
     "where": [
       "Catalog | call:Binding"
-    ]
-  },
-  {
-    "en": "Carry",
-    "zh": "抱起",
-    "where": [
-      "Catalog | call:Binding",
-      "Catalog | call:Permission"
     ]
   },
   {
@@ -1040,25 +1208,10 @@
     ]
   },
   {
-    "en": "Drag by tail",
-    "zh": "拽尾巴",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
     "en": "Use with a target.",
     "zh": "对目标使用。",
     "where": [
       "Catalog | call:Binding"
-    ]
-  },
-  {
-    "en": "Leash",
-    "zh": "牵绳",
-    "where": [
-      "Catalog | call:Binding",
-      "Catalog | call:Permission"
     ]
   },
   {
@@ -1078,36 +1231,6 @@
     ]
   },
   {
-    "en": "Climax",
-    "zh": "高潮",
-    "where": [
-      "Catalog | call:Binding",
-      "Catalog | call:Detail"
-    ]
-  },
-  {
-    "en": "Cum",
-    "zh": "射精",
-    "where": [
-      "Catalog | call:Binding",
-      "Catalog | call:Detail"
-    ]
-  },
-  {
-    "en": "Aimed cum",
-    "zh": "瞄准射精",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
-    "en": "Milk",
-    "zh": "乳汁",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
     "en": "Requires milk to be enabled in Liquids.",
     "zh": "需要在“液体”中启用乳汁。",
     "where": [
@@ -1115,15 +1238,8 @@
     ]
   },
   {
-    "en": "Toy motion",
-    "zh": "玩具抽插",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
-    "en": "Toys: the toy in your hand goes in and out of the nearest spot.",
-    "zh": "玩具：让你手中的玩具在最近的部位进出。",
+    "en": "Move a held toy in and out of the nearest spot.",
+    "zh": "让手中的玩具在最近的部位进出。",
     "where": [
       "Catalog | call:Binding"
     ]
@@ -1136,13 +1252,6 @@
     ]
   },
   {
-    "en": "Aim selfie camera",
-    "zh": "瞄准自拍镜头",
-    "where": [
-      "Catalog | call:Binding"
-    ]
-  },
-  {
     "en": "Hold to aim. Tap to face yourself.",
     "zh": "按住瞄准，轻按则转回对准自己。",
     "where": [
@@ -1150,17 +1259,38 @@
     ]
   },
   {
-    "en": "Stop all toys",
-    "zh": "停止所有玩具",
+    "en": "Stops all toys and devices and disconnects them.",
+    "zh": "停止所有玩具和设备，并断开连接。",
     "where": [
       "Catalog | call:Binding"
     ]
   },
   {
-    "en": "Stops all devices and disables toys.",
-    "zh": "停止所有设备并禁用玩具。",
+    "en": "Draw in the game's picture",
+    "zh": "在游戏画面中绘制",
     "where": [
-      "Catalog | call:Binding"
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Hand previews, smoke, pours and the drunk or high screen. Turn it off if the game crashes with them.",
+    "zh": "用于手部预览、烟雾、倒饮料，以及醉酒或嗑嗨时的画面效果。如果游戏因此崩溃，请关闭此项。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "overlay gpu graphics card crash ghost smoke pour drunk high directx",
+    "zh": "叠加层 显卡 崩溃 虚影 烟雾 倒 醉酒 嗑嗨 overlay gpu graphics card crash ghost smoke pour drunk high directx",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Off, or with both previews off: hands on objects and props you put down go by the game's collision, which is less exact.",
+    "zh": "关闭此项或两种预览都关闭时：放在物体上的手和放下的道具会按游戏自身的碰撞定位，精度较低。",
+    "where": [
+      "Catalog | call:Toggle"
     ]
   },
   {
@@ -1185,7 +1315,7 @@
     ]
   },
   {
-    "en": "Uses more performance. Still in development.",
+    "en": "Higher performance cost. Still in development.",
     "zh": "会占用更多性能，仍在开发中。",
     "where": [
       "Catalog | call:Toggle"
@@ -1206,8 +1336,8 @@
     ]
   },
   {
-    "en": "Lights up a sign or toy hand when you hover it, so you can drag it. Off: a circle instead.",
-    "zh": "悬停时高亮手势或拿玩具的手，以便拖动。关闭时：改为显示圆圈。",
+    "en": "Highlights a sign or toy hand on hover so you can drag it. When off, shows a circle instead.",
+    "zh": "悬停时高亮手势或拿玩具的手，以便拖动。关闭时改为显示圆圈。",
     "where": [
       "Catalog | call:Toggle"
     ]
@@ -1227,21 +1357,21 @@
     ]
   },
   {
-    "en": "Preview colour",
+    "en": "Preview color",
     "zh": "预览颜色",
     "where": [
       "Catalog | call:PreviewColour"
     ]
   },
   {
-    "en": "Out of reach colour",
+    "en": "Out of reach color",
     "zh": "够不着时的颜色",
     "where": [
       "Catalog | call:PreviewColour"
     ]
   },
   {
-    "en": "The preview pulses in this colour.",
+    "en": "The preview pulses in this color.",
     "zh": "预览会以此颜色闪烁。",
     "where": [
       "Catalog | call:PreviewColour"
@@ -1374,8 +1504,8 @@
     ]
   },
   {
-    "en": "Clamps, toys, cum and DPS go by the shape of the body someone wears, mods included.",
-    "zh": "夹子、玩具、精液和 DPS 会依照对方当前身体的形状，包括模组。",
+    "en": "Adjusts grabs, clamps, and DPS positions to match each character's modded body shape.",
+    "zh": "根据每个角色装了模组后的体型，调整抓握、乳夹和 DPS 的位置。",
     "where": [
       "Catalog | call:Toggle"
     ]
@@ -1388,8 +1518,8 @@
     ]
   },
   {
-    "en": "DPS spots you moved yourself stay where you put them. Until a body is measured, the usual spots are used.",
-    "zh": "你自己移动过的 DPS 部位会保持原位。身体测量完成前，使用通常的位置。",
+    "en": "Custom DPS spot positions are kept. Default positions are used until a body is measured.",
+    "zh": "自定义的 DPS 部位位置会保留。体型测量完成前使用默认位置。",
     "where": [
       "Catalog | call:Toggle"
     ]
@@ -1428,6 +1558,48 @@
     "where": [
       "Catalog | call:Toggle",
       "Catalog | new:"
+    ]
+  },
+  {
+    "en": "Follow through doors",
+    "zh": "跟随穿过门",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "When whoever leads you goes through a door, to another area or by Aethernet, you go after them.",
+    "zh": "带着你走的人进门、前往其他区域或使用都市传送网时，你会跟过去。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "house room apartment ward zone line teleport shard aethernet leash carry travel",
+    "zh": "房屋 房间 公寓 住宅区 区域 边界 传送 以太之晶 都市传送网 牵绳 抱起 移动 house room apartment ward zone line teleport shard aethernet leash carry travel",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Your character walks there and picks their way in the game's menu. Only free ways. Moving or Escape stops it.",
+    "zh": "你的角色会自己走过去，并在游戏菜单中选择对方的去向。只走免费的路线。移动或按 Esc 可停止。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Both of you need it on. The one you lead is told where you went.",
+    "zh": "双方都需要开启。被你带着走的人会得知你去了哪里。",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Walking with a pair is off.",
+    "zh": "与配对玩家同行已关闭。",
+    "where": [
+      "Catalog | call:Toggle"
     ]
   },
   {
@@ -1515,6 +1687,13 @@
     ]
   },
   {
+    "en": "Leash",
+    "zh": "牵绳",
+    "where": [
+      "Catalog | call:Permission"
+    ]
+  },
+  {
     "en": "Follow another player on a leash.",
     "zh": "被牵绳牵着跟随其他玩家。",
     "where": [
@@ -1522,8 +1701,22 @@
     ]
   },
   {
+    "en": "Carry",
+    "zh": "抱起",
+    "where": [
+      "Catalog | call:Permission"
+    ]
+  },
+  {
     "en": "Be carried or dragged by the tail.",
     "zh": "被抱起或被拽尾巴。",
+    "where": [
+      "Catalog | call:Permission"
+    ]
+  },
+  {
+    "en": "Kiss",
+    "zh": "亲吻",
     "where": [
       "Catalog | call:Permission"
     ]
@@ -1553,14 +1746,70 @@
     "en": "Touch",
     "zh": "触碰",
     "where": [
-      "Catalog | call:Permission"
+      "Catalog | call:Unasked"
     ]
   },
   {
-    "en": "Receive grabs and slaps without a prompt.",
-    "zh": "无需询问即接受抓握和拍打。",
+    "en": "Receive grabs and slaps.",
+    "zh": "接受抓握和拍打。",
     "where": [
-      "Catalog | call:Permission"
+      "Catalog | call:Unasked"
+    ]
+  },
+  {
+    "en": "Throws",
+    "zh": null,
+    "where": [
+      "Catalog | call:Unasked"
+    ]
+  },
+  {
+    "en": "Thrown items",
+    "zh": "投掷物品",
+    "where": [
+      "Catalog | call:Unasked"
+    ]
+  },
+  {
+    "en": "Get hit by things others throw.",
+    "zh": "会被别人扔的东西打中。",
+    "where": [
+      "Catalog | call:Unasked"
+    ]
+  },
+  {
+    "en": "props throw knock back",
+    "zh": "道具 投掷 扔 击退 props throw knock back",
+    "where": [
+      "Catalog | call:Unasked"
+    ]
+  },
+  {
+    "en": "Fluids",
+    "zh": null,
+    "where": [
+      "Catalog | call:Unasked"
+    ]
+  },
+  {
+    "en": "18+ fluids",
+    "zh": "18+ 体液",
+    "where": [
+      "Catalog | call:Unasked"
+    ]
+  },
+  {
+    "en": "Others' fluids can land on you.",
+    "zh": "别人的液体可以落在你身上。",
+    "where": [
+      "Catalog | call:Unasked"
+    ]
+  },
+  {
+    "en": "nsfw adult cum effects vfx",
+    "zh": "成人 精液 效果 特效 nsfw adult cum effects vfx",
+    "where": [
+      "Catalog | call:Unasked"
     ]
   },
   {
@@ -1623,7 +1872,8 @@
     "en": "Behavior",
     "zh": "行为",
     "where": [
-      "Catalog | call:Toggle"
+      "Catalog | call:Toggle",
+      "Catalog | new:"
     ]
   },
   {
@@ -1676,6 +1926,48 @@
     ]
   },
   {
+    "en": "Rest hands on partner",
+    "zh": "双手搭在对方身上",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "Where your free hands go during DPS.",
+    "zh": "DPS 期间你空闲的手放在哪里。",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "hips thighs butt breasts hold arms",
+    "zh": "臀部 大腿 屁股 胸部 扶 手臂 hips thighs butt breasts hold arms",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "Each hand rests on its nearest side. Manually removing a hand keeps it off until DPS ends.",
+    "zh": "每只手放在离它最近的一侧。手动移开的手在 DPS 结束前不会再放回去。",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "Experimental.",
+    "zh": "实验性。",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "Enable Fit to each body under Grab.",
+    "zh": "请在“抓握”中启用“适配每种体型”。",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
     "en": "Setup",
     "zh": "配置",
     "where": [
@@ -1704,8 +1996,8 @@
     ]
   },
   {
-    "en": "stroke finger tapping motion speed offset thumb grip thickness left right",
-    "zh": "撸动 手指 轻拍 动作 速度 偏移 拇指 握法 粗细 左 右 stroke finger tapping motion speed offset thumb grip thickness left right",
+    "en": "stroke finger tapping motion speed offset thickness left right",
+    "zh": "撸动 手指 轻拍 动作 速度 偏移 粗细 左 右 stroke finger tapping motion speed offset thickness left right",
     "where": [
       "Catalog | call:Detail"
     ]
@@ -1781,8 +2073,8 @@
     ]
   },
   {
-    "en": "opening gape",
-    "zh": "开口 扩张 opening gape",
+    "en": "opening gape belly filling strength",
+    "zh": "扩张 腹部 填充 强度 opening gape belly filling strength",
     "where": [
       "Catalog | call:Detail"
     ]
@@ -1823,6 +2115,13 @@
     ]
   },
   {
+    "en": "Climax",
+    "zh": "高潮",
+    "where": [
+      "Catalog | call:Detail"
+    ]
+  },
+  {
     "en": "heart sequence",
     "zh": "爱心 序列 heart sequence",
     "where": [
@@ -1837,8 +2136,15 @@
     ]
   },
   {
-    "en": "milk squirt",
-    "zh": "乳汁 潮吹 milk squirt",
+    "en": "milk squirt floor fade droplets ropes puddles dynamic filling internal",
+    "zh": "乳汁 潮吹 地面 淡出 液滴 拉丝 积液 动态 填充 内部 milk squirt floor fade droplets ropes puddles dynamic filling internal",
+    "where": [
+      "Catalog | call:Detail"
+    ]
+  },
+  {
+    "en": "Cum",
+    "zh": "射精",
     "where": [
       "Catalog | call:Detail"
     ]
@@ -1858,8 +2164,8 @@
     ]
   },
   {
-    "en": "shaft cage chastity",
-    "zh": "茎身 贞操锁 shaft cage chastity",
+    "en": "shaft cage chastity soft customize+ spacing resting bend curve",
+    "zh": "茎身 贞操锁 疲软 间距 静止 弯曲 曲线 shaft cage chastity soft customize+ spacing resting bend curve",
     "where": [
       "Catalog | call:Detail"
     ]
@@ -1886,13 +2192,6 @@
     ]
   },
   {
-    "en": "Devices",
-    "zh": "设备",
-    "where": [
-      "Catalog | new:"
-    ]
-  },
-  {
     "en": "Device connection and routing",
     "zh": "设备连接与分配",
     "where": [
@@ -1907,8 +2206,8 @@
     ]
   },
   {
-    "en": "address server connect remote maximum intensity vibration strength depth slaps impact",
-    "zh": "地址 服务器 连接 遥控器 最大 强度 振动 力度 深度 拍打 撞击 address server connect remote maximum intensity vibration strength depth slaps impact",
+    "en": "toys vibrator intiface address server connect remote maximum intensity vibration strength depth slaps impact",
+    "zh": "玩具 振动棒 地址 服务器 连接 遥控器 最大 强度 振动 力度 深度 拍打 撞击 toys vibrator intiface address server connect remote maximum intensity vibration strength depth slaps impact",
     "where": [
       "Catalog | new:"
     ]
@@ -2422,8 +2721,8 @@
     ]
   },
   {
-    "en": "Each is optional. Without one, only what it is for is missing.",
-    "zh": "均为可选。缺少某个插件时，只会失去它对应的功能。",
+    "en": "All are optional. Without a plugin, only its features are unavailable.",
+    "zh": "均为可选。缺少某个插件时，只有与它相关的功能不可用。",
     "where": [
       "Catalog | new:"
     ]
@@ -2431,6 +2730,34 @@
   {
     "en": "installed plappy penumbra glamourer customize+ simple heels simpleheels honorific",
     "zh": "已安装 插件 installed plappy penumbra glamourer customize+ simple heels simpleheels honorific",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "Support",
+    "zh": "支持",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "Support log",
+    "zh": "支持日志",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "What Slappy did in your last three sessions, for a bug report.",
+    "zh": "Slappy 在最近三次运行中的记录，用于反馈问题。",
+    "where": [
+      "Catalog | new:"
+    ]
+  },
+  {
+    "en": "diagnostics crash bug report error file folder save send debug",
+    "zh": "诊断 崩溃 反馈 报告 错误 文件 文件夹 保存 发送 调试 diagnostics crash bug report error file folder save send debug",
     "where": [
       "Catalog | new:"
     ]

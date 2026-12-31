@@ -1,0 +1,12 @@
+[
+  {
+    "en": "Actor {0}",
+    "zh": "角色 {0}",
+    "holes": [
+      "index"
+    ],
+    "where": [
+      "AddTo | tuple"
+    ]
+  }
+]

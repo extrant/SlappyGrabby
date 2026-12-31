@@ -1,0 +1,127 @@
+[
+  {
+    "en": "frame update",
+    "zh": "帧更新",
+    "where": [
+      "PhaseNames | set:PhaseNames"
+    ]
+  },
+  {
+    "en": "bone update",
+    "zh": "骨骼更新",
+    "where": [
+      "PhaseNames | set:PhaseNames"
+    ]
+  },
+  {
+    "en": "windows and keys",
+    "zh": "窗口和按键",
+    "where": [
+      "PhaseNames | set:PhaseNames"
+    ]
+  },
+  {
+    "en": "[crash note] {0}, version {1}: {2}",
+    "zh": null,
+    "holes": [
+      "one.At:yyyy-MM-dd HH:mm:ss",
+      "one.Version",
+      "one.Text"
+    ],
+    "where": [
+      "Start | call:say"
+    ]
+  },
+  {
+    "en": "[crash note] can't be kept this time: a crash won't say what was running",
+    "zh": null,
+    "where": [
+      "Start | call:say"
+    ]
+  },
+  {
+    "en": "drawing in the game's picture / {0}",
+    "zh": "在游戏画面中绘制 / {0}",
+    "holes": [
+      "NameAt(section)"
+    ],
+    "where": [
+      "Read | call:running.Add"
+    ]
+  },
+  {
+    "en": "The game closed while Slappy was in: {0}.",
+    "zh": "游戏关闭时，Slappy 正在进行：{0}。",
+    "holes": [
+      "string.Join(\" and \", running)"
+    ],
+    "where": [
+      "Read | set:text"
+    ]
+  },
+  {
+    "en": "The game closed without Slappy being unloaded. It was in none of its noted parts just then (frame update, bone update, windows).",
+    "zh": "游戏关闭时 Slappy 没有正常卸载。当时它不在任何有记录的环节中（帧更新、骨骼更新、窗口）。",
+    "where": [
+      "Read | set:text"
+    ]
+  },
+  {
+    "en": " It had only just begun to draw in the game's picture.",
+    "zh": "当时它刚开始在游戏画面中绘制。",
+    "where": [
+      "Read | set:text"
+    ]
+  },
+  {
+    "en": " The game's sound could still go through Slappy.",
+    "zh": "当时游戏的声音仍可能经过 Slappy。",
+    "where": [
+      "Read | set:text"
+    ]
+  },
+  {
+    "en": " Just before ({0} s): {1}.",
+    "zh": "就在此前（{0} 秒）：{1}。",
+    "holes": [
+      "before:0.0",
+      "NameAt(work)"
+    ],
+    "where": [
+      "Read | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": " What happened before is in the support log, {0}.",
+    "zh": "此前发生的事情见支持日志 {0}。",
+    "holes": [
+      "log"
+    ],
+    "where": [
+      "Read | set:text"
+    ]
+  },
+  {
+    "en": "==== {0}  #{1} again: at least {2} times{3}",
+    "zh": null,
+    "holes": [
+      "at",
+      "known.Number",
+      "known.Times",
+      "Environment.NewLine"
+    ],
+    "where": [
+      "OnFirstChance | call:Trace"
+    ]
+  },
+  {
+    "en": "  ({0} errors not looked at before it)",
+    "zh": null,
+    "holes": [
+      "passedOver"
+    ],
+    "where": [
+      "OnFirstChance | hole"
+    ]
+  }
+]

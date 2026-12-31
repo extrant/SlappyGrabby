@@ -1,0 +1,79 @@
+[
+  {
+    "en": "Enable Show stats as your title.",
+    "zh": "请先开启“将统计显示为称号”。",
+    "where": [
+      "TitleRequired | return"
+    ]
+  },
+  {
+    "en": "Enable Honorific supporter.",
+    "zh": "请先开启“Honorific 赞助者”。",
+    "where": [
+      "GradientRequired | return"
+    ]
+  },
+  {
+    "en": "SFW",
+    "zh": null,
+    "where": [
+      "Draw | call:ToolButton"
+    ]
+  },
+  {
+    "en": "NSFW",
+    "zh": null,
+    "where": [
+      "Draw | call:ToolButton"
+    ]
+  },
+  {
+    "en": "18+ titles are seen by everyone synced with you, by any sync plugin, even without Slappy & Grabby.",
+    "zh": "所有与你同步的人都会看到 18+ 称号，无论用的是哪个同步插件，即使对方没有安装 Slappy & Grabby。",
+    "where": [
+      "Draw | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "{{count}} is the stat's number.",
+    "zh": "{{count}} 代表该项统计的数字。",
+    "where": [
+      "Draw | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Turn it off",
+    "zh": "关闭",
+    "where": [
+      "TitleRow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Show it as your title",
+    "zh": "显示为你的称号",
+    "where": [
+      "TitleRow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Restore its own message",
+    "zh": "恢复默认文字",
+    "where": [
+      "TitleRow | call:ToolButton"
+    ]
+  },
+  {
+    "en": "Your name",
+    "zh": "你的名字",
+    "where": [
+      "TitlePreview | set:name"
+    ]
+  },
+  {
+    "en": "Turn on a stat below.",
+    "zh": "请在下方开启一项统计。",
+    "where": [
+      "TitlePreview | set:none"
+    ]
+  }
+]

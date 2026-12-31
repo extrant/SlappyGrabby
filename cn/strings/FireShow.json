@@ -1,0 +1,185 @@
+[
+  {
+    "en": "Gold",
+    "zh": "金色",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Green",
+    "zh": "绿色",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Purple",
+    "zh": "紫色",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "White",
+    "zh": "白色",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Turquoise",
+    "zh": "绿松石色",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Orange",
+    "zh": "橙色",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Lime",
+    "zh": "青柠",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Magenta",
+    "zh": "品红",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Ice blue",
+    "zh": "冰蓝",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "Hues | tuple"
+    ]
+  },
+  {
+    "en": "Mixed",
+    "zh": "混合",
+    "where": [
+      "Shows | set:Shows"
+    ]
+  },
+  {
+    "en": "Gold rain",
+    "zh": "金雨",
+    "where": [
+      "Shows | set:Shows",
+      "NameOf | switch"
+    ]
+  },
+  {
+    "en": "Hearts",
+    "zh": "爱心",
+    "where": [
+      "Shows | set:Shows"
+    ]
+  },
+  {
+    "en": "Crackle",
+    "zh": "噼啪",
+    "where": [
+      "Shows | set:Shows"
+    ]
+  },
+  {
+    "en": "Fans",
+    "zh": "扇形",
+    "where": [
+      "Shows | set:Shows"
+    ]
+  },
+  {
+    "en": "Rainbow",
+    "zh": "彩虹",
+    "where": [
+      "Shows | set:Shows"
+    ]
+  },
+  {
+    "en": "Rings",
+    "zh": "圆环",
+    "where": [
+      "Shows | set:Shows"
+    ]
+  },
+  {
+    "en": "Stars",
+    "zh": "星星",
+    "where": [
+      "Shows | set:Shows"
+    ]
+  },
+  {
+    "en": "Dahlias",
+    "zh": "大丽花",
+    "where": [
+      "Shows | set:Shows"
+    ]
+  },
+  {
+    "en": "Grand finale",
+    "zh": "压轴齐放",
+    "where": [
+      "Shows | set:Shows"
+    ]
+  },
+  {
+    "en": "Ball",
+    "zh": "球形",
+    "where": [
+      "NameOf | switch"
+    ]
+  },
+  {
+    "en": "Dahlia",
+    "zh": "大丽花",
+    "where": [
+      "NameOf | switch"
+    ]
+  },
+  {
+    "en": "Palm",
+    "zh": "椰树",
+    "where": [
+      "NameOf | switch"
+    ]
+  }
+]

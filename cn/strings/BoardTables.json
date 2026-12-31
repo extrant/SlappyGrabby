@@ -1,0 +1,205 @@
+[
+  {
+    "en": "The board's gone.",
+    "zh": "棋盘不见了。",
+    "where": [
+      "BoardStep | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "Come up to the board.",
+    "zh": "请走到棋盘旁。",
+    "where": [
+      "BoardJoin | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "Get off your mount first.",
+    "zh": "请先下坐骑。",
+    "where": [
+      "BoardJoin | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "You're in a game of pool. Leave that first.",
+    "zh": "你正在打台球，请先退出。",
+    "where": [
+      "BoardJoin | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "You're at a card table. Get up from that first.",
+    "zh": "你正坐在牌桌旁，请先起身。",
+    "where": [
+      "BoardJoin | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "You're in a race. Get out of the kart first.",
+    "zh": "你正在比赛，请先离开卡丁车。",
+    "where": [
+      "BoardJoin | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "Two play already.",
+    "zh": "已经有两人在玩了。",
+    "where": [
+      "BoardJoin | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "The board doesn't answer. Is whoever put it up still here?",
+    "zh": "棋盘没有响应。放置它的人还在吗？",
+    "where": [
+      "BoardSelf | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "Something's in the way. Go to your seat yourself.",
+    "zh": "有东西挡路，请自己走到座位上。",
+    "where": [
+      "BoardSelf | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "Come back to the board: your seat's kept, but not for long.",
+    "zh": "请回到棋盘旁：座位还留着，但留不了多久。",
+    "where": [
+      "BoardSelf | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "You've left the board. Your seat's kept for three minutes: click the board to go on.",
+    "zh": "你离开了棋盘。座位会保留三分钟：点击棋盘即可继续。",
+    "where": [
+      "BoardSelf | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "You walked off: you've left the board.",
+    "zh": "你走远了，已离开棋盘。",
+    "where": [
+      "BoardSelf | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "Table and seats",
+    "zh": "桌子和座位",
+    "where": [
+      "RpBoardGamePoses | set:RpBoardGamePoses"
+    ]
+  },
+  {
+    "en": "Only the board",
+    "zh": "仅棋盘",
+    "where": [
+      "RpBoardGamePoses | set:RpBoardGamePoses"
+    ]
+  },
+  {
+    "en": "Garden size",
+    "zh": "庭院尺寸",
+    "where": [
+      "RpBoardGamePoses | set:RpBoardGamePoses"
+    ]
+  },
+  {
+    "en": "Light",
+    "zh": "浅色",
+    "where": [
+      "RpBoardGamePoses | set:RpBoardGameDyes"
+    ]
+  },
+  {
+    "en": "Dark",
+    "zh": "深色",
+    "where": [
+      "RpBoardGamePoses | set:RpBoardGameDyes"
+    ]
+  },
+  {
+    "en": "Table",
+    "zh": "桌子",
+    "where": [
+      "RpBoardGamePoses | set:RpBoardGameDyes"
+    ]
+  },
+  {
+    "en": "Seats",
+    "zh": "座位",
+    "where": [
+      "RpBoardGamePoses | set:RpBoardGameDyes"
+    ]
+  },
+  {
+    "en": "Two play. Click it to sit down.",
+    "zh": "双人对弈。点击即可坐下。",
+    "where": [
+      "RpBoardGameTips | set:RpBoardGameTips"
+    ]
+  },
+  {
+    "en": "For a table that's there already, or the floor.",
+    "zh": "放在现成的桌子或地上。",
+    "where": [
+      "RpBoardGameTips | set:RpBoardGameTips"
+    ]
+  },
+  {
+    "en": "As big as you are. The pieces move by themselves.",
+    "zh": "和你一样大，棋子会自己移动。",
+    "where": [
+      "RpBoardGameTips | set:RpBoardGameTips"
+    ]
+  },
+  {
+    "en": "Classic",
+    "zh": "经典",
+    "where": [
+      "RpBoardGameSets | tuple"
+    ]
+  },
+  {
+    "en": "Ebony and ivory",
+    "zh": "乌木与象牙",
+    "where": [
+      "RpBoardGameSets | tuple"
+    ]
+  },
+  {
+    "en": "Rose",
+    "zh": "玫瑰红",
+    "where": [
+      "RpBoardGameSets | tuple"
+    ]
+  },
+  {
+    "en": "Marble",
+    "zh": "大理石",
+    "where": [
+      "RpBoardGameSets | tuple"
+    ]
+  },
+  {
+    "en": "Red and cream",
+    "zh": "红配米白",
+    "where": [
+      "RpBoardGameSets | tuple"
+    ]
+  },
+  {
+    "en": "Mint",
+    "zh": "薄荷绿",
+    "where": [
+      "RpBoardGameSets | tuple"
+    ]
+  },
+  {
+    "en": "Midnight",
+    "zh": "午夜",
+    "where": [
+      "RpBoardGameSets | tuple"
+    ]
+  }
+]

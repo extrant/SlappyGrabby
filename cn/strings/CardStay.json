@@ -1,0 +1,117 @@
+[
+  {
+    "en": "{0}'s gone. It all stays as it is for now.",
+    "zh": "{0} 离开了。目前一切保持原样。",
+    "holes": [
+      "Games.Cards.CardNamed(was)"
+    ],
+    "where": [
+      "CardTakesOver | call:CardNews",
+      "CardNewsOf | call:CardNews"
+    ]
+  },
+  {
+    "en": "{0}'s gone. You keep the table for now.",
+    "zh": "{0} 离开了。牌桌暂时由你接管。",
+    "holes": [
+      "Games.Cards.CardNamed(was)"
+    ],
+    "where": [
+      "CardTakesOver | call:CardNews"
+    ]
+  },
+  {
+    "en": "{0}'s gone. {1} keeps the table for now.",
+    "zh": "{0} 离开了。牌桌暂时由 {1} 接管。",
+    "holes": [
+      "Games.Cards.CardNamed(live.Kept)",
+      "Games.Cards.CardNamed(care.Keeper)"
+    ],
+    "where": [
+      "CardNewsOf | call:CardNews"
+    ]
+  },
+  {
+    "en": "{0}'s back.",
+    "zh": "{0} 回来了。",
+    "holes": [
+      "Games.Cards.CardNamed(s.Who)"
+    ],
+    "where": [
+      "CardNewsOf | call:CardNews"
+    ]
+  },
+  {
+    "en": "It's your bank now. What it came to before is written down.",
+    "zh": "现在由你坐庄。之前的账已经记下。",
+    "where": [
+      "CardNewsOf | call:CardNews"
+    ]
+  },
+  {
+    "en": "{0} has the bank now. What it came to before is written down.",
+    "zh": "现在由 {0} 坐庄。之前的账已经记下。",
+    "holes": [
+      "Games.Cards.CardNamed(g.Host)"
+    ],
+    "where": [
+      "CardNewsOf | call:CardNews"
+    ]
+  },
+  {
+    "en": "Your seat and your chips stay here.",
+    "zh": "你的座位和筹码会留在这里。",
+    "where": [
+      "CardRest | call:CardNews"
+    ]
+  },
+  {
+    "en": "The table's closed. What it came to is written down.",
+    "zh": "牌桌已关闭。账目已经记下。",
+    "where": [
+      "CardComesBack | call:CardNews"
+    ]
+  },
+  {
+    "en": "You're back. They kept the table for you.",
+    "zh": "你回来了。大家为你留着牌桌。",
+    "where": [
+      "CardSitsAgain | call:CardNews"
+    ]
+  },
+  {
+    "en": "You're back. Your seat's still yours.",
+    "zh": "你回来了。座位还是你的。",
+    "where": [
+      "CardSitsAgain | call:CardNews"
+    ]
+  },
+  {
+    "en": "a card table remembered",
+    "zh": null,
+    "where": [
+      "CardRemembers | call:Background.Surely"
+    ]
+  },
+  {
+    "en": "a card table forgotten",
+    "zh": null,
+    "where": [
+      "CardForgets | call:Background.Surely"
+    ]
+  },
+  {
+    "en": "You've left the table in the middle of it. What it came to shows up once you meet one of them again.",
+    "zh": "你中途离开了牌桌。再次遇到其中任何一人时，会显示结算结果。",
+    "where": [
+      "CardLeftThem | call:CardNews"
+    ]
+  },
+  {
+    "en": "You've left the table. What it came to is written down.",
+    "zh": "你离开了牌桌。账目已经记下。",
+    "where": [
+      "CardLeftThem | call:CardNews"
+    ]
+  }
+]

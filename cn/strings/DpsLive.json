@@ -1,0 +1,103 @@
+[
+  {
+    "en": "only with your pairs.",
+    "zh": "只能与你的配对玩家进行。",
+    "where": [
+      "RequestLiveDps | tuple"
+    ]
+  },
+  {
+    "en": "you don't allow it with {0}.",
+    "zh": "你没有允许与{0}进行。",
+    "holes": [
+      "pairs.NameOf(who)"
+    ],
+    "where": [
+      "RequestLiveDps | tuple"
+    ]
+  },
+  {
+    "en": "between",
+    "zh": "夹在",
+    "where": [
+      "TakeLiveDps | hole"
+    ]
+  },
+  {
+    "en": "in",
+    "zh": "进入",
+    "where": [
+      "TakeLiveDps | hole"
+    ]
+  },
+  {
+    "en": "your",
+    "zh": "你的",
+    "where": [
+      "TakeLiveDps | hole"
+    ]
+  },
+  {
+    "en": "their",
+    "zh": "对方的",
+    "where": [
+      "TakeLiveDps | hole"
+    ]
+  },
+  {
+    "en": "- the animation puts {0} {1}.",
+    "zh": "- 动画会让{0}{1}。",
+    "holes": [
+      "(receive ? \"theirs\" : \"yours\")",
+      "where"
+    ],
+    "where": [
+      "TakeLiveDps | call:ConsentPrompt"
+    ]
+  },
+  {
+    "en": "theirs",
+    "zh": "对方的阴茎",
+    "where": [
+      "TakeLiveDps | hole"
+    ]
+  },
+  {
+    "en": "yours",
+    "zh": "你的阴茎",
+    "where": [
+      "TakeLiveDps | hole"
+    ]
+  },
+  {
+    "en": "it's switched off in Slappy & Grabby.",
+    "zh": "它已在 Slappy & Grabby 中关闭。",
+    "where": [
+      "DpsLiveUnavailable | return"
+    ]
+  },
+  {
+    "en": "not in a duty, PvP or GPose.",
+    "zh": "副本、PvP 或集体动作中无法使用。",
+    "where": [
+      "DpsLiveUnavailable | return"
+    ]
+  },
+  {
+    "en": "not with this character.",
+    "zh": "这个角色无法使用。",
+    "where": [
+      "DpsLiveBegin | return"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}",
+    "zh": null,
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "UpdateDpsLiveAsks | call:Say"
+    ]
+  }
+]

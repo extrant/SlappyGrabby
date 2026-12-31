@@ -1,0 +1,23 @@
+[
+  {
+    "en": "The table doesn't answer. Is its owner still here?",
+    "zh": "牌桌没有响应。桌主还在吗？",
+    "where": [
+      "CardSelf | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "Something's in the way. Go to your seat yourself.",
+    "zh": "有东西挡路，请自己走到座位上。",
+    "where": [
+      "CardSelf | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "You walked off: you've left the table.",
+    "zh": "你走开了，已离开牌桌。",
+    "where": [
+      "CardSelf | call:Games.Cards.CardWarns"
+    ]
+  }
+]

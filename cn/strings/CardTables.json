@@ -1,0 +1,254 @@
+[
+  {
+    "en": "You're on a break from another table. Settle up there first.",
+    "zh": "你正从另一张牌桌暂离，请先去那边结账。",
+    "where": [
+      "CardOpen | call:CardWarns",
+      "CardJoin | call:CardWarns"
+    ]
+  },
+  {
+    "en": "You need at least {0} on you to be the bank at these stakes.",
+    "zh": "要在这个注额下坐庄，身上至少要有 {0}。",
+    "holes": [
+      "CardRules.Short(least)"
+    ],
+    "where": [
+      "CardOpen | call:CardWarns"
+    ]
+  },
+  {
+    "en": "You're too small for this table: you wouldn't see over it, not even on the tallest stool.",
+    "zh": "你太矮了，用不了这张牌桌：就算坐最高的凳子也看不到桌面。",
+    "where": [
+      "CardTooBig | return"
+    ]
+  },
+  {
+    "en": "You're too tall to deal at this table.",
+    "zh": "你太高了，没法在这张牌桌发牌。",
+    "where": [
+      "CardTooBig | return"
+    ]
+  },
+  {
+    "en": "You're too tall for this table, even sat on the floor.",
+    "zh": "你太高了，用不了这张牌桌，坐在地上也不行。",
+    "where": [
+      "CardTooBig | return"
+    ]
+  },
+  {
+    "en": "You're in a game of pool. Leave that first.",
+    "zh": "你正在打台球，请先退出。",
+    "where": [
+      "CardBusy | return"
+    ]
+  },
+  {
+    "en": "You're at a board. Get up from that first.",
+    "zh": "你正在下棋，请先起身离开。",
+    "where": [
+      "CardBusy | return"
+    ]
+  },
+  {
+    "en": "You're in a race. Get out of the kart first.",
+    "zh": "你正在比赛，请先离开卡丁车。",
+    "where": [
+      "CardBusy | return"
+    ]
+  },
+  {
+    "en": "Come up to the table.",
+    "zh": "请走到桌旁。",
+    "where": [
+      "CardJoin | call:CardWarns"
+    ]
+  },
+  {
+    "en": "Get off your mount first.",
+    "zh": "请先下坐骑。",
+    "where": [
+      "CardJoin | call:CardWarns"
+    ]
+  },
+  {
+    "en": "You don't have that much on you.",
+    "zh": "你身上没有那么多。",
+    "where": [
+      "CardJoin | call:CardWarns"
+    ]
+  },
+  {
+    "en": "You need at least {0}.",
+    "zh": "你至少需要 {0}。",
+    "holes": [
+      "CardRules.Short(g.Min)"
+    ],
+    "where": [
+      "CardJoin | call:CardWarns"
+    ]
+  },
+  {
+    "en": "It's full.",
+    "zh": "已经满了。",
+    "where": [
+      "CardJoin | call:CardWarns"
+    ]
+  },
+  {
+    "en": "Your table's gone, so it's closed. What it came to is written down.",
+    "zh": "你的牌桌不在了，所以已经关闭。输赢已记下。",
+    "where": [
+      "CardOrphaned | call:CardWarns"
+    ]
+  },
+  {
+    "en": "The table's gone: whoever put it up isn't here any more. A hand that was on doesn't count, the rest is written down.",
+    "zh": "牌桌不在了：摆出它的人已经离开。没打完的那一手不算，其余的都已记下。",
+    "where": [
+      "CardOrphaned | call:CardWarns"
+    ]
+  },
+  {
+    "en": "Poker",
+    "zh": "德州扑克",
+    "where": [
+      "RpCardPoses | set:RpCardPoses"
+    ]
+  },
+  {
+    "en": "Blackjack",
+    "zh": "黑杰克",
+    "where": [
+      "RpCardPoses | set:RpCardPoses"
+    ]
+  },
+  {
+    "en": "Up to six, or five and a dealer. Texas hold'em, no limit.",
+    "zh": "最多六人，或五人加一名荷官。德州扑克，无限注。",
+    "where": [
+      "RpCardTips | set:RpCardTips"
+    ]
+  },
+  {
+    "en": "Five against the dealer: you, for whoever put it up deals.",
+    "zh": "五人对庄家：由你坐庄，谁摆的桌谁发牌。",
+    "where": [
+      "RpCardTips | set:RpCardTips"
+    ]
+  },
+  {
+    "en": "Cloth",
+    "zh": "布面",
+    "where": [
+      "RpCardDyes | set:RpCardDyes"
+    ]
+  },
+  {
+    "en": "Wood",
+    "zh": "木质",
+    "where": [
+      "RpCardDyes | set:RpCardDyes"
+    ]
+  },
+  {
+    "en": "Leather",
+    "zh": "皮革棕",
+    "where": [
+      "RpCardDyes | set:RpCardDyes"
+    ]
+  },
+  {
+    "en": "Metal",
+    "zh": "金属",
+    "where": [
+      "RpCardDyes | set:RpCardDyes"
+    ]
+  },
+  {
+    "en": "Green",
+    "zh": "绿色",
+    "where": [
+      "RpCardSets | tuple"
+    ]
+  },
+  {
+    "en": "Wine",
+    "zh": "酒红",
+    "where": [
+      "RpCardSets | tuple"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "RpCardSets | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "RpCardSets | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "RpCardSets | tuple"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "RpCardSets | tuple"
+    ]
+  },
+  {
+    "en": "Cream",
+    "zh": "奶油",
+    "where": [
+      "RpCardSets | tuple"
+    ]
+  },
+  {
+    "en": "Close table and settle bets",
+    "zh": "关闭牌桌并结算",
+    "where": [
+      "CardMenu | call:ImGui.MenuItem"
+    ]
+  },
+  {
+    "en": "Player",
+    "zh": "玩家",
+    "where": [
+      "CardMenu | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Walk to seat",
+    "zh": "走到座位",
+    "where": [
+      "CardMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "First person",
+    "zh": "第一人称",
+    "where": [
+      "CardMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Top down",
+    "zh": "俯视",
+    "where": [
+      "CardMenu | call:UiToggle"
+    ]
+  }
+]

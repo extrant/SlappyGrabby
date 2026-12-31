@@ -1,52 +1,72 @@
 [
   {
+    "en": "[Slappy & Grabby] Hole preset \"{0}\" saved.",
+    "zh": "[Slappy & Grabby] 穴预设“{0}”已保存。",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "Save | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Hole preset \"{0}\" deleted.",
+    "zh": "[Slappy & Grabby] 穴预设“{0}”已删除。",
+    "holes": [
+      "gone"
+    ],
+    "where": [
+      "Remove | call:Say"
+    ]
+  },
+  {
     "en": "Hole preset",
     "zh": "穴预设",
     "where": [
-      "HolePresetsBar | call:ImGui.BeginCombo"
+      "Draw | call:ImGui.BeginCombo"
     ]
   },
   {
     "en": "None saved yet.",
     "zh": "尚未保存任何预设。",
     "where": [
-      "HolePresetsBar | call:ImGui.TextDisabled"
+      "Draw | call:ImGui.TextDisabled"
     ]
   },
   {
     "en": "Delete",
     "zh": "删除",
     "where": [
-      "HolePresetsBar | call:ImGui.CalcTextSize",
-      "HolePresetsBar | call:ImGui.SmallButton"
+      "Draw | call:ImGui.CalcTextSize",
+      "Draw | call:ImGui.SmallButton"
     ]
   },
   {
-    "en": "[Slappy & Grabby] hole preset \"{0}\" loaded{1}.",
+    "en": "[Slappy & Grabby] Hole preset \"{0}\" loaded{1}.",
     "zh": "[Slappy & Grabby] 穴预设“{0}”已载入{1}。",
     "holes": [
       "presets[i].Name",
-      "(target != mainConfig ? $\" for {GposeActorName(gposeEditing)}\" : string.Empty)"
+      "(target != config ? $\" for {gposeActorName(actorSettings.EditedActor)}\" : string.Empty)"
     ],
     "where": [
-      "HolePresetsBar | call:Say"
+      "Draw | call:Say"
     ]
   },
   {
     "en": " for {0}",
     "zh": "到{0}",
     "holes": [
-      "GposeActorName(gposeEditing)"
+      "gposeActorName(actorSettings.EditedActor)"
     ],
     "where": [
-      "HolePresetsBar | hole"
+      "Draw | hole"
     ]
   },
   {
     "en": "Save##holepresetsave",
     "zh": "保存##holepresetsave",
     "where": [
-      "HolePresetsBar | call:ImGui.Button"
+      "Draw | call:ImGui.Button"
     ]
   },
   {
@@ -56,86 +76,66 @@
       "presets.Count + 1"
     ],
     "where": [
-      "HolePresetsBar | set:holePresetName"
+      "Draw | set:holePresetName"
     ]
   },
   {
-    "en": "Save these spots as:",
-    "zh": "保存这些位置，名称：",
+    "en": "Save hole positions as:",
+    "zh": "保存穴位置，名称：",
     "where": [
-      "HolePresetsBar | call:ImGui.TextUnformatted"
+      "Draw | call:ImGui.TextUnformatted"
     ]
   },
   {
-    "en": "(that name's taken: it's saved over)",
-    "zh": "（该名称已存在，将会覆盖）",
+    "en": "Name already exists; saving will overwrite it.",
+    "zh": "名称已存在，保存将覆盖原预设。",
     "where": [
-      "HolePresetsBar | call:ImGui.TextDisabled"
+      "Draw | call:ImGui.TextDisabled"
     ]
   },
   {
-    "en": "Save over it",
-    "zh": "覆盖保存",
+    "en": "Overwrite",
+    "zh": "覆盖",
     "where": [
-      "HolePresetsBar | call:ImGui.Button"
+      "Draw | call:ImGui.Button"
     ]
   },
   {
     "en": "Save",
     "zh": "保存",
     "where": [
-      "HolePresetsBar | call:ImGui.Button"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] hole preset \"{0}\" saved.",
-    "zh": "[Slappy & Grabby] 穴预设“{0}”已保存。",
-    "holes": [
-      "name"
-    ],
-    "where": [
-      "HolePresetsBar | call:Say"
+      "Draw | call:ImGui.Button"
     ]
   },
   {
     "en": "Cancel##holepresetcancel",
     "zh": "取消##holepresetcancel",
     "where": [
-      "HolePresetsBar | call:ImGui.Button"
+      "Draw | call:ImGui.Button"
     ]
   },
   {
-    "en": "Delete the hole preset \"{0}\"? This can't be undone.",
+    "en": "Delete hole preset \"{0}\"? This can't be undone.",
     "zh": "删除穴预设“{0}”？此操作无法撤销。",
     "holes": [
       "presets[holePresetDelete].Name"
     ],
     "where": [
-      "HolePresetsBar | call:ImGui.TextUnformatted"
+      "Draw | call:ImGui.TextUnformatted"
     ]
   },
   {
     "en": "Delete##holepresetyes",
     "zh": "删除##holepresetyes",
     "where": [
-      "HolePresetsBar | call:ImGui.Button"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] hole preset \"{0}\" deleted.",
-    "zh": "[Slappy & Grabby] 穴预设“{0}”已删除。",
-    "holes": [
-      "gone"
-    ],
-    "where": [
-      "HolePresetsBar | call:Say"
+      "Draw | call:ImGui.Button"
     ]
   },
   {
     "en": "Cancel##holepresetno",
     "zh": "取消##holepresetno",
     "where": [
-      "HolePresetsBar | call:ImGui.Button"
+      "Draw | call:ImGui.Button"
     ]
   }
 ]

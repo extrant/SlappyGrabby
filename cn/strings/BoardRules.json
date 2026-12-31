@@ -1,0 +1,114 @@
+[
+  {
+    "en": "Your king has nowhere to go: every free square next to it is attacked.",
+    "zh": "你的王无处可走：旁边的空格都受到攻击。",
+    "where": [
+      "Stuck | tuple"
+    ]
+  },
+  {
+    "en": "Your king has nowhere to go: your own pieces are all round it.",
+    "zh": "你的王无处可走：四周都是你自己的棋子。",
+    "where": [
+      "Stuck | tuple"
+    ]
+  },
+  {
+    "en": "There's nowhere for it to go.",
+    "zh": "它无处可走。",
+    "where": [
+      "Stuck | tuple"
+    ]
+  },
+  {
+    "en": "Your king's in check, and this one can't help.",
+    "zh": "你的王正被将军，这枚棋子帮不上忙。",
+    "where": [
+      "Stuck | tuple"
+    ]
+  },
+  {
+    "en": "It has to stay: your king would be open to attack.",
+    "zh": "它必须留在原位，否则你的王会受到攻击。",
+    "where": [
+      "Stuck | tuple"
+    ]
+  },
+  {
+    "en": "Two squares to the side: castling. The rook comes along.",
+    "zh": "向旁边走两格：王车易位，车会一起移动。",
+    "where": [
+      "Castles | return"
+    ]
+  },
+  {
+    "en": "No castling out of check.",
+    "zh": "被将军时不能王车易位。",
+    "where": [
+      "Castles | return"
+    ]
+  },
+  {
+    "en": "No castling now: the king would pass a square that's attacked.",
+    "zh": "现在不能王车易位：王会经过受攻击的格子。",
+    "where": [
+      "Castles | return"
+    ]
+  },
+  {
+    "en": "Castling: once nothing stands between your king and a rook.",
+    "zh": "王车易位：王与车之间没有棋子时即可进行。",
+    "where": [
+      "Castles | return"
+    ]
+  },
+  {
+    "en": "O-O",
+    "zh": null,
+    "where": [
+      "Says | set:says"
+    ]
+  },
+  {
+    "en": "O-O-O",
+    "zh": null,
+    "where": [
+      "Says | set:says"
+    ]
+  },
+  {
+    "en": "?NBRQK",
+    "zh": null,
+    "where": [
+      "Says | set:which"
+    ]
+  },
+  {
+    "en": "x",
+    "zh": null,
+    "where": [
+      "Says | set:says"
+    ]
+  },
+  {
+    "en": "??NBRQ",
+    "zh": null,
+    "where": [
+      "Says | set:says"
+    ]
+  },
+  {
+    "en": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "zh": null,
+    "where": [
+      "Start | call:Read"
+    ]
+  },
+  {
+    "en": "Another one of yours has to take first.",
+    "zh": "必须先用你的另一枚棋子吃子。",
+    "where": [
+      "Stuck | tuple"
+    ]
+  }
+]

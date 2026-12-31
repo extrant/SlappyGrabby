@@ -1,0 +1,76 @@
+[
+  {
+    "en": "level {0} {1} (drop {2}), heels lift {3} mm",
+    "zh": null,
+    "holes": [
+      "level:0.00",
+      "(legs.Kneel ? \"on the knees\" : \"squatting\")",
+      "legs.Drop:0.000",
+      "lift * 1000f:0"
+    ],
+    "where": [
+      "Say | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "on the knees",
+    "zh": null,
+    "where": [
+      "Say | hole"
+    ]
+  },
+  {
+    "en": "squatting",
+    "zh": null,
+    "where": [
+      "Say | hole"
+    ]
+  },
+  {
+    "en": ", put right for how it's drawn: down {0} mm (the knees {1} below a squat's feet; standing the feet are drawn {2})",
+    "zh": null,
+    "holes": [
+      "st.CompShown * 1000f:0.0",
+      "st.Drawn.KneesBelow * 1000f:0.0",
+      "standDrop * 1000f:0.0"
+    ],
+    "where": [
+      "Say | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": " | left leg: hip ",
+    "zh": null,
+    "where": [
+      "Say | call:line.Append"
+    ]
+  },
+  {
+    "en": ", the game's ",
+    "zh": null,
+    "where": [
+      "Say | call:line.Append(\" | left leg: hip \").Append(Mm(hipAt)).Append(\" knee \").Append(Mm(kneeAt)).Append(\" (wanted \").Append(Mm(wanted.Knee)).Append(')')"
+    ]
+  },
+  {
+    "en": " (the game's ",
+    "zh": null,
+    "where": [
+      "Say | call:line.Append(\" | left leg: hip \").Append(Mm(hipAt)).Append(\" knee \").Append(Mm(kneeAt)).Append(\" (wanted \").Append(Mm(wanted.Knee)).Append(')')"
+    ]
+  },
+  {
+    "en": " | last frame, left by us -> drawn: ankle ",
+    "zh": null,
+    "where": [
+      "Say | call:line.Append"
+    ]
+  },
+  {
+    "en": " | as drawn: not measured yet",
+    "zh": null,
+    "where": [
+      "Say | call:line.Append"
+    ]
+  }
+]

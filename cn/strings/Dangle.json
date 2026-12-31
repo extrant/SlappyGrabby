@@ -21,8 +21,8 @@
     ]
   },
   {
-    "en": "As loose limbs first were.",
-    "zh": "肢体垂软最初的样子。",
+    "en": "Original loose limbs physics.",
+    "zh": "最初的肢体垂软物理效果。",
     "where": [
       "LooseStyles | new:"
     ]
@@ -77,8 +77,8 @@
     ]
   },
   {
-    "en": "Small, stiff movement - barely off the animation.",
-    "zh": "幅度小而僵硬，几乎不偏离原动画。",
+    "en": "Small, stiff movement that stays close to the animation.",
+    "zh": "幅度小而僵硬，贴近原动画。",
     "where": [
       "LooseStyles | new:"
     ]
@@ -91,10 +91,41 @@
     ]
   },
   {
-    "en": "Very wobbly, the short parts most of all.",
-    "zh": "非常晃荡，短的部位尤其明显。",
+    "en": "Very wobbly, especially on smaller parts.",
+    "zh": "晃动非常明显，较小的部位尤其如此。",
     "where": [
       "LooseStyles | new:"
+    ]
+  },
+  {
+    "en": " JUMPED {0} deg in a frame",
+    "zh": null,
+    "holes": [
+      "jump:0"
+    ],
+    "where": [
+      "LooseTrace | hole"
+    ]
+  },
+  {
+    "en": "held back by its joint's reach",
+    "zh": null,
+    "where": [
+      "LooseTrace | hole"
+    ]
+  },
+  {
+    "en": "inside its reach",
+    "zh": null,
+    "where": [
+      "LooseTrace | hole"
+    ]
+  },
+  {
+    "en": "Loose Limbs###GrabbySlappyDangle",
+    "zh": "肢体垂软###GrabbySlappyDangle",
+    "where": [
+      "DangleWindow | "
     ]
   },
   {
@@ -175,16 +206,6 @@
     ]
   },
   {
-    "en": "DangleStrength[{0}]",
-    "zh": null,
-    "holes": [
-      "slot"
-    ],
-    "where": [
-      "Part | call:ResetIcon"
-    ]
-  },
-  {
     "en": "L",
     "zh": "左",
     "where": [
@@ -220,17 +241,10 @@
     ]
   },
   {
-    "en": "left as it is",
-    "zh": "保持原样",
+    "en": "normal",
+    "zh": "正常",
     "where": [
       "Part | hole"
-    ]
-  },
-  {
-    "en": "Loose Limbs###GrabbySlappyDangle",
-    "zh": "肢体垂软###GrabbySlappyDangle",
-    "where": [
-      "DangleWindow.ctor | new:base"
     ]
   },
   {
@@ -241,22 +255,22 @@
     ]
   },
   {
-    "en": "Your loose limbs stay on: STOP ALL and /slappy stop leave them be.",
-    "zh": "你的肢体会一直垂软，“全部停止”和 /slappy stop 都不会影响。",
+    "en": "Keep loose limbs on even when using STOP ALL or /slappy stop.",
+    "zh": "即使使用“全部停止”或 /slappy stop，也保持肢体垂软。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
   },
   {
-    "en": "Enable for NPCs (Cutscenes too)##danglenpcs",
+    "en": "Enable for NPCs (including cutscenes)##danglenpcs",
     "zh": "对 NPC 生效（包括过场动画）##danglenpcs",
     "where": [
       "DrawBody | call:UiToggle"
     ]
   },
   {
-    "en": "The same loose limbs on the NPCs close to the camera - in a cutscene, everyone in it. Only on your screen.",
-    "zh": "镜头附近的 NPC 也会同样肢体垂软，过场动画中则是其中的所有人。仅在你的屏幕上显示。",
+    "en": "Apply your loose limbs settings to nearby NPCs (and all cutscene characters). Visible only on your screen.",
+    "zh": "将你的肢体垂软设置应用到附近的 NPC（以及所有过场动画角色）。仅在你的屏幕上可见。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]

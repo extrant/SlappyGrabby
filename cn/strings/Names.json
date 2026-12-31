@@ -1,0 +1,30 @@
+[
+  {
+    "en": "a pair",
+    "zh": "某位配对玩家",
+    "where": [
+      "Who | new:"
+    ]
+  },
+  {
+    "en": "the test copy",
+    "zh": null,
+    "where": [
+      "AsOf | return"
+    ]
+  },
+  {
+    "en": "NPC",
+    "zh": null,
+    "where": [
+      "AsOf | call:Numbered"
+    ]
+  },
+  {
+    "en": "somebody gone",
+    "zh": null,
+    "where": [
+      "AsOf | return"
+    ]
+  }
+]

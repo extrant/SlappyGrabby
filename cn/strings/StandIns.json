@@ -1,0 +1,34 @@
+[
+  {
+    "en": "a stand-in asked for",
+    "zh": null,
+    "where": [
+      "Want | call:Presence.OnThread"
+    ]
+  },
+  {
+    "en": "a stand-in looked up",
+    "zh": null,
+    "where": [
+      "Of | call:Presence.OnThread"
+    ]
+  },
+  {
+    "en": "whether it's a stand-in",
+    "zh": null,
+    "where": [
+      "IsOne | call:Presence.OnThread"
+    ]
+  },
+  {
+    "en": "{0} (bones {1})",
+    "zh": null,
+    "holes": [
+      "((FFXIVClientStructs.FFXIV.Client.System.Resource.Handle.ResourceHandle*)sk->PartialSkeletons[0].SkeletonResourceHandle)->FileName.ToString()",
+      "sk->PartialSkeletons[0].SkeletonResourceHandle->BoneCount"
+    ],
+    "where": [
+      "Dump | set:skFile"
+    ]
+  }
+]

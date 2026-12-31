@@ -1,0 +1,125 @@
+[
+  {
+    "en": "{0} and {1}",
+    "zh": "{0} 和 {1}",
+    "holes": [
+      "n",
+      "n + 3"
+    ],
+    "where": [
+      "Made | call:Add"
+    ]
+  },
+  {
+    "en": "0 and {0}",
+    "zh": "0 和 {0}",
+    "holes": [
+      "n"
+    ],
+    "where": [
+      "Made | call:Add"
+    ]
+  },
+  {
+    "en": "{0} to {1}",
+    "zh": "{0} 到 {1}",
+    "holes": [
+      "n",
+      "n + 2"
+    ],
+    "where": [
+      "Made | call:Add"
+    ]
+  },
+  {
+    "en": "0 to 3",
+    "zh": "0 到 3",
+    "where": [
+      "Made | call:Add"
+    ]
+  },
+  {
+    "en": "1st 12",
+    "zh": "第一打",
+    "where": [
+      "Made | new:"
+    ]
+  },
+  {
+    "en": "2nd 12",
+    "zh": "第二打",
+    "where": [
+      "Made | new:"
+    ]
+  },
+  {
+    "en": "3rd 12",
+    "zh": "第三打",
+    "where": [
+      "Made | new:"
+    ]
+  },
+  {
+    "en": "1st column",
+    "zh": "第 1 列",
+    "where": [
+      "Made | new:"
+    ]
+  },
+  {
+    "en": "2nd column",
+    "zh": "第 2 列",
+    "where": [
+      "Made | new:"
+    ]
+  },
+  {
+    "en": "3rd column",
+    "zh": "第 3 列",
+    "where": [
+      "Made | new:"
+    ]
+  },
+  {
+    "en": "1 to 18",
+    "zh": "1 到 18",
+    "where": [
+      "Made | tuple"
+    ]
+  },
+  {
+    "en": "Even",
+    "zh": "双数",
+    "where": [
+      "Made | tuple"
+    ]
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "Made | tuple"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "Made | tuple"
+    ]
+  },
+  {
+    "en": "Odd",
+    "zh": "单数",
+    "where": [
+      "Made | tuple"
+    ]
+  },
+  {
+    "en": "19 to 36",
+    "zh": "19 到 36",
+    "where": [
+      "Made | tuple"
+    ]
+  }
+]

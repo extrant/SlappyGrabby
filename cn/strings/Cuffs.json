@@ -1,0 +1,102 @@
+[
+  {
+    "en": "Not for you.",
+    "zh": "你用不了这个。",
+    "where": [
+      "PutOn | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Empty your hands first.",
+    "zh": "请先空出双手。",
+    "where": [
+      "PutOn | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Hands in front",
+    "zh": "双手在身前",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Hands behind",
+    "zh": "双手在身后",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Take them off",
+    "zh": "摘下",
+    "where": [
+      "Menu | call:ImGui.Selectable",
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "Reset the hands",
+    "zh": "重置双手位置",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Higher",
+    "zh": "高度",
+    "where": [
+      "Menu | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Further out",
+    "zh": "向外距离",
+    "where": [
+      "Menu | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Apart",
+    "zh": "间距",
+    "where": [
+      "Menu | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Blow it out",
+    "zh": "吹灭",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Light it",
+    "zh": "点燃",
+    "where": [
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "Eat it",
+    "zh": "吃掉",
+    "where": [
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "Light it by itself",
+    "zh": "直接点燃",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Another one",
+    "zh": "再来一份",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  }
+]

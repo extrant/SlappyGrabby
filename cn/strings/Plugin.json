@@ -1,769 +1,180 @@
 [
   {
-    "en": "General",
+    "en": "weapons couldn't be noted",
     "zh": null,
     "where": [
-      "SettingsPage | set:SettingsPage"
+      "Plugin.ctor | call:.Bones.Say"
     ]
   },
   {
-    "en": "Lalafell F",
+    "en": "weapons",
     "zh": null,
     "where": [
-      "PhoneCamRace | set:PhoneCamRace"
+      "Plugin.ctor | call:.Bones.Say"
     ]
   },
   {
-    "en": "Lalafell M",
+    "en": "soft spacing off",
     "zh": null,
     "where": [
-      "PhoneCamRace | set:PhoneCamRace"
+      "Plugin.ctor | call:.Bones.Rests"
     ]
   },
   {
-    "en": "E8 ?? ?? ?? ?? 48 81 C3 ?? ?? ?? ?? BF ?? ?? ?? ?? 33 ED",
+    "en": "a DPS",
     "zh": null,
     "where": [
-      "RenderSignature | set:RenderSignature"
+      "Plugin.ctor | new:",
+      "Plugin.ctor | call:letGo.Add"
     ]
   },
   {
-    "en": "[Slappy & Grabby] the bodies' sticks {0}",
-    "zh": "[Slappy & Grabby] 身体碰撞棒{0}",
+    "en": "a kiss",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | new:",
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "a grab",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | new:",
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "dragging by the tail",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | new:",
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "locked hands",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | new:"
+    ]
+  },
+  {
+    "en": "hands on something",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | new:",
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "leading somebody",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | new:",
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "holding hands",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | new:",
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "the phone",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | new:"
+    ]
+  },
+  {
+    "en": "a sign",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | new:"
+    ]
+  },
+  {
+    "en": "slaps waiting",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "hands leaning on something",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "the hand lock",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "a partner animation",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "a line up",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "what springs",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "elbows swung by hand",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "pairs' leashes on you",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "going after somebody",
+    "zh": null,
+    "where": [
+      "Plugin.ctor | call:letGo.Add"
+    ]
+  },
+  {
+    "en": "Too far away. Step closer.",
+    "zh": "太远了，走近些。",
+    "where": [
+      "RpSceneMade | call:propDoings.Say"
+    ]
+  },
+  {
+    "en": "{0} didn't say yes.",
+    "zh": "{0} 没有答应。",
     "holes": [
-      "(collideShown ? \"shown\" : \"hidden\")"
+      "propSharing.RpFirstName((nint)r.Interviewee)"
     ],
     "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "shown",
-    "zh": "已显示",
-    "where": [
-      "Plugin.ctor | hole"
-    ]
-  },
-  {
-    "en": "hidden",
-    "zh": "已隐藏",
-    "where": [
-      "Plugin.ctor | hole"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] debug logging {0}",
-    "zh": "[Slappy & Grabby] 调试日志{0}",
-    "holes": [
-      "(config.DebugLog ? \"on - /slappy debug again to turn it off\" : \"off\")"
-    ],
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "on - /slappy debug again to turn it off",
-    "zh": "已开启，再次使用 /slappy debug 关闭",
-    "where": [
-      "Plugin.ctor | hole"
-    ]
-  },
-  {
-    "en": "off",
-    "zh": "已关闭",
-    "where": [
-      "Plugin.ctor | hole"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] {0}",
-    "zh": null,
-    "holes": [
-      "(on ? \"on\" : \"off - /slappy on to turn it back on\")"
-    ],
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "on",
-    "zh": "已开启",
-    "where": [
-      "Plugin.ctor | hole"
-    ]
-  },
-  {
-    "en": "off - /slappy on to turn it back on",
-    "zh": "已关闭，使用 /slappy on 重新开启",
-    "where": [
-      "Plugin.ctor | hole"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] not in the world right now",
-    "zh": "[Slappy & Grabby] 当前没有进入游戏世界",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] already coming",
-    "zh": "[Slappy & Grabby] 已经在高潮了",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] can't now",
-    "zh": "[Slappy & Grabby] 现在不行",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] your {0} is left open as if just used - it closes over about a minute",
-    "zh": "[Slappy & Grabby] 你的{0}保持张开，就像刚用过一样，约一分钟后会合拢",
-    "holes": [
-      "(hole == 0 ? \"pussy\" : \"anus\")"
-    ],
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "pussy",
-    "zh": "小穴",
-    "where": [
-      "Plugin.ctor | hole"
-    ]
-  },
-  {
-    "en": "anus",
-    "zh": "后穴",
-    "where": [
-      "Plugin.ctor | hole"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] \"Belly fills up\" is off (DPS window, Anus)",
-    "zh": "[Slappy & Grabby] “腹部充盈”已关闭（DPS 窗口，后穴）",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] your belly's full - /slappy test pushout (or the heart's Push out) lets it out",
-    "zh": "[Slappy & Grabby] 你的腹部已充满，使用 /slappy test pushout（或爱心菜单的“排出”）可以排出",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] can't push out now - is your anus set up (Configure Holes)?",
-    "zh": "[Slappy & Grabby] 现在无法排出，你的后穴设置好了吗（“穴设置”）？",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] all cleaned up",
-    "zh": "[Slappy & Grabby] 已全部清理干净",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] no penis on",
-    "zh": "[Slappy & Grabby] 没有装备阴茎",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] that one's a flaccid model - it only works on an erect one",
-    "zh": "[Slappy & Grabby] 这是疲软状态的模型，此功能只对勃起的模型有效",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] /slappy penis 0-100 (0 soft, 100 hard)",
-    "zh": "[Slappy & Grabby] /slappy penis 0-100（0 为疲软，100 为勃起）",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] penis {0}% hard",
-    "zh": "[Slappy & Grabby] 阴茎勃起 {0}%",
-    "holes": [
-      "hard:0"
-    ],
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] soft - touching it (or /slappy hard) firms it up",
-    "zh": "[Slappy & Grabby] 已疲软，触碰它（或使用 /slappy hard）会重新勃起",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] hard",
-    "zh": "[Slappy & Grabby] 已勃起",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] cleaned you up - /slappy clean for everything around",
-    "zh": "[Slappy & Grabby] 已清理你自己，使用 /slappy clean 可清理周围的一切",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] can't squirt now - is the pussy's hole set up (Configure Holes), and Cum on?",
-    "zh": "[Slappy & Grabby] 现在无法潮吹，小穴设置好了吗（“穴设置”），精液功能开启了吗？",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] can't lactate now - is Cum on?",
-    "zh": "[Slappy & Grabby] 现在无法泌乳，精液功能开启了吗？",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] can't flood now - is the {0}'s hole set up (Configure Holes)?",
-    "zh": "[Slappy & Grabby] 现在无法涌出，{0}设置好了吗（“穴设置”）？",
-    "holes": [
-      "(hole == 0 ? \"pussy\" : \"anus\")"
-    ],
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] dev tools on (/slappy dev).",
-    "zh": "[Slappy & Grabby] 开发工具已开启（/slappy dev）。",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] let go of everything - hands, leashes, walking with anyone.",
-    "zh": "[Slappy & Grabby] 已松开一切：手、牵绳，以及与任何人的同行。",
-    "where": [
-      "Plugin.ctor | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] take the phone out first: /slappy phone.",
-    "zh": "[Slappy & Grabby] 请先拿出手机：/slappy phone。",
-    "where": [
-      "Plugin.ctor | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] slipped off the leash - it can't go back on you for 30 seconds.",
-    "zh": "[Slappy & Grabby] 你挣脱了牵绳，30 秒内不能再给你系上。",
-    "where": [
-      "Plugin.ctor | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] you aren't on anyone's leash.",
-    "zh": "[Slappy & Grabby] 你没有被任何人的牵绳牵着。",
-    "where": [
-      "Plugin.ctor | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] you aren't carrying anyone.",
-    "zh": "[Slappy & Grabby] 你没有抱着任何人。",
-    "where": [
-      "Plugin.ctor | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] nobody's on your leash.",
-    "zh": "[Slappy & Grabby] 你没有用牵绳牵着任何人。",
-    "where": [
-      "Plugin.ctor | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] /slappy - settings. /slappy leash [type] - a leash in your hands. /slappy leashes - who's on them. /slappy phone - the phone. /slappy cpose - the leash pose, or (holding hands / carrying) the next way of it. /slappy carry - pick your target up (a pair, or an NPC; up to 4), on them again: put down. /slappy carries - who you carry. /slappy tail - a hand takes your target's tail and, walking off, you drag them along by it (a pair, or an NPC; one at a time), on them again: let go. /slappy kiss target - a short kiss on your target (a pair is asked first). /slappy hug - your arms round your target (again: let go). /slappy balloon - your target goes on your retractable leash and floats above your hand like a balloon (again: back down; no target: everyone on your leash). /slappy sync (or animsync) - everyone in a DPS around you: their animations started over together. /slappy intro - the introduction again. /slappy gpose - the GPose window (your GPose target grabs and kisses; export the pose for Brio). /slappy handhold (or hold) - as the hold hands key on toggle: your target's hand taken, again on them: let go. /slappy yank - yank your leash. /slappy stop (or letgo) - let go of everything. /slappy unleash - slip off a pair's leash. /slappy move - drag the status notes where you want them. /slappy status - a status over your name (/slappy status <name>, /slappy status off). /slappy redress - back on, what the undress key took off. /slappy dangle - loose limbs on yourself. /slappy dress target - asks your target (a pair) to get dressed again. /slappy top <pussy | butthole | mouth> - DPS: yours into your target's (a pair); /slappy bot <...> - theirs into yours. /slappy dps - its settings (and, in GPose, who gives and receives). /slappy remote - the toy remote: buzz your target's toys (a pair is asked first) or set up your own; /slappy remote stop - your remote off. /slappy fight - invites your target (a pair) to a fight; /slappy fight leave - out of it. /slappy on / off / toggle - the whole plugin on or off. /slappy toys on / off - your toys (Intiface Central - the settings' Toys tab); /slappy toys stop - every toy stops at once, toys off. /slappy debug - logging for a bug report.",
-    "zh": "[Slappy & Grabby] /slappy：设置。/slappy leash [类型]：把牵绳拿在手里。/slappy leashes：查看系着牵绳的人。/slappy phone：手机。/slappy cpose：切换牵绳姿势，或（牵手 / 抱着人时）切换到下一种方式。/slappy carry：抱起你的目标（配对玩家或 NPC，最多 4 个），再次对其使用则放下。/slappy carries：查看你抱着的人。/slappy tail：用一只手抓住目标的尾巴，走开时就会拽着对方走（配对玩家或 NPC，一次一个），再次对其使用则松开。/slappy kiss target：短暂亲吻目标（会先询问配对玩家）。/slappy hug：用双臂抱住目标（再次使用则松开）。/slappy balloon：给目标系上伸缩绳，让对方像气球一样飘在你手的上方（再次使用则降下；没有目标则对所有被你牵着的人生效）。/slappy sync（或 animsync）：让你周围 DPS 中的所有人一起重新开始动画。/slappy intro：再次显示介绍。/slappy gpose：集体动作窗口（由集体动作中的目标来抓握和亲吻；可导出姿势给 Brio）。/slappy handhold（或 hold）：等同于切换模式的牵手键，牵起目标的手，再次对其使用则松开。/slappy yank：拽动你的牵绳。/slappy stop（或 letgo）：松开一切。/slappy unleash：挣脱配对玩家的牵绳。/slappy move：把状态提示拖到你想要的位置。/slappy status：在你的名字上方显示状态（/slappy status <名称>、/slappy status off）。/slappy redress：穿回被脱衣键脱下的装备。/slappy dangle：让自己的肢体垂软。/slappy dress target：请求目标（配对玩家）重新穿好衣服。/slappy top <pussy | butthole | mouth>：DPS，由你插入目标（配对玩家）；/slappy bot <...>：由目标插入你。/slappy dps：DPS 设置（集体动作中还可设置谁给予、谁接受）。/slappy remote：玩具遥控器，让目标的玩具振动（会先询问配对玩家），或设置你自己的玩具；/slappy remote stop：关闭你的遥控器。/slappy fight：邀请目标（配对玩家）打架；/slappy fight leave：退出打架。/slappy on / off / toggle：开启或关闭整个插件。/slappy toys on / off：你的玩具（Intiface Central，见设置的“玩具”页）；/slappy toys stop：立即停止所有玩具并关闭玩具功能。/slappy debug：记录日志，用于报告问题。",
-    "where": [
-      "Plugin.ctor | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "Open Slappy & Grabby settings. /slappy on | off: the whole plugin. /slappy stop (or letgo): let go of everything. /slappy clean: wipe all the cum around away (clean me: just you). /slappy climax: the heart's buttons out (again: away). /slappy cum: climax now. /slappy soft | hard: your penis (/slappy penis 0-100: how hard). /slappy flood (extreme) (pussy | anus): let it out. /slappy unleash: slip off a pair's leash. /slappy move: drag the status notes where you want them.",
-    "zh": "打开 Slappy & Grabby 设置。/slappy on | off：开关整个插件。/slappy stop（或 letgo）：松开一切。/slappy clean：清除周围所有精液（clean me：只清理自己）。/slappy climax：显示爱心菜单的按钮（再次使用则收起）。/slappy cum：立即高潮。/slappy soft | hard：你的阴茎疲软 | 勃起（/slappy penis 0-100：勃起程度）。/slappy flood (extreme) (pussy | anus)：让精液涌出。/slappy unleash：挣脱配对玩家的牵绳。/slappy move：把状态提示拖到你想要的位置。",
-    "where": [
-      "Plugin.ctor | set:HelpMessage"
-    ]
-  },
-  {
-    "en": "Couldn't hook into the game's rendering.\nRestart the game to fix it. If this is still here after that, a game update may have moved it.",
-    "zh": "无法挂接游戏的渲染。\n请重启游戏以修复。如果重启后仍出现此提示，可能是游戏更新改变了相关位置。",
-    "where": [
-      "Plugin.ctor | set:hookProblem"
-    ]
-  },
-  {
-    "en": "plugin turned off",
-    "zh": null,
-    "where": [
-      "TurnOffEverything | call:LetGoOfEverything"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] turned off - everything stopped, sync disconnected.",
-    "zh": "[Slappy & Grabby] 已关闭，一切已停止，同步已断开。",
-    "where": [
-      "TurnOffEverything | call:Say"
-    ]
-  },
-  {
-    "en": "our drawing",
-    "zh": null,
-    "where": [
-      "OnDraw | call:SayFreeze"
-    ]
-  },
-  {
-    "en": "frame start",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "server info bar",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "measured bodies",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "status notes",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "honorific title",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "reset character effects",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "turn off",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "restore DPS speed",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "freeze test",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "floor probe",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "code trust",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "hand consent",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "pair emotes",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "animation sync",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "leash consent",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "balloons off",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "tidy held",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "floor to copies",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "being led",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "let go key",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "remote toys",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "tits hands",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "hole fit",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "dps rates",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "hand dps",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "gpose settings",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "kept cum",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "timeline partner",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "timeline sequence",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "solo climax",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "dps speed",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "receiver shoot",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "tail drag",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "tits crouch",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "command keys",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "hold hands key",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "walk with pair",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "first person camera",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "watching pairs",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "target circle",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "C+ undo (draw)",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "refresh hands",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "leash reach",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "leash window",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "rope grounds",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "mouth sounds",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "sound demo",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "leash actors",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "render order",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "rp props",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "sign handles",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "prop bubbles",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "face pose export",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "zoom lock",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "hand debug",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "draw skin dots",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "quick bar",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "consent notifications",
-    "zh": null,
-    "where": [
-      "DrawFrame | call:Step"
-    ]
-  },
-  {
-    "en": "logged out",
-    "zh": null,
-    "where": [
-      "OnLogout | call:LetGoOfEverything"
-    ]
-  },
-  {
-    "en": "the bone update (the game's own in it)",
-    "zh": null,
-    "where": [
-      "OnRender | call:SayFreeze"
-    ]
-  },
-  {
-    "en": "The bone update failed and was switched off - reload the plugin to try again. See /xllog.",
-    "zh": "骨骼更新出错，已被关闭。请重新加载插件再试。详见 /xllog。",
-    "where": [
-      "OnRenderBones | set:hookProblem"
+      "RpSceneMade | call:propDoings.Say"
     ]
   }
 ]

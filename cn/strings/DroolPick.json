@@ -1,54 +1,5 @@
 [
   {
-    "en": "Pick tongue",
-    "zh": "选取舌头",
-    "where": [
-      "DrawDroolPick | set:label"
-    ]
-  },
-  {
-    "en": "Pick lip",
-    "zh": "选取嘴唇",
-    "where": [
-      "DrawDroolPick | set:label"
-    ]
-  },
-  {
-    "en": "Cancel",
-    "zh": "取消",
-    "where": [
-      "DrawDroolPick | call:OptionsWindow.ToolButton"
-    ]
-  },
-  {
-    "en": "The point follows the skin as it moves.",
-    "zh": "该点会随皮肤移动。",
-    "where": [
-      "DrawDroolPick | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Cancel picking",
-    "zh": "取消选取",
-    "where": [
-      "DrawDroolPick | tuple"
-    ]
-  },
-  {
-    "en": "Choose a point",
-    "zh": "选择一点",
-    "where": [
-      "DrawDroolPick | tuple"
-    ]
-  },
-  {
-    "en": "LMB",
-    "zh": "左键",
-    "where": [
-      "DrawDroolPick | tuple"
-    ]
-  },
-  {
     "en": "tongue",
     "zh": "舌头",
     "where": [

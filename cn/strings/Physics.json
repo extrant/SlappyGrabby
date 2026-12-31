@@ -120,5 +120,222 @@
     "where": [
       "All | new:"
     ]
+  },
+  {
+    "en": "Feel",
+    "zh": "手感",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Bounce speed (Hz)",
+    "zh": "弹动速度（Hz）",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "How fast it wobbles (before the Bounce speed setting).",
+    "zh": "晃动的快慢（未计入“弹动速度”设置）。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Damping",
+    "zh": "阻尼",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "0 = wobbles forever, 1 = no wobble at all.",
+    "zh": "0 = 一直晃动，1 = 完全不晃。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Grab",
+    "zh": "抓握",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Pull limit (%)",
+    "zh": "拉扯上限（%）",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "This part's share of the Pull limit setting.",
+    "zh": "该部位占“拉扯上限”设置的比例。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Max slide (cm)",
+    "zh": "最大位移（cm）",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "How far the bone itself can be moved.",
+    "zh": "骨骼本身最多能移动多远。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Max angle (deg)",
+    "zh": "最大角度（°）",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "How far it can tilt / twist / bend.",
+    "zh": "最多能倾斜 / 扭转 / 弯曲多少。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Slide share",
+    "zh": "位移比例",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "How much of a drag moves it.",
+    "zh": "拖动时有多少转化为移动。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Tilt share",
+    "zh": "倾斜比例",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "How much of a drag tilts / twists / bends it.",
+    "zh": "拖动时有多少转化为倾斜 / 扭转 / 弯曲。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Squeeze (%)",
+    "zh": "挤压（%）",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "How much it squashes while held.",
+    "zh": "被抓住时压扁的程度。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Slap",
+    "zh": "拍打",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Push (m/s)",
+    "zh": "推力（m/s）",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "How hard a slap pushes it.",
+    "zh": "拍打时推动的力度。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Swing (deg)",
+    "zh": "摆动（°）",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "How much a slap swings / twists it.",
+    "zh": "拍打时摆动 / 扭转的幅度。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Bulge (%)",
+    "zh": "隆起（%）",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "How much a slap squashes it (it springs back out).",
+    "zh": "拍打时压扁的程度（随后会弹回）。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Hand grab",
+    "zh": "手部抓握",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Finger direction (deg)",
+    "zh": "手指方向（°）",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Where the fingers point when a hand grabs this part: 0 = up the body, 90 = toward the middle, 180 = down.",
+    "zh": "手抓住该部位时手指的朝向：0 = 沿身体向上，90 = 朝向中间，180 = 向下。",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Circle",
+    "zh": "圆圈",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "Circle size (m)",
+    "zh": "圆圈大小（m）",
+    "where": [
+      "All | new:"
+    ]
+  },
+  {
+    "en": "The circle's radius on a normal-sized character.",
+    "zh": "圆圈在标准体型角色上的半径。",
+    "where": [
+      "All | new:"
+    ]
   }
 ]

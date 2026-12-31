@@ -3,31 +3,45 @@
     "en": "(let be: kissing)",
     "zh": null,
     "where": [
-      "ApplyOral | set:run.Note"
+      "Apply | set:run.Note"
     ]
   },
   {
     "en": "(let be: the mouth's on another this frame)",
     "zh": null,
     "where": [
-      "ApplyOral | set:run.Note"
+      "Apply | set:run.Note"
     ]
   },
   {
     "en": "(let be)",
     "zh": null,
     "where": [
-      "ApplyOral | set:run.Note"
+      "Apply | set:run.Note"
     ]
   },
   {
     "en": "the lean failed: {0}",
     "zh": null,
     "holes": [
-      "kissLeanMiss"
+      "leaning.Miss"
     ],
     "where": [
-      "ApplyOral | call:OralBobLog"
+      "PoseOral | call:OralBobLog"
+    ]
+  },
+  {
+    "en": "(let be: a paired animation has them)",
+    "zh": null,
+    "where": [
+      "PosePlaced | set:run.Note"
+    ]
+  },
+  {
+    "en": "oral: bob goal",
+    "zh": null,
+    "where": [
+      "OralBobGoal | call:perf.Time"
     ]
   },
   {
@@ -80,7 +94,7 @@
     ]
   },
   {
-    "en": "knelt to it no longer (crouched, sat, or they're lying down)",
+    "en": "knelt to it no longer (crouched, sat, placed by an animation, or they're lying down)",
     "zh": null,
     "where": [
       "OralBobGoal | set:oralBobMiss"
@@ -91,7 +105,7 @@
     "zh": null,
     "holes": [
       "off * 100f:0",
-      "OralBobKneelReach * themScale.Y * 100f:0"
+      "KneelReach * themScale.Y * 100f:0"
     ],
     "where": [
       "OralBobGoal | set:oralBobMiss"
@@ -127,6 +141,13 @@
     "zh": null,
     "where": [
       "OralBobGoal | set:oralBobMiss"
+    ]
+  },
+  {
+    "en": "oral: lick goal",
+    "zh": null,
+    "where": [
+      "OralLickGoal | call:perf.Time"
     ]
   }
 ]

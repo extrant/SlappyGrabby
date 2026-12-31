@@ -8,8 +8,10 @@ using Microsoft.CodeAnalysis.CSharp;
 using Microsoft.CodeAnalysis.CSharp.Syntax;
 
 // 国服汉化工具。
-//   extract <源码> <译文表>          把界面文本更新进译文表：已有译文保留，新文本 zh 为空，上游删掉的去掉
-//   apply   <源码> <译文表> <输出>    写出套好译文的源码；译文有错就报错退出
+//   extract <源码> <译文表>          把界面文本更新进译文表：已有译文保留，换了文件的沿用旧译，新文本 zh 为空，上游删掉的移进 旧译.tsv
+//   take    <源码> <译文表> <表>      把 待翻译.tsv 里填好的译文收进译文表
+//   pending <源码> <译文表> <表>      重写 待翻译.tsv：还没翻的原文，一行一条
+//   apply   <源码> <译文表> <输出> [lenient]  写出套好译文的源码；译文有错就报错退出（lenient：有错的那几处保留英文，照常继续）
 //   stats   <源码> <译文表>          还有多少没翻
 //   skipped <源码>                    没收进译文表的文本（查漏用）
 Console.OutputEncoding = Encoding.UTF8;
@@ -23,15 +25,28 @@ var patches = File.Exists(patchFile) ? JsonSerializer.Deserialize<List<Patch>>(F
 // 平时当标识跳过的小写单词里，真会显示给玩家的：文件<Tab>成员<Tab>文本
 var extraFile = args.Length > 2 ? Path.Combine(Path.GetFullPath(args[2]), "..", "补收.tsv") : "";
 if(File.Exists(extraFile)) foreach(var l in File.ReadLines(extraFile).Where(l => l.Contains('\t'))) Rules.Extra.Add(l);
+// 同一组的补丁要么全打，要么全不打：上游改了其中一处，整组跳过
+string? Patched(string code, Patch p) {
+    var eol = code.Contains("\r\n") ? "\r\n" : "\n";
+    var find = p.Find.ReplaceLineEndings(eol);
+    var at = code.IndexOf(find, StringComparison.Ordinal);
+    if(at < 0 || !p.All && code.IndexOf(find, at + 1, StringComparison.Ordinal) >= 0) return null;
+    return p.All ? code.Replace(find, p.Replace.ReplaceLineEndings(eol)) : code[..at] + p.Replace.ReplaceLineEndings(eol) + code[(at + find.Length)..];
+}
+var skippedPatches = new List<Patch>();
+foreach(var group in patches.GroupBy(p => p.Group)) {
+    var code = new Dictionary<string, string>();
+    foreach(var p in group) {
+        var path = Path.Combine(source, p.File);
+        if(!code.TryGetValue(p.File, out var text)) text = File.Exists(path) ? File.ReadAllText(path) : "";
+        if(Patched(text, p) is not { } next) { skippedPatches.Add(p); break; }
+        code[p.File] = next;
+    }
+}
+patches.RemoveAll(p => skippedPatches.Any(s => s.Group == p.Group));
 SyntaxTree Parse(string f) {
     var code = File.ReadAllText(f);
-    foreach(var p in patches.Where(p => p.File == Path.GetFileName(f))) {
-        var eol = code.Contains("\r\n") ? "\r\n" : "\n";
-        var find = p.Find.ReplaceLineEndings(eol);
-        var at = code.IndexOf(find, StringComparison.Ordinal);
-        if(at < 0 || code.IndexOf(find, at + 1, StringComparison.Ordinal) >= 0) throw new InvalidDataException($"补丁对不上 {p.File}（{p.Why}）：{p.Find}");
-        code = code[..at] + p.Replace.ReplaceLineEndings(eol) + code[(at + find.Length)..];
-    }
+    foreach(var p in patches.Where(p => p.File == Path.GetFileName(f))) code = Patched(code, p) ?? throw new InvalidDataException($"补丁互相冲突 {p.File}（{p.Why}）：{p.Find}");
     return CSharpSyntaxTree.ParseText(code, new CSharpParseOptions(LanguageVersion.Preview), f);
 }
 
@@ -53,7 +68,19 @@ List<Entry> Load(string f) => File.Exists(TableOf(f)) ? JsonSerializer.Deseriali
 switch(args[0]) {
     case "extract": {
         Directory.CreateDirectory(tables);
-        int fresh = 0, gone = 0, total = 0;
+        int fresh = 0, gone = 0, total = 0, moved = 0;
+        // 上游常把代码挪到别的文件：同一句原文在别处只有一种译法，就直接沿用
+        var archive = Path.Combine(tables, "..", "旧译.tsv");
+        var known = new Dictionary<string, HashSet<string?>>();
+        void Know(string en, string? zh) { if(zh == "") return; if(!known.TryGetValue(en, out var all)) known[en] = all = new(); all.Add(zh); }
+        var before = Directory.GetFiles(tables, "*.json").OrderBy(x => x, StringComparer.Ordinal).SelectMany(x => JsonSerializer.Deserialize<List<Entry>>(File.ReadAllText(x), json)!).ToList();
+        foreach(var e in before) Know(e.En, e.Zh);
+        // 单个词最容易一词多义：至少两个文件里都是同一种译法才沿用，否则留给人看
+        var seen = before.Where(e => e.Zh != "").GroupBy(e => e.En).ToDictionary(g => g.Key, g => g.Count());
+        var kept = File.Exists(archive) ? File.ReadLines(archive).Where(l => l.Contains('\t')).Select(l => l.Split('\t')).ToDictionary(p => Line.In(p[0]), p => Line.In(p[1])) : new();
+        foreach(var (en, zh) in kept) if(!known.ContainsKey(en)) Know(en, zh);
+        foreach(var lost in Directory.GetFiles(tables, "*.json").Where(t => !files.Any(f => TableOf(f) == t))) File.Delete(lost);
+        var used = new HashSet<string>();
         foreach(var f in files) {
             var old = Load(f).ToDictionary(e => e.En);
             var now = new Dictionary<string, Entry>();
@@ -61,7 +88,8 @@ switch(args[0]) {
                 if(Rules.Why(u) != null) continue;
                 if(!now.TryGetValue(u.Text, out var e)) {
                     now[u.Text] = e = old.TryGetValue(u.Text, out var was) ? was : new Entry { En = u.Text, Zh = "" };
-                    if(was == null) fresh++;
+                    if(e.Zh == "" && known.TryGetValue(u.Text, out var other) && other.Count == 1 && (seen.GetValueOrDefault(u.Text) > 1 || u.Text.Split("##")[0].Trim().Contains(' '))) { e.Zh = other.First(); if(was == null) moved++; }
+                    else if(was == null) fresh++;
                     e.Where = new(); e.Holes = u.Holes.Count == 0 ? null : u.Holes.Select(h => Regex.Replace(h.Expr.ToString(), @"\s+", " ") + h.Suffix).ToList();
                 }
                 var where = $"{u.Member} | {u.Use}";
@@ -69,10 +97,13 @@ switch(args[0]) {
             }
             gone += old.Keys.Count(k => !now.ContainsKey(k));
             total += now.Count;
+            used.UnionWith(now.Keys);
             if(now.Count == 0) { File.Delete(TableOf(f)); continue; }
             File.WriteAllText(TableOf(f), JsonSerializer.Serialize(now.Values.ToList(), json).ReplaceLineEndings("\n") + "\n");
         }
-        Console.WriteLine($"共 {total} 条，新增 {fresh}，移除 {gone}");
+        foreach(var e in before) if(e.Zh is { Length: > 0 } && !used.Contains(e.En)) kept.TryAdd(e.En, e.Zh);
+        File.WriteAllText(archive, string.Concat(kept.Where(k => !used.Contains(k.Key)).OrderBy(k => k.Key, StringComparer.Ordinal).Select(k => $"{Line.Out(k.Key)}\t{Line.Out(k.Value)}\n")));
+        Console.WriteLine($"共 {total} 条，新增 {fresh}，沿用旧译 {moved}，移除 {gone}");
         return 0;
     }
     case "stats": {
@@ -133,23 +164,73 @@ switch(args[0]) {
         Console.WriteLine($"收下 {taken}，退回 {bad}");
         return bad == 0 ? 0 : 1;
     }
+    case "take": {
+        if(!File.Exists(args[3])) return 0;
+        int taken = 0, bad = 0;
+        var filled = File.ReadLines(args[3]).Select(l => l.TrimStart('\uFEFF').Split('\t')).Where(p => p.Length > 1 && !p[0].StartsWith("# ") && p[1].Trim().Length > 0)
+            .GroupBy(p => Line.In(p[0])).ToDictionary(g => g.Key, g => Line.In(g.Last()[1].Trim(' ')));
+        if(filled.Count == 0) { Console.WriteLine("没有填好的译文"); return 0; }
+        var refused = new HashSet<string>();
+        foreach(var f in files) {
+            var t = Load(f);
+            var todo = t.Where(e => e.Zh == "" && filled.ContainsKey(e.En)).ToList();
+            if(todo.Count == 0) continue;
+            var units = Units.In(Parse(f).GetRoot()).Where(u => Rules.Why(u) == null).GroupBy(u => u.Text).ToDictionary(g => g.Key, g => g.First());
+            foreach(var e in todo) {
+                var zh = filled[e.En];
+                if(zh == "=") { e.Zh = null; taken++; continue; }
+                var id = Regex.Match(e.En, @"#{2,3}.*$", RegexOptions.Singleline).Value;
+                if(id.Length > 0 && !zh.Contains("##")) zh += id;   // 控件 ID 忘了抄：补上
+                var wrong = units.TryGetValue(e.En, out var u) ? Check.Of(u, zh).Where(x => x.Bad).Select(x => x.What).ToList() : new() { "源码里没有这条，先 extract" };
+                if(wrong.Count > 0) { if(refused.Add(e.En)) Console.WriteLine($"退回：{string.Join("；", wrong)}\n    原：{Line.Out(e.En)}\n    译：{Line.Out(zh)}"); bad++; continue; }
+                e.Zh = zh; taken++;
+            }
+            File.WriteAllText(TableOf(f), JsonSerializer.Serialize(t, json).ReplaceLineEndings("\n") + "\n");
+        }
+        Console.WriteLine($"收下 {taken}，退回 {bad}");
+        return 0;
+    }
+    case "pending": {
+        var left = files.SelectMany(f => Load(f).Where(e => e.Zh == "").Select(e => (E: e, File: Path.GetFileNameWithoutExtension(f)))).GroupBy(x => x.E.En).ToList();
+        var said = new Dictionary<string, string>();   // 填过但被退回的：留着，好改
+        if(File.Exists(args[3])) foreach(var p in File.ReadLines(args[3]).Select(l => l.TrimStart('\uFEFF').Split('\t')).Where(p => p.Length > 1 && !p[0].StartsWith("# ") && p[1].Trim().Length > 0)) said[Line.In(p[0])] = p[1];
+        var text = new StringBuilder("# 原文\t译文（填这一列；写 = 表示保留英文）\t出现在\t占位符\n");
+        foreach(var g in left) text.Append($"{Line.Out(g.Key)}\t{said.GetValueOrDefault(g.Key, "")}\t{string.Join("、", g.Select(x => $"{x.File}（{x.E.Where![0]}）").Take(3))}\t{string.Join(" ¦ ", (g.First().E.Holes ?? new()).Select((h, i) => $"{{{i}}}={Line.Out(h)}"))}\n");
+        File.WriteAllText(args[3], text.ToString());
+        Console.WriteLine($"待翻译 {left.Count} 条");
+        return 0;
+    }
     case "apply": {
         var output = Path.GetFullPath(args[3]);
+        var lenient = args.Length > 4 && args[4] == "lenient";
+        var report = new List<string>();
+        void Tell(string line) { Console.WriteLine(line); report.Add(line); }
         Directory.CreateDirectory(output);
         int errors = 0, warnings = 0, replaced = 0;
+        foreach(var p in skippedPatches) {
+            if(p.Must || !lenient) errors++;
+            Tell($"{(p.Must || !lenient ? "错误" : "跳过")} 补丁“{p.Group}”对不上 {p.File}（{p.Why}）：{Line.Out(p.Find.Trim())}");
+        }
         // 代码拿来比较的文字（state == "Connected"）：译了一边，另一边也得跟着换。每一条都要在 比较文本.json 里有交代
         var comparedFile = Path.Combine(tables, "..", "比较文本.json");
         var compared = File.Exists(comparedFile) ? JsonSerializer.Deserialize<List<Compared>>(File.ReadAllText(comparedFile), json)! : new();
         var shownIn = files.SelectMany(f => Load(f).Where(e => e.Zh is { Length: > 0 }).Select(e => (e.En, File: Path.GetFileNameWithoutExtension(f), e.Zh))).ToLookup(x => x.En);
+        // 声明过期（显示它的文件改了译文，或已经不显示它）的不算数
+        foreach(var c in compared.Where(c => c.Zh != null && c.From!.Count > 0).ToList()) {
+            var shown = shownIn[c.En].Where(x => c.From!.Contains(x.File)).ToList();
+            if(shown.Count > 0 && shown.All(x => x.Zh == c.Zh)) continue;
+            if(shown.Count > 0) { if(!lenient) errors++; Tell($"{(lenient ? "跳过" : "错误")} {string.Join("、", shown.Select(x => x.File))} 里“{c.En}”的译文和 比较文本.json 不一致"); }
+            compared.Remove(c);
+        }
+        var english = new HashSet<string>();   // 拿来比较又没有交代的：整句保留英文，比较才不会失效
         foreach(var f in files) {
             var name = Path.GetFileNameWithoutExtension(f);
             foreach(var u in Units.In(Parse(f).GetRoot()).Where(Rules.Compares)) {
                 if(!shownIn.Contains(u.Text) || compared.Any(c => c.En == u.Text && (c.Zh == null || c.Files!.Contains(name)))) continue;
-                errors++; Console.WriteLine($"错误 {name}.cs:{u.Line} 拿来比较的文字译过（{string.Join("、", shownIn[u.Text].Select(x => $"{x.File}={x.Zh}").Distinct().Take(6))}），比较文本.json 里没有交代: {u.Text}");
+                if(lenient) english.Add(u.Text); else errors++;
+                Tell($"{(lenient ? "保留英文" : "错误")} {name}.cs:{u.Line} 拿来比较的文字译过（{string.Join("、", shownIn[u.Text].Select(x => $"{x.File}={x.Zh}").Distinct().Take(6))}），比较文本.json 里没有交代: {u.Text}");
             }
         }
-        foreach(var c in compared.Where(c => c.Zh != null)) foreach(var from in c.From!)
-            if(!shownIn[c.En].Any(x => x.File == from && x.Zh == c.Zh)) { errors++; Console.WriteLine($"错误 {from} 里“{c.En}”的译文和 比较文本.json 不一致"); }
         foreach(var f in files) {
             var tree = Parse(f);
             var root = tree.GetRoot();
@@ -157,6 +238,7 @@ switch(args[0]) {
             var seen = new HashSet<string>();
             var swaps = new Dictionary<SyntaxNode, (Unit U, string Zh)>();
             foreach(var u in Units.In(root)) {
+                if(english.Contains(u.Text)) continue;
                 if(Rules.Compares(u) && compared.FirstOrDefault(c => c.En == u.Text && c.Zh != null && c.Files!.Contains(Path.GetFileNameWithoutExtension(f))) is { } same) { swaps[u.Node] = (u, same.Zh!); continue; }
                 if(Rules.Why(u) != null || !table.TryGetValue(u.Text, out var e)) continue;
                 seen.Add(u.Text);
@@ -165,10 +247,12 @@ switch(args[0]) {
                 // 控件的文字就是它的 ID：译文后面补上原文作 ID，两个控件译成同一个词也不会冲突
                 var plain = zh;
                 if(u.Label && !zh.Contains("##")) zh += "##" + u.Text;
+                var wrong = false;
                 foreach(var problem in Check.Of(u, plain)) {
-                    if(problem.Bad) errors++; else warnings++;
-                    Console.WriteLine($"{(problem.Bad ? "错误" : "警告")} {Path.GetFileName(f)}:{u.Line} {problem.What}: {zh}");
+                    if(problem.Bad && lenient) wrong = true; else if(problem.Bad) errors++; else warnings++;
+                    Tell($"{(problem.Bad ? lenient ? "保留英文" : "错误" : "警告")} {Path.GetFileName(f)}:{u.Line} {problem.What}: {zh}");
                 }
+                if(wrong) continue;
                 swaps[u.Node] = (u, zh);
             }
             // 从里到外替换：占位符里的表达式自己也可能有译文
@@ -183,6 +267,8 @@ switch(args[0]) {
         }
         var names = files.Select(Path.GetFileName).ToHashSet();
         foreach(var stale in Directory.GetFiles(output, "*.cs")) if(!names.Contains(Path.GetFileName(stale))) File.Delete(stale);
+        File.WriteAllLines(Path.Combine(output, "报告.txt"), report);
+        File.WriteAllLines(Path.Combine(output, "跳过的补丁.txt"), skippedPatches.Select(p => p.Group).Distinct());
         Console.WriteLine($"替换 {replaced} 处，警告 {warnings}，错误 {errors}");
         return errors == 0 ? 0 : 1;
     }
@@ -207,7 +293,11 @@ sealed class Compared {
     [JsonPropertyName("why")] public string? Why { get; set; }
 }
 
+/// <summary>Group：同组的一起打或一起跳过。All：出现几处都换。Must：打不上就不能发版。</summary>
 sealed class Patch {
+    [JsonPropertyName("group")] public string Group { get; set; } = "";
+    [JsonPropertyName("all")] public bool All { get; set; }
+    [JsonPropertyName("must")] public bool Must { get; set; }
     [JsonPropertyName("file")] public string File { get; set; } = "";
     [JsonPropertyName("why")] public string Why { get; set; } = "";
     [JsonPropertyName("find")] public string Find { get; set; } = "";
@@ -223,12 +313,16 @@ static class Rules {
     // 普通单词（shown / nobody / nearby …）只有真拿去显示时才收
     static readonly Regex Shows = new(@"^hole$|^call:(ImGui\.(Text|Button|SmallButton|Checkbox|RadioButton|Slider|Drag|Combo|BeginCombo|BeginTabItem|Selectable|MenuItem|TableSetupColumn|CollapsingHeader|TreeNode|SetTooltip|ColorEdit|InputText)|Chat\.Print|.*\bSay$|PluginTip\.|.*(Tip|Label|Heading|Button|Toggle)$)|^set:(say|said|why|label|text|title|tip|note|state|status|name)", RegexOptions.Compiled | RegexOptions.IgnoreCase);
     /// <summary>作者专用的窗口和命令：要作者的密钥（IsDev）才打得开，不翻。</summary>
+    static readonly HashSet<string> DevFiles = new() { "BodyView", "ClimaxCapture", "DevWindow", "DpsDev", "DpsRecording", "DripTest", "EmoteRecord", "ExpressionCapture", "FaceCapture", "FaceRecord", "FluidTest", "HandDemo", "LeashDev", "PerfRecord", "PerfScene", "PhoneDev", "PoseRecord", "RpPropTest", "SignsDev", "TestCloneDev", "TimelineRec", "TuningWindow" };
+    /// <summary>步骤名、状态名：只写进日志。</summary>
+    static readonly HashSet<string> LogFiles = new() { "Frame", "FrameSteps", "Frames", "Unload", "StateTable", "Presence", "Doings", "Warm", "WarmList", "SupportLog", "SupportSettings" };
     static readonly HashSet<string> DevClasses = new() { "DevWindow", "TuningWindow", "TimelineWindow", "HandDemoWindow", "FaceCaptureWindow" };
     static readonly HashSet<string> DevMembers = new() { "FloorProbe", "ToggleFreezeTest", "SayCumActors", "EmoteRecordCommand", "CaptureCommand", "SkeletonFinderCommand", "FaceRecordCommand", "RpCountCommand", "RpPropTest", "DrawLeadDebug" };
 
     /// <summary>不收进译文表的理由；null = 收。</summary>
     public static string? Why(Unit u) {
-        if(u.Use != "compare" && Extra.Contains($"{Path.GetFileNameWithoutExtension(u.Node.SyntaxTree.FilePath)}\t{u.Member}\t{Line.Out(u.Text)}")) return null;
+        var where = Path.GetFileNameWithoutExtension(u.Node.SyntaxTree.FilePath);
+        if(!Compares(u) && (Extra.Contains($"{where}\t{u.Member}\t{Line.Out(u.Text)}") || Extra.Contains($"{where}\t*\t{Line.Out(u.Text)}") || Extra.Contains($"*\t*\t{Line.Out(u.Text)}"))) return null;
         var shown = Regex.Replace(u.Text, @"#{2,3}.*$", "", RegexOptions.Singleline);
         shown = Regex.Replace(shown, @"%[-+0-9.]*[dfsu]", " ");
         var spaced = Regex.IsMatch(shown, @"[A-Za-z]\W*[ \n]+\W*([A-Za-z]|\{\d)|\}\W*[ \n]+\W*[A-Za-z]");
@@ -242,10 +336,15 @@ static class Rules {
         if(u.Use == "throw" || u.Use.StartsWith("new:") && u.Use.EndsWith("Exception")) return "异常";
         if(InLog(u.Node)) return "日志";
         if(u.Use is "call:Time" || u.Member is "PerfStepOf" or "IpcTry" or "UpdateFloorProbe" or "ArmExamplesSolved" || u.Class == "ToyLink" && u.Use == "call:log") return "日志";
+        var file = Path.GetFileNameWithoutExtension(u.Node.SyntaxTree.FilePath);
+        if(LogFiles.Contains(file)) return "日志";
+        if(DevFiles.Contains(file)) return "作者专用";
         if(DevClasses.Contains(u.Class) || DevMembers.Contains(u.Member)) return "作者专用";
         if(Technical.IsMatch(shown)) return "技术标识";
         if(!spaced && Identifier.IsMatch(shown)) return "技术标识";
         if(spaced && Regex.IsMatch(shown, @"^[a-z]+ [0-9.]+(, [a-z]+ [0-9.]+)*$")) return "技术标识";
+        // “18+ fluids”“2 against 2”：数字开头的短语是给人看的
+        if(Regex.IsMatch(shown, @"^[\d½]+\+? [a-z]{2,}") && !Regex.IsMatch(shown, @"^\d+ (cm|deg|min)$")) return null;
         if(!spaced && !Regex.IsMatch(shown, "[A-Z]") && !Shows.IsMatch(u.Use)) return "小写标识";
         return null;
     }

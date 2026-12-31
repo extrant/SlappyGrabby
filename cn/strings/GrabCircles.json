@@ -1,0 +1,12 @@
+[
+  {
+    "en": "circle {0}",
+    "zh": null,
+    "holes": [
+      "zone.Name"
+    ],
+    "where": [
+      "SayLooseCircles | call:looseChains.FirstLog"
+    ]
+  }
+]

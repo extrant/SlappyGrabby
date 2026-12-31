@@ -1,0 +1,26 @@
+[
+  {
+    "en": "no hair the game swings",
+    "zh": null,
+    "where": [
+      "HairNote | hole"
+    ]
+  },
+  {
+    "en": "{0} strand bones",
+    "zh": null,
+    "holes": [
+      "hair.Bones.Length"
+    ],
+    "where": [
+      "HairNote | hole"
+    ]
+  },
+  {
+    "en": "hair's physics read",
+    "zh": null,
+    "where": [
+      "HairFiles | call:Background.Run"
+    ]
+  }
+]

@@ -3,7 +3,7 @@
     "en": "{0}'s clip: {1} cm out  (Ctrl + wheel)",
     "zh": "{0} 的扣环：向外 {1} cm  （Ctrl + 滚轮）",
     "holes": [
-      "NameOf(line.Actor)",
+      "pairs.NameOf(line.Actor)",
       "line.SpotOut * 100:0"
     ],
     "where": [

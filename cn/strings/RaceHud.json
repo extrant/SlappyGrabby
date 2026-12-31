@@ -1,0 +1,453 @@
+[
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Orange",
+    "zh": "橙色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Yellow",
+    "zh": "黄色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Lime",
+    "zh": "青柠",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Green",
+    "zh": "绿色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Teal",
+    "zh": "蓝绿色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Sky blue",
+    "zh": "天蓝",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Violet",
+    "zh": "紫罗兰",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "White",
+    "zh": "白色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Brown",
+    "zh": "棕色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Mint",
+    "zh": "薄荷绿",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Peach",
+    "zh": "蜜桃",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Silver",
+    "zh": "银色",
+    "where": [
+      "RaceColours | set:RaceColours"
+    ]
+  },
+  {
+    "en": "Turbo",
+    "zh": "涡轮加速",
+    "where": [
+      "RaceThings | set:RaceThings"
+    ]
+  },
+  {
+    "en": "Banana",
+    "zh": "香蕉",
+    "where": [
+      "RaceThings | set:RaceThings"
+    ]
+  },
+  {
+    "en": "Rocket",
+    "zh": "火箭",
+    "where": [
+      "RaceThings | set:RaceThings"
+    ]
+  },
+  {
+    "en": "Shield",
+    "zh": "护盾",
+    "where": [
+      "RaceThings | set:RaceThings"
+    ]
+  },
+  {
+    "en": "Cake",
+    "zh": "蛋糕",
+    "where": [
+      "RaceThings | set:RaceThings"
+    ]
+  },
+  {
+    "en": "Off you go, all on fire",
+    "zh": "浑身冒火，猛冲出去",
+    "where": [
+      "RaceThings | set:RaceThingDoes"
+    ]
+  },
+  {
+    "en": "Lies behind you, whoever drives over it spins",
+    "zh": "留在身后，谁碾上去谁打转",
+    "where": [
+      "RaceThings | set:RaceThingDoes"
+    ]
+  },
+  {
+    "en": "Flies down the road at whoever's ahead",
+    "zh": "沿赛道飞向前面的对手",
+    "where": [
+      "RaceThings | set:RaceThingDoes"
+    ]
+  },
+  {
+    "en": "Whatever hits you next, hits that",
+    "zh": "替你挡下下一次攻击",
+    "where": [
+      "RaceThings | set:RaceThingDoes"
+    ]
+  },
+  {
+    "en": "You're big for five seconds. Drive into them",
+    "zh": "变大五秒，朝对手撞过去",
+    "where": [
+      "RaceThings | set:RaceThingDoes"
+    ]
+  },
+  {
+    "en": "Getting in",
+    "zh": "正在上车",
+    "where": [
+      "DrawRaces | call:RaceText_"
+    ]
+  },
+  {
+    "en": "You",
+    "zh": "你",
+    "where": [
+      "RaceNamed | return"
+    ]
+  },
+  {
+    "en": "Somebody",
+    "zh": "某人",
+    "where": [
+      "RaceNamed | return"
+    ]
+  },
+  {
+    "en": "not in",
+    "zh": "未完赛",
+    "where": [
+      "RaceTime | return"
+    ]
+  },
+  {
+    "en": "Racing · {0}",
+    "zh": "比赛中 · {0} 人",
+    "holes": [
+      "people"
+    ],
+    "where": [
+      "RaceLabel | set:label"
+    ]
+  },
+  {
+    "en": "Join race",
+    "zh": "加入比赛",
+    "where": [
+      "RaceLabel | set:label"
+    ]
+  },
+  {
+    "en": "Join race · Starts in {0}s",
+    "zh": "加入比赛 · {0} 秒后开始",
+    "holes": [
+      "Math.Ceiling(left):0"
+    ],
+    "where": [
+      "RaceLabel | set:label"
+    ]
+  },
+  {
+    "en": "Join race · {0} waiting",
+    "zh": "加入比赛 · {0} 人等待中",
+    "holes": [
+      "people"
+    ],
+    "where": [
+      "RaceLabel | set:label"
+    ]
+  },
+  {
+    "en": "Leader  {0} · Lap {1}/{2}",
+    "zh": "领先  {0} · 第 {1}/{2} 圈",
+    "holes": [
+      "RaceNamed(live, order[0])",
+      "Math.Clamp(live.World.Karts[order[0]].Lap + 1, 1, g.Laps)",
+      "g.Laps"
+    ],
+    "where": [
+      "RaceLabel | call:GamePanels.Hint"
+    ]
+  },
+  {
+    "en": "Move closer to join",
+    "zh": "走近些才能加入",
+    "where": [
+      "RaceLabel | call:GamePanels.Hint"
+    ]
+  },
+  {
+    "en": "Race controls",
+    "zh": "赛车操作",
+    "where": [
+      "RaceDuring | call:GamePanels.Controls"
+    ]
+  },
+  {
+    "en": "Accelerate",
+    "zh": "加速",
+    "where": [
+      "RaceDuring | tuple"
+    ]
+  },
+  {
+    "en": "S",
+    "zh": null,
+    "where": [
+      "RaceDuring | tuple"
+    ]
+  },
+  {
+    "en": "Brake / reverse",
+    "zh": "刹车 / 倒车",
+    "where": [
+      "RaceDuring | tuple"
+    ]
+  },
+  {
+    "en": "Steer",
+    "zh": "转向",
+    "where": [
+      "RaceDuring | tuple"
+    ]
+  },
+  {
+    "en": "Space",
+    "zh": "空格",
+    "where": [
+      "RaceDuring | tuple"
+    ]
+  },
+  {
+    "en": "Drift / jump trick",
+    "zh": "漂移 / 腾空特技",
+    "where": [
+      "RaceDuring | tuple"
+    ]
+  },
+  {
+    "en": "Shift",
+    "zh": null,
+    "where": [
+      "RaceDuring | tuple"
+    ]
+  },
+  {
+    "en": "Nitro",
+    "zh": "氮气加速",
+    "where": [
+      "RaceDuring | tuple"
+    ]
+  },
+  {
+    "en": "Use items",
+    "zh": "使用道具",
+    "where": [
+      "RaceDuring | tuple"
+    ]
+  },
+  {
+    "en": "Get out",
+    "zh": "离开",
+    "where": [
+      "RaceDuring | call:RacePill"
+    ]
+  },
+  {
+    "en": "E",
+    "zh": null,
+    "where": [
+      "RaceDuring | call:RaceSlot"
+    ]
+  },
+  {
+    "en": "GET READY",
+    "zh": "预备",
+    "where": [
+      "RaceDuring | call:RaceTimes"
+    ]
+  },
+  {
+    "en": "GAS!",
+    "zh": "踩油门！",
+    "where": [
+      "RaceDuring | call:RaceTimes"
+    ]
+  },
+  {
+    "en": "SPACE",
+    "zh": "空格",
+    "where": [
+      "RaceDuring | call:RaceTimes"
+    ]
+  },
+  {
+    "en": "WRONG WAY!",
+    "zh": "方向反了！",
+    "where": [
+      "RaceDuring | call:RaceSigns.ToonText"
+    ]
+  },
+  {
+    "en": "Waiting for the others to come in",
+    "zh": "正在等待其他人完赛",
+    "where": [
+      "RaceDuring | call:RaceSigns.RaceSaid"
+    ]
+  },
+  {
+    "en": "Nothing's heard from whoever put it up",
+    "zh": "收不到赛道摆放者的消息",
+    "where": [
+      "RaceDuring | call:RaceSigns.RaceSaid"
+    ]
+  },
+  {
+    "en": "LEAVE RACE",
+    "zh": "退出比赛",
+    "where": [
+      "RaceLeaves | call:RaceBig",
+      "RaceBig | call:RaceSigns.ToonWide"
+    ]
+  },
+  {
+    "en": "Victory",
+    "zh": "胜利",
+    "where": [
+      "RaceOnPodium | set:title"
+    ]
+  },
+  {
+    "en": "{0} place",
+    "zh": "第 {0} 名",
+    "holes": [
+      "RaceSounds.RaceNth(place + 1)"
+    ],
+    "where": [
+      "RaceOnPodium | set:title"
+    ]
+  },
+  {
+    "en": "Race results",
+    "zh": "比赛结果",
+    "where": [
+      "RaceOnPodium | set:title"
+    ]
+  },
+  {
+    "en": "Winner   {0}",
+    "zh": "冠军   {0}",
+    "holes": [
+      "RaceNamed(live, won[0])"
+    ],
+    "where": [
+      "RaceOnPodium | set:detail"
+    ]
+  },
+  {
+    "en": "Next race in {0}",
+    "zh": "{0} 秒后开始下一场",
+    "holes": [
+      "Math.Ceiling(next):0"
+    ],
+    "where": [
+      "RaceOnPodium | call:RaceSigns.RaceSaid"
+    ]
+  },
+  {
+    "en": "RACE AGAIN",
+    "zh": "再来一场",
+    "where": [
+      "RaceOnPodium | call:RaceBig"
+    ]
+  }
+]

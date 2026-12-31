@@ -1,0 +1,324 @@
+[
+  {
+    "en": " and ",
+    "zh": "和",
+    "where": [
+      "DrawCardWaits | set:names"
+    ]
+  },
+  {
+    "en": "Waiting for {0} to come back",
+    "zh": "等待 {0} 回来",
+    "holes": [
+      "names"
+    ],
+    "where": [
+      "DrawCardWaits | set:says"
+    ]
+  },
+  {
+    "en": "Not everybody here's paired with each other, so nobody can take the table over",
+    "zh": "这里的人没有全部互相配对，所以没人能接管牌桌",
+    "where": [
+      "DrawCardWaits | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Skip {0}",
+    "zh": "跳过 {0}",
+    "holes": [
+      "Games.Cards.CardNamed(waits.Who)"
+    ],
+    "where": [
+      "DrawCardWaits | set:skip"
+    ]
+  },
+  {
+    "en": "{0} had the bank, and isn't back yet",
+    "zh": "{0} 是庄家，还没有回来",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "DrawCardWaits | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "{0} isn't back yet",
+    "zh": "{0} 还没有回来",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "DrawCardWaits | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "You play with {0}",
+    "zh": "你的坐庄资金：{0}",
+    "holes": [
+      "CardRules.Full(cardTakesBank)"
+    ],
+    "where": [
+      "DrawCardWaits | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Take the bank",
+    "zh": "接手坐庄",
+    "where": [
+      "DrawCardWaits | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "I'll be the bank",
+    "zh": "我来坐庄",
+    "where": [
+      "DrawCardWaits | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "You need at least {0} on you for that",
+    "zh": "身上至少要有 {0} 才行",
+    "holes": [
+      "CardRules.Short(least)"
+    ],
+    "where": [
+      "DrawCardWaits | call:CardHint"
+    ]
+  },
+  {
+    "en": "Back",
+    "zh": "返回",
+    "where": [
+      "DrawCardWaits | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Wait longer",
+    "zh": "再等等",
+    "where": [
+      "DrawCardWaits | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Go on without {0}",
+    "zh": "不等 {0}，继续",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "DrawCardWaits | set:go"
+    ]
+  },
+  {
+    "en": "It's their bank, so it all stands still",
+    "zh": "对方是庄家，牌局暂停",
+    "where": [
+      "CardStayWhat | return"
+    ]
+  },
+  {
+    "en": "Then it goes on without them. Their seat and chips stay theirs",
+    "zh": "超时后牌局继续，对方的座位和筹码会保留",
+    "where": [
+      "CardStayWhat | return"
+    ]
+  },
+  {
+    "en": "Everything of theirs stays where it is",
+    "zh": "对方的一切都原样保留",
+    "where": [
+      "CardStayWhat | return"
+    ]
+  },
+  {
+    "en": "Their seat, chips and cards stay theirs",
+    "zh": "对方的座位、筹码和手牌会保留",
+    "where": [
+      "CardStayWhat | return"
+    ]
+  },
+  {
+    "en": "{0} of {1} would wait",
+    "zh": "{1} 人中有 {0} 人愿意等",
+    "holes": [
+      "stays",
+      "here"
+    ],
+    "where": [
+      "CardStayVotes | return"
+    ]
+  },
+  {
+    "en": "{0} of {1} go on",
+    "zh": "{1} 人中有 {0} 人选择继续",
+    "holes": [
+      "goes",
+      "here"
+    ],
+    "where": [
+      "CardStayVotes | return"
+    ]
+  },
+  {
+    "en": "goes on in {0} s",
+    "zh": "{0} 秒后继续",
+    "holes": [
+      "Math.Max(0, (int)Math.Ceiling(w.Till - now))"
+    ],
+    "where": [
+      "CardStayVotes | return"
+    ]
+  },
+  {
+    "en": "One of you can be the bank from here. What it came to so far gets written down, and you play on with what's in front of you.",
+    "zh": "你们中的一人可以从现在起接手坐庄。目前为止的输赢会记下来，你们用面前的筹码继续玩。",
+    "where": [
+      "CardStayAsks | return"
+    ]
+  },
+  {
+    "en": "Going on, the table deals by itself until they're back.",
+    "zh": "选择继续的话，在对方回来之前由牌桌自动发牌。",
+    "where": [
+      "CardStayAsks | return"
+    ]
+  },
+  {
+    "en": "They're all in: this hand's played out with them in it, and what they win is theirs. The next ones are without them.",
+    "zh": "对方已全下：这一手会算上对方打完，赢到的归对方。之后的牌局不再算上对方。",
+    "where": [
+      "CardStayAsks | return"
+    ]
+  },
+  {
+    "en": "Going on folds this hand for them. Their seat and {0} stay theirs.",
+    "zh": "选择继续的话，对方这一手会弃牌。座位和 {0} 仍归对方。",
+    "holes": [
+      "has"
+    ],
+    "where": [
+      "CardStayAsks | return"
+    ]
+  },
+  {
+    "en": "Going on, they stand with what they have. Their seat and {0} stay theirs.",
+    "zh": "选择继续的话，对方会以现有的牌停牌。座位和 {0} 仍归对方。",
+    "holes": [
+      "has"
+    ],
+    "where": [
+      "CardStayAsks | return"
+    ]
+  },
+  {
+    "en": "Going on, the next ones are without them. Their seat and {0} stay theirs.",
+    "zh": "选择继续的话，之后的牌局不再算上对方。座位和 {0} 仍归对方。",
+    "holes": [
+      "has"
+    ],
+    "where": [
+      "CardStayAsks | return"
+    ]
+  },
+  {
+    "en": "On a break",
+    "zh": "暂离中",
+    "where": [
+      "CardRestPanel | set:says"
+    ]
+  },
+  {
+    "en": "{0} in chips",
+    "zh": "筹码 {0}",
+    "holes": [
+      "CardRules.Short(g.Seats[seat].Money)"
+    ],
+    "where": [
+      "CardRestPanel | set:chips"
+    ]
+  },
+  {
+    "en": "Sit back down",
+    "zh": "坐回座位",
+    "where": [
+      "CardRestPanel | set:back",
+      "CardBackPanel | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Come closer to sit",
+    "zh": "走近些才能坐下",
+    "where": [
+      "CardRestPanel | set:back"
+    ]
+  },
+  {
+    "en": "Settle up",
+    "zh": "结账",
+    "where": [
+      "CardRestPanel | call:GamePanels.Wide",
+      "CardRestPanel | call:Games.Cards.Buttons.CardPill",
+      "CardBackPanel | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "{0} has your bank now",
+    "zh": "现在由 {0} 替你坐庄",
+    "holes": [
+      "Games.Cards.CardNamed(g.Host)"
+    ],
+    "where": [
+      "CardBackPanel | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "You can have it back after this round.",
+    "zh": "这一轮结束后你可以拿回庄家。",
+    "where": [
+      "CardBackPanel | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Take it back",
+    "zh": "收回",
+    "where": [
+      "CardBackPanel | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Leave it with {0}",
+    "zh": "让 {0} 继续坐庄",
+    "holes": [
+      "Games.Cards.CardNamed(g.Host)"
+    ],
+    "where": [
+      "CardBackPanel | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Your seat's still yours",
+    "zh": "你的座位还留着",
+    "where": [
+      "CardBackPanel | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "{0} in front of you, just as you left it.",
+    "zh": "你面前有 {0}，和你离开时一样。",
+    "holes": [
+      "CardRules.Short(g.Seats[seat].Money)"
+    ],
+    "where": [
+      "CardBackPanel | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Come up to the table",
+    "zh": "走到牌桌旁",
+    "where": [
+      "CardBackPanel | call:CardButtons.CardText"
+    ]
+  }
+]

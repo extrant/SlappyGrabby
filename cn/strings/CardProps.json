@@ -1,0 +1,30 @@
+[
+  {
+    "en": "Table",
+    "zh": "桌子",
+    "where": [
+      "MenuOfYours | call:TableSizing.Menu"
+    ]
+  },
+  {
+    "en": "Shift + drag moves it, then click what's over it to open it.",
+    "zh": "Shift + 拖动可移动它，然后点击它上方的提示即可开桌。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Roulette",
+    "zh": "轮盘",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Up to five against whoever put it up. One nought.",
+    "zh": "最多五人与放置者对赌。单零轮盘。",
+    "where": [
+      "Words | tuple"
+    ]
+  }
+]

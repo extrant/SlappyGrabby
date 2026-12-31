@@ -1,0 +1,157 @@
+[
+  {
+    "en": "[Slappy & Grabby] Your character isn't loaded right now.",
+    "zh": "[Slappy & Grabby] 你的角色当前未加载。",
+    "where": [
+      "CumNow | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Already climaxing.",
+    "zh": "[Slappy & Grabby] 已经在高潮了。",
+    "where": [
+      "CumNow | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Can't do that right now.",
+    "zh": "[Slappy & Grabby] 现在无法这样做。",
+    "where": [
+      "Gape | call:Chat.Print",
+      "Belly | call:Chat.Print",
+      "ClimaxTest | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your {0} is left open as if just used - it closes over about a minute",
+    "zh": "[Slappy & Grabby] 你的{0}保持张开，就像刚用过一样，约一分钟后会合拢",
+    "holes": [
+      "(hole == 0 ? \"pussy\" : \"anus\")"
+    ],
+    "where": [
+      "Gape | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "pussy",
+    "zh": "小穴",
+    "where": [
+      "Gape | hole",
+      "FloodNow | hole"
+    ]
+  },
+  {
+    "en": "anus",
+    "zh": "后穴",
+    "where": [
+      "Gape | hole",
+      "FloodNow | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] \"Belly fills up\" is off (DPS window, Anus)",
+    "zh": "[Slappy & Grabby] “腹部充盈”已关闭（DPS 窗口，后穴）",
+    "where": [
+      "Belly | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your belly's full - /slappy test pushout (or the heart's Push out) lets it out",
+    "zh": "[Slappy & Grabby] 你的腹部已充满，使用 /slappy test pushout（或爱心菜单的“排出”）可以排出",
+    "where": [
+      "Belly | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] can't push out now - is your anus set up (Configure Holes)?",
+    "zh": "[Slappy & Grabby] 现在无法排出，你的后穴设置好了吗（“穴设置”）？",
+    "where": [
+      "PushOut | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Cleaned up your character. Use /slappy clean to clear everything nearby.",
+    "zh": "[Slappy & Grabby] 已清理你的角色。使用 /slappy clean 可清理周围的一切。",
+    "where": [
+      "Clean | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] All cleaned up.",
+    "zh": "[Slappy & Grabby] 已全部清理干净。",
+    "where": [
+      "Clean | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] No penis detected.",
+    "zh": "[Slappy & Grabby] 未检测到阴茎。",
+    "where": [
+      "Penis | call:Chat.Print",
+      "Firm | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Your current penis model is flaccid - this only works with an erect model.",
+    "zh": "[Slappy & Grabby] 你当前的阴茎模型是疲软的，此功能仅适用于勃起的模型。",
+    "where": [
+      "Penis | call:Chat.Print",
+      "Firm | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Usage: /slappy penis 0-100 (0 = soft, 100 = hard).",
+    "zh": "[Slappy & Grabby] 用法：/slappy penis 0-100（0 为疲软，100 为勃起）。",
+    "where": [
+      "Penis | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Penis set to {0}% hard.",
+    "zh": "[Slappy & Grabby] 阴茎勃起程度已设为 {0}%。",
+    "holes": [
+      "hard:0"
+    ],
+    "where": [
+      "Penis | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Set to soft. Touch it or use /slappy hard to firm it up.",
+    "zh": "[Slappy & Grabby] 已设为疲软。触碰它或使用 /slappy hard 会重新勃起。",
+    "where": [
+      "Firm | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Set to hard.",
+    "zh": "[Slappy & Grabby] 已设为勃起。",
+    "where": [
+      "Firm | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Can't squirt right now. Make sure the pussy spot is set up in Configure Holes and Cum is enabled.",
+    "zh": "[Slappy & Grabby] 现在无法潮吹。请确认已在“穴设置”中设置好小穴，并已开启精液功能。",
+    "where": [
+      "Squirt | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Can't lactate right now. Make sure Cum is enabled.",
+    "zh": "[Slappy & Grabby] 现在无法泌乳。请确认已开启精液功能。",
+    "where": [
+      "Milk | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Can't flood right now. Make sure the {0} spot is set up in Configure Holes.",
+    "zh": "[Slappy & Grabby] 现在无法涌出。请确认已在“穴设置”中设置好{0}。",
+    "holes": [
+      "(hole == 0 ? \"pussy\" : \"anus\")"
+    ],
+    "where": [
+      "FloodNow | call:Chat.Print"
+    ]
+  }
+]

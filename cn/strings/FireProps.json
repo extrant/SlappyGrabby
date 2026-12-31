@@ -1,0 +1,9 @@
+[
+  {
+    "en": "Shift + drag moves it, click it to light it. Right-click for its colours and more.",
+    "zh": "Shift + 拖动可移动，点击可点燃。右键可调颜色等更多选项。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  }
+]

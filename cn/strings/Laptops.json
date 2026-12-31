@@ -1,0 +1,23 @@
+[
+  {
+    "en": "Step closer.",
+    "zh": "走近些。",
+    "where": [
+      "Click | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Stop typing",
+    "zh": "停止打字",
+    "where": [
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "Type",
+    "zh": "类型",
+    "where": [
+      "First | tuple"
+    ]
+  }
+]

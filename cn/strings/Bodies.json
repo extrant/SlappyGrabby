@@ -12,19 +12,10 @@
     ]
   },
   {
-    "en": "[zone size] {0} skeletons:",
-    "zh": null,
-    "holes": [
-      "(Objects.LocalPlayer is { } me && me.Address == actor ? \"YOU\" : \"THEM\")"
-    ],
-    "where": [
-      "MuneBonesLog | new:System.Text.StringBuilder"
-    ]
-  },
-  {
     "en": "YOU",
     "zh": null,
     "where": [
+      "ZoneScaleLog | hole",
       "MuneBonesLog | hole"
     ]
   },
@@ -32,7 +23,25 @@
     "en": "THEM",
     "zh": null,
     "where": [
+      "ZoneScaleLog | hole",
       "MuneBonesLog | hole"
+    ]
+  },
+  {
+    "en": " (as we left it)",
+    "zh": null,
+    "where": [
+      "ZoneScaleLog | hole"
+    ]
+  },
+  {
+    "en": "{0} skeletons:",
+    "zh": null,
+    "holes": [
+      "(Objects.LocalPlayer is { } me && me.Address == actor ? \"YOU\" : \"THEM\")"
+    ],
+    "where": [
+      "MuneBonesLog | new:System.Text.StringBuilder"
     ]
   },
   {

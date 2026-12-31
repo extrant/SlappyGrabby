@@ -1,0 +1,50 @@
+[
+  {
+    "en": "minion's skin",
+    "zh": null,
+    "where": [
+      "RequestCreatureSkin | call:Background.Run"
+    ]
+  },
+  {
+    "en": "{0}: unreadable ({1})",
+    "zh": null,
+    "holes": [
+      "System.IO.Path.GetFileName(file)",
+      "ex.GetType().Name"
+    ],
+    "where": [
+      "LoadCreatureSkin | call:notes.Add"
+    ]
+  },
+  {
+    "en": "(no bone table)",
+    "zh": null,
+    "where": [
+      "LoadCreatureSkin | call:unknownBones.Add"
+    ]
+  },
+  {
+    "en": "{0}: {1} meshes, {2} points{3}",
+    "zh": null,
+    "holes": [
+      "System.IO.Path.GetFileName(file)",
+      "mdl.Meshes.Length",
+      "points",
+      "(unknownBones.Count > 0 ? $\", bones not in its skeleton: {string.Join(\" \", unknownBones)}\" : string.Empty)"
+    ],
+    "where": [
+      "LoadCreatureSkin | call:notes.Add"
+    ]
+  },
+  {
+    "en": ", bones not in its skeleton: {0}",
+    "zh": null,
+    "holes": [
+      "string.Join(\" \", unknownBones)"
+    ],
+    "where": [
+      "LoadCreatureSkin | hole"
+    ]
+  }
+]

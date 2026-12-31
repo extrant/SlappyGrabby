@@ -1,0 +1,41 @@
+[
+  {
+    "en": "an arm",
+    "zh": null,
+    "where": [
+      "Ask | call:Background.Enter",
+      "Execute | call:Background.Leave"
+    ]
+  },
+  {
+    "en": "arm bodies",
+    "zh": null,
+    "where": [
+      "PrepareArm | call:Background.Run"
+    ]
+  },
+  {
+    "en": "arm body",
+    "zh": null,
+    "where": [
+      "PrepareArm | call:Background.Run"
+    ]
+  },
+  {
+    "en": "no arm for it (they're not drawn)",
+    "zh": null,
+    "where": [
+      "PoseNewArm | tuple"
+    ]
+  },
+  {
+    "en": "no arm for it ({0})",
+    "zh": null,
+    "holes": [
+      "mine.State"
+    ],
+    "where": [
+      "PoseNewArm | set:hold.Arm.AwayWhy"
+    ]
+  }
+]

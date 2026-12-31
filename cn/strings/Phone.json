@@ -1,7 +1,7 @@
 [
   {
-    "en": "The case's colour",
-    "zh": "手机壳的颜色",
+    "en": "Case color",
+    "zh": "手机壳颜色",
     "where": [
       "PhoneCaseButton | call:PluginTip.Text"
     ]

@@ -1,0 +1,279 @@
+[
+  {
+    "en": "pause",
+    "zh": null,
+    "where": [
+      "PairPauseButton | call:PairButton"
+    ]
+  },
+  {
+    "en": "Name",
+    "zh": "名称",
+    "where": [
+      "BeginPairsTable | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "Code",
+    "zh": "同步码",
+    "where": [
+      "BeginPairsTable | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "WWWWW-WWWWW",
+    "zh": null,
+    "where": [
+      "BeginPairsTable | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Status",
+    "zh": "状态",
+    "where": [
+      "BeginPairsTable | call:ImGui.TableSetupColumn"
+    ]
+  },
+  {
+    "en": "Paused",
+    "zh": "已暂停",
+    "where": [
+      "PairStatus | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Online",
+    "zh": "在线",
+    "where": [
+      "PairStatus | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Offline",
+    "zh": "离线",
+    "where": [
+      "PairStatus | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Add note",
+    "zh": "添加备注",
+    "where": [
+      "PairName | call:ImGui.GetWindowDrawList().AddText"
+    ]
+  },
+  {
+    "en": "Copied!",
+    "zh": "已复制！",
+    "where": [
+      "PairCode | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Copy sync code",
+    "zh": "复制同步码",
+    "where": [
+      "PairCode | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Visible",
+    "zh": "可见",
+    "where": [
+      "DrawPairLists | call:PairHeader"
+    ]
+  },
+  {
+    "en": "No visible pairs",
+    "zh": "没有可见的配对玩家",
+    "where": [
+      "DrawPairLists | call:Look.EmptyPairList"
+    ]
+  },
+  {
+    "en": "No matching pairs",
+    "zh": "没有匹配的配对玩家",
+    "where": [
+      "DrawPairLists | call:Look.EmptyPairList"
+    ]
+  },
+  {
+    "en": "Direct Pairs",
+    "zh": "直接配对",
+    "where": [
+      "DrawPairLists | call:PairHeader"
+    ]
+  },
+  {
+    "en": "No direct pairs",
+    "zh": "没有直接配对的玩家",
+    "where": [
+      "DrawPairLists | call:Look.EmptyPairList"
+    ]
+  },
+  {
+    "en": "Configured Auto-Pairs",
+    "zh": "已设置的自动配对",
+    "where": [
+      "DrawPairLists | call:PairHeader"
+    ]
+  },
+  {
+    "en": "No configured pairs",
+    "zh": "没有已设置的配对玩家",
+    "where": [
+      "DrawPairLists | call:Look.EmptyPairList"
+    ]
+  },
+  {
+    "en": "Target player",
+    "zh": "选中该玩家",
+    "where": [
+      "DrawPairRows | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Resume sync",
+    "zh": "恢复同步",
+    "where": [
+      "DrawPairRows | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Pause sync",
+    "zh": "暂停同步",
+    "where": [
+      "DrawPairRows | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Edit note",
+    "zh": "编辑备注",
+    "where": [
+      "DirectPairName | tuple"
+    ]
+  },
+  {
+    "en": "Double LMB",
+    "zh": "双击左键",
+    "where": [
+      "DirectPairName | tuple"
+    ]
+  },
+  {
+    "en": "Note for {0}",
+    "zh": "{0} 的备注",
+    "holes": [
+      "FormatUid(pair.Uid)"
+    ],
+    "where": [
+      "DirectPairName | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Name or note",
+    "zh": "名字或备注",
+    "where": [
+      "DirectPairName | call:ImGui.InputTextWithHint"
+    ]
+  },
+  {
+    "en": "Save",
+    "zh": "保存",
+    "where": [
+      "DirectPairName | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Cancel",
+    "zh": "取消",
+    "where": [
+      "DirectPairName | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Pausing stops sync in both directions and keeps the pair.",
+    "zh": "暂停会停止双向同步，但保留配对。",
+    "where": [
+      "DirectPairControls | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Resume",
+    "zh": "恢复",
+    "where": [
+      "DirectPairControls | tuple"
+    ]
+  },
+  {
+    "en": "Pause",
+    "zh": "暂停",
+    "where": [
+      "DirectPairControls | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DirectPairControls | tuple",
+      "PairHeader | tuple"
+    ]
+  },
+  {
+    "en": "directSound",
+    "zh": null,
+    "where": [
+      "PairHeader | call:PairAudioUi.Speaker"
+    ]
+  },
+  {
+    "en": "visibleSound",
+    "zh": null,
+    "where": [
+      "PairHeader | call:PairAudioUi.Speaker"
+    ]
+  },
+  {
+    "en": "Direct pairs",
+    "zh": "直接配对",
+    "where": [
+      "PairHeader | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Visible pairs",
+    "zh": "可见的配对玩家",
+    "where": [
+      "PairHeader | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Personal sound settings take priority.",
+    "zh": "单独的音效设置优先。",
+    "where": [
+      "PairHeader | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Changes individual sound settings for the players in this list only. Search filters apply.",
+    "zh": "只更改此列表中玩家的单独音效设置。搜索筛选同样生效。",
+    "where": [
+      "PairHeader | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Unmute group",
+    "zh": "取消整组静音",
+    "where": [
+      "PairHeader | tuple"
+    ]
+  },
+  {
+    "en": "Mute group",
+    "zh": "整组静音",
+    "where": [
+      "PairHeader | tuple"
+    ]
+  }
+]

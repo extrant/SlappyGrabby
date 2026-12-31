@@ -1,0 +1,185 @@
+[
+  {
+    "en": "body view",
+    "zh": null,
+    "where": [
+      "Start | call:Background.Run"
+    ]
+  },
+  {
+    "en": "skin's ghost",
+    "zh": null,
+    "where": [
+      "StartGhost | call:Background.Run"
+    ]
+  },
+  {
+    "en": "bare hands",
+    "zh": null,
+    "where": [
+      "Resolve | call:Background.Run"
+    ]
+  },
+  {
+    "en": "belly bulging by {0} ({1})",
+    "zh": null,
+    "holes": [
+      "(cloud.BulgeBones is { } belly ? string.Join(\", \", belly) : \"the spine\")",
+      "bulgeWhy"
+    ],
+    "where": [
+      "Read | call:kept.Add"
+    ]
+  },
+  {
+    "en": "the spine",
+    "zh": null,
+    "where": [
+      "Read | hole"
+    ]
+  },
+  {
+    "en": "Drawn as race {0} ({1}).\nUsing: {2}.\n{3}",
+    "zh": null,
+    "holes": [
+      "cloud.Race:0000",
+      "cloud.RaceFrom",
+      "string.Join(\", \", kept)",
+      "string.Join(\"\\n\", report)"
+    ],
+    "where": [
+      "Read | set:cloud.Note"
+    ]
+  },
+  {
+    "en": " (as {0})",
+    "zh": null,
+    "holes": [
+      "Path.GetFileName(known)"
+    ],
+    "where": [
+      "ReadSlot | set:shortName"
+    ]
+  },
+  {
+    "en": "{0}: not found ({1})",
+    "zh": null,
+    "holes": [
+      "shortName",
+      "file"
+    ],
+    "where": [
+      "ReadSlot | call:report.Add"
+    ]
+  },
+  {
+    "en": "{0} mesh {1}{2}",
+    "zh": null,
+    "holes": [
+      "Path.GetFileName(file)",
+      "number",
+      "(material.Length > 0 ? $\" ({Path.GetFileName(material)})\" : string.Empty)"
+    ],
+    "where": [
+      "ReadSlot | set:groupNames[group]"
+    ]
+  },
+  {
+    "en": "Hands {0}",
+    "zh": null,
+    "holes": [
+      "handCount"
+    ],
+    "where": [
+      "ReadSlot | call:summary.Add"
+    ]
+  },
+  {
+    "en": "{0} (v{1}, race {2}{3}{4}): {5} meshes, {6} verts (drawn: {7} of {8}; attributes {9}, shapes {10}){11}",
+    "zh": null,
+    "holes": [
+      "shortName",
+      "model.Version & 0xFF",
+      "worn.MadeFor:0000",
+      "(named == 0 ? \" (guessed)\" : string.Empty)",
+      "(reshape ? $\" -> {cloud.Race:0000}\" : string.Empty)",
+      "worn.Meshes.Length",
+      "vertices",
+      "drawn",
+      "total",
+      "worn.Input.Attributes:x",
+      "worn.Input.Shapes:x",
+      "(summary.Count > 0 ? \", \" + string.Join(\", \", summary) : string.Empty)"
+    ],
+    "where": [
+      "ReadSlot | call:report.Add"
+    ]
+  },
+  {
+    "en": " (guessed)",
+    "zh": null,
+    "where": [
+      "ReadSlot | hole"
+    ]
+  },
+  {
+    "en": "left",
+    "zh": "左",
+    "where": [
+      "KeepHand | set:name"
+    ]
+  },
+  {
+    "en": "right",
+    "zh": "右",
+    "where": [
+      "KeepHand | set:name"
+    ]
+  },
+  {
+    "en": "no {0} hand (best: {1}, {2} pts, {3} on the palm, {4} fingers - not a hand)",
+    "zh": null,
+    "holes": [
+      "name",
+      "file",
+      "chosen.Count",
+      "palm",
+      "fingers.Count"
+    ],
+    "where": [
+      "KeepHand | call:kept.Add"
+    ]
+  },
+  {
+    "en": "{0} hand from {1}",
+    "zh": null,
+    "holes": [
+      "name",
+      "file"
+    ],
+    "where": [
+      "KeepHand | call:kept.Add"
+    ]
+  },
+  {
+    "en": "{0} (thighs)",
+    "zh": null,
+    "holes": [
+      "groupNames[group]"
+    ],
+    "where": [
+      "ChooseThighs | set:groupNames[group + \"#thighs\"]"
+    ]
+  },
+  {
+    "en": "{0} from {1}",
+    "zh": null,
+    "holes": [
+      "kind",
+      "from"
+    ],
+    "where": [
+      "KeepPoints | call:kept.Add"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "en": "[Slappy & Grabby] {0} declined to hold hands.",
+    "zh": "[Slappy & Grabby] {0} 拒绝了牵手。",
+    "holes": [
+      "pairs.NameOf(real)"
+    ],
+    "where": [
+      "Receive | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} let go of everything - off your leash.",
+    "zh": "[Slappy & Grabby] {0}松开了一切，已从你的牵绳上解下。",
+    "holes": [
+      "pairs.NameOf(line.Actor)"
+    ],
+    "where": [
+      "ReceiveLetGo | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} said no to holding hands a moment ago.",
+    "zh": "[Slappy & Grabby] {0} 刚刚拒绝过牵手。",
+    "holes": [
+      "pairs.NameOf(remote.Owner)"
+    ],
+    "where": [
+      "Update | call:Say"
+    ]
+  }
+]

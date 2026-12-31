@@ -1,22 +1,5 @@
 [
   {
-    "en": "{0}arrow",
-    "zh": null,
-    "holes": [
-      "id"
-    ],
-    "where": [
-      "PanelFold | call:ImGui.InvisibleButton"
-    ]
-  },
-  {
-    "en": "Save",
-    "zh": "保存",
-    "where": [
-      "PresetSaveWidth | call:ImGui.CalcTextSize"
-    ]
-  },
-  {
     "en": "Personal{0}",
     "zh": null,
     "holes": [
@@ -48,8 +31,8 @@
     ]
   },
   {
-    "en": "Right-click: back to the default.",
-    "zh": "右键：恢复默认。",
+    "en": "Right-click to reset to default.",
+    "zh": "右键恢复默认。",
     "where": [
       "ControlFor | call:PluginTip.Text"
     ]
@@ -90,8 +73,8 @@
     ]
   },
   {
-    "en": "Plays as a request comes in.\nThe game's chat sounds, <se.1> to <se.16>. Picking one plays it.",
-    "zh": "收到请求时播放。\n使用游戏的聊天提示音 <se.1> 到 <se.16>，选择后会试听。",
+    "en": "Plays when a request arrives.\nUses the game's chat sounds (<se.1> to <se.16>). Selecting one plays a preview.",
+    "zh": "收到请求时播放。\n使用游戏的聊天提示音（<se.1> 到 <se.16>），选择后会试听。",
     "where": [
       "Consent | call:PluginTip.Text"
     ]

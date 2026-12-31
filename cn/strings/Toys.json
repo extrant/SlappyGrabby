@@ -3,12 +3,12 @@
     "en": "the stop key",
     "zh": null,
     "where": [
-      "UpdateToys | call:ToysPanic"
+      "Tick | call:ToysPanic"
     ]
   },
   {
-    "en": "[Slappy & Grabby] toys stopped and turned off - /slappy toys on to turn them back on.",
-    "zh": "[Slappy & Grabby] 玩具已停止并关闭，使用 /slappy toys on 重新开启。",
+    "en": "[Slappy & Grabby] Devices stopped and turned off. Use /slappy toys on to turn them back on.",
+    "zh": "[Slappy & Grabby] 设备已停止并关闭，使用 /slappy toys on 重新开启。",
     "where": [
       "ToysPanic | call:Say"
     ]
@@ -21,8 +21,8 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] toys on - connecting to Intiface Central at {0} (it has to be running, its server started).",
-    "zh": "[Slappy & Grabby] 玩具已开启，正在连接 {0} 的 Intiface Central（需要已运行并启动服务器）。",
+    "en": "[Slappy & Grabby] Devices on - connecting to Intiface Central at {0} (make sure it's running with its server started).",
+    "zh": "[Slappy & Grabby] 设备已开启，正在连接 {0} 的 Intiface Central（请确认它已运行并启动服务器）。",
     "holes": [
       "config.ToysUrl"
     ],
@@ -31,22 +31,36 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] toys off.",
-    "zh": "[Slappy & Grabby] 玩具已关闭。",
+    "en": "[Slappy & Grabby] Devices off.",
+    "zh": "[Slappy & Grabby] 设备已关闭。",
     "where": [
       "ToysCommand | call:Say"
     ]
   },
   {
-    "en": "Connect to my toys (18+)##toyson",
-    "zh": "连接我的玩具（18+）##toyson",
+    "en": "Connecting...",
+    "zh": "正在连接…",
+    "where": [
+      "ToyStatus | tuple"
+    ]
+  },
+  {
+    "en": "Off",
+    "zh": "关闭",
+    "where": [
+      "ToyStatus | tuple"
+    ]
+  },
+  {
+    "en": "Connect to my devices (18+)##toyson",
+    "zh": "连接我的设备（18+）##toyson",
     "where": [
       "DrawToys | call:UiToggle"
     ]
   },
   {
-    "en": "Your toys buzz with what happens to you - impacts and depth in a DPS, slaps.\nNeeds Intiface Central running on this PC, its server started (intiface.com/central).\nNothing leaves this PC: only what you give or take reaches your toys, and none of it is sent anywhere.",
-    "zh": "你的玩具会随发生在你身上的事振动：DPS 的撞击和深度、拍打。\n需要在这台电脑上运行 Intiface Central 并启动其服务器（intiface.com/central）。\n任何数据都不会离开这台电脑：只有你给予或接受的动作会传给你的玩具，且不会发送到任何地方。",
+    "en": "Syncs real devices to in-game actions (DPS impacts, depth, and slaps).\nRequires Intiface Central running on this PC with its server started (intiface.com/central).\nStays local to this PC: only your own actions reach your devices, and nothing is sent elsewhere.",
+    "zh": "让真实设备与游戏内动作（DPS 撞击、深度和拍打）同步。\n需要在这台电脑上运行 Intiface Central 并启动其服务器（intiface.com/central）。\n一切仅限这台电脑：只有与你有关的动作会传到你的设备，不会向外发送任何内容。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -59,10 +73,10 @@
     ]
   },
   {
-    "en": "Where Intiface Central's server is - as its Server tab shows it. Usually {0}",
-    "zh": "Intiface Central 服务器的地址，与其 Server 页显示的一致。通常是 {0}",
+    "en": "Intiface Central's server address (shown in its Server tab). Usually {0}",
+    "zh": "Intiface Central 的服务器地址（见其 Server 页）。通常是 {0}",
     "holes": [
-      "DefaultToysUrl"
+      "Settings.DefaultToysUrl"
     ],
     "where": [
       "DrawToys | call:PluginTip.Text"
@@ -76,22 +90,8 @@
     ]
   },
   {
-    "en": "Connecting...",
-    "zh": "正在连接…",
-    "where": [
-      "DrawToys | call:ImGui.TextUnformatted"
-    ]
-  },
-  {
-    "en": "Off",
-    "zh": "关闭",
-    "where": [
-      "DrawToys | call:ImGui.TextUnformatted"
-    ]
-  },
-  {
-    "en": "Stop all toys##toysstop",
-    "zh": "停止所有玩具##toysstop",
+    "en": "Stop all devices##toysstop",
+    "zh": "停止所有设备##toysstop",
     "where": [
       "DrawToys | call:ImGui.Button"
     ]
@@ -100,12 +100,12 @@
     "en": "the Stop button",
     "zh": null,
     "where": [
-      "DrawToys | call:ToysPanic"
+      "DrawToys | call:toys.ToysPanic"
     ]
   },
   {
-    "en": "Every toy stops at once, and toys are turned off.\nAlso: the stop key (Keybinds), /slappy toys stop",
-    "zh": "立即停止所有玩具，并关闭玩具功能。\n也可以使用：停止键（见“键位”）、/slappy toys stop",
+    "en": "Immediately stops all devices and turns device support off.\nAlso available via the stop keybind or /slappy toys stop.",
+    "zh": "立即停止所有设备，并关闭设备功能。\n也可以使用停止键或 /slappy toys stop。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -118,8 +118,8 @@
     ]
   },
   {
-    "en": "Look for toys again - turn yours on first.",
-    "zh": "重新查找玩具，请先打开你的玩具。",
+    "en": "Scan for devices again (turn yours on first).",
+    "zh": "重新扫描设备（请先打开你的设备）。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -132,15 +132,15 @@
     ]
   },
   {
-    "en": "Half a second at the max intensity - a stroker strokes once.",
-    "zh": "以最大强度运行半秒，撸动器则撸动一次。",
+    "en": "Runs for 0.5 s at max intensity (strokers perform one stroke).",
+    "zh": "以最大强度运行 0.5 秒（撸动器会动作一次）。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
   },
   {
-    "en": "No toys found yet - turn yours on and press Scan.",
-    "zh": "还没有找到玩具，请打开你的玩具并点击“扫描”。",
+    "en": "No devices found yet - turn yours on and click Scan.",
+    "zh": "还没有找到设备，请打开你的设备并点击“扫描”。",
     "where": [
       "DrawToys | call:ImGui.TextDisabled"
     ]
@@ -153,7 +153,7 @@
     ]
   },
   {
-    "en": "({0} motors, a stroker)",
+    "en": "({0} motors, stroker)",
     "zh": "（{0} 个马达，带撸动器）",
     "holes": [
       "device.Motors"
@@ -190,8 +190,8 @@
     ]
   },
   {
-    "en": "Its stroker goes with each stroke: deepest - the sleeve down, furthest out - up.\nIts whole length, however far the animation goes: it takes a few seconds to get there.\nThe Depth row's Taken / Given say whose - not scaled by its strength or the max intensity.\nThe wrong way round? Turn Reverse on for it in Intiface Central.\nOff: driven by a level, like the others.",
-    "zh": "撸动器跟随每一次抽插：最深时套筒向下，退到最外时向上。\n无论动画幅度多大都使用全部行程，需要几秒钟来适应。\n由“深度”一行的“接受 / 给予”决定跟随谁的动作，不受该行强度和最大强度影响。\n方向反了？在 Intiface Central 中为它打开 Reverse。\n关闭：和其他玩具一样按强度驱动。",
+    "en": "Matches each stroke directly: deepest moves the sleeve down, furthest out moves it up.\nUses the full stroke length (takes a few seconds to calibrate).\nUses the Depth row's Taken/Given toggles; not scaled by Depth strength or Max intensity.\nMoving backwards? Enable Reverse for this device in Intiface Central.\nWhen off, driven by intensity level instead.",
+    "zh": "直接跟随每次抽插：最深时套筒移到最下，退到最外时移到最上。\n使用完整行程（需要几秒钟校准）。\n使用“深度”一行的“接受”/“给予”开关；不受深度强度和最大强度影响。\n方向相反？请在 Intiface Central 中为此设备启用 Reverse。\n关闭时，改为由强度驱动。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -207,8 +207,8 @@
     ]
   },
   {
-    "en": "This toy buzzes with the impacts (the Impacts row below).",
-    "zh": "此玩具随撞击振动（见下方“撞击”一行）。",
+    "en": "Responds to DPS impacts (Impacts row below).",
+    "zh": "随 DPS 撞击振动（见下方“撞击”一行）。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -224,8 +224,8 @@
     ]
   },
   {
-    "en": "This toy buzzes with the depth (the Depth row below).",
-    "zh": "此玩具随深度振动（见下方“深度”一行）。",
+    "en": "Responds to depth (Depth row below).",
+    "zh": "随深度振动（见下方“深度”一行）。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -241,8 +241,8 @@
     ]
   },
   {
-    "en": "This toy buzzes with slaps (the Slaps row below).",
-    "zh": "此玩具随拍打振动（见下方“拍打”一行）。",
+    "en": "Responds to slaps (Slaps row below).",
+    "zh": "随拍打振动（见下方“拍打”一行）。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -258,8 +258,8 @@
     ]
   },
   {
-    "en": "This toy buzzes with a pair's toy remote on yours and the wand (the Remote and Wand rows below).",
-    "zh": "此玩具随配对玩家对你使用的玩具遥控器和按摩棒振动（见下方“遥控器”和“按摩棒”两行）。",
+    "en": "Responds to a pair's remote and the wand (Remote and Wand rows below).",
+    "zh": "随配对玩家的遥控器和按摩棒振动（见下方“遥控器”和“按摩棒”两行）。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -272,8 +272,8 @@
     ]
   },
   {
-    "en": "Never stronger than this - everything below is a share of it.",
-    "zh": "永远不会超过此强度，下方各项都是它的百分比。",
+    "en": "Upper limit for all toys - strengths below scale within this cap.",
+    "zh": "所有玩具的上限，下面的各项强度都在此范围内按比例计算。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -313,7 +313,7 @@
     ]
   },
   {
-    "en": "How strong (of the max intensity).",
+    "en": "Strength (percentage of Max intensity).",
     "zh": "强度（占最大强度的百分比）。",
     "where": [
       "Row | call:PluginTip.Text",
@@ -328,8 +328,8 @@
     ]
   },
   {
-    "en": "A DPS's impacts: a buzz each - harder, stronger.",
-    "zh": "DPS 的撞击：每次撞击振动一下，越用力越强。",
+    "en": "Pulses on each DPS impact (harder hits feel stronger).",
+    "zh": "每次 DPS 撞击时振动一下（撞得越重越强）。",
     "where": [
       "DrawToys | call:Row"
     ]
@@ -342,8 +342,8 @@
     ]
   },
   {
-    "en": "A DPS or a toy from the Toys window: the deeper it is, the stronger it buzzes - all the while. A stroker goes with its strokes.",
-    "zh": "DPS 或“玩具”窗口中的玩具：插得越深，振动越强，全程持续。撸动器则跟随抽插。",
+    "en": "Continuous vibration based on depth during DPS or Toys window use. Strokers follow the strokes.",
+    "zh": "在 DPS 或使用玩具窗口时，根据深度持续振动。撸动器会跟随抽插。",
     "where": [
       "DrawToys | call:Row"
     ]
@@ -363,8 +363,8 @@
     ]
   },
   {
-    "en": "Depth goes with a blowjob's strokes too.\nTaken: in your mouth. Given: yours in theirs.",
-    "zh": "深度也跟随口交的动作。\n接受：在你嘴里。给予：你的在对方嘴里。",
+    "en": "Includes oral strokes in Depth.\nTaken: in your mouth. Given: yours in theirs.",
+    "zh": "深度也计入口交的动作。\n接受：在你嘴里。给予：你的在对方嘴里。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -377,8 +377,8 @@
     ]
   },
   {
-    "en": "Depth goes with a titjob's strokes too.\nTaken: between your breasts. Given: yours between theirs.",
-    "zh": "深度也跟随乳交的动作。\n接受：在你的双乳之间。给予：你的在对方的双乳之间。",
+    "en": "Includes titjob strokes in Depth.\nTaken: between your breasts. Given: yours between theirs.",
+    "zh": "深度也计入乳交的动作。\n接受：在你的双乳之间。给予：你的在对方的双乳之间。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -391,8 +391,8 @@
     ]
   },
   {
-    "en": "Depth goes with a hand stroking or fingering you too - someone's or your own.\nWith Taken or Given on, either.",
-    "zh": "深度也跟随对你撸动或指交的手，不论是别人的还是你自己的。\n开启“接受”或“给予”任一项即可。",
+    "en": "Includes hand strokes and fingering on you (from anyone, including yourself) in Depth.\nActive when either Taken or Given is on.",
+    "zh": "深度也计入对你的手交和指交（来自任何人，包括你自己）。\n“接受”或“给予”任一开启时生效。",
     "where": [
       "DrawToys | call:PluginTip.Text"
     ]
@@ -405,7 +405,7 @@
     ]
   },
   {
-    "en": "A buzz on each slap.",
+    "en": "Pulses on each slap.",
     "zh": "每次拍打振动一下。",
     "where": [
       "DrawToys | call:Row"
@@ -419,8 +419,8 @@
     ]
   },
   {
-    "en": "The wand (Toys window): buzzes while it's on you, or yours is on someone.",
-    "zh": "按摩棒（“玩具”窗口）：贴在你身上，或你把它贴在别人身上时振动。",
+    "en": "Buzzes while the wand (Toys window) is used on you or by you.",
+    "zh": "按摩棒（玩具窗口）用在你身上或由你使用时振动。",
     "where": [
       "DrawToys | call:Row"
     ]
@@ -433,8 +433,8 @@
     ]
   },
   {
-    "en": "A pair's toy remote on your toys (/slappy remote): your real toys buzz as theirs on you do.",
-    "zh": "配对玩家用玩具遥控器控制你的玩具（/slappy remote）时，你的真实玩具会随之振动。",
+    "en": "Syncs your real devices when a pair controls your toys via /slappy remote.",
+    "zh": "配对玩家通过 /slappy remote 遥控你的玩具时，你的真实设备会同步响应。",
     "where": [
       "DrawToys | set:remoteTip"
     ]
@@ -447,8 +447,8 @@
     ]
   },
   {
-    "en": "Only what's done to you or by you - nobody else's. Nothing leaves this PC.",
-    "zh": "只包括别人对你做的或你做的，与其他人无关。任何数据都不会离开这台电脑。",
+    "en": "Only responds to actions involving you. Everything stays local to this PC.",
+    "zh": "只响应与你有关的动作。一切仅限这台电脑。",
     "where": [
       "DrawToys | call:ImGui.TextDisabled"
     ]

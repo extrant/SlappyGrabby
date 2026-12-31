@@ -1,0 +1,65 @@
+[
+  {
+    "en": "Your seat###slappyseat",
+    "zh": "你的座位###slappyseat",
+    "where": [
+      "Draw | call:ImGui.Begin"
+    ]
+  },
+  {
+    "en": "Move yourself",
+    "zh": "移动自己",
+    "where": [
+      "Draw | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Up",
+    "zh": "上",
+    "where": [
+      "Draw | call:Slide"
+    ]
+  },
+  {
+    "en": "Forward",
+    "zh": "前",
+    "where": [
+      "Draw | call:Slide"
+    ]
+  },
+  {
+    "en": "Left",
+    "zh": "左",
+    "where": [
+      "Draw | call:Slide"
+    ]
+  },
+  {
+    "en": "Turn",
+    "zh": "水平旋转",
+    "where": [
+      "Draw | call:Slide"
+    ]
+  },
+  {
+    "en": "Back in place",
+    "zh": "回到原位",
+    "where": [
+      "Draw | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "As you first sat down.",
+    "zh": "恢复到你刚坐下时的位置。",
+    "where": [
+      "Draw | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Right-click puts it back.",
+    "zh": "右键恢复。",
+    "where": [
+      "Slide | call:PluginTip.Text"
+    ]
+  }
+]

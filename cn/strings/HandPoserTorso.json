@@ -1,0 +1,16 @@
+[
+  {
+    "en": "hands: twist",
+    "zh": null,
+    "where": [
+      "HandsTwist | call:perf.Time"
+    ]
+  },
+  {
+    "en": "hands: reach bend",
+    "zh": null,
+    "where": [
+      "FingerReachBend | call:perf.Time"
+    ]
+  }
+]

@@ -1,164 +1,177 @@
 [
   {
-    "en": "Actions",
+    "en": "Gpose.Actions",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func"
+      "RegisterGposeIpc | call:ipcGates.AddList"
     ]
   },
   {
-    "en": "Kinds",
+    "en": "Gpose.Kinds",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func1<int, List<string>>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, List<string>>"
     ]
   },
   {
-    "en": "Link.OptionsSchema",
+    "en": "Gpose.Link.OptionsSchema",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func1<int, string>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, string>"
     ]
   },
   {
-    "en": "Actor.SettingsSchema",
+    "en": "Gpose.Actor.SettingsSchema",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func"
+      "RegisterGposeIpc | call:ipcGates.Add"
     ]
   },
   {
-    "en": "Presets",
+    "en": "Gpose.Presets",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func"
+      "RegisterGposeIpc | call:ipcGates.AddList"
     ]
   },
   {
-    "en": "Links",
+    "en": "Gpose.Links",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func"
+      "RegisterGposeIpc | call:ipcGates.AddList"
     ]
   },
   {
-    "en": "Link.Add",
+    "en": "Gpose.Link.Add",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func4<int, int, int, int, int>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, int, int, int, int>"
     ]
   },
   {
-    "en": "Link.Remove",
+    "en": "Gpose.Link.Remove",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func3<int, int, int, bool>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, int, int, bool>"
     ]
   },
   {
-    "en": "Link.Clear",
+    "en": "Gpose.Link.Clear",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Gate",
-      "RegisterGposeIpc | call:IpcTry"
+      "RegisterGposeIpc | call:ipcGates.AddAction"
     ]
   },
   {
-    "en": "Link.Options",
+    "en": "Gpose.Link.Options",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func3<int, int, int, string>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, int, int, string>"
     ]
   },
   {
-    "en": "Link.SetOptions",
+    "en": "Gpose.Link.SetOptions",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func4<int, int, int, string, bool>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, int, int, string, bool>"
     ]
   },
   {
-    "en": "Link.AlignPoints",
+    "en": "Gpose.Link.AlignPoints",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func3<int, int, int, (bool Ok, float Fx, float Fy, float Fz, float Tx, float Ty, float Tz)>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, int, int, (bool Ok, float Fx, float Fy, float Fz, float Tx, float Ty, float Tz)>"
     ]
   },
   {
-    "en": "Actor.Settings",
+    "en": "Gpose.Actor.Settings",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func1<int, string>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, string>"
     ]
   },
   {
-    "en": "Actor.SetSettings",
+    "en": "Gpose.Actor.SetSettings",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func2<int, string, bool>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, string, bool>"
     ]
   },
   {
-    "en": "Actor.State",
+    "en": "Gpose.Actor.State",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func1<int, string>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, string>"
     ]
   },
   {
-    "en": "Actor.SetCrouch",
+    "en": "Gpose.Actor.SetCrouch",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func2<int, float, bool>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, float, bool>"
     ]
   },
   {
-    "en": "Actor.Climax",
+    "en": "Gpose.Actor.Climax",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func1<int, bool>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, bool>"
     ]
   },
   {
-    "en": "Actor.PushOut",
+    "en": "Gpose.Actor.PushOut",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func1<int, bool>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, bool>"
     ]
   },
   {
-    "en": "Actor.CleanUp",
+    "en": "Gpose.Actor.CleanUp",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func1<int, bool>"
+      "RegisterGposeIpc | call:ipcGates.Add<int, bool>"
     ]
   },
   {
-    "en": "Preset.Load",
+    "en": "Gpose.GroupClimax",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func1<string, bool>"
+      "RegisterGposeIpc | call:ipcGates.Add"
     ]
   },
   {
-    "en": "Preset.Save",
+    "en": "Gpose.Preset.Load",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func1<string, bool>"
+      "RegisterGposeIpc | call:ipcGates.Add<string, bool>"
     ]
   },
   {
-    "en": "Preset.Delete",
+    "en": "Gpose.Preset.Save",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Func1<string, bool>"
+      "RegisterGposeIpc | call:ipcGates.Add<string, bool>"
     ]
   },
   {
-    "en": "Changed",
+    "en": "Gpose.Preset.Delete",
     "zh": null,
     "where": [
-      "RegisterGposeIpc | call:Gate"
+      "RegisterGposeIpc | call:ipcGates.Add<string, bool>"
+    ]
+  },
+  {
+    "en": "Gpose.ExternalTiming",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:ipcGates.AddAction<bool>"
+    ]
+  },
+  {
+    "en": "Gpose.Changed",
+    "zh": null,
+    "where": [
+      "RegisterGposeIpc | call:IpcGates.Event"
     ]
   },
   {
@@ -169,28 +182,6 @@
     ]
   },
   {
-    "en": "{0}Mid",
-    "zh": null,
-    "holes": [
-      "IpcSpotKeys[i]"
-    ],
-    "where": [
-      "IpcActorSettings | tuple",
-      "IpcActorPut | call:told.TryGetValue"
-    ]
-  },
-  {
-    "en": "{0}Inside",
-    "zh": null,
-    "holes": [
-      "IpcSpotKeys[i]"
-    ],
-    "where": [
-      "IpcActorSettings | tuple",
-      "IpcActorPut | call:told.TryGetValue"
-    ]
-  },
-  {
     "en": "hasPenis",
     "zh": null,
     "where": [
@@ -198,7 +189,7 @@
     ]
   },
   {
-    "en": "pussy butthole mouth",
+    "en": "pussy|butthole|mouth|left hand|right hand|breasts",
     "zh": null,
     "where": [
       "IpcActorState | call:w.WriteStringValue"

@@ -8,8 +8,8 @@
     ]
   },
   {
-    "en": "Slappy's keys no longer do what the game has them bound to.\nExample: Hand lock on L locks your hands, and Linkshells doesn't open.\nOnly where Slappy's keys work, never while typing. Mouse buttons, Ctrl, Alt and Shift are never changed.",
-    "zh": "Slappy 使用的按键不再触发游戏中绑定的功能。\n例如：手部锁定设为 L 时，按下会锁定双手，不会打开通讯贝。\n仅在 Slappy 按键可用时生效，输入文字时不会。鼠标按键、Ctrl、Alt 和 Shift 始终不受影响。",
+    "en": "Blocks the game's own actions for keys bound in Slappy.\nExample: binding Hand lock to L locks your hands without opening Linkshells.\nApplies only where Slappy's keys are active, never while typing. Mouse buttons, Ctrl, Alt, and Shift are unaffected.",
+    "zh": "拦截游戏自身对 Slappy 已绑定按键的操作。\n例如：把“手部锁定”绑定到 L 后，按 L 会锁定双手，而不会打开通讯贝。\n只在 Slappy 的按键生效时起作用，打字时不会。鼠标按键、Ctrl、Alt 和 Shift 不受影响。",
     "where": [
       "OverrideGameKeybindsTip | set:OverrideGameKeybindsTip"
     ]
@@ -39,7 +39,7 @@
     "en": "Override game keybinds",
     "zh": "覆盖游戏键位",
     "where": [
-      "DrawKeyConditions | call:PermissionCheck",
+      "DrawKeyConditions | call:Look.PermissionCheck",
       "DrawKeyConditions | call:PluginTip.Show"
     ]
   },

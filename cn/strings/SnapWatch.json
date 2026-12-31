@@ -1,6 +1,6 @@
 [
   {
-    "en": "W {0} held {1} kissed {2}f ago, legs worked out again {3}f ago (drop {4}->{5}, lean {6}->{7}, step {8}->{9}, kneel {10}->{11}, yaw {12}->{13}), hips shown {14} cm up, bow to hands {15}",
+    "en": "W {0} held {1} kissed {2}f ago, legs worked out again {3}f ago (drop {4}->{5}, kneel {6}->{7}, yaw {8}->{9}), hips shown {10} cm up, bow to hands {11}",
     "zh": null,
     "holes": [
       "st.W:0.00",
@@ -9,19 +9,15 @@
       "renderFrame - st.SolvedFrame",
       "st.Before.Drop:0.00",
       "st.To.Drop:0.00",
-      "st.Before.Lean:0.00",
-      "st.To.Lean:0.00",
-      "st.Before.Step:0.00",
-      "st.To.Step:0.00",
       "st.Before.Kneel",
       "st.To.Kneel",
       "st.Before.Yaw * 57.3f:0",
       "st.To.Yaw * 57.3f:0",
       "st.HaraShown.Y * 100:0.0",
-      "(handsBow.TryGetValue(me.Address, out var hb) ? hb : -1f):0.00"
+      "bowToHands(me.Address):0.00"
     ],
     "where": [
-      "WatchSnaps | call:FormattableString.Invariant"
+      "Check | call:FormattableString.Invariant"
     ]
   },
   {
@@ -32,7 +28,7 @@
       "ts.Held"
     ],
     "where": [
-      "WatchSnaps | set:theirStance"
+      "Check | set:theirStance"
     ]
   }
 ]

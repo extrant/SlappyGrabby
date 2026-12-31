@@ -28,13 +28,6 @@
     ]
   },
   {
-    "en": "F",
-    "zh": null,
-    "where": [
-      "FightKeyNames | set:FightKeyNames"
-    ]
-  },
-  {
     "en": "[Slappy & Grabby] you're knocked out - get up first.",
     "zh": "[Slappy & Grabby] 你已被击倒，请先起身。",
     "where": [
@@ -42,7 +35,7 @@
     ]
   },
   {
-    "en": "you left the fight.",
+    "en": "You left the fight.",
     "zh": "你退出了打架。",
     "where": [
       "FightCommand | call:FightEnd"
@@ -80,7 +73,7 @@
     "en": "[Slappy & Grabby] can't invite {0}: {1}",
     "zh": "[Slappy & Grabby] 无法邀请{0}：{1}",
     "holes": [
-      "NameOf(who)",
+      "pairs.NameOf(who)",
       "why"
     ],
     "where": [
@@ -91,10 +84,11 @@
     "en": "[Slappy & Grabby] {0} is in your fight already.",
     "zh": "[Slappy & Grabby] {0}已经在和你打架了。",
     "holes": [
-      "NameOf(who)"
+      "pairs.NameOf(who)"
     ],
     "where": [
-      "FightCommand | call:Say"
+      "FightCommand | call:Say",
+      "FightSpar | call:Say"
     ]
   },
   {
@@ -108,7 +102,7 @@
     "en": "[Slappy & Grabby] invited {0} to {1} fight.",
     "zh": "[Slappy & Grabby] 已邀请{0}加入{1}打架。",
     "holes": [
-      "NameOf(who)",
+      "pairs.NameOf(who)",
       "(fightGroup.Count > 0 ? \"the\" : \"a\")"
     ],
     "where": [
@@ -130,27 +124,6 @@
     ]
   },
   {
-    "en": "you aren't connected to sync (the settings' Sync section).",
-    "zh": "你没有连接同步（见设置中的“同步”部分）。",
-    "where": [
-      "PairUidHere | set:why"
-    ]
-  },
-  {
-    "en": "none of your pairs is online with you here. Both of you need the other's code added (or auto-pair on both sides), sync connected, and to be in the same place.",
-    "zh": "这里没有与你同时在线的配对玩家。双方都需要添加对方的同步码（或都开启自动配对）、连接同步，并处于同一地点。",
-    "where": [
-      "PairUidHere | set:why"
-    ]
-  },
-  {
-    "en": "sync has pairs of yours here, but not on this character. They may not have added your code, be paused, or have only just arrived - give it a few seconds.",
-    "zh": "同步中有你的配对玩家在这里，但不是这个角色。对方可能没有添加你的同步码、已暂停，或刚刚到达，请稍等几秒。",
-    "where": [
-      "PairUidHere | set:why"
-    ]
-  },
-  {
     "en": "[Slappy & Grabby] {0}",
     "zh": null,
     "holes": [
@@ -164,29 +137,99 @@
     "en": "[Slappy & Grabby] make the test copy first (the dev window).",
     "zh": "[Slappy & Grabby] 请先制作测试分身（在开发窗口中）。",
     "where": [
-      "FightDummyStart | call:Say"
+      "FightSpar | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] fighting your test copy - keys 1-5 and F, or the fight bar. /slappy fight leave ends it.",
-    "zh": "[Slappy & Grabby] 正在与你的测试分身打架：使用 1-5 和 F 键，或打架栏。输入 /slappy fight leave 结束。",
+    "en": "[Slappy & Grabby] one at a time: {0} {1}.",
+    "zh": "[Slappy & Grabby] 一次只能一个：{0}{1}。",
+    "holes": [
+      "SparringName()",
+      "(fightSparring.Fighting ? \"is in your fight already\" : \"is still getting up\")"
+    ],
     "where": [
-      "FightDummyStart | call:Say"
+      "FightSpar | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] your copy is knocked out! (It gets up again in a moment.)",
-    "zh": "[Slappy & Grabby] 你的分身被击倒了！（稍后会自己起身。）",
+    "en": "is in your fight already",
+    "zh": "已经在和你打架了",
     "where": [
-      "UpdateFightDummy | call:Say"
+      "FightSpar | hole"
+    ]
+  },
+  {
+    "en": "is still getting up",
+    "zh": "还没站起来",
+    "where": [
+      "FightSpar | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] not while they're carried or in a DPS.",
+    "zh": "[Slappy & Grabby] 对方被抱着或在 DPS 中时不能打架。",
+    "where": [
+      "FightSpar | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] fighting {0} - keys 1-5 and F, or the fight bar. /slappy fight leave ends it.",
+    "zh": "[Slappy & Grabby] 正在和{0}打架：使用 1-5 和 F 键，或打架栏。输入 /slappy fight leave 可结束。",
+    "holes": [
+      "SparringName()"
+    ],
+    "where": [
+      "FightSpar | call:Say"
+    ]
+  },
+  {
+    "en": "your test copy",
+    "zh": "你的测试分身",
+    "where": [
+      "SparringName | return"
+    ]
+  },
+  {
+    "en": "your actor",
+    "zh": "你的召唤角色",
+    "where": [
+      "SparringName | return"
     ]
   },
   {
     "en": "Staggered!",
     "zh": "硬直！",
     "where": [
-      "UpdateFightDummy | call:FightNumber",
+      "UpdateSparring | call:FightNumber",
       "FightTakeHit | call:FightNumber"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] your copy is knocked out! (It gets up again in a moment.)",
+    "zh": "[Slappy & Grabby] 你的分身被击倒了！（稍后会自己起身。）",
+    "where": [
+      "UpdateSparring | call:Say"
+    ]
+  },
+  {
+    "en": "you won the fight - {0} is knocked out!",
+    "zh": "你打赢了，{0}被击倒了！",
+    "holes": [
+      "SparringName()"
+    ],
+    "where": [
+      "UpdateSparring | call:FightEnd"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} is knocked out!",
+    "zh": "[Slappy & Grabby] {0}被击倒了！",
+    "holes": [
+      "SparringName()"
+    ],
+    "where": [
+      "UpdateSparring | call:Say",
+      "ReceiveFight | call:Say"
     ]
   },
   {
@@ -200,7 +243,7 @@
     "en": "[Slappy & Grabby] {0} left the fight.",
     "zh": "[Slappy & Grabby] {0}退出了打架。",
     "holes": [
-      "NameOf(left.Owner)"
+      "pairs.NameOf(left.Owner)"
     ],
     "where": [
       "UpdateFight | call:Say"
@@ -232,16 +275,6 @@
     "zh": "[Slappy & Grabby] 你被击倒了！",
     "where": [
       "FightTakeHit | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] {0} is knocked out!",
-    "zh": "[Slappy & Grabby] {0}被击倒了！",
-    "holes": [
-      "NameOf(remote.Owner)"
-    ],
-    "where": [
-      "ReceiveFight | call:Say"
     ]
   }
 ]

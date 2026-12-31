@@ -1,7 +1,44 @@
+*	*	declined.
+*	*	over.
+*	*	stopped.
 AnimStatus	Names	someone
 AnimStatus	Rows	playing
 AnimSync	AnimAsks	starting
 AutoPair	AddAuto	someone
+BoardHud	*	 vs 
+Campfires	*	burnt
+Campfires	*	golden
+CardPanel	*	 and 
+CardPanel	*	 win 
+CardPanel	*	 wins 
+CardPanel	*	, ready
+CardPanel	*	folded
+CardRules	Many	aces
+CardRules	Many	eights
+CardRules	Many	fives
+CardRules	Many	fours
+CardRules	Many	jacks
+CardRules	Many	kings
+CardRules	Many	nines
+CardRules	Many	queens
+CardRules	Many	sevens
+CardRules	Many	sixes
+CardRules	Many	tens
+CardRules	Many	threes
+CardRules	Many	twos
+CardRules	One	ace
+CardRules	One	eight
+CardRules	One	five
+CardRules	One	four
+CardRules	One	jack
+CardRules	One	king
+CardRules	One	nine
+CardRules	One	queen
+CardRules	One	seven
+CardRules	One	six
+CardRules	One	ten
+CardRules	One	three
+CardRules	One	two
 Carry	CarryDevDraw	roll##carryrotz
 Carry	CarryDevDraw	turn##carryroty
 Dps	DpsCommand	stopped.
@@ -20,6 +57,7 @@ DroolPick	UpdateDroolPick	lip
 DroolPick	UpdateDroolPick	tongue
 HoldHandsWindow	DrawBody	B/F##holdz{0}
 HoldHandsWindow	DrawBody	L/R##holdx{0}
+IdleFace	*	 and 
 IdleFace	Describe	 and 
 IdleFace	Describe	drool
 IdleFace	Describe	tongue
@@ -43,7 +81,10 @@ RpCaffeine	Name	jittery
 RpCaffeine	Name	shaking
 RpCaffeine	Name	wired
 RpJittery	CaffeineSettings	off
+RpTipsy	*	high
 RpTipsy	Feels	high
+RpWindow	*	never
+RpWindow	*	off
 RpWindow	Feeling	never
 RpWindow	Feeling	off
 SettingsWindow	DpsWindowBody	%.0f / min
@@ -77,3 +118,6 @@ Undress	UndressSlots	legwear
 Undress	UndressSlots	shoes
 Undress	UndressSlots	top
 Undress	UpdateUndressKey	you
+Wheel	*	1st 12
+Wheel	*	2nd 12
+Wheel	*	3rd 12

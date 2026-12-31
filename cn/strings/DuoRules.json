@@ -1,0 +1,93 @@
+[
+  {
+    "en": "High Five",
+    "zh": "击掌",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Handshake",
+    "zh": "握手",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Rock Paper Scissors",
+    "zh": "石头剪刀布",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Fist Bump",
+    "zh": "对拳",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Pinky Promise",
+    "zh": "拉钩",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Half Heart",
+    "zh": "双人比心",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Double High Five",
+    "zh": "双手击掌",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Hand Kiss",
+    "zh": "吻手礼",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Secret Handshake",
+    "zh": "秘密握手",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Thumb War",
+    "zh": "拇指大战",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Forehead Touch",
+    "zh": "碰额头",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Pat-a-Cake",
+    "zh": "拍手游戏",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  },
+  {
+    "en": "Mirror",
+    "zh": "镜像模仿",
+    "where": [
+      "DuoNames | set:DuoNames"
+    ]
+  }
+]

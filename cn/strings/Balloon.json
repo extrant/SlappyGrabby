@@ -1,76 +1,76 @@
 [
   {
-    "en": "[Slappy & Grabby] balloon: not in GPose.",
-    "zh": "[Slappy & Grabby] 气球：当前不在集体动作中。",
+    "en": "[Slappy & Grabby] Balloon isn't available in GPose.",
+    "zh": "[Slappy & Grabby] 气球：集体动作中不可用。",
     "where": [
       "BalloonCommand | call:Chat.Print"
     ]
   },
   {
-    "en": "[Slappy & Grabby] balloon: {0} {1}.",
+    "en": "[Slappy & Grabby] Balloon: {0} {1}.",
     "zh": "[Slappy & Grabby] 气球：{0}{1}。",
     "holes": [
-      "NameOf(target)",
-      "(line.Balloon ? \"floats above your hand\" : \"comes back down\")"
+      "pairs.NameOf(target)",
+      "(line.Balloon ? \"is now floating above your hand\" : \"came back down\")"
     ],
     "where": [
       "BalloonCommand | call:Chat.Print"
     ]
   },
   {
-    "en": "floats above your hand",
+    "en": "is now floating above your hand",
     "zh": "飘到了你的手上方",
     "where": [
       "BalloonCommand | hole"
     ]
   },
   {
-    "en": "comes back down",
+    "en": "came back down",
     "zh": "落回了地面",
     "where": [
       "BalloonCommand | hole"
     ]
   },
   {
-    "en": "[Slappy & Grabby] balloon: put who you carry down first.",
-    "zh": "[Slappy & Grabby] 气球：请先放下你抱着的人。",
+    "en": "[Slappy & Grabby] Balloon: put down everyone you're carrying first.",
+    "zh": "[Slappy & Grabby] 气球：请先放下你抱着的所有人。",
     "where": [
       "BalloonCommand | call:Chat.Print"
     ]
   },
   {
-    "en": "[Slappy & Grabby] balloon: {0} on your leash - up they go. /slappy balloon again on them: back down.",
-    "zh": "[Slappy & Grabby] 气球：已给{0}系上牵绳，正在升空。再次对其使用 /slappy balloon 即可落回地面。",
+    "en": "[Slappy & Grabby] Balloon: {0} is floating on your leash. Use /slappy balloon on them again to bring them down.",
+    "zh": "[Slappy & Grabby] 气球：{0}正系着你的牵绳飘在空中。再次对其使用 /slappy balloon 即可落回地面。",
     "holes": [
-      "NameOf(target)"
+      "pairs.NameOf(target)"
     ],
     "where": [
       "BalloonCommand | call:Chat.Print"
     ]
   },
   {
-    "en": "[Slappy & Grabby] balloon: target someone first - they go on your leash and float above your hand.",
+    "en": "[Slappy & Grabby] Balloon: target someone first to put them on your leash and float them above your hand.",
     "zh": "[Slappy & Grabby] 气球：请先选中目标，对方会被系上牵绳并飘在你的手上方。",
     "where": [
       "BalloonCommand | call:Chat.Print"
     ]
   },
   {
-    "en": "[Slappy & Grabby] balloon: everyone on your leash comes back down.",
+    "en": "[Slappy & Grabby] Balloon: brought everyone on your leash back down.",
     "zh": "[Slappy & Grabby] 气球：你牵着的所有人都落回了地面。",
     "where": [
       "BalloonCommand | call:Chat.Print"
     ]
   },
   {
-    "en": "[Slappy & Grabby] balloon: everyone on your leash floats above your hand.",
+    "en": "[Slappy & Grabby] Balloon: everyone on your leash is now floating above your hand.",
     "zh": "[Slappy & Grabby] 气球：你牵着的所有人都飘到了你的手上方。",
     "where": [
       "BalloonCommand | call:Chat.Print"
     ]
   },
   {
-    "en": "[Slappy & Grabby] balloon: target someone first.",
+    "en": "[Slappy & Grabby] Balloon: target someone first.",
     "zh": "[Slappy & Grabby] 气球：请先选中目标。",
     "where": [
       "BalloonAdd | call:Chat.Print",

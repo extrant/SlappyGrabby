@@ -1,0 +1,19 @@
+[
+  {
+    "en": "[walk] no reason for standard movement any more: legacy movement back on",
+    "zh": null,
+    "where": [
+      "lent | call:say"
+    ]
+  },
+  {
+    "en": "[walk] {0}: legacy movement switched to standard for the while",
+    "zh": null,
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "Tick | call:say"
+    ]
+  }
+]

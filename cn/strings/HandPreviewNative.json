@@ -1,7 +1,24 @@
 [
   {
-    "en": "[Slappy & Grabby] The hand previews turned themselves off because they couldn't be drawn: {0} You can turn them back on in the settings.",
-    "zh": "[Slappy & Grabby] 手部预览无法绘制，已自动关闭：{0}你可以在设置中重新开启。",
+    "en": "the game's picture is drawn in a way it can't be put into (multisampled).",
+    "zh": "游戏画面的绘制方式不支持加入预览（多重采样）。",
+    "where": [
+      "GhostNoSmoothing | set:GhostNoSmoothing"
+    ]
+  },
+  {
+    "en": "the game's picture changed, and its drawing couldn't follow ({0})",
+    "zh": "游戏画面发生了变化，绘制未能跟上（{0}）",
+    "holes": [
+      "ex.Message"
+    ],
+    "where": [
+      "OverlayFollowFailed | call:picture.Report"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Smoke, fireworks and hand previews are off until the next start because they couldn't be drawn: {0} You can turn them back on in Slappy's window.",
+    "zh": "[Slappy & Grabby] 烟雾、烟花和手部预览无法绘制，已关闭到下次启动为止：{0} 你可以在 Slappy 的窗口中重新开启。",
     "holes": [
       "why"
     ],
@@ -10,64 +27,87 @@
     ]
   },
   {
-    "en": "its drawing couldn't be started ({0}).",
-    "zh": "无法开始绘制（{0}）。",
+    "en": "{0}\n\nTell this if you report a crash.",
+    "zh": "{0}\n\n反馈崩溃时请附上这段内容。",
     "holes": [
-      "ex.Message"
+      "crash.Closed"
     ],
+    "where": [
+      "PictureOffNotice | call:tip"
+    ]
+  },
+  {
+    "en": "Why: {0}",
+    "zh": "原因：{0}",
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "PictureOffNotice | call:tip"
+    ]
+  },
+  {
+    "en": "Turn on now##picture",
+    "zh": "立即开启##picture",
+    "where": [
+      "PictureOffNotice | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "If it goes wrong again, turn off \"Draw in the game's picture\" in the Grab settings.",
+    "zh": "如果再次出问题，请在“抓握”设置中关闭“在游戏画面中绘制”。",
+    "where": [
+      "PictureOffNotice | call:tip"
+    ]
+  },
+  {
+    "en": "Smoke, fireworks and hand previews are off because of a crash. They'll be back the next time you open the game.",
+    "zh": "由于发生过崩溃，烟雾、烟花和手部预览已关闭。下次打开游戏时会恢复。",
+    "where": [
+      "CrashedNote | set:CrashedNote"
+    ]
+  },
+  {
+    "en": "Smoke, fireworks and hand previews couldn't be drawn. They'll be back the next time you open the game.",
+    "zh": "烟雾、烟花和手部预览无法绘制。下次打开游戏时会恢复。",
+    "where": [
+      "CrashedNote | set:TroubleNote"
+    ]
+  },
+  {
+    "en": "an error while drawing.",
+    "zh": "绘制时出错。",
     "where": [
       "GhostHostReady | call:GhostTrouble"
     ]
   },
   {
-    "en": "the hand's shape couldn't be made ready ({0}).",
-    "zh": "无法准备手部模型（{0}）。",
-    "holes": [
-      "ex.Message"
-    ],
+    "en": "failed to initialize renderer",
+    "zh": "渲染器初始化失败",
     "where": [
-      "DrawNativeGhost | call:GhostTrouble"
+      "GhostHostReady | call:GhostTrouble"
     ]
   },
   {
-    "en": "the moment to draw it in the game's picture never came (something else drawing over the game can do that).",
-    "zh": "一直没有等到将其绘制到游戏画面中的时机（可能是有其他程序在游戏画面上绘制）。",
-    "where": [
-      "DrawNativeGhost | call:GhostTrouble"
-    ]
-  },
-  {
-    "en": " (taken)",
+    "en": "hand's ghost",
     "zh": null,
     "where": [
-      "On | hole"
+      "nativeKept | new:",
+      "DrawNativeGhost | call:Background.Run"
     ]
   },
   {
-    "en": "Overlays: {0}. {1}, {2}, {3}",
-    "zh": null,
-    "holes": [
-      "(there.Length > 0 ? string.Join(\", \", there) : \"none known\")",
-      "On(\"targets\", targets)",
-      "On(\"present\", present)",
-      "On(\"resize\", resize)"
-    ],
+    "en": "failed to prepare hand mesh",
+    "zh": "手部网格准备失败",
     "where": [
-      "NeighboursOf | return"
+      "DrawNativeGhost | call:ghostPicture.GhostTrouble"
     ]
   },
   {
-    "en": "none known",
-    "zh": null,
+    "en": "the render pass was never reached (another overlay may be interfering).",
+    "zh": "一直没有进入渲染阶段（可能受到其他叠加层干扰）。",
     "where": [
-      "NeighboursOf | hole"
-    ]
-  },
-  {
-    "en": "the game's picture is drawn in a way it can't be put into (multisampled).",
-    "zh": "游戏画面的绘制方式不支持加入预览（多重采样）。",
-    "where": [
-      "GhostNoSmoothing | set:GhostNoSmoothing"
+      "DrawNativeGhost | call:ghostPicture.GhostTrouble"
     ]
   }
 ]

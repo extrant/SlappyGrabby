@@ -112,8 +112,22 @@
     ]
   },
   {
+    "en": "Too far away. Step closer.",
+    "zh": "太远了，走近些。",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
     "en": "No hookah in reach",
     "zh": "附近没有够得着的水烟壶",
+    "where": [
+      "Start | call:Reject"
+    ]
+  },
+  {
+    "en": "They light their own",
+    "zh": "对方要自己点",
     "where": [
       "Start | call:Reject"
     ]
@@ -135,13 +149,6 @@
   {
     "en": "Your other hand is full",
     "zh": "你的另一只手拿着东西",
-    "where": [
-      "Start | call:Reject"
-    ]
-  },
-  {
-    "en": "Too far away. Step closer.",
-    "zh": "太远了，走近些。",
     "where": [
       "Start | call:Reject"
     ]

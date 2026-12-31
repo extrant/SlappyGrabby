@@ -1,23 +1,58 @@
 [
   {
-    "en": "is enabled",
+    "en": "Api.Version",
     "zh": null,
     "where": [
-      "RegisterIpc | call:IpcTry"
+      "RegisterIpc | call:ipcGates.Add"
     ]
   },
   {
-    "en": "is on",
+    "en": "Dps.IsOn",
     "zh": null,
     "where": [
-      "RegisterIpc | call:IpcTry"
+      "RegisterIpc | call:ipcGates.Add"
     ]
   },
   {
-    "en": "turn on",
+    "en": "Dps.TurnOn",
     "zh": null,
     "where": [
-      "RegisterIpc | call:IpcTry"
+      "RegisterIpc | call:ipcGates.AddAction"
+    ]
+  },
+  {
+    "en": "Dps.Pose.Pairs",
+    "zh": null,
+    "where": [
+      "RegisterIpc | call:ipcGates.AddList"
+    ]
+  },
+  {
+    "en": "Dps.Pose.Add",
+    "zh": null,
+    "where": [
+      "RegisterIpc | call:ipcGates.Add<int, int, int, bool>"
+    ]
+  },
+  {
+    "en": "Dps.Pose.Remove",
+    "zh": null,
+    "where": [
+      "RegisterIpc | call:ipcGates.Add<int, int, int, bool>"
+    ]
+  },
+  {
+    "en": "Dps.Pose.Clear",
+    "zh": null,
+    "where": [
+      "RegisterIpc | call:ipcGates.AddAction"
+    ]
+  },
+  {
+    "en": "Actors.Guests",
+    "zh": null,
+    "where": [
+      "RegisterIpc | call:ipcGates.AddAction<int[]>"
     ]
   }
 ]

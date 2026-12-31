@@ -1,0 +1,37 @@
+[
+  {
+    "en": "Use a name other than your character's.",
+    "zh": "请使用与你的角色不同的名字。",
+    "where": [
+      "Problem | return"
+    ]
+  },
+  {
+    "en": "Another preset has this name.",
+    "zh": "已有另一个预设使用这个名字。",
+    "where": [
+      "Problem | return"
+    ]
+  },
+  {
+    "en": "Use a first and last name, like a player's.",
+    "zh": "请用 2 到 6 个汉字，或“名 姓”两段英文，像玩家的名字那样。",
+    "where": [
+      "Problem | return"
+    ]
+  },
+  {
+    "en": "Plappy",
+    "zh": null,
+    "where": [
+      "OfOthers | tuple"
+    ]
+  },
+  {
+    "en": "Instant Edit",
+    "zh": null,
+    "where": [
+      "OfOthers | tuple"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "en": "You're the dealer.",
+    "zh": "你是庄家。",
+    "where": [
+      "Wish | set:why"
+    ]
+  },
+  {
+    "en": "It's your bank they play against.",
+    "zh": "你在坐庄，其他人是在跟你赌。",
+    "where": [
+      "Wish | set:why"
+    ]
+  },
+  {
+    "en": "There's a seat for you as soon as this hand's over.",
+    "zh": "这一手结束后就有你的座位。",
+    "where": [
+      "Wish | set:why"
+    ]
+  }
+]

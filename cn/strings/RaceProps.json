@@ -1,0 +1,44 @@
+[
+  {
+    "en": "Shift + drag moves it, it takes some room. Click it to race.",
+    "zh": "Shift + 拖动可移动，需要一定空间。点击即可参加比赛。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Race",
+    "zh": "赛车",
+    "where": [
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "Track",
+    "zh": "赛道",
+    "where": [
+      "MenuOfYours | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Size",
+    "zh": "大小",
+    "where": [
+      "MenuOfYours | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Height",
+    "zh": "高度",
+    "where": [
+      "MenuOfYours | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.0f cm",
+    "zh": null,
+    "where": [
+      "MenuOfYours | call:ImGui.SliderFloat"
+    ]
+  }
+]

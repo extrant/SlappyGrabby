@@ -1,0 +1,26 @@
+[
+  {
+    "en": "That number isn't what the bank promised before the bets. Best stop here and ask.",
+    "zh": "这个数字和庄家在下注前承诺的不一致。最好先停下来问清楚。",
+    "where": [
+      "CardMineAt | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "Those cards aren't what the dealer promised before the bets. Best stop here and ask.",
+    "zh": "这些牌和庄家在下注前承诺的不一致。最好先停下来问清楚。",
+    "where": [
+      "CardMineAt | call:Games.Cards.CardWarns"
+    ]
+  },
+  {
+    "en": "You were gone for a moment. {0} keeps the table now, the game went on.",
+    "zh": "你刚才离开了一会儿。现在由 {0} 管理牌桌，牌局已继续进行。",
+    "holes": [
+      "Games.Cards.CardNamed(live.Kept)"
+    ],
+    "where": [
+      "CardHears | call:Games.Cards.Stay.CardNews"
+    ]
+  }
+]

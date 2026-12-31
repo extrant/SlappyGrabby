@@ -1,0 +1,13 @@
+[
+  {
+    "en": "slappy card {0} {1}",
+    "zh": null,
+    "holes": [
+      "i",
+      "again"
+    ],
+    "where": [
+      "Card | call:Encoding.ASCII.GetBytes"
+    ]
+  }
+]

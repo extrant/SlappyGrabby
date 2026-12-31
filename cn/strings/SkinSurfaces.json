@@ -1,0 +1,127 @@
+[
+  {
+    "en": "skin's surface",
+    "zh": null,
+    "where": [
+      "Start | call:Background.Run"
+    ]
+  },
+  {
+    "en": "surface: dropped (not asked for in {0} minutes)",
+    "zh": null,
+    "holes": [
+      "SurfaceIdle / 60_000"
+    ],
+    "where": [
+      "DropIdleSurfaces | call:DropSurface"
+    ]
+  },
+  {
+    "en": "surface: dropped (more than {0} others had one; not asked for since longest)",
+    "zh": null,
+    "holes": [
+      "SurfacesKept"
+    ],
+    "where": [
+      "TrimSurfaces | call:DropSurface"
+    ]
+  },
+  {
+    "en": "surface: {0} vertices, {1} triangles (decimated at {2} mm, the hair at {3} mm, from {4} vertices, {5} triangles; {6} dropped), {7} of {8} with a point, {9} with no kind (skin the points leave out; {10} more left out - a bone the points don't use), {11} of {12} points on it, {13} pieces ({14} turned over, {15} sheets), {16} MB ({17} bytes, {18} a vertex), built in {19} ms",
+    "zh": null,
+    "holes": [
+      "mesh.Rest.Length",
+      "mesh.TriCount",
+      "SurfaceCell * 1000:0",
+      "SurfaceHairCell * 1000:0",
+      "source.Rest.Count",
+      "source.Tri.Count / 3",
+      "mesh.Dropped",
+      "withPoint",
+      "mesh.Rest.Length",
+      "noKind",
+      "unposed",
+      "onIt",
+      "surf.Length",
+      "pieces",
+      "turned",
+      "sheets",
+      "bytes / 1048576.0:0.00",
+      "bytes",
+      "bytes / Math.Max(mesh.Rest.Length, 1)",
+      "clock.Elapsed.TotalMilliseconds:0"
+    ],
+    "where": [
+      "BuildSurface | set:summary"
+    ]
+  },
+  {
+    "en": "  piece {0}: {1} vertices{2}, {3}{4}, {5}% agree with the file's normals, {6} meshes",
+    "zh": null,
+    "holes": [
+      "p",
+      "size[p]",
+      "(Own(p) ? \", own skin\" : string.Empty)",
+      "(mesh.Sign[p] < 0 ? \"turned over\" : \"as wound\")",
+      "(mesh.Sheet[p] ? \", a sheet\" : string.Empty)",
+      "Agreement(p):0.0",
+      "models[p].Count"
+    ],
+    "where": [
+      "BuildSurface | call:lines.Add"
+    ]
+  },
+  {
+    "en": ", own skin",
+    "zh": null,
+    "where": [
+      "BuildSurface | hole"
+    ]
+  },
+  {
+    "en": "turned over",
+    "zh": null,
+    "where": [
+      "BuildSurface | hole"
+    ]
+  },
+  {
+    "en": "as wound",
+    "zh": null,
+    "where": [
+      "BuildSurface | hole"
+    ]
+  },
+  {
+    "en": ", a sheet",
+    "zh": null,
+    "where": [
+      "BuildSurface | hole"
+    ]
+  },
+  {
+    "en": "surface: failed ({0}: {1})",
+    "zh": null,
+    "holes": [
+      "ex.GetType().Name",
+      "ex.Message"
+    ],
+    "where": [
+      "BuildSurface | tuple"
+    ]
+  },
+  {
+    "en": "surface: being built",
+    "zh": null,
+    "where": [
+      "YourSurfaceNote | return"
+    ]
+  },
+  {
+    "en": "surface: not built yet (built when a hand or the mouse needs it)",
+    "zh": null,
+    "where": [
+      "YourSurfaceNote | return"
+    ]
+  }
+]

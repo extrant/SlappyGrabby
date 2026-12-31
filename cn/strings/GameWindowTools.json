@@ -1,0 +1,16 @@
+[
+  {
+    "en": "Reset position",
+    "zh": "重置位置",
+    "where": [
+      "ResetButton | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Table options",
+    "zh": "桌子选项",
+    "where": [
+      "ResetMenu | call:Look.ToolButton"
+    ]
+  }
+]

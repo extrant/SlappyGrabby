@@ -1,0 +1,13 @@
+[
+  {
+    "en": "[hook] {0}: the game's own function isn't known after {1} s - left out till it is",
+    "zh": null,
+    "holes": [
+      "typeof(T).Name",
+      "MostWait / 1000"
+    ],
+    "where": [
+      "Wait | call:.Invoke"
+    ]
+  }
+]

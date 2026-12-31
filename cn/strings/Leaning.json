@@ -1,0 +1,93 @@
+[
+  {
+    "en": "kiss: lean",
+    "zh": null,
+    "where": [
+      "To | call:time"
+    ]
+  },
+  {
+    "en": "not posed",
+    "zh": null,
+    "where": [
+      "To | set:Miss"
+    ]
+  },
+  {
+    "en": "the spot not finite",
+    "zh": null,
+    "where": [
+      "To | set:Miss"
+    ]
+  },
+  {
+    "en": "no {0}",
+    "zh": null,
+    "holes": [
+      "bone"
+    ],
+    "where": [
+      "To | set:Miss"
+    ]
+  },
+  {
+    "en": "bad bone count",
+    "zh": null,
+    "where": [
+      "To | set:Miss"
+    ]
+  },
+  {
+    "en": "no body size",
+    "zh": null,
+    "where": [
+      "To | set:Miss"
+    ]
+  },
+  {
+    "en": "a bone not readable",
+    "zh": null,
+    "where": [
+      "To | set:Miss"
+    ]
+  },
+  {
+    "en": "no mouth",
+    "zh": null,
+    "where": [
+      "To | set:Miss"
+    ]
+  },
+  {
+    "en": "too far: {0} of a body away (0.75 at most), legs {1}",
+    "zh": null,
+    "holes": [
+      "Vector3.Distance(from, goal) / unit:0.00",
+      "legs"
+    ],
+    "where": [
+      "To | set:Miss"
+    ]
+  },
+  {
+    "en": "too far",
+    "zh": null,
+    "where": [
+      "To | set:Miss"
+    ]
+  },
+  {
+    "en": "lean: 3 reach, head",
+    "zh": null,
+    "where": [
+      "To | call:time"
+    ]
+  },
+  {
+    "en": "lean: 4 rock, arms",
+    "zh": null,
+    "where": [
+      "To | call:time"
+    ]
+  }
+]

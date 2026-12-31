@@ -1,0 +1,13 @@
+[
+  {
+    "en": "Sit on {0}'s lap##{1}",
+    "zh": "坐到 {0} 的腿上##{1}",
+    "holes": [
+      "seats.NameOf(whose)",
+      "i"
+    ],
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  }
+]

@@ -1,9 +1,16 @@
 [
   {
+    "en": "prop's ghost",
+    "zh": null,
+    "where": [
+      "RpGhostOf | new:GhostKept.Shape"
+    ]
+  },
+  {
     "en": "Too far away. Step closer.",
     "zh": "太远了，走近些。",
     "where": [
-      "RpPlaceClick | set:rpSaid"
+      "RpPlaceClick | call:propDoings.Say"
     ]
   }
 ]

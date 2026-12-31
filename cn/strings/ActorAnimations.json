@@ -1,0 +1,44 @@
+[
+  {
+    "en": "what's loaded now couldn't be asked",
+    "zh": null,
+    "where": [
+      "LoadedNow | call:penumbra.Failed"
+    ]
+  },
+  {
+    "en": "No active animation to copy.",
+    "zh": "没有正在播放的动画可复制。",
+    "where": [
+      "Copy | set:actor.Note"
+    ]
+  },
+  {
+    "en": "your animation mods couldn't be lent",
+    "zh": null,
+    "where": [
+      "Lend | call:penumbra.Failed"
+    ]
+  },
+  {
+    "en": "none",
+    "zh": "无",
+    "where": [
+      "Update | hole"
+    ]
+  },
+  {
+    "en": "found",
+    "zh": null,
+    "where": [
+      "Update | hole"
+    ]
+  },
+  {
+    "en": "your animation mods couldn't be taken back",
+    "zh": null,
+    "where": [
+      "Free | call:penumbra.Failed"
+    ]
+  }
+]

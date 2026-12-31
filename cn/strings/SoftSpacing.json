@@ -1,0 +1,101 @@
+[
+  {
+    "en": "Looking for your Customize+ profile...",
+    "zh": "正在查找你的 Customize+ 配置…",
+    "where": [
+      "Said | ",
+      "Look | call:Gone"
+    ]
+  },
+  {
+    "en": "Customize+ isn't there.",
+    "zh": "未找到 Customize+。",
+    "where": [
+      "Look | call:Gone"
+    ]
+  },
+  {
+    "en": "This version of Customize+ isn't known here yet.",
+    "zh": "暂不支持此版本的 Customize+。",
+    "where": [
+      "Look | call:Gone"
+    ]
+  },
+  {
+    "en": "You have no Customize+ profile on.",
+    "zh": "你没有启用的 Customize+ 配置。",
+    "where": [
+      "Look | call:Gone"
+    ]
+  },
+  {
+    "en": "Your Customize+ profile couldn't be read.",
+    "zh": "无法读取你的 Customize+ 配置。",
+    "where": [
+      "Look | call:Gone"
+    ]
+  },
+  {
+    "en": "This profile doesn't move the bones of the shaft.",
+    "zh": "此配置没有移动茎身骨骼。",
+    "where": [
+      "Offsets | set:said"
+    ]
+  },
+  {
+    "en": "Left as it is: this profile hands a shaft bone's changes on to the ones after it.",
+    "zh": "保持原样：此配置会将茎身骨骼的改动传递给后面的骨骼。",
+    "where": [
+      "Offsets | set:said"
+    ]
+  },
+  {
+    "en": "Translation",
+    "zh": null,
+    "where": [
+      "Offsets | call:Three"
+    ]
+  },
+  {
+    "en": "Rotation",
+    "zh": "旋转",
+    "where": [
+      "Offsets | call:Three"
+    ]
+  },
+  {
+    "en": "Left as it is: this profile moves a shaft bone too far.",
+    "zh": "保持原样：此配置将茎身骨骼移动得太远。",
+    "where": [
+      "Offsets | set:said"
+    ]
+  },
+  {
+    "en": "Your Customize+ spacing is kept.",
+    "zh": "已保留你的 Customize+ 间距。",
+    "where": [
+      "Offsets | set:said"
+    ]
+  },
+  {
+    "en": "X",
+    "zh": null,
+    "where": [
+      "Three | call:One"
+    ]
+  },
+  {
+    "en": "Y",
+    "zh": null,
+    "where": [
+      "Three | call:One"
+    ]
+  },
+  {
+    "en": "Z",
+    "zh": null,
+    "where": [
+      "Three | call:One"
+    ]
+  }
+]

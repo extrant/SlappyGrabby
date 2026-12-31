@@ -42,66 +42,143 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] put a hand where the clothes should come off first.",
-    "zh": "[Slappy & Grabby] 请先把手放在要脱衣的部位上。",
+    "en": "Earrings",
+    "zh": "耳饰",
     "where": [
-      "UpdateUndressKey | call:Say"
+      "UndressExtras | tuple"
     ]
   },
   {
-    "en": "[Slappy & Grabby] still finding the piece under your hand - a moment.",
-    "zh": "[Slappy & Grabby] 正在识别你手下的装备，请稍等。",
+    "en": "Necklace",
+    "zh": "项链",
     "where": [
-      "UpdateUndressKey | call:Say"
+      "UndressExtras | tuple"
     ]
   },
   {
-    "en": "you",
-    "zh": "你",
+    "en": "Bracelets",
+    "zh": "手镯",
     "where": [
-      "UpdateUndressKey | call:TakeOff"
+      "UndressExtras | tuple"
     ]
   },
   {
-    "en": "[Slappy & Grabby] only yourself and your pairs can be undressed.",
-    "zh": "[Slappy & Grabby] 只能脱下自己和配对玩家的衣服。",
+    "en": "Right ring",
+    "zh": "右指",
     "where": [
-      "UpdateUndressKey | call:Say"
+      "UndressExtras | tuple"
     ]
   },
   {
-    "en": "[Slappy & Grabby] asked {0} to take off their {1}.",
-    "zh": "[Slappy & Grabby] 已请求 {0} 脱下{1}。",
-    "holes": [
-      "NameOf(who)",
-      "UndressName(slot)"
-    ],
+    "en": "Left ring",
+    "zh": "左指",
     "where": [
-      "UpdateUndressKey | call:Say"
+      "UndressExtras | tuple"
     ]
   },
   {
-    "en": "[Slappy & Grabby] target the pair to dress again first.",
-    "zh": "[Slappy & Grabby] 请先选中要重新穿衣的配对玩家。",
+    "en": "Facewear",
+    "zh": "面部配饰",
     "where": [
-      "RedressTargetCommand | call:Say"
+      "UndressExtras | tuple",
+      "UndressRows | tuple"
     ]
   },
   {
-    "en": "[Slappy & Grabby] only yourself and your pairs can be dressed again.",
-    "zh": "[Slappy & Grabby] 只能让自己和配对玩家重新穿衣。",
+    "en": "Head",
+    "zh": null,
     "where": [
-      "RedressTargetCommand | call:Say"
+      "UndressRows | tuple",
+      "UndressPieceNames | tuple",
+      "GlamourerSlotNames | tuple"
     ]
   },
   {
-    "en": "[Slappy & Grabby] asked {0} to get dressed again.",
-    "zh": "[Slappy & Grabby] 已请求 {0} 重新穿好衣服。",
-    "holes": [
-      "NameOf(who)"
-    ],
+    "en": "Body",
+    "zh": null,
     "where": [
-      "RedressTargetCommand | call:Say"
+      "UndressRows | tuple",
+      "UndressPieceNames | tuple",
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Hands",
+    "zh": null,
+    "where": [
+      "UndressRows | tuple",
+      "UndressPieceNames | tuple",
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Legs",
+    "zh": null,
+    "where": [
+      "UndressRows | tuple",
+      "UndressPieceNames | tuple",
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Feet",
+    "zh": null,
+    "where": [
+      "UndressRows | tuple",
+      "UndressPieceNames | tuple",
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Ears",
+    "zh": null,
+    "where": [
+      "UndressRows | tuple",
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Neck",
+    "zh": null,
+    "where": [
+      "UndressRows | tuple",
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Wrists",
+    "zh": null,
+    "where": [
+      "UndressRows | tuple",
+      "GlamourerSlotNames | tuple"
+    ]
+  },
+  {
+    "en": "Right Ring",
+    "zh": "右指",
+    "where": [
+      "UndressRows | tuple"
+    ]
+  },
+  {
+    "en": "Left Ring",
+    "zh": "左指",
+    "where": [
+      "UndressRows | tuple"
+    ]
+  },
+  {
+    "en": "Smallclothes (NPC)",
+    "zh": "内衣（NPC）",
+    "where": [
+      "UndressSmallclothes | set:UndressSmallclothes"
+    ]
+  },
+  {
+    "en": "Stays on",
+    "zh": "不脱下",
+    "where": [
+      "PieceName | return"
     ]
   },
   {
@@ -155,62 +232,6 @@
     ]
   },
   {
-    "en": "Head",
-    "zh": null,
-    "where": [
-      "GlamourerSlotNames | tuple"
-    ]
-  },
-  {
-    "en": "Body",
-    "zh": null,
-    "where": [
-      "GlamourerSlotNames | tuple"
-    ]
-  },
-  {
-    "en": "Hands",
-    "zh": null,
-    "where": [
-      "GlamourerSlotNames | tuple"
-    ]
-  },
-  {
-    "en": "Legs",
-    "zh": null,
-    "where": [
-      "GlamourerSlotNames | tuple"
-    ]
-  },
-  {
-    "en": "Feet",
-    "zh": null,
-    "where": [
-      "GlamourerSlotNames | tuple"
-    ]
-  },
-  {
-    "en": "Ears",
-    "zh": null,
-    "where": [
-      "GlamourerSlotNames | tuple"
-    ]
-  },
-  {
-    "en": "Neck",
-    "zh": null,
-    "where": [
-      "GlamourerSlotNames | tuple"
-    ]
-  },
-  {
-    "en": "Wrists",
-    "zh": null,
-    "where": [
-      "GlamourerSlotNames | tuple"
-    ]
-  },
-  {
     "en": "RFinger",
     "zh": null,
     "where": [
@@ -256,10 +277,73 @@
     ]
   },
   {
+    "en": "[Slappy & Grabby] put a hand where the clothes should come off first.",
+    "zh": "[Slappy & Grabby] 请先把手放在要脱衣的部位上。",
+    "where": [
+      "UpdateUndressKey | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] still finding the piece under your hand - a moment.",
+    "zh": "[Slappy & Grabby] 正在识别你手下的装备，请稍等。",
+    "where": [
+      "UpdateUndressKey | call:Say"
+    ]
+  },
+  {
+    "en": "you",
+    "zh": "你",
+    "where": [
+      "UpdateUndressKey | call:undressing.TakeOff"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] only yourself and your pairs can be undressed.",
+    "zh": "[Slappy & Grabby] 只能脱下自己和配对玩家的衣服。",
+    "where": [
+      "UpdateUndressKey | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Asked {0} to take off their {1}.",
+    "zh": "[Slappy & Grabby] 已请求 {0} 脱下{1}。",
+    "holes": [
+      "people.Pairs.NameOf(who)",
+      "UndressName(slot)"
+    ],
+    "where": [
+      "UpdateUndressKey | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] target the pair to dress again first.",
+    "zh": "[Slappy & Grabby] 请先选中要重新穿衣的配对玩家。",
+    "where": [
+      "RedressTargetCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] only yourself and your pairs can be dressed again.",
+    "zh": "[Slappy & Grabby] 只能让自己和配对玩家重新穿衣。",
+    "where": [
+      "RedressTargetCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Asked {0} to get dressed again.",
+    "zh": "[Slappy & Grabby] 已请求 {0} 重新穿好衣服。",
+    "holes": [
+      "people.Pairs.NameOf(who)"
+    ],
+    "where": [
+      "RedressTargetCommand | call:Say"
+    ]
+  },
+  {
     "en": "[Slappy & Grabby] {0} said no{1}",
     "zh": "[Slappy & Grabby] {0} 拒绝了{1}",
     "holes": [
-      "NameOf(remote.Owner)",
+      "people.Pairs.NameOf(remote.Owner)",
       "(undressSlot == UndressRedress ? \".\" : $\" to taking off their {UndressName(undressSlot)}.\")"
     ],
     "where": [

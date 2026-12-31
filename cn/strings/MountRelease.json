@@ -18,5 +18,19 @@
     "where": [
       "LetGoOnMounts | call:Say"
     ]
+  },
+  {
+    "en": "you",
+    "zh": "你",
+    "where": [
+      "LetGoOnMounts | hole"
+    ]
+  },
+  {
+    "en": "them",
+    "zh": null,
+    "where": [
+      "LetGoOnMounts | hole"
+    ]
   }
 ]

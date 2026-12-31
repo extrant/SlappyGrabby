@@ -3,14 +3,14 @@
     "en": "Knee",
     "zh": "膝盖",
     "where": [
-      "ElbowHandle | call:PluginTip.Show"
+      "ElbowHandle | call:showTip"
     ]
   },
   {
     "en": "The foot stays.",
     "zh": "脚保持不动。",
     "where": [
-      "ElbowHandle | call:PluginTip.Show"
+      "ElbowHandle | call:showTip"
     ]
   },
   {
@@ -28,7 +28,7 @@
     ]
   },
   {
-    "en": "Back to automatic",
+    "en": "Reset to automatic",
     "zh": "恢复自动",
     "where": [
       "ElbowHandle | tuple"
@@ -59,14 +59,14 @@
     "en": "Elbow",
     "zh": "手肘",
     "where": [
-      "ElbowHandle | call:PluginTip.Show"
+      "ElbowHandle | call:showTip"
     ]
   },
   {
-    "en": "The hand stays.",
-    "zh": "手保持不动。",
+    "en": "Keeps the hand in place.",
+    "zh": "让手保持在原位。",
     "where": [
-      "ElbowHandle | call:PluginTip.Show"
+      "ElbowHandle | call:showTip"
     ]
   },
   {

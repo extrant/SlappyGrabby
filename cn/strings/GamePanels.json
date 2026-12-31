@@ -1,0 +1,68 @@
+[
+  {
+    "en": "Draw",
+    "zh": "平局",
+    "where": [
+      "BoardResult | call:Result"
+    ]
+  },
+  {
+    "en": "Victory",
+    "zh": "胜利",
+    "where": [
+      "BoardResult | call:Result"
+    ]
+  },
+  {
+    "en": "Defeat",
+    "zh": "失败",
+    "where": [
+      "BoardResult | call:Result"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "Tool | tuple",
+      "TableHalf | call:KeysWide",
+      "TablePrompt | call:Keys",
+      "TablePrompt | call:KeysWide"
+    ]
+  },
+  {
+    "en": "A",
+    "zh": null,
+    "where": [
+      "KeyPair | tuple"
+    ]
+  },
+  {
+    "en": "D",
+    "zh": null,
+    "where": [
+      "KeyPair | tuple"
+    ]
+  },
+  {
+    "en": "Q",
+    "zh": null,
+    "where": [
+      "KeyPair | tuple"
+    ]
+  },
+  {
+    "en": "E",
+    "zh": null,
+    "where": [
+      "KeyPair | tuple"
+    ]
+  },
+  {
+    "en": "Hide. Show again in the Games window",
+    "zh": "隐藏。可在“游戏”窗口重新显示",
+    "where": [
+      "Controls | call:Hint"
+    ]
+  }
+]

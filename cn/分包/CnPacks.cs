@@ -10,72 +10,90 @@ using Dalamud.Interface;
 using Dalamud.Interface.ImGuiFileDialog;
 using Dalamud.Interface.ImGuiNotification;
 using Dalamud.Interface.Windowing;
-using T = GrabbySlappy.Plugin.SettingsWindow;
+using T = GrabbySlappy.Look;
 
 namespace GrabbySlappy;
 
-// 国服版的分包：音效和 RP 道具不在安装包里，进游戏后弹窗问要不要下载。没下载时其余功能照常。
-// 上游代码里读音效、读道具的地方由 补丁.json 接到这里。
-public sealed partial class Plugin {
-    private CnPackStore cnPacks = null!;
-    private CnPackWindow cnPackWindow = null!;
-    private static volatile string? cnSoundFolder;   // 音效解压在哪；null：还没有
-    private bool cnAsked, cnBareScene;
-    private long cnLookedAt;
-    private CnPackState[] cnWas = Array.Empty<CnPackState>();
+// 国服版的分包：音效不在安装包里，进游戏后弹窗问要不要下载。没下载时其余功能照常。
+// 上游代码里读音效的地方由 补丁.json 接到这里。自己一套窗口、自己挂 Draw，尽量少碰上游代码。
+internal static class CnPacks {
+    private static readonly WindowSystem windows = new("GrabbySlappyCn");
+    private static CnPackStore packs = null!;
+    private static CnPackWindow window = null!;
+    private static volatile string? soundFolder;   // 音效解压在哪；null：还没有
+    private static bool asked;
+    private static long lookedAt;
+    private static CnPackState[] was = Array.Empty<CnPackState>();
 
-    private CnPackEntry CnSounds => cnPacks.Entries[0];
-    private CnPackEntry CnProps => cnPacks.Entries[1];
+    private static CnPackEntry Sounds => packs.Entries[0];
+    internal static CnPackStore? Store => packs;
 
     // ---- 上游代码用的
 
-    private static bool CnSoundsReady => cnSoundFolder != null;
-    private static Stream? CnSound(string file) => cnSoundFolder is { } folder && Path.Combine(folder, file) is var path && File.Exists(path) ? File.OpenRead(path) : null;
+    private const string SoundNames = "GrabbySlappy.Sounds.";
+    internal static bool SoundsReady => soundFolder != null;
+    /// <summary>按上游内嵌资源的名字取一个音效。</summary>
+    internal static Stream? Open(string name) => soundFolder is { } folder && Path.Combine(folder, name[SoundNames.Length..]) is var path && File.Exists(path) ? File.OpenRead(path) : null;
     /// <summary>有哪些音效，写成上游内嵌资源的名字。</summary>
-    private static HashSet<string> CnSoundNames() => cnSoundFolder is { } folder ? Directory.GetFiles(folder).Select(f => "GrabbySlappy.Sounds." + Path.GetFileName(f)).ToHashSet() : new();
-    internal bool CnPropsMissing => CnProps.State != CnPackState.Ready;
-    private const string CnPropsSay = "RP 道具包还没下载。输入 /slappy packs 下载。";
-    private static readonly Dictionary<string, SlappyProps.PropRig> CnNoProps = new();
+    internal static string[] Names() => soundFolder is { } folder ? Directory.GetFiles(folder).Select(f => SoundNames + Path.GetFileName(f)).ToArray() : Array.Empty<string>();
+    /// <summary>/slappy packs</summary>
+    internal static bool Command(string arg) {
+        if(!arg.Equals("packs", StringComparison.OrdinalIgnoreCase) && arg != "分包") return false;
+        window.Show();
+        return true;
+    }
 
     // ---- 自己的
 
-    private void CnPacksStart() {
+    internal static void Start() {
         var root = Interface.GetPluginConfigDirectory();
-        cnPacks = new CnPackStore(Path.Combine(root, "packs"), CnPackList.Address, CnPackList.Mirrors, CnPackList.MirrorList, new[] {
+        packs = new CnPackStore(Path.Combine(root, "packs"), CnPackList.Address, CnPackList.Mirrors, CnPackList.MirrorList, new[] {
             new CnPackEntry(CnPackList.Sounds, Path.Combine(root, "packs", "sounds")),
-            new CnPackEntry(CnPackList.RpProps, Path.Combine(root, "rpprops")),   // 上游解压道具包的地方
         }, said => Log.Warning($"[packs] {said}"));
-        cnWas = cnPacks.Entries.Select(e => e.State).ToArray();
-        CnFindSounds();
-        windows.AddWindow(cnPackWindow = new CnPackWindow(this));
+        (CnLines.Prefixes, CnLines.Update) = (packs.Prefixes, token => packs.UpdateMirrors(() => { }, token));
+        was = packs.Entries.Select(e => e.State).ToArray();
+        FindSounds();
+        windows.AddWindow(window = new CnPackWindow());
+        Interface.UiBuilder.Draw += Draw;
     }
 
-    private void CnPacksStop() => cnPacks.Dispose();
+    internal static void Stop() {
+        if(packs == null) return;
+        Interface.UiBuilder.Draw -= Draw;
+        windows.RemoveAllWindows();
+        (CnLines.Prefixes, CnLines.Update) = (null, null);
+        packs.Dispose();
+    }
+
+    private static void Draw() {
+        Step();
+        if(!GameGui.GameUiHidden) windows.Draw();
+    }
 
     /// <summary>新版音效还没下载时，先用着旧版的。</summary>
-    private void CnFindSounds() {
-        if(CnSounds.State == CnPackState.Ready) { cnSoundFolder = CnSounds.Folder; return; }
-        cnSoundFolder = !Directory.Exists(CnSounds.Root) ? null
-            : Directory.GetDirectories(CnSounds.Root).Where(d => Path.GetFileName(d).Length == 12 && File.Exists(Path.Combine(d, CnPackStore.Marker))).MaxBy(Directory.GetLastWriteTimeUtc);
+    private static void FindSounds() {
+        if(Sounds.State == CnPackState.Ready) { soundFolder = Sounds.Folder; return; }
+        soundFolder = !Directory.Exists(Sounds.Root) ? null
+            : Directory.GetDirectories(Sounds.Root).Where(d => Path.GetFileName(d).Length == 12 && File.Exists(Path.Combine(d, CnPackStore.Marker))).MaxBy(Directory.GetLastWriteTimeUtc);
     }
 
-    private void CnPacksStep() {
+    private static void Step() {
         var now = Environment.TickCount64;
-        if(now - cnLookedAt > 3000) { cnLookedAt = now; cnPacks.Refresh(); }
-        for(var i = 0; i < cnWas.Length; i++) {
-            var entry = cnPacks.Entries[i];
+        if(now - lookedAt > 3000) { lookedAt = now; packs.Refresh(); }
+        for(var i = 0; i < was.Length; i++) {
+            var entry = packs.Entries[i];
             var state = entry.State;
-            if(state == cnWas[i]) continue;
-            cnWas[i] = state;
+            if(state == was[i]) continue;
+            was[i] = state;
             if(state == CnPackState.Ready) {
-                if(entry == CnSounds) CnFindSounds();
+                if(entry == Sounds) FindSounds();
                 CnToast($"{entry.Pack.Name}已装好，现在就能用。", NotificationType.Success);
-            } else if(state == CnPackState.Failed && !cnPackWindow.IsOpen) CnToast($"{entry.Pack.Name}没有下载成功。输入 /slappy packs 重试。", NotificationType.Warning);
+            } else if(state == CnPackState.Failed && !window.IsOpen) CnToast($"{entry.Pack.Name}没有下载成功。输入 /slappy packs 重试。", NotificationType.Warning);
         }
         // 首次进游戏：问一次。之后不再自动弹，除非分包有了新内容
-        if(cnAsked || !WorldSteady() || Conditions[ConditionFlag.InCombat] || Conditions[ConditionFlag.OccupiedInCutSceneEvent] || Conditions[ConditionFlag.WatchingCutscene]) return;
-        cnAsked = true;
-        if(cnPacks.Entries.Any(e => e.State == CnPackState.Missing && !cnPacks.Choices.Later.Contains(e.Pack.Sha256))) cnPackWindow.Show();
+        if(asked || !WorldSteady() || Conditions[ConditionFlag.InCombat] || Conditions[ConditionFlag.OccupiedInCutSceneEvent] || Conditions[ConditionFlag.WatchingCutscene]) return;
+        asked = true;
+        if(packs.Entries.Any(e => e.State == CnPackState.Missing && !packs.Choices.Later.Contains(e.Pack.Sha256))) window.Show();
     }
 
     private static void CnToast(string text, NotificationType type) => Notifications.AddNotification(new Notification {
@@ -83,31 +101,24 @@ public sealed partial class Plugin {
     });
 
     /// <summary>主窗口顶上的一行：没有音效时说明原因，下载时显示进度。</summary>
-    private void CnPackNotice(float width) {
-        var busy = cnPacks.Entries.FirstOrDefault(e => e.Busy);
-        if(busy == null && CnSoundsReady) return;
+    internal static void Notice() {
+        if(packs == null) return;
+        var busy = packs.Entries.FirstOrDefault(e => e.Busy);
+        if(busy == null && SoundsReady) return;
         var text = busy != null ? $"正在下载{busy.Pack.Name}  {CnShare(busy) * 100:0}%" : "还没有声音：点此下载音效包";
-        if(ImGui.Button($"{text}##cnpacks", new Vector2(width, 0))) cnPackWindow.Show();
+        if(ImGui.Button($"{text}##cnpacks", new Vector2(ImGui.GetContentRegionAvail().X, 0))) window.Show();
         ImGui.Spacing();
-    }
-
-    /// <summary>RP 道具窗口：没下载道具包时显示这个。</summary>
-    internal void CnPropsNotice() {
-        ImGui.TextWrapped(CnProps.Busy ? $"正在下载 RP 道具包：{CnShare(CnProps) * 100:0}%" : $"RP 道具需要另外下载（{CnMb(CnProps.Pack.Size)}）。");
-        if(ImGui.Button(CnProps.Busy ? "查看进度##cnprops" : "去下载##cnprops")) cnPackWindow.Show();
     }
 
     private static float CnShare(CnPackEntry entry) => Math.Clamp((float)((double)entry.Got / entry.Pack.Size), 0f, 1f);
     private static string CnMb(long bytes) => $"{bytes / 1e6:0.0} MB";
 
     private sealed class CnPackWindow : Window {
-        private readonly Plugin plugin;
         private readonly FileDialogManager files = new();
         private string mirror, said = string.Empty;
-        private CnPackStore Store => plugin.cnPacks;
+        private static CnPackStore Store => packs;
 
-        public CnPackWindow(Plugin plugin) : base("下载资源包###GrabbySlappyCnPacks", ImGuiWindowFlags.NoCollapse) {
-            this.plugin = plugin;
+        public CnPackWindow() : base("下载资源包###GrabbySlappyCnPacks", ImGuiWindowFlags.NoCollapse) {
             mirror = Store.Choices.Mirror;
             Size = new Vector2(520, 430);
             SizeCondition = ImGuiCond.FirstUseEver;
@@ -135,7 +146,7 @@ public sealed partial class Plugin {
         public override void Draw() {
             files.Draw();
             var left = Store.Entries.Where(e => e.State != CnPackState.Ready).ToArray();
-            ImGui.TextWrapped(left.Length == 0 ? "资源包都装好了。" : "为了让插件装得更快，下面的资源包改为单独下载。不下载也能正常使用其他功能。");
+            ImGui.TextWrapped(left.Length == 0 ? "资源包都装好了。" : "为了让插件装得更快，音效改为单独下载。不下载也能正常使用其他功能。");
             ImGui.Spacing();
             foreach(var entry in Store.Entries) Row(entry);
 

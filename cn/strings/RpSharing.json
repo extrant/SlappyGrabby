@@ -78,16 +78,16 @@
     "en": "They're not here.",
     "zh": "对方不在这里。",
     "where": [
-      "RpHandOver | set:rpSaid"
+      "RpHandOver | call:propDoings.Say"
     ]
   },
   {
     "en": "Your hands are full.",
     "zh": "你的双手都拿着东西。",
     "where": [
-      "RpLightTheirs | set:rpSaid",
-      "RpTakeIt | set:rpSaid",
-      "RpTakeOneOf | set:rpSaid",
+      "RpLightTheirs | call:propDoings.Say",
+      "RpTakeIt | call:propDoings.Say",
+      "RpTakeOneOf | call:propDoings.Say",
       "RpTheirsDoes | set:full"
     ]
   },
@@ -98,7 +98,7 @@
       "RpMost"
     ],
     "where": [
-      "RpTakeIt | set:rpSaid"
+      "RpTakeIt | call:propDoings.Say"
     ]
   },
   {
@@ -119,7 +119,7 @@
     "en": "That didn't work.",
     "zh": "没有成功。",
     "where": [
-      "RpSharingStep | set:rpSaid"
+      "RpSharingStep | call:propDoings.Say"
     ]
   },
   {

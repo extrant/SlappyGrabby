@@ -1,0 +1,46 @@
+[
+  {
+    "en": "Tap for 50 units. Hold to release more.",
+    "zh": "点按释放 50 单位。按住可释放更多。",
+    "where": [
+      "Draw | set:hint"
+    ]
+  },
+  {
+    "en": "Pussy",
+    "zh": "小穴",
+    "where": [
+      "Draw | call:ImGui.CalcTextSize",
+      "Draw | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Anus",
+    "zh": "后穴",
+    "where": [
+      "Draw | call:ImGui.CalcTextSize",
+      "Draw | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Push out",
+    "zh": "排出",
+    "where": [
+      "Draw | call:ImGui.CalcTextSize"
+    ]
+  },
+  {
+    "en": "Push out##front",
+    "zh": "排出##front",
+    "where": [
+      "Draw | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Push out##rear",
+    "zh": "排出##rear",
+    "where": [
+      "Draw | call:ImGui.Button"
+    ]
+  }
+]

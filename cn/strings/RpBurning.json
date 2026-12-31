@@ -1,0 +1,10 @@
+[
+  {
+    "en": "burnt out",
+    "zh": null,
+    "where": [
+      "RunSparkLit | return",
+      "RunFuse | return"
+    ]
+  }
+]

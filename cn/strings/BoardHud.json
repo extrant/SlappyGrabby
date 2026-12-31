@@ -1,0 +1,707 @@
+[
+  {
+    "en": "Game and stakes",
+    "zh": "玩法和赌注",
+    "where": [
+      "BoardMenu | call:ImGui.MenuItem",
+      "BoardOver | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Player",
+    "zh": "玩家",
+    "where": [
+      "BoardMenu | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Walk to seat",
+    "zh": "走到座位",
+    "where": [
+      "BoardMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Show flat board",
+    "zh": "显示平面棋盘",
+    "where": [
+      "BoardMenu | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Leave table",
+    "zh": "离开牌桌",
+    "where": [
+      "BoardMenu | call:ImGui.MenuItem"
+    ]
+  },
+  {
+    "en": "Board controls",
+    "zh": "棋盘操作",
+    "where": [
+      "DrawBoards | call:GamePanels.Controls"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawBoards | tuple"
+    ]
+  },
+  {
+    "en": "Select piece / move",
+    "zh": "选择棋子 / 走子",
+    "where": [
+      "DrawBoards | tuple"
+    ]
+  },
+  {
+    "en": "Drag on flat board",
+    "zh": "在平面棋盘上拖动",
+    "where": [
+      "DrawBoards | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DrawBoards | tuple"
+    ]
+  },
+  {
+    "en": "Options on status bar",
+    "zh": "在状态栏上打开选项",
+    "where": [
+      "DrawBoards | tuple"
+    ]
+  },
+  {
+    "en": "Chess",
+    "zh": "国际象棋",
+    "where": [
+      "BoardCalled | return"
+    ]
+  },
+  {
+    "en": "Checkers",
+    "zh": "西洋跳棋",
+    "where": [
+      "BoardCalled | return"
+    ]
+  },
+  {
+    "en": "{0} minutes each{1}",
+    "zh": "每方 {0} 分钟{1}",
+    "holes": [
+      "g.Minutes",
+      "(g.Plus > 0 ? $\", {g.Plus} s more a move\" : string.Empty)"
+    ],
+    "where": [
+      "BoardFor | set:clock"
+    ]
+  },
+  {
+    "en": ", {0} s more a move",
+    "zh": "，每步加 {0} 秒",
+    "holes": [
+      "g.Plus"
+    ],
+    "where": [
+      "BoardFor | set:clock"
+    ]
+  },
+  {
+    "en": "{0} gil{1}",
+    "zh": "{0} 金币{1}",
+    "holes": [
+      "CardRules.Full(g.Stake)",
+      "(clock.Length > 0 ? \", \" + clock : string.Empty)"
+    ],
+    "where": [
+      "BoardFor | return"
+    ]
+  },
+  {
+    "en": " vs ",
+    "zh": "对",
+    "where": [
+      "BoardOver | call:string.Join"
+    ]
+  },
+  {
+    "en": "Resume game",
+    "zh": "继续对局",
+    "where": [
+      "BoardOver | set:action"
+    ]
+  },
+  {
+    "en": "Join table",
+    "zh": "加入牌桌",
+    "where": [
+      "BoardOver | set:action"
+    ]
+  },
+  {
+    "en": "In play · Move {0}",
+    "zh": "对局中 · 第 {0} 回合",
+    "holes": [
+      "g.Moves.Count / 2 + 1"
+    ],
+    "where": [
+      "BoardOver | set:action"
+    ]
+  },
+  {
+    "en": "Table full",
+    "zh": "已满座",
+    "where": [
+      "BoardOver | set:action"
+    ]
+  },
+  {
+    "en": "Move closer to play",
+    "zh": "走近些才能玩",
+    "where": [
+      "BoardOver | set:action"
+    ]
+  },
+  {
+    "en": "Leave your table first",
+    "zh": "请先离开你的牌桌",
+    "where": [
+      "BoardOver | set:action"
+    ]
+  },
+  {
+    "en": "Your king can't go there: that square's attacked.",
+    "zh": "王不能走到那里：那一格正受到攻击。",
+    "where": [
+      "BoardClick | tuple"
+    ]
+  },
+  {
+    "en": "That leaves your king in check.",
+    "zh": "这样走，你的王仍被将军。",
+    "where": [
+      "BoardClick | tuple"
+    ]
+  },
+  {
+    "en": "That would open your king to attack.",
+    "zh": "这样走会让你的王受到攻击。",
+    "where": [
+      "BoardClick | tuple"
+    ]
+  },
+  {
+    "en": "Material advantage",
+    "zh": "子力优势",
+    "where": [
+      "BoardFlat | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "Material deficit",
+    "zh": "子力劣势",
+    "where": [
+      "BoardFlat | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "Opponent",
+    "zh": "对手",
+    "where": [
+      "BoardFlat | call:BoardEnded"
+    ]
+  },
+  {
+    "en": "A",
+    "zh": null,
+    "where": [
+      "Files | set:Files"
+    ]
+  },
+  {
+    "en": "B",
+    "zh": null,
+    "where": [
+      "Files | set:Files"
+    ]
+  },
+  {
+    "en": "C",
+    "zh": null,
+    "where": [
+      "Files | set:Files"
+    ]
+  },
+  {
+    "en": "D",
+    "zh": null,
+    "where": [
+      "Files | set:Files"
+    ]
+  },
+  {
+    "en": "E",
+    "zh": null,
+    "where": [
+      "Files | set:Files"
+    ]
+  },
+  {
+    "en": "F",
+    "zh": null,
+    "where": [
+      "Files | set:Files"
+    ]
+  },
+  {
+    "en": "G",
+    "zh": null,
+    "where": [
+      "Files | set:Files"
+    ]
+  },
+  {
+    "en": "H",
+    "zh": null,
+    "where": [
+      "Files | set:Files"
+    ]
+  },
+  {
+    "en": "Check! Protect your king",
+    "zh": "将军！保护你的王",
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "Check! Block or capture",
+    "zh": "将军！挡住或吃掉对方的棋子",
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "Capture required",
+    "zh": "必须吃子",
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "Your move",
+    "zh": "轮到你走",
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "{0} got up, their seat's kept",
+    "zh": "{0} 离座了，座位还留着",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "Check. {0}'s move",
+    "zh": "将军。轮到 {0} 走",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "{0}'s move",
+    "zh": "轮到 {0} 走",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "Game over",
+    "zh": "对局结束",
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "Waiting for opponent",
+    "zh": "等待对手",
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "For {0}",
+    "zh": "本局：{0}",
+    "holes": [
+      "BoardFor(g)"
+    ],
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "Against {0}",
+    "zh": "对阵 {0}",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardStrip | set:says"
+    ]
+  },
+  {
+    "en": "You",
+    "zh": "你",
+    "where": [
+      "BoardStrip | set:right"
+    ]
+  },
+  {
+    "en": "Sit another way",
+    "zh": "换个坐姿",
+    "where": [
+      "BoardStrip | tuple"
+    ]
+  },
+  {
+    "en": "Request undo",
+    "zh": "请求悔棋",
+    "where": [
+      "BoardStrip | tuple"
+    ]
+  },
+  {
+    "en": "Offer a draw",
+    "zh": "提议和棋",
+    "where": [
+      "BoardStrip | tuple"
+    ]
+  },
+  {
+    "en": "Click again to resign",
+    "zh": "再次点击以认输",
+    "where": [
+      "BoardStrip | tuple"
+    ]
+  },
+  {
+    "en": "Resign",
+    "zh": "认输",
+    "where": [
+      "BoardStrip | tuple"
+    ]
+  },
+  {
+    "en": "Put the flat board away",
+    "zh": "收起平面棋盘",
+    "where": [
+      "BoardStrip | tuple"
+    ]
+  },
+  {
+    "en": "A flat board on the screen",
+    "zh": "在屏幕上显示平面棋盘",
+    "where": [
+      "BoardStrip | tuple"
+    ]
+  },
+  {
+    "en": "Get up. Your seat's kept for three minutes",
+    "zh": "起身。座位会为你保留三分钟",
+    "where": [
+      "BoardStrip | tuple"
+    ]
+  },
+  {
+    "en": "Get up",
+    "zh": "起来",
+    "where": [
+      "BoardStrip | tuple"
+    ]
+  },
+  {
+    "en": "First person",
+    "zh": "第一人称",
+    "where": [
+      "BoardStrip | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Top down",
+    "zh": "俯视",
+    "where": [
+      "BoardStrip | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Claim win",
+    "zh": "宣布获胜",
+    "where": [
+      "BoardStrip | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "You can claim a win after one minute",
+    "zh": "一分钟后你可以宣布获胜",
+    "where": [
+      "BoardStrip | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Waiting for {0}",
+    "zh": "正在等待 {0}",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardStrip | call:CardButtons.CardText",
+      "BoardStrip | tuple"
+    ]
+  },
+  {
+    "en": "Start",
+    "zh": "开始",
+    "where": [
+      "BoardStrip | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Settle the wager manually by trade.",
+    "zh": "赌注请自行通过交易结算。",
+    "where": [
+      "BoardStrip | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "You  {0}  -  {1}  {2}{3}",
+    "zh": "你  {0}  -  {1}  {2}{3}",
+    "holes": [
+      "g.Seats[seat].Won",
+      "o.Won",
+      "name",
+      "(g.Drawn > 0 ? $\" Draws {g.Drawn}\" : \"\")"
+    ],
+    "where": [
+      "BoardStrip | set:score"
+    ]
+  },
+  {
+    "en": "   Draws  {0}",
+    "zh": "和棋  {0}",
+    "holes": [
+      "g.Drawn"
+    ],
+    "where": [
+      "BoardStrip | set:score"
+    ]
+  },
+  {
+    "en": "Accept rematch",
+    "zh": "接受再来一局",
+    "where": [
+      "BoardStrip | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Play again",
+    "zh": "再来一局",
+    "where": [
+      "BoardStrip | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "{0} offers a draw",
+    "zh": "{0} 提议和棋",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardStrip | set:asks"
+    ]
+  },
+  {
+    "en": "{0} requests an undo",
+    "zh": "{0} 请求悔棋",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardStrip | set:asks"
+    ]
+  },
+  {
+    "en": "Yes",
+    "zh": "是",
+    "where": [
+      "BoardStrip | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "No",
+    "zh": "不打",
+    "where": [
+      "BoardStrip | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "You've offered a draw",
+    "zh": "你已提议和棋",
+    "where": [
+      "BoardStrip | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "You've asked to take it back",
+    "zh": "你已请求悔棋",
+    "where": [
+      "BoardStrip | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Checkmate",
+    "zh": "将死",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "{0} has no legal moves",
+    "zh": "{0} 无棋可走",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "No legal moves left",
+    "zh": "无棋可走",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "Stalemate",
+    "zh": "逼和",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "Threefold repetition",
+    "zh": "三次重复局面",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "Move limit reached",
+    "zh": "已达步数上限",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "Fifty-move rule",
+    "zh": "五十回合规则",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "Forty moves without a capture",
+    "zh": "四十步无吃子",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "Insufficient material",
+    "zh": "子力不足",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "{0} resigned",
+    "zh": "{0} 认输了",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "You resigned",
+    "zh": "你认输了",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "Time expired without mating material",
+    "zh": "超时，但对方子力不足以将死",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "{0} ran out of time",
+    "zh": "{0} 超时了",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "You ran out of time",
+    "zh": "你超时了",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "Draw by agreement",
+    "zh": "双方同意和棋",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "{0} left the game",
+    "zh": "{0} 离开了对局",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "BoardEnded | switch"
+    ]
+  },
+  {
+    "en": "You left the game",
+    "zh": "你离开了对局",
+    "where": [
+      "BoardEnded | switch"
+    ]
+  }
+]

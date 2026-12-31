@@ -24,7 +24,7 @@
     "en": "Slappy & Grabby: not connected ({0})",
     "zh": "Slappy & Grabby：未连接（{0}）",
     "holes": [
-      "sync?.Status ?? \"waiting\""
+      "serverLink.Status ?? \"waiting\""
     ],
     "where": [
       "UpdateServerInfoBar | set:tip"
@@ -38,14 +38,29 @@
     ]
   },
   {
-    "en": "Slappy & Grabby: {0} paired near you{1}",
-    "zh": "Slappy & Grabby：附近有 {0} 名配对玩家{1}",
+    "en": "Slappy & Grabby: {0} {1} nearby{2}",
+    "zh": "Slappy & Grabby：附近有 {0} 名{1}{2}",
     "holes": [
       "near",
+      "(near == 1 ? \"pair\" : \"pairs\")",
       "players"
     ],
     "where": [
       "UpdateServerInfoBar | set:tip"
+    ]
+  },
+  {
+    "en": "pair",
+    "zh": "配对玩家",
+    "where": [
+      "UpdateServerInfoBar | hole"
+    ]
+  },
+  {
+    "en": "pairs",
+    "zh": "配对玩家",
+    "where": [
+      "UpdateServerInfoBar | hole"
     ]
   }
 ]

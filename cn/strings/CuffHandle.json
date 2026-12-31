@@ -1,0 +1,51 @@
+[
+  {
+    "en": "Handcuffs",
+    "zh": "手铐",
+    "where": [
+      "Draw | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "CuffDrags | tuple"
+    ]
+  },
+  {
+    "en": "Drag",
+    "zh": "拖动",
+    "where": [
+      "CuffDrags | tuple"
+    ]
+  },
+  {
+    "en": "Nearer or further",
+    "zh": "拉近或推远",
+    "where": [
+      "CuffDrags | tuple"
+    ]
+  },
+  {
+    "en": "Shift+Drag",
+    "zh": "Shift + 拖动",
+    "where": [
+      "CuffDrags | tuple"
+    ]
+  },
+  {
+    "en": "More",
+    "zh": "更多",
+    "where": [
+      "CuffDrags | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "CuffDrags | tuple"
+    ]
+  }
+]

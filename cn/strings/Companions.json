@@ -1,0 +1,248 @@
+[
+  {
+    "en": "copy #{0} was floating off - a new one",
+    "zh": null,
+    "holes": [
+      "c.Index"
+    ],
+    "where": [
+      "StartClone | call:CloneSay"
+    ]
+  },
+  {
+    "en": "no free slot for a copy",
+    "zh": "没有空位放置分身",
+    "where": [
+      "StartClone | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0} made (object {1}, model {2}, race {3}{4})",
+    "zh": null,
+    "holes": [
+      "own.Index",
+      "copy->ObjectIndex",
+      "source->ModelContainer.ModelCharaId",
+      "source->DrawData.CustomizeData.Race",
+      "(pair ? $\", a pair - lifted {made.Lift:0.00}\" : \"\")"
+    ],
+    "where": [
+      "StartClone | call:CloneSay"
+    ]
+  },
+  {
+    "en": ", a pair - lifted {0}",
+    "zh": null,
+    "holes": [
+      "made.Lift:0.00"
+    ],
+    "where": [
+      "StartClone | hole"
+    ]
+  },
+  {
+    "en": "NPC copies: {0} live, {1} made, {2} travelling | last: {3}",
+    "zh": "NPC 分身：现有 {0} 个，已创建 {1} 个，传送中 {2} 个 | 最近：{3}",
+    "holes": [
+      "npcClones.Count",
+      "ownObjects.Count",
+      "travelling.Count",
+      "cloneNote"
+    ],
+    "where": [
+      "DrawCopyDebug | call:draw.AddText"
+    ]
+  },
+  {
+    "en": "copy #{0} was made in the water - out of it, made again on land",
+    "zh": null,
+    "holes": [
+      "c.Index"
+    ],
+    "where": [
+      "UpdateClones | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0} comes along through the teleport",
+    "zh": null,
+    "holes": [
+      "c.Index"
+    ],
+    "where": [
+      "UpdateClones | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0} gone",
+    "zh": null,
+    "holes": [
+      "c.Index"
+    ],
+    "where": [
+      "UpdateClones | call:CloneSay"
+    ]
+  },
+  {
+    "en": "zone changed",
+    "zh": null,
+    "where": [
+      "UpdateClones | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0} left behind",
+    "zh": null,
+    "holes": [
+      "c.Index"
+    ],
+    "where": [
+      "UpdateClones | call:CloneSay"
+    ]
+  },
+  {
+    "en": "let go before the copy was ready",
+    "zh": null,
+    "where": [
+      "UpdateClones | call:CloneSay"
+    ]
+  },
+  {
+    "en": "the NPC went before the copy was ready",
+    "zh": null,
+    "where": [
+      "UpdateClones | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0} never got drawn (draw object {1}, skeleton {2}) - leading the real one",
+    "zh": null,
+    "holes": [
+      "c.Index",
+      "(clone->DrawObject == null ? \"none\" : \"ok\")",
+      "(pose == null ? \"none\" : \"ok\")"
+    ],
+    "where": [
+      "UpdateClones | call:CloneSay"
+    ]
+  },
+  {
+    "en": "none",
+    "zh": "无",
+    "where": [
+      "UpdateClones | hole"
+    ]
+  },
+  {
+    "en": "ok",
+    "zh": null,
+    "where": [
+      "UpdateClones | hole"
+    ]
+  },
+  {
+    "en": "copy #{0} took over",
+    "zh": null,
+    "holes": [
+      "c.Index"
+    ],
+    "where": [
+      "UpdateClones | call:CloneSay"
+    ]
+  },
+  {
+    "en": "no free slot for the copy after the teleport",
+    "zh": null,
+    "where": [
+      "MakeArriving | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0} made again after the teleport (set up from {1})",
+    "zh": null,
+    "holes": [
+      "own.Index",
+      "(fromYou ? \"you\" : \"an NPC here\")"
+    ],
+    "where": [
+      "MakeArriving | call:CloneSay"
+    ]
+  },
+  {
+    "en": "you",
+    "zh": "你",
+    "where": [
+      "MakeArriving | hole"
+    ]
+  },
+  {
+    "en": "an NPC here",
+    "zh": null,
+    "where": [
+      "MakeArriving | hole"
+    ]
+  },
+  {
+    "en": "Penumbra link to you undone for copy (object {0}): {1}",
+    "zh": null,
+    "holes": [
+      "objectIndex",
+      "result"
+    ],
+    "where": [
+      "Unparent | call:CloneSay"
+    ]
+  },
+  {
+    "en": "couldn't undo Penumbra's link to you (Penumbra missing?)",
+    "zh": null,
+    "where": [
+      "Unparent | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0} never got drawn after the teleport",
+    "zh": null,
+    "holes": [
+      "c.Index"
+    ],
+    "where": [
+      "Arrive | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0} drawn: race {1} (wanted {2}), body gear {3} (wanted {4})",
+    "zh": null,
+    "holes": [
+      "c.Index",
+      "character->DrawData.CustomizeData.Race",
+      "c.Look.Customize.Race",
+      "*(uint*)Unsafe.AsPointer(ref character->DrawData.Equipment(DrawDataContainer.EquipmentSlot.Body)):X8",
+      "*(uint*)&body:X8"
+    ],
+    "where": [
+      "Arrive | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0} had the wrong look - drawing it again (try {1})",
+    "zh": null,
+    "holes": [
+      "c.Index",
+      "c.Redraws"
+    ],
+    "where": [
+      "Arrive | call:CloneSay"
+    ]
+  },
+  {
+    "en": "copy #{0} is here - holding hands again",
+    "zh": null,
+    "holes": [
+      "c.Index"
+    ],
+    "where": [
+      "Arrive | call:CloneSay"
+    ]
+  }
+]

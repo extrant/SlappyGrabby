@@ -1,0 +1,9 @@
+[
+  {
+    "en": "Shift + drag moves it.",
+    "zh": "Shift + 拖动可移动它。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  }
+]

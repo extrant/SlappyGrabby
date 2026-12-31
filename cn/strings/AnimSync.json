@@ -1,30 +1,66 @@
 [
   {
+    "en": "Anim.Version",
+    "zh": null,
+    "where": [
+      "RegisterAnimIpc | call:ipcGates.Add"
+    ]
+  },
+  {
     "en": "Anim.Peers",
     "zh": null,
     "where": [
-      "RegisterAnimIpc | call:IpcTry"
+      "RegisterAnimIpc | call:ipcGates.Add"
     ]
   },
   {
     "en": "Anim.Send",
     "zh": null,
     "where": [
-      "RegisterAnimIpc | call:IpcTry"
+      "RegisterAnimIpc | call:ipcGates.Add<string[], int, string, string, string>"
     ]
   },
   {
     "en": "Slappy & Grabby couldn't send it.",
     "zh": "Slappy & Grabby 无法发送。",
     "where": [
-      "RegisterAnimIpc | call:IpcTry"
+      "RegisterAnimIpc | call:ipcGates.Add<string[], int, string, string, string>"
     ]
   },
   {
     "en": "Anim.Hold",
     "zh": null,
     "where": [
-      "RegisterAnimIpc | call:IpcTry"
+      "RegisterAnimIpc | call:ipcGates.AddAction<int[]>"
+    ]
+  },
+  {
+    "en": "Anim.HoldPlace",
+    "zh": null,
+    "where": [
+      "RegisterAnimIpc | call:ipcGates.AddAction<int[]>"
+    ]
+  },
+  {
+    "en": "Anim.Pace",
+    "zh": null,
+    "where": [
+      "RegisterAnimIpc | call:ipcGates.AddAction<int[], float>"
+    ]
+  },
+  {
+    "en": "Anim.Paced",
+    "zh": null,
+    "where": [
+      "RegisterAnimIpc | call:ipcGates.Add<int, bool>"
+    ]
+  },
+  {
+    "en": "Anim.Received",
+    "zh": null,
+    "where": [
+      "RegisterAnimIpc | call:IpcGates.Event<string, int, string, string, long>",
+      "AnimTell | call:IpcGates.Failed"
     ]
   },
   {
@@ -63,7 +99,7 @@
     "en": "Animation Sync is denied for {0}.",
     "zh": "对 {0} 的动画同步已设为拒绝。",
     "holes": [
-      "NameOf(actor)"
+      "pairs.NameOf(actor)"
     ],
     "where": [
       "IpcAnimSend | return"
@@ -95,13 +131,24 @@
     ]
   },
   {
-    "en": "wants to play \"{0}\" with you.",
-    "zh": "想和你一起播放“{0}”。",
+    "en": "wants to play \"{0}\" with you.{1}",
+    "zh": "想和你一起播放“{0}”。{1}",
     "holes": [
-      "told.Title"
+      "told.Title",
+      "(ends ? $\" This ends {AnimQuoted(animMine!.Title)}.\" : string.Empty)"
     ],
     "where": [
-      "UpdateAnimSync | call:ConsentPrompt"
+      "UpdateAnimSync | set:message"
+    ]
+  },
+  {
+    "en": " This ends {0}.",
+    "zh": "这会结束{0}。",
+    "holes": [
+      "AnimQuoted(animMine!.Title)"
+    ],
+    "where": [
+      "UpdateAnimSync | hole"
     ]
   },
   {
@@ -114,13 +161,6 @@
     ],
     "where": [
       "AnimPass | call:AnimNote"
-    ]
-  },
-  {
-    "en": "Anim.Received",
-    "zh": null,
-    "where": [
-      "AnimTell | call:IpcTry"
     ]
   },
   {

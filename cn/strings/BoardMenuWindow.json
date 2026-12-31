@@ -1,0 +1,170 @@
+[
+  {
+    "en": "Board###GrabbySlappyBoard",
+    "zh": "棋盘###GrabbySlappyBoard",
+    "where": [
+      "BoardMenuWindow | "
+    ]
+  },
+  {
+    "en": "What's played",
+    "zh": "玩法",
+    "where": [
+      "Body | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Chess",
+    "zh": "国际象棋",
+    "where": [
+      "Body | call:Picks"
+    ]
+  },
+  {
+    "en": "Checkers",
+    "zh": "西洋跳棋",
+    "where": [
+      "Body | call:Picks"
+    ]
+  },
+  {
+    "en": "American",
+    "zh": "美式",
+    "where": [
+      "Body | call:Picks"
+    ]
+  },
+  {
+    "en": "Long kings",
+    "zh": "飞王",
+    "where": [
+      "Body | call:Picks"
+    ]
+  },
+  {
+    "en": "Russian",
+    "zh": "俄式",
+    "where": [
+      "Body | call:Picks"
+    ]
+  },
+  {
+    "en": "A king goes one square at a time, any way.",
+    "zh": "王可朝任意方向走，每次一格。",
+    "where": [
+      "Body | switch"
+    ]
+  },
+  {
+    "en": "A king goes as far as it likes.",
+    "zh": "王可以走任意距离。",
+    "where": [
+      "Body | switch"
+    ]
+  },
+  {
+    "en": "Kings go as far as they like, men take backwards too.",
+    "zh": "王可以走任意距离，兵也可以向后吃子。",
+    "where": [
+      "Body | switch"
+    ]
+  },
+  {
+    "en": "Whoever can take has to.",
+    "zh": "能吃子时必须吃。",
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "Nobody has to take.",
+    "zh": "不强制吃子。",
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "You have to take if you can",
+    "zh": "能吃子时必须吃",
+    "where": [
+      "Body | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Clock",
+    "zh": "棋钟",
+    "where": [
+      "Body | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "None",
+    "zh": "无",
+    "where": [
+      "Body | call:Picks"
+    ]
+  },
+  {
+    "en": "Every move adds",
+    "zh": "每步加时",
+    "where": [
+      "Body | call:Label"
+    ]
+  },
+  {
+    "en": "Take your time.",
+    "zh": "慢慢来。",
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "Stakes",
+    "zh": "赌注",
+    "where": [
+      "Body | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Wager",
+    "zh": "下注金额",
+    "where": [
+      "Body | call:Gil"
+    ]
+  },
+  {
+    "en": "Played on trust",
+    "zh": "全凭信任",
+    "where": [
+      "Body | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "The plugin only writes down who owes whom. It never moves any gil, you trade it yourselves.",
+    "zh": "插件只记录谁欠谁多少，从不转移金币，请你们自行交易。",
+    "where": [
+      "Body | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "Just for fun",
+    "zh": "只是玩玩",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "Just for fun. Won, lost and drawn are counted for as long as you two sit there.",
+    "zh": "只是玩玩。你们两人坐着期间会累计胜、负、和的局数。",
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "Done",
+    "zh": "完成",
+    "where": [
+      "Body | call:Button"
+    ]
+  }
+]

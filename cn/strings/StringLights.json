@@ -1,0 +1,30 @@
+[
+  {
+    "en": "Click it to switch it off or on. Shift + drag moves it.",
+    "zh": "点击可开关。Shift + 拖动可移动它。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Switch it off",
+    "zh": "关灯",
+    "where": [
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "Switch it on",
+    "zh": "开灯",
+    "where": [
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "They take turns",
+    "zh": "轮流闪烁",
+    "where": [
+      "Menu | call:ImGui.Checkbox"
+    ]
+  }
+]

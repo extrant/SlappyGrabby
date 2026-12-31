@@ -1,0 +1,139 @@
+[
+  {
+    "en": "let go",
+    "zh": null,
+    "where": [
+      "Stop | call:End"
+    ]
+  },
+  {
+    "en": "you were busy",
+    "zh": null,
+    "where": [
+      "Hears | call:Said"
+    ]
+  },
+  {
+    "en": "not where they went from",
+    "zh": null,
+    "where": [
+      "Hears | call:Said"
+    ]
+  },
+  {
+    "en": "no such door near you",
+    "zh": null,
+    "where": [
+      "Hears | call:Said"
+    ]
+  },
+  {
+    "en": "no shard near you",
+    "zh": null,
+    "where": [
+      "Hears | call:Said"
+    ]
+  },
+  {
+    "en": "turned off",
+    "zh": null,
+    "where": [
+      "Step | call:End"
+    ]
+  },
+  {
+    "en": "something else came up",
+    "zh": null,
+    "where": [
+      "Step | call:End"
+    ]
+  },
+  {
+    "en": "you moved yourself",
+    "zh": null,
+    "where": [
+      "Step | call:End"
+    ]
+  },
+  {
+    "en": "Escape",
+    "zh": null,
+    "where": [
+      "Step | call:End"
+    ]
+  },
+  {
+    "en": "not your pair any more",
+    "zh": null,
+    "where": [
+      "Step | call:End"
+    ]
+  },
+  {
+    "en": "somewhere else",
+    "zh": null,
+    "where": [
+      "Step | call:End",
+      "Load | call:End"
+    ]
+  },
+  {
+    "en": "it took too long",
+    "zh": null,
+    "where": [
+      "Load | call:End"
+    ]
+  },
+  {
+    "en": "not where they are",
+    "zh": null,
+    "where": [
+      "Elsewhere | call:End"
+    ]
+  },
+  {
+    "en": "the menu went nowhere",
+    "zh": null,
+    "where": [
+      "Asked | call:End"
+    ]
+  },
+  {
+    "en": "the menu took too long",
+    "zh": null,
+    "where": [
+      "Asked | call:End"
+    ]
+  },
+  {
+    "en": "not in the menu",
+    "zh": null,
+    "where": [
+      "Asked | call:End"
+    ]
+  },
+  {
+    "en": "it took too long to get there",
+    "zh": null,
+    "where": [
+      "Walk | call:End"
+    ]
+  },
+  {
+    "en": "the door didn't open",
+    "zh": null,
+    "where": [
+      "Walk | call:End"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Couldn't follow: {0}",
+    "zh": "[Slappy & Grabby] 无法跟随：{0}",
+    "holes": [
+      "said"
+    ],
+    "where": [
+      "End | call:Say"
+    ]
+  }
+]

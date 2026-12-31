@@ -1,0 +1,752 @@
+[
+  {
+    "en": "Metal",
+    "zh": "金属",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Steel",
+    "zh": "钢色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Gold",
+    "zh": "金色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Rose gold",
+    "zh": "玫瑰金",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "Words | tuple",
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Copper",
+    "zh": "铜色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Handle",
+    "zh": "握把",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "Words | tuple",
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "Words | tuple",
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Sticks",
+    "zh": "筷身",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Ends",
+    "zh": "筷头",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Rings",
+    "zh": "环纹",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Bamboo",
+    "zh": "竹色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Jade",
+    "zh": "翡翠",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Bands",
+    "zh": "箍带",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Pewter",
+    "zh": "锡色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Brass",
+    "zh": "黄铜色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Black iron",
+    "zh": "黑铁色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Wood",
+    "zh": "木质",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Hoops",
+    "zh": "箍圈",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Oak",
+    "zh": "橡木",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Dark oak",
+    "zh": "深色橡木",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Cherry",
+    "zh": "樱桃",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Birch",
+    "zh": "桦木",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Gold hoops",
+    "zh": "金箍",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Pot",
+    "zh": "壶身",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Rim",
+    "zh": "边缘",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Grip",
+    "zh": "把套",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Mint",
+    "zh": "薄荷绿",
+    "where": [
+      "Words | tuple",
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Bowl",
+    "zh": "碗",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "White",
+    "zh": "白色",
+    "where": [
+      "Words | tuple",
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "Words | tuple",
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Plate",
+    "zh": "盘子",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Tray",
+    "zh": "托盘",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Silver",
+    "zh": "银色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Handles",
+    "zh": "握把",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Walnut",
+    "zh": "胡桃木",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Pine",
+    "zh": "松木",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Skin",
+    "zh": "外皮",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Inside",
+    "zh": "内侧",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Leaves",
+    "zh": "叶子",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Yellow",
+    "zh": "黄色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Green",
+    "zh": "绿色",
+    "where": [
+      "Words | tuple",
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Dark",
+    "zh": "深色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Carrot",
+    "zh": "胡萝卜",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Greens",
+    "zh": "萝卜缨",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Orange",
+    "zh": "橙色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Purple",
+    "zh": "紫色",
+    "where": [
+      "Words | tuple",
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Cake",
+    "zh": "蛋糕",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Cream",
+    "zh": "奶油",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Icing",
+    "zh": "糖霜",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Strawberry",
+    "zh": "草莓",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Matcha",
+    "zh": "抹茶",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Blueberry",
+    "zh": "蓝莓",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Red velvet",
+    "zh": "红丝绒",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Midnight",
+    "zh": "午夜",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Box",
+    "zh": "盒子",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Print",
+    "zh": "印花",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Cup",
+    "zh": "杯身",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Stripes",
+    "zh": "条纹",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Lid",
+    "zh": "盖子",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Frame",
+    "zh": "车架",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Trim",
+    "zh": "包边",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Leather",
+    "zh": "皮革棕",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Navy",
+    "zh": "藏青",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Lime",
+    "zh": "青柠",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Deck",
+    "zh": "板面",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Wheels",
+    "zh": "轮子",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Trucks",
+    "zh": "支架",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Body",
+    "zh": "车身",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Stem",
+    "zh": "立杆",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Grips",
+    "zh": "把套",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Teal",
+    "zh": "蓝绿色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Shell",
+    "zh": "外壳",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Head rests",
+    "zh": "头枕",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Water",
+    "zh": "水",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Party",
+    "zh": "派对",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Rose",
+    "zh": "玫瑰红",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Case",
+    "zh": "外壳",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Logo",
+    "zh": "标志",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Screen",
+    "zh": "屏幕",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Letters",
+    "zh": "文字",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Grey",
+    "zh": "灰色",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Cards",
+    "zh": "卡片",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Page",
+    "zh": "页面",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Keys",
+    "zh": "按键",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Ring and charm",
+    "zh": "挂环和挂饰",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Wax",
+    "zh": "蜡",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Holder",
+    "zh": "烛台",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Petals",
+    "zh": "花瓣",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Balloon",
+    "zh": "气球",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "String",
+    "zh": "系绳",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Snow",
+    "zh": "雪白",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Shadows",
+    "zh": "阴影",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Ice",
+    "zh": "冰块",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Felt",
+    "zh": "毛毡",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Seam",
+    "zh": "接缝",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Magenta",
+    "zh": "品红",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Sleeve",
+    "zh": "套筒",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Can",
+    "zh": "罐身",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Stripe",
+    "zh": "条纹",
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Tab",
+    "zh": null,
+    "where": [
+      "Words | tuple"
+    ]
+  },
+  {
+    "en": "Sky",
+    "zh": "天蓝",
+    "where": [
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Butter",
+    "zh": "奶油黄",
+    "where": [
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "cups | tuple"
+    ]
+  },
+  {
+    "en": "Brown sleeve",
+    "zh": "棕色杯套",
+    "where": [
+      "cups | tuple"
+    ]
+  }
+]

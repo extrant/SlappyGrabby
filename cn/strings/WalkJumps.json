@@ -1,0 +1,48 @@
+[
+  {
+    "en": "a ledge {0} m up right in front - short hop",
+    "zh": null,
+    "holes": [
+      "ground - me.Y:0.0"
+    ],
+    "where": [
+      "PlanJump | set:why"
+    ]
+  },
+  {
+    "en": "a {0} m gap - running jump to land {1} m ahead (reach {2} m)",
+    "zh": null,
+    "holes": [
+      "d - gapStart:0.0",
+      "d:0.0",
+      "longJumpReach:0.0"
+    ],
+    "where": [
+      "PlanJump | set:why"
+    ]
+  },
+  {
+    "en": "click-to-move: stuck even jumping - gave up",
+    "zh": null,
+    "where": [
+      "StuckJump | call:say"
+    ]
+  },
+  {
+    "en": "stuck - jumping (try {0})",
+    "zh": null,
+    "holes": [
+      "stuckJumps"
+    ],
+    "where": [
+      "StuckJump | set:softJumpWhy"
+    ]
+  },
+  {
+    "en": " (the game said no)",
+    "zh": null,
+    "where": [
+      "Jump | call:say"
+    ]
+  }
+]

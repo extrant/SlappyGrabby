@@ -1,0 +1,82 @@
+[
+  {
+    "en": "Click it to get in. Shift + drag moves it.",
+    "zh": "点击即可下水。Shift + 拖动可移动它。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Get in",
+    "zh": "下水",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Get out",
+    "zh": "离开",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Cannonball",
+    "zh": "抱膝跳水",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Dive in",
+    "zh": "跳水",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Sit on the side",
+    "zh": "坐到池边",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Glasses go on it. Shift + drag moves it.",
+    "zh": "可以放杯子。Shift + 拖动可移动它。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Click it to get on. Shift + drag moves it.",
+    "zh": "点击即可坐上去。Shift + 拖动可移动。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Get off",
+    "zh": "下来",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Get on",
+    "zh": "上去",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Lie another way",
+    "zh": "换个躺姿",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  }
+]

@@ -12,5 +12,26 @@
     "where": [
       "IidSessionManager2 | new:"
     ]
+  },
+  {
+    "en": "wireless controller",
+    "zh": null,
+    "where": [
+      "ControllerWords | set:ControllerWords"
+    ]
+  },
+  {
+    "en": "WINEPREFIX",
+    "zh": null,
+    "where": [
+      "RunningOnWine | call:Environment.GetEnvironmentVariable"
+    ]
+  },
+  {
+    "en": "WINELOADER",
+    "zh": null,
+    "where": [
+      "RunningOnWine | call:Environment.GetEnvironmentVariable"
+    ]
   }
 ]

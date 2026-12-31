@@ -1,0 +1,16 @@
+[
+  {
+    "en": "You",
+    "zh": "你",
+    "where": [
+      "NameOf | return"
+    ]
+  },
+  {
+    "en": "Somebody who isn't here",
+    "zh": "不在这里的某人",
+    "where": [
+      "NameOf | return"
+    ]
+  }
+]

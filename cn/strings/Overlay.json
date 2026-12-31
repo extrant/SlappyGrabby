@@ -1,0 +1,51 @@
+[
+  {
+    "en": "the drawing in the picture",
+    "zh": null,
+    "where": [
+      "making | new:"
+    ]
+  },
+  {
+    "en": "the picture's targets",
+    "zh": null,
+    "where": [
+      "Targets | new:"
+    ]
+  },
+  {
+    "en": "other overlays",
+    "zh": null,
+    "where": [
+      "SayNeighbours | call:Background.Run"
+    ]
+  },
+  {
+    "en": "drawing let go of",
+    "zh": null,
+    "where": [
+      "LetGo | call:Background.Surely"
+    ]
+  },
+  {
+    "en": "a look under the mouse",
+    "zh": null,
+    "where": [
+      "Run | call:.Section"
+    ]
+  },
+  {
+    "en": "a ghost",
+    "zh": null,
+    "where": [
+      "Run | call:.Section"
+    ]
+  },
+  {
+    "en": "pours and the drunk screen",
+    "zh": null,
+    "where": [
+      "Run | call:.Section"
+    ]
+  }
+]

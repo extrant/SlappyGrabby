@@ -1,0 +1,102 @@
+[
+  {
+    "en": "Light it first.",
+    "zh": "请先点燃。",
+    "where": [
+      "Roast | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Come closer to the fire.",
+    "zh": "请靠近火堆。",
+    "where": [
+      "Roast | set:rpSaid"
+    ]
+  },
+  {
+    "en": "still white",
+    "zh": "还是白的",
+    "where": [
+      "How | switch"
+    ]
+  },
+  {
+    "en": "golden",
+    "zh": "金黄",
+    "where": [
+      "How | switch"
+    ]
+  },
+  {
+    "en": "just right",
+    "zh": "刚刚好",
+    "where": [
+      "How | switch"
+    ]
+  },
+  {
+    "en": "burnt",
+    "zh": "烤焦了",
+    "where": [
+      "How | switch"
+    ]
+  },
+  {
+    "en": "Click it to light it. Shift + drag moves it.",
+    "zh": "点击即可点燃。Shift + 拖动可移动它。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Light it",
+    "zh": "点燃",
+    "where": [
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "Eat it",
+    "zh": "吃掉",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Roast a marshmallow",
+    "zh": "烤棉花糖",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Put it out",
+    "zh": "熄灭",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Light it by itself",
+    "zh": "直接点燃",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Throw a log on",
+    "zh": "添一根木柴",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Put the stick away",
+    "zh": "收起签子",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  }
+]

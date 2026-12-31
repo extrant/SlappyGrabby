@@ -1,0 +1,44 @@
+[
+  {
+    "en": "no arm holds it",
+    "zh": null,
+    "where": [
+      "Show | call:GraspNot"
+    ]
+  },
+  {
+    "en": "its arm can't follow",
+    "zh": null,
+    "where": [
+      "Show | call:GraspNot"
+    ]
+  },
+  {
+    "en": "the bodies aren't prepared",
+    "zh": null,
+    "where": [
+      "PoseGrasp | call:GraspWaits"
+    ]
+  },
+  {
+    "en": "still looking",
+    "zh": null,
+    "where": [
+      "PoseGrasp | call:GraspWaits"
+    ]
+  },
+  {
+    "en": "her opening isn't measured",
+    "zh": null,
+    "where": [
+      "PoseGrasp | call:GraspWaits"
+    ]
+  },
+  {
+    "en": "the shaft isn't measured",
+    "zh": null,
+    "where": [
+      "PoseGrasp | call:GraspWaits"
+    ]
+  }
+]

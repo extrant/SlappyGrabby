@@ -1,0 +1,166 @@
+[
+  {
+    "en": "ACTORS",
+    "zh": "召唤角色",
+    "where": [
+      "Button | set:word"
+    ]
+  },
+  {
+    "en": "Extra characters beside you, visible only to you.\nSelect one to edit its settings; give out scene roles under the table.",
+    "zh": "在你身边放置额外的角色，只有你能看到。\n选择一个即可编辑其设置，在表格下方分配场景分工。",
+    "where": [
+      "Button | set:about"
+    ]
+  },
+  {
+    "en": "CONTROLLING ACTOR!",
+    "zh": "正在操控角色！",
+    "where": [
+      "Button | call:PluginTip.Show",
+      "DrawSaid | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Back to Give / Receive",
+    "zh": "返回给予 / 接受",
+    "where": [
+      "Button | tuple"
+    ]
+  },
+  {
+    "en": "Show your actors",
+    "zh": "显示你的召唤角色",
+    "where": [
+      "Button | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "Button | tuple",
+      "DrawRow | call:PluginTip.Action",
+      "DrawChoices | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "+ Add actor",
+    "zh": "+ 添加角色",
+    "where": [
+      "DrawTitle | set:add"
+    ]
+  },
+  {
+    "en": "Actor",
+    "zh": "召唤角色",
+    "where": [
+      "DrawTable | call:Header"
+    ]
+  },
+  {
+    "en": "DPS",
+    "zh": null,
+    "where": [
+      "DrawTable | call:Header"
+    ]
+  },
+  {
+    "en": "Holes",
+    "zh": "穴",
+    "where": [
+      "DrawTable | call:Header"
+    ]
+  },
+  {
+    "en": "Role",
+    "zh": "分工",
+    "where": [
+      "DrawTable | call:Header"
+    ]
+  },
+  {
+    "en": "Edit",
+    "zh": "编辑",
+    "where": [
+      "DrawTable | call:Header"
+    ]
+  },
+  {
+    "en": "Target",
+    "zh": "目标",
+    "where": [
+      "DrawTable | call:Header"
+    ]
+  },
+  {
+    "en": "Close",
+    "zh": "收起",
+    "where": [
+      "DrawRow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Animation, offset, and remove",
+    "zh": "动画、偏移和移除",
+    "where": [
+      "DrawRow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": " (loading...)",
+    "zh": "（读取中…）",
+    "where": [
+      "DrawRow | set:name"
+    ]
+  },
+  {
+    "en": "Make this actor the GPose target",
+    "zh": "设为集体动作的目标",
+    "where": [
+      "DrawRow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Target this actor",
+    "zh": "选中这个角色为目标",
+    "where": [
+      "DrawRow | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Edit this actor's settings",
+    "zh": "编辑这个角色的设置",
+    "where": [
+      "DrawChoices | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Other",
+    "zh": "其他",
+    "where": [
+      "DrawScene | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Add to scene##actorsstrip",
+    "zh": "添加到场景##actorsstrip",
+    "where": [
+      "DrawScene | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Clear",
+    "zh": "清除",
+    "where": [
+      "DrawScene | call:Look.ActionButton"
+    ]
+  },
+  {
+    "en": "How fast every DPS posed here goes",
+    "zh": "这里摆出的所有 DPS 的速度",
+    "where": [
+      "DrawScene | call:speedSlider"
+    ]
+  }
+]

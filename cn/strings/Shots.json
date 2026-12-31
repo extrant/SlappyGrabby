@@ -1,0 +1,19 @@
+[
+  {
+    "en": "[Slappy & Grabby] cum actors: {0} shown ({1} ready, {2} made - {3} of them for what's kept). Pieces: {4} kept, {5} flying, {6} settling, {7} strands.",
+    "zh": null,
+    "holes": [
+      "shown",
+      "ready",
+      "made",
+      "kept",
+      "keptFluid.Count",
+      "flying",
+      "settling",
+      "strands"
+    ],
+    "where": [
+      "SayActors | call:Chat.Print"
+    ]
+  }
+]

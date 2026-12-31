@@ -49,80 +49,42 @@
     ]
   },
   {
-    "en": "someone",
-    "zh": "某人",
+    "en": "[Slappy & Grabby] choices for more than {0} auto-pairs: what {1} may do is forgotten - you're asked again.",
+    "zh": "[Slappy & Grabby] 自动配对的设置超过 {0} 条：已清除{1}的权限设置，之后会重新询问你。",
+    "holes": [
+      "AutoPrefsMost",
+      "(all[goes].Name is { Length: > 0 } name ? name : \"the oldest of them\")"
+    ],
     "where": [
-      "AddAuto | call:audio.AutoNames.GetValueOrDefault"
+      "AutoPrefsRoom | call:Say"
     ]
   },
   {
-    "en": "Visible",
-    "zh": "可见",
+    "en": "the oldest of them",
+    "zh": "其中最早的一位",
     "where": [
-      "DrawPairLists | call:PairHeader"
+      "AutoPrefsRoom | hole"
     ]
   },
   {
-    "en": "No visible pairs",
-    "zh": "没有可见的配对玩家",
+    "en": "nothing",
+    "zh": null,
     "where": [
-      "DrawPairLists | call:EmptyPairList"
+      "UpdateAutoPairs | hole"
     ]
   },
   {
-    "en": "No matching pairs",
-    "zh": "没有匹配的配对玩家",
+    "en": "paused",
+    "zh": null,
     "where": [
-      "DrawPairLists | call:EmptyPairList"
+      "SetAutoPaused | hole"
     ]
   },
   {
-    "en": "Direct Pairs",
-    "zh": "直接配对",
+    "en": "resumed",
+    "zh": null,
     "where": [
-      "DrawPairLists | call:PairHeader"
-    ]
-  },
-  {
-    "en": "No direct pairs",
-    "zh": "没有直接配对的玩家",
-    "where": [
-      "DrawPairLists | call:EmptyPairList"
-    ]
-  },
-  {
-    "en": "Configured Auto-Pairs",
-    "zh": "已设置的自动配对",
-    "where": [
-      "DrawPairLists | call:PairHeader"
-    ]
-  },
-  {
-    "en": "No configured pairs",
-    "zh": "没有已设置的配对玩家",
-    "where": [
-      "DrawPairLists | call:EmptyPairList"
-    ]
-  },
-  {
-    "en": "Target player",
-    "zh": "选中该玩家",
-    "where": [
-      "DrawPairRows | call:PluginTip.Action"
-    ]
-  },
-  {
-    "en": "Resume sync",
-    "zh": "恢复同步",
-    "where": [
-      "DrawPairRows | call:PluginTip.Action"
-    ]
-  },
-  {
-    "en": "Pause sync",
-    "zh": "暂停同步",
-    "where": [
-      "DrawPairRows | call:PluginTip.Action"
+      "SetAutoPaused | hole"
     ]
   }
 ]

@@ -1,0 +1,623 @@
+[
+  {
+    "en": "Table###GrabbySlappyTable",
+    "zh": "牌桌###GrabbySlappyTable",
+    "where": [
+      "CardMenuWindow | "
+    ]
+  },
+  {
+    "en": "roulette",
+    "zh": "轮盘",
+    "where": [
+      "Opening | set:name"
+    ]
+  },
+  {
+    "en": "blackjack",
+    "zh": "黑杰克",
+    "where": [
+      "Opening | set:name"
+    ]
+  },
+  {
+    "en": "poker",
+    "zh": "德州扑克",
+    "where": [
+      "Opening | set:name"
+    ]
+  },
+  {
+    "en": "Change the {0} rules",
+    "zh": "更改{0}规则",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "Opening | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Open a {0} table",
+    "zh": "开一桌{0}",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "Opening | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Changes start with the next round.",
+    "zh": "更改从下一局开始生效。",
+    "where": [
+      "Opening | call:Note"
+    ]
+  },
+  {
+    "en": "Automatic",
+    "zh": "自动",
+    "where": [
+      "Opening | call:Picks"
+    ]
+  },
+  {
+    "en": "Manual spin",
+    "zh": "手动转盘",
+    "where": [
+      "Opening | call:Picks"
+    ]
+  },
+  {
+    "en": "Spin the wheel for up to five players. You fund the bank.",
+    "zh": "由你转动轮盘，最多五名玩家。庄家资金由你出。",
+    "where": [
+      "Opening | call:Note"
+    ]
+  },
+  {
+    "en": "The wheel spins automatically. You fund the bank for up to five players.",
+    "zh": "轮盘自动转动，最多五名玩家。庄家资金由你出。",
+    "where": [
+      "Opening | call:Note"
+    ]
+  },
+  {
+    "en": "No dealer",
+    "zh": "无庄家",
+    "where": [
+      "Opening | call:Picks"
+    ]
+  },
+  {
+    "en": "You deal",
+    "zh": "你发牌",
+    "where": [
+      "Opening | call:Picks"
+    ]
+  },
+  {
+    "en": "Deal for up to five players. Their cards stay hidden.",
+    "zh": "由你给最多五名玩家发牌。你看不到他们的牌。",
+    "where": [
+      "Opening | call:Note"
+    ]
+  },
+  {
+    "en": "Automatic dealing for up to six players, including you.",
+    "zh": "自动发牌，最多六名玩家，包括你。",
+    "where": [
+      "Opening | call:Note"
+    ]
+  },
+  {
+    "en": "You deal, up to five play against you.",
+    "zh": "由你发牌，最多五人和你对赌。",
+    "where": [
+      "Opening | call:Note"
+    ]
+  },
+  {
+    "en": "Minimum buy-in",
+    "zh": "最低买入",
+    "where": [
+      "Opening | call:Gil"
+    ]
+  },
+  {
+    "en": "Maximum buy-in",
+    "zh": "最高买入",
+    "where": [
+      "Opening | call:Gil"
+    ]
+  },
+  {
+    "en": "any amount",
+    "zh": "不限金额",
+    "where": [
+      "Opening | call:Gil"
+    ]
+  },
+  {
+    "en": "Table bank",
+    "zh": "庄家资金",
+    "where": [
+      "Opening | call:Gil"
+    ]
+  },
+  {
+    "en": "Half the blinds",
+    "zh": "盲注减半",
+    "where": [
+      "Opening | call:Step"
+    ]
+  },
+  {
+    "en": "Twice the blinds",
+    "zh": "盲注翻倍",
+    "where": [
+      "Opening | call:Step"
+    ]
+  },
+  {
+    "en": "No gil",
+    "zh": "不涉及金币",
+    "where": [
+      "Opening | call:Look.ExpressionNotice",
+      "Joining | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "The chips only keep score, nobody owes anybody. Older clients don't show the dares.",
+    "zh": "筹码只用来计分，谁也不欠谁。旧版客户端不会显示大冒险。",
+    "where": [
+      "Opening | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "Manual settlement",
+    "zh": "手动结算",
+    "where": [
+      "Opening | call:Look.ExpressionNotice",
+      "Joining | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "Settle debts by trade. The plugin never transfers gil. Older clients may show your gil balance.",
+    "zh": "欠款请通过交易结算，插件从不转移金币。旧版客户端可能会显示你的金币余额。",
+    "where": [
+      "Opening | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "The bank would need at least {0} for that.",
+    "zh": "这样的话，庄家资金至少需要 {0}。",
+    "holes": [
+      "CardRules.Short(CardTables.CardBankLeast(made))"
+    ],
+    "where": [
+      "Opening | call:Bad"
+    ]
+  },
+  {
+    "en": "Save the rules",
+    "zh": "保存规则",
+    "where": [
+      "Opening | call:Button"
+    ]
+  },
+  {
+    "en": "Open table",
+    "zh": "开桌",
+    "where": [
+      "Opening | call:Button"
+    ]
+  },
+  {
+    "en": "Split",
+    "zh": "分牌",
+    "where": [
+      "Blackjack | call:Label"
+    ]
+  },
+  {
+    "en": "Same value",
+    "zh": "点数相同",
+    "where": [
+      "Blackjack | call:Picks"
+    ]
+  },
+  {
+    "en": "Pairs only",
+    "zh": "仅限对子",
+    "where": [
+      "Blackjack | call:Picks"
+    ]
+  },
+  {
+    "en": "Never",
+    "zh": "从不",
+    "where": [
+      "Blackjack | call:Picks"
+    ]
+  },
+  {
+    "en": "Charlie",
+    "zh": "小龙",
+    "where": [
+      "Blackjack | call:Label"
+    ]
+  },
+  {
+    "en": "Off",
+    "zh": "关闭",
+    "where": [
+      "Blackjack | call:Picks"
+    ]
+  },
+  {
+    "en": "5 cards",
+    "zh": "5 张",
+    "where": [
+      "Blackjack | call:Picks"
+    ]
+  },
+  {
+    "en": "Only matching ranks can split.",
+    "zh": "只有牌面相同才能分牌。",
+    "where": [
+      "Blackjack | switch"
+    ]
+  },
+  {
+    "en": "Splitting is disabled.",
+    "zh": "已禁用分牌。",
+    "where": [
+      "Blackjack | switch"
+    ]
+  },
+  {
+    "en": "Equal values can split, including a king and a ten.",
+    "zh": "点数相同即可分牌，例如 K 和 10。",
+    "where": [
+      "Blackjack | switch"
+    ]
+  },
+  {
+    "en": " {0} cards without going over 21 win at once.",
+    "zh": "{0} 张牌不超过 21 点，立即获胜。",
+    "holes": [
+      "config.RpJackCharlie"
+    ],
+    "where": [
+      "Blackjack | call:Note"
+    ]
+  },
+  {
+    "en": "Surrender",
+    "zh": "投降",
+    "where": [
+      "Blackjack | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Give up on your first two cards and get half your bet back. Players on older versions don't get the button.",
+    "zh": "拿到前两张牌时放弃，收回一半下注。旧版本的玩家没有这个按钮。",
+    "where": [
+      "Blackjack | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Insurance",
+    "zh": "保险",
+    "where": [
+      "Blackjack | call:UiToggle"
+    ]
+  },
+  {
+    "en": "When the dealer shows an ace, players may put half their bet beside it. It pays 2 to 1 if the dealer has blackjack. Players on older versions aren't asked.",
+    "zh": "庄家亮出 A 时，玩家可以额外押上一半下注作为保险。庄家是黑杰克时 2 赔 1。旧版本的玩家不会被询问。",
+    "where": [
+      "Blackjack | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Normal",
+    "zh": "普通",
+    "where": [
+      "Pace | set:names"
+    ]
+  },
+  {
+    "en": "Relaxed",
+    "zh": "悠闲",
+    "where": [
+      "Pace | set:names"
+    ]
+  },
+  {
+    "en": "You decide",
+    "zh": "由你决定",
+    "where": [
+      "Pace | set:names"
+    ]
+  },
+  {
+    "en": "Pace",
+    "zh": "节奏",
+    "where": [
+      "Pace | call:Label"
+    ]
+  },
+  {
+    "en": "More time between hands to talk.",
+    "zh": "每局之间留出更多聊天时间。",
+    "where": [
+      "Pace | call:Note"
+    ]
+  },
+  {
+    "en": "Nothing goes on until you click.",
+    "zh": "你点击后才会继续。",
+    "where": [
+      "Pace | call:Note"
+    ]
+  },
+  {
+    "en": "Play for",
+    "zh": "赌注形式",
+    "where": [
+      "PlaysFor | call:Label"
+    ]
+  },
+  {
+    "en": "Dares",
+    "zh": "大冒险",
+    "where": [
+      "PlaysFor | call:ImGui.TextUnformatted",
+      "PlaysFor | switch"
+    ]
+  },
+  {
+    "en": "Gil",
+    "zh": "金币",
+    "where": [
+      "PlaysFor | switch"
+    ]
+  },
+  {
+    "en": "Both",
+    "zh": "两者都有",
+    "where": [
+      "PlaysFor | switch"
+    ]
+  },
+  {
+    "en": "After each round, whoever lost the most gets one of these. Everybody can read the list before sitting down, and anybody may say no.",
+    "zh": "每局结束后，输得最多的人会抽到其中一项。所有人坐下前都能看到列表，也都可以拒绝。",
+    "where": [
+      "PlaysFor | call:Note"
+    ]
+  },
+  {
+    "en": "Remove",
+    "zh": "移除",
+    "where": [
+      "PlaysFor | call:Button"
+    ]
+  },
+  {
+    "en": "Add a dare",
+    "zh": "添加大冒险",
+    "where": [
+      "PlaysFor | call:Button"
+    ]
+  },
+  {
+    "en": "Write at least one dare.",
+    "zh": "至少写一项大冒险。",
+    "where": [
+      "PlaysFor | call:Bad"
+    ]
+  },
+  {
+    "en": "Nobody's hurried. You can skip whoever isn't there.",
+    "zh": "不催任何人。你可以跳过不在的人。",
+    "where": [
+      "Timer | call:Note"
+    ]
+  },
+  {
+    "en": "Nobody's hurried. Whoever's away from keyboard is skipped until they're back.",
+    "zh": "不催任何人。暂时离开的人会被跳过，直到回来。",
+    "where": [
+      "Timer | call:Note"
+    ]
+  },
+  {
+    "en": "Betting time",
+    "zh": "下注时间",
+    "where": [
+      "TimerFor | return"
+    ]
+  },
+  {
+    "en": "Turn timer",
+    "zh": "回合时间",
+    "where": [
+      "TimerFor | return"
+    ]
+  },
+  {
+    "en": "{0} s",
+    "zh": "{0} 秒",
+    "holes": [
+      "secs"
+    ],
+    "where": [
+      "Lasts | return"
+    ]
+  },
+  {
+    "en": "No limit",
+    "zh": "不限时",
+    "where": [
+      "Lasts | return"
+    ]
+  },
+  {
+    "en": "Play roulette",
+    "zh": "玩轮盘",
+    "where": [
+      "Joining | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Play blackjack",
+    "zh": "玩黑杰克",
+    "where": [
+      "Joining | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Play poker",
+    "zh": "玩德州扑克",
+    "where": [
+      "Joining | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "{0}/{1} seats taken{2}",
+    "zh": "已坐 {0}/{1}{2}",
+    "holes": [
+      "g.Seats.Length - g.Room",
+      "g.Seats.Length",
+      "(host.Length == 0 ? \" \\u00b7 Automatic dealer\" : g.Kind == CardKind.Roulette ? $\" \\u00b7 Bank held by {host}\" : $\" \\u00b7 Dealer {host}\")"
+    ],
+    "where": [
+      "Joining | call:Note"
+    ]
+  },
+  {
+    "en": " · Automatic dealer",
+    "zh": "· 自动发牌",
+    "where": [
+      "Joining | call:Note"
+    ]
+  },
+  {
+    "en": " · Bank held by {0}",
+    "zh": "· {0} 坐庄",
+    "holes": [
+      "host"
+    ],
+    "where": [
+      "Joining | call:Note"
+    ]
+  },
+  {
+    "en": " · Dealer {0}",
+    "zh": "· 庄家：{0}",
+    "holes": [
+      "host"
+    ],
+    "where": [
+      "Joining | call:Note"
+    ]
+  },
+  {
+    "en": "Played for dares",
+    "zh": "赌大冒险",
+    "where": [
+      "Joining | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Played for gil and dares",
+    "zh": "赌金币和大冒险",
+    "where": [
+      "Joining | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Whoever loses the most in a round gets one of these. You may always say no.",
+    "zh": "每局输得最多的人会抽到其中一项。你随时可以拒绝。",
+    "where": [
+      "Joining | call:Note"
+    ]
+  },
+  {
+    "en": "The chips only keep score, nobody owes anybody.",
+    "zh": "筹码只用来计分，谁也不欠谁。",
+    "where": [
+      "Joining | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "Only play with people you trust. Settle debts by trade. Your gil balance is sent to the table and may be visible on older clients.",
+    "zh": "请只和信任的人玩，欠款通过交易结算。你的金币余额会发送到牌桌，旧版客户端可能会显示它。",
+    "where": [
+      "Joining | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "You need at least {0} gil to join.",
+    "zh": "你至少需要 {0} 金币才能加入。",
+    "holes": [
+      "CardRules.Full(g.Min)"
+    ],
+    "where": [
+      "Joining | call:Bad"
+    ]
+  },
+  {
+    "en": "Buy-in",
+    "zh": "买入",
+    "where": [
+      "Joining | call:Gil"
+    ]
+  },
+  {
+    "en": "At least {0}{1}.{2}",
+    "zh": "至少 {0}{1}。{2}",
+    "holes": [
+      "CardRules.Short(g.Min)",
+      "(g.Most > 0 ? \", at most \" + CardRules.Short(g.Most) : string.Empty)",
+      "(fit.How == CardTable.How.Cushion ? \" You're tall: you'll sit on the floor.\" : string.Empty)"
+    ],
+    "where": [
+      "Joining | call:Note"
+    ]
+  },
+  {
+    "en": ", at most {0}",
+    "zh": "，最多 {0}",
+    "holes": [
+      "CardRules.Short(g.Most)"
+    ],
+    "where": [
+      "Joining | call:Note"
+    ]
+  },
+  {
+    "en": " You're tall: you'll sit on the floor.",
+    "zh": "你个子高，会坐在地上。",
+    "where": [
+      "Joining | call:Note"
+    ]
+  },
+  {
+    "en": "Not now",
+    "zh": "暂时不要",
+    "where": [
+      "Joining | call:Button"
+    ]
+  },
+  {
+    "en": "Join table",
+    "zh": "加入牌桌",
+    "where": [
+      "Joining | call:Button"
+    ]
+  }
+]

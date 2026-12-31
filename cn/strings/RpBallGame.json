@@ -1,23 +1,104 @@
 [
   {
-    "en": "Drag it where you want it. Right-click for its height.",
-    "zh": "拖到你想放的位置。右键可调整高度。",
+    "en": "Give it a second.",
+    "zh": "请稍等一下。",
     "where": [
-      "RpSetUp | set:rpSaid"
+      "RpTooSoon | call:propDoings.Say"
     ]
   },
   {
-    "en": "Drag it where you want it. Near a wall it hangs itself up.",
-    "zh": "拖到你想放的位置。靠近墙壁会自动挂上。",
+    "en": "{0} put away: one game at a time.",
+    "zh": "已收起{0}：同时只能摆一个游戏。",
+    "holes": [
+      "before"
+    ],
     "where": [
-      "RpSetUp | set:rpSaid"
+      "RpSetUp | call:propDoings.Say"
     ]
   },
   {
-    "en": "Take my darts out",
-    "zh": "取下我的飞镖",
+    "en": "Shift + drag moves it, onto a wall too. Right-click for its height.",
+    "zh": "Shift + 拖动可移动，也可以挂到墙上。右键可调整高度。",
+    "where": [
+      "RpSetUp | call:propDoings.Say"
+    ]
+  },
+  {
+    "en": "Shift + drag moves it, up and down a wall too.",
+    "zh": "Shift + 拖动可移动，也可以在墙上上下移动。",
+    "where": [
+      "RpSetUp | call:propDoings.Say"
+    ]
+  },
+  {
+    "en": "There's a game on at yours.",
+    "zh": "你这边正有一局在进行。",
+    "where": [
+      "NotNow | switch"
+    ]
+  },
+  {
+    "en": "One game at a time: there's one on at yours ({0}).",
+    "zh": "同时只能摆一个游戏：你的{0}正在对局中。",
+    "holes": [
+      "RpName(had.P)"
+    ],
+    "where": [
+      "NotNow | switch"
+    ]
+  },
+  {
+    "en": "Yours is locked where it is. Right-click it to unlock it.",
+    "zh": "你的那个已锁定在原处。右键点击它可解锁。",
+    "where": [
+      "NotNow | switch"
+    ]
+  },
+  {
+    "en": "One game at a time: yours ({0}) is locked. Right-click it to unlock it.",
+    "zh": "同时只能摆一个游戏：你的{0}已锁定。右键点击它可解锁。",
+    "holes": [
+      "RpName(had.P)"
+    ],
+    "where": [
+      "NotNow | switch"
+    ]
+  },
+  {
+    "en": "Height",
+    "zh": "高度",
+    "where": [
+      "RpHangHigh | call:ImGui.SliderFloat",
+      "RpStandHigh | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.0f cm",
+    "zh": null,
+    "where": [
+      "RpHangHigh | call:ImGui.SliderFloat",
+      "RpStandHigh | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Collect darts",
+    "zh": "取下飞镖",
     "where": [
       "RpStandMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Only the owner can move this.",
+    "zh": "只有主人能移动它。",
+    "where": [
+      "RpStandMenu | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Ready colours",
+    "zh": "现成配色",
+    "where": [
+      "RpStandMenu | call:ImGui.BeginMenu"
     ]
   },
   {
@@ -25,76 +106,6 @@
     "zh": "配色",
     "where": [
       "RpStandMenu | call:ImGui.BeginMenu"
-    ]
-  },
-  {
-    "en": "Pass to {0}",
-    "zh": "传给 {0}",
-    "holes": [
-      "RpFirstName(goal.Who)"
-    ],
-    "where": [
-      "RpPlayTip | tuple"
-    ]
-  },
-  {
-    "en": "LMB",
-    "zh": "左键",
-    "where": [
-      "RpPlayTip | tuple"
-    ]
-  },
-  {
-    "en": "Never mind",
-    "zh": "算了",
-    "where": [
-      "RpPlayTip | tuple"
-    ]
-  },
-  {
-    "en": "RMB",
-    "zh": "右键",
-    "where": [
-      "RpPlayTip | tuple"
-    ]
-  },
-  {
-    "en": "At them",
-    "zh": "砸向对方",
-    "where": [
-      "RpPlayTip | tuple"
-    ]
-  },
-  {
-    "en": "Shift + LMB",
-    "zh": "Shift + 左键",
-    "where": [
-      "RpPlayTip | tuple"
-    ]
-  },
-  {
-    "en": "Shoot",
-    "zh": "投篮",
-    "where": [
-      "RpPlayTip | tuple"
-    ]
-  },
-  {
-    "en": "Throw",
-    "zh": "投掷",
-    "where": [
-      "RpPlayTip | tuple"
-    ]
-  },
-  {
-    "en": "{0} at {1}",
-    "zh": "把{0}扔向 {1}",
-    "holes": [
-      "name",
-      "RpFirstName(them)"
-    ],
-    "where": [
-      "RpPlayTip | call:PluginTip.Show"
     ]
   },
   {
@@ -139,7 +150,7 @@
     "en": "Total {0}",
     "zh": "合计 {0}",
     "holes": [
-      "round.Points.Sum()"
+      "total"
     ],
     "where": [
       "RpRound | call:RpShoutAt"
@@ -156,7 +167,7 @@
     "en": "That was three. Click the board for the next ones.",
     "zh": "三镖投完了。点击镖盘再来一轮。",
     "where": [
-      "RpDartNext | tuple"
+      "RpDartNext | call:propDoings.Say"
     ]
   }
 ]

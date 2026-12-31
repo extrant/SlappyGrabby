@@ -3,14 +3,14 @@
     "en": "[Slappy & Grabby] floor debug on - green: where the game has you standing, blue: the world's floor, pink: where cum lands. /slappy test floor again: off",
     "zh": "[Slappy & Grabby] 地面调试已开启。绿色：游戏判定你站立的位置；蓝色：场景地面；粉色：精液落点。再次输入 /slappy test floor 关闭",
     "where": [
-      "FloorDebugToggle | call:Chat.Print"
+      "Toggle | call:Chat.Print"
     ]
   },
   {
     "en": "[Slappy & Grabby] floor debug off",
     "zh": "[Slappy & Grabby] 地面调试已关闭",
     "where": [
-      "FloorDebugToggle | call:Chat.Print"
+      "Toggle | call:Chat.Print"
     ]
   },
   {
@@ -23,14 +23,14 @@
       "((Vector3)((FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject*)self.Address)->Position).Y:0.00"
     ],
     "where": [
-      "DrawFloorDebug | call:Chat.Print"
+      "Draw | call:Chat.Print"
     ]
   },
   {
     "en": "none near",
     "zh": "附近没有",
     "where": [
-      "DrawFloorDebug | set:furniture"
+      "Draw | set:furniture"
     ]
   },
   {
@@ -42,7 +42,7 @@
       "flat:0.0"
     ],
     "where": [
-      "DrawFloorDebug | set:furniture"
+      "Draw | set:furniture"
     ]
   },
   {
@@ -52,7 +52,7 @@
       "dot.Y:0.00"
     ],
     "where": [
-      "DrawFloorDebug | call:Mark"
+      "Draw | call:Mark"
     ]
   },
   {
@@ -62,7 +62,7 @@
       "w:0.00"
     ],
     "where": [
-      "DrawFloorDebug | call:Mark"
+      "Draw | call:Mark"
     ]
   },
   {
@@ -72,14 +72,14 @@
       "land:0.00"
     ],
     "where": [
-      "DrawFloorDebug | call:Mark"
+      "Draw | call:Mark"
     ]
   },
   {
     "en": "its dot",
     "zh": "对方的位置",
     "where": [
-      "DrawFloorDebug | call:Mark"
+      "Draw | call:Mark"
     ]
   },
   {
@@ -95,14 +95,14 @@
       "whose"
     ],
     "where": [
-      "DrawFloorDebug | call:Chat.Print"
+      "Draw | call:Chat.Print"
     ]
   },
   {
     "en": "none",
     "zh": "无",
     "where": [
-      "DrawFloorDebug | hole"
+      "Draw | hole"
     ]
   }
 ]

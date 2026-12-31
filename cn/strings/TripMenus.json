@@ -1,0 +1,59 @@
+[
+  {
+    "en": "Talk",
+    "zh": "交谈",
+    "where": [
+      "TalkOpen | call:Open<AddonTalk>",
+      "Step | call:Open<AddonTalk>"
+    ]
+  },
+  {
+    "en": "you can't go into that company's workshop.",
+    "zh": "你不能进入该部队的部队工房。",
+    "where": [
+      "Lines | switch"
+    ]
+  },
+  {
+    "en": "you can't go into that residential district yet.",
+    "zh": "你还不能进入该住宅区。",
+    "where": [
+      "Lines | switch"
+    ]
+  },
+  {
+    "en": "the way they went isn't in your menu.",
+    "zh": "你的菜单中没有对方走的路线。",
+    "where": [
+      "Lines | switch"
+    ]
+  },
+  {
+    "en": "you haven't been to that Aethernet shard yet.",
+    "zh": "你还没有去过那个以太之晶。",
+    "where": [
+      "Shards | call:Not"
+    ]
+  },
+  {
+    "en": "that Aethernet shard isn't in your list.",
+    "zh": "你的列表中没有那个以太之晶。",
+    "where": [
+      "Shards | call:Not"
+    ]
+  },
+  {
+    "en": "that room isn't in the list.",
+    "zh": "列表中没有那个房间。",
+    "where": [
+      "Rooms | call:Not"
+    ]
+  },
+  {
+    "en": "that room is locked.",
+    "zh": "那个房间已上锁。",
+    "where": [
+      "Rooms | call:Not"
+    ]
+  }
+]

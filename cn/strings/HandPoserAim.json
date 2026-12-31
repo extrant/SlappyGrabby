@@ -1,0 +1,19 @@
+[
+  {
+    "en": "the nearest that can, {0} cm from it",
+    "zh": null,
+    "holes": [
+      "restOff * 100:0.0"
+    ],
+    "where": [
+      "LandOnSkin | hole"
+    ]
+  },
+  {
+    "en": "none near it either: the hand stays",
+    "zh": null,
+    "where": [
+      "LandOnSkin | hole"
+    ]
+  }
+]

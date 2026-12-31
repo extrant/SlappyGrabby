@@ -1,0 +1,9 @@
+[
+  {
+    "en": "the map's collision",
+    "zh": null,
+    "where": [
+      "Gather | call:Presence.OnThread"
+    ]
+  }
+]

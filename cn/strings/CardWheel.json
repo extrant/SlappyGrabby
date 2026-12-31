@@ -1,0 +1,126 @@
+[
+  {
+    "en": "Payout",
+    "zh": "赔率",
+    "where": [
+      "DrawWheel | tuple"
+    ]
+  },
+  {
+    "en": "Your bet",
+    "zh": "你的下注",
+    "where": [
+      "DrawWheel | tuple"
+    ]
+  },
+  {
+    "en": "Bet limit",
+    "zh": "下注上限",
+    "where": [
+      "DrawWheel | tuple"
+    ]
+  },
+  {
+    "en": "No more bets",
+    "zh": "停止下注",
+    "where": [
+      "DrawWheel | set:head"
+    ]
+  },
+  {
+    "en": "Total bet   {0}",
+    "zh": "总下注   {0}",
+    "holes": [
+      "CardRules.Short(sum)"
+    ],
+    "where": [
+      "DrawWheel | set:head"
+    ]
+  },
+  {
+    "en": "Place your bets",
+    "zh": "请下注",
+    "where": [
+      "DrawWheel | set:head"
+    ]
+  },
+  {
+    "en": "You win {0}",
+    "zh": "你赢了 {0}",
+    "holes": [
+      "CardRules.Short(s.DidFor)"
+    ],
+    "where": [
+      "DrawWheel | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Even",
+    "zh": "持平",
+    "where": [
+      "DrawWheel | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "You lose {0}",
+    "zh": "你输了 {0}",
+    "holes": [
+      "CardRules.Short(s.DidFor)"
+    ],
+    "where": [
+      "DrawWheel | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Available   {0}",
+    "zh": "可用   {0}",
+    "holes": [
+      "CardRules.Short(bets ? me.LeftOf(g) : s.Money)"
+    ],
+    "where": [
+      "DrawWheel | call:CardButtons.CardText"
+    ]
+  },
+  {
+    "en": "Repeat",
+    "zh": "重复下注",
+    "where": [
+      "DrawWheel | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Clear",
+    "zh": "清空",
+    "where": [
+      "DrawWheel | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Double",
+    "zh": "加倍",
+    "where": [
+      "DrawWheel | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Waiting...",
+    "zh": "等待中…",
+    "where": [
+      "DrawWheel | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Confirm",
+    "zh": "确认",
+    "where": [
+      "DrawWheel | call:Games.Cards.Buttons.CardPill"
+    ]
+  },
+  {
+    "en": "Selected chip",
+    "zh": "已选筹码",
+    "where": [
+      "DrawWheel | call:CardButtons.CardText"
+    ]
+  }
+]

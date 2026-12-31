@@ -1,5 +1,12 @@
 [
   {
+    "en": "what the game draws",
+    "zh": null,
+    "where": [
+      "rpDrawHook | new:"
+    ]
+  },
+  {
     "en": "Props##GrabbySlappyRpCount",
     "zh": "道具##GrabbySlappyRpCount",
     "where": [
@@ -81,8 +88,8 @@
     "en": "{0} of {1}",
     "zh": null,
     "holes": [
-      "skeletonsNow",
-      "SkeletonPlaces"
+      "ownObjects.SkeletonsNow",
+      "OwnObjects.SkeletonPlaces"
     ],
     "where": [
       "RpCountDrawn | call:Line"

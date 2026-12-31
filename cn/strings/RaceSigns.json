@@ -1,0 +1,64 @@
+[
+  {
+    "en": "LAP {0}/{1}",
+    "zh": "第 {0}/{1} 圈",
+    "holes": [
+      "lap",
+      "g.Laps"
+    ],
+    "where": [
+      "RaceTopSigns | call:ToonText"
+    ]
+  },
+  {
+    "en": "BEST {0}",
+    "zh": "最佳 {0}",
+    "holes": [
+      "(best > 0 ? RaceClock(best) : \"-:--.--\")"
+    ],
+    "where": [
+      "RaceTopSigns | call:ToonText"
+    ]
+  },
+  {
+    "en": "GO!",
+    "zh": "出发！",
+    "where": [
+      "RaceCounts | call:ToonText"
+    ]
+  },
+  {
+    "en": "Victory",
+    "zh": "胜利",
+    "where": [
+      "RaceFinishSign | set:title"
+    ]
+  },
+  {
+    "en": "{0} place",
+    "zh": "第 {0} 名",
+    "holes": [
+      "RaceSounds.RaceNth(place)"
+    ],
+    "where": [
+      "RaceFinishSign | set:title"
+    ]
+  },
+  {
+    "en": "Finish",
+    "zh": "完赛",
+    "where": [
+      "RaceFinishSign | set:title"
+    ]
+  },
+  {
+    "en": "Personal best   {0}",
+    "zh": "个人最佳   {0}",
+    "holes": [
+      "time"
+    ],
+    "where": [
+      "RaceFinishSign | set:detail"
+    ]
+  }
+]

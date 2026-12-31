@@ -1,0 +1,9 @@
+[
+  {
+    "en": "[sight] the round a model's looked for by isn't where it was: left alone",
+    "zh": null,
+    "where": [
+      "SightRound | call:.Warning"
+    ]
+  }
+]

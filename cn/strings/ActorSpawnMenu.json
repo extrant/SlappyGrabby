@@ -1,0 +1,30 @@
+[
+  {
+    "en": "Clone of you",
+    "zh": "你的分身",
+    "where": [
+      "Draw | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "From MCDF file...",
+    "zh": "从 MCDF 文件…",
+    "where": [
+      "Draw | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Pick an MCDF file",
+    "zh": "选择 MCDF 文件",
+    "where": [
+      "Draw | call:actorFiles.OpenFileDialog"
+    ]
+  },
+  {
+    "en": "MCDF{{.mcdf}}",
+    "zh": null,
+    "where": [
+      "Draw | call:actorFiles.OpenFileDialog"
+    ]
+  }
+]

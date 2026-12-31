@@ -23,14 +23,14 @@
     "en": "They're not here.",
     "zh": "对方不在这里。",
     "where": [
-      "RpFeed | set:rpSaid"
+      "RpFeed | call:propDoings.Say"
     ]
   },
   {
     "en": "They're busy.",
     "zh": "对方正忙。",
     "where": [
-      "RpFeed | set:rpSaid"
+      "RpFeed | call:propDoings.Say"
     ]
   },
   {
@@ -106,7 +106,7 @@
     "en": "Waiting for {0} to say yes.",
     "zh": "正在等待 {0} 同意。",
     "holes": [
-      "RpFirstName((nint)fed.To)"
+      "propSharing.RpFirstName((nint)fed.To)"
     ],
     "where": [
       "RpFedHover | call:PluginTip.Show"

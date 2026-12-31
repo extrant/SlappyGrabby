@@ -1,0 +1,33 @@
+[
+  {
+    "en": "preview: target search",
+    "zh": null,
+    "where": [
+      "FindGrabTargets | call:perf.Time"
+    ]
+  },
+  {
+    "en": "lean: next to a body",
+    "zh": null,
+    "where": [
+      "AimGrab | call:perf.Time"
+    ]
+  },
+  {
+    "en": "lean: under the mouse",
+    "zh": null,
+    "where": [
+      "AimGrab | call:perf.Time"
+    ]
+  },
+  {
+    "en": " and {0}",
+    "zh": null,
+    "holes": [
+      "ZoneDef.All[both.Zone].Name"
+    ],
+    "where": [
+      "SlapNow | new:OurText"
+    ]
+  }
+]

@@ -3,84 +3,91 @@
     "en": "Your other hand is full.",
     "zh": "你的另一只手拿着东西。",
     "where": [
-      "RpWith | set:rpSaid"
+      "RpWith | call:Say"
     ]
   },
   {
     "en": "Finish this first.",
     "zh": "先完成这一步。",
     "where": [
-      "RpTakeFrom | set:rpSaid"
+      "RpTakeFrom | call:Say"
     ]
   },
   {
     "en": "Both hoses are taken.",
     "zh": "两根烟管都有人用。",
     "where": [
-      "RpTakeFrom | set:rpSaid"
+      "RpTakeFrom | call:Say"
     ]
   },
   {
     "en": "It's empty.",
     "zh": "已经空了。",
     "where": [
-      "RpTakeFrom | set:rpSaid"
+      "RpTakeFrom | call:Say"
     ]
   },
   {
     "en": "Your hand is full.",
     "zh": "你的手里拿着东西。",
     "where": [
-      "RpTakeFrom | set:rpSaid"
+      "RpTakeFrom | call:Say"
     ]
   },
   {
     "en": "Put a hookah down in reach.",
     "zh": "在够得着的地方放一个水烟壶。",
     "where": [
-      "RpUseMore | set:rpSaid"
+      "RpUseMore | call:Say"
     ]
   },
   {
     "en": "No ashtray in reach.",
     "zh": "附近没有够得着的烟灰缸。",
     "where": [
-      "RpUseMore | set:rpSaid"
+      "RpUseMore | call:Say"
     ]
   },
   {
     "en": "Hold a drink in the other hand.",
     "zh": "另一只手要拿着饮品。",
     "where": [
-      "RpUseMore | set:rpSaid"
+      "RpUseMore | call:Say"
+    ]
+  },
+  {
+    "en": "Stand at a grill with something on it.",
+    "zh": "请站到放有食物的烤架旁。",
+    "where": [
+      "RpUseMore | call:Say"
     ]
   },
   {
     "en": "Put an ashtray down in reach.",
     "zh": "在够得着的地方放一个烟灰缸。",
     "where": [
-      "RpRest | set:rpSaid"
+      "RpRest | call:Say"
     ]
   },
   {
     "en": "Stirred.",
     "zh": "搅拌好了。",
     "where": [
-      "RpStir | set:rpSaid"
+      "RpStir | call:Say"
     ]
   },
   {
     "en": "The hookah is gone.",
     "zh": "水烟壶不见了。",
     "where": [
-      "RpMoreStep | set:rpSaid"
+      "RpMoreStep | call:Say"
     ]
   },
   {
     "en": "Too far for the hose.",
     "zh": "离得太远，烟管够不着了。",
     "where": [
-      "RpMoreStep | set:rpSaid"
+      "RpMoreStep | call:Say"
     ]
   },
   {

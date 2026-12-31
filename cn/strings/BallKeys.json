@@ -1,0 +1,37 @@
+[
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Shoot",
+    "zh": "投篮",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Throw",
+    "zh": "投掷",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
+    "en": "Cancel",
+    "zh": "取消",
+    "where": [
+      "Draw | tuple"
+    ]
+  }
+]

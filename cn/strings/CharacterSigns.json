@@ -1,303 +1,9 @@
 [
   {
-    "en": "None",
-    "zh": "无",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Wave",
-    "zh": "挥手",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Peace",
-    "zh": "剪刀手",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Thumbs up",
-    "zh": "肯定",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Horns",
-    "zh": "摇滚手势",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Erm Actually",
-    "zh": "呃，其实…",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "High five",
-    "zh": "击掌",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Rock",
-    "zh": "石头",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Fist pump",
-    "zh": "振作精神",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Middle finger",
-    "zh": "竖中指",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Heart",
-    "zh": "双手比心",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Diamond",
-    "zh": "菱形",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Prayer",
-    "zh": "祈祷",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "In & out",
-    "zh": "进进出出",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Mouth stroke",
-    "zh": "嘴边撸动",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Lip tease",
-    "zh": "撩拨嘴唇",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Lip V",
-    "zh": "V 字抵唇",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Salute",
-    "zh": "敬礼",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Finger Guns",
-    "zh": "手枪手势",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Point",
-    "zh": "指向",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Okay",
-    "zh": "OK 手势",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Fingers Crossed",
-    "zh": "交叉手指",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Thumbs Down",
-    "zh": "拇指向下",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Finger Heart",
-    "zh": "手指比心",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Call Me",
-    "zh": "打给我",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Shush",
-    "zh": "嘘",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Thinking",
-    "zh": "思考",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Facepalm",
-    "zh": "捂脸",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Chef's Kiss",
-    "zh": "厨师之吻",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Beckon",
-    "zh": "招手",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Blow Kiss",
-    "zh": "飞吻",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Pinky Promise",
-    "zh": "拉钩",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Crossed Arms",
-    "zh": "双臂交叉",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Cat Paws",
-    "zh": "猫爪",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Bunny Ears",
-    "zh": "兔耳",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Keep Watching",
-    "zh": "盯着你",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Finger Frame",
-    "zh": "手指取景框",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Shrug",
-    "zh": "耸肩",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Tiny",
-    "zh": "一点点",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Money",
-    "zh": "数钱",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Dramatic Gasp",
-    "zh": "夸张惊呼",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
-    "en": "Cheek Hook",
-    "zh": "勾脸颊",
-    "where": [
-      "GestureNames | set:GestureNames"
-    ]
-  },
-  {
     "en": "Signs###GrabbySlappySigns",
     "zh": "手势###GrabbySlappySigns",
     "where": [
-      "SignsWindow.ctor | new:base"
+      "SignsWindow | "
     ]
   },
   {
@@ -325,7 +31,7 @@
     "en": "Keep Sign",
     "zh": "保持手势",
     "where": [
-      "DrawBody | call:SettingsWindow.ActionButton"
+      "DrawBody | call:Look.ActionButton"
     ]
   },
   {
@@ -353,7 +59,7 @@
     "en": "Combined face active",
     "zh": "组合表情生效中",
     "where": [
-      "DrawBody | call:ExpressionNotice"
+      "DrawBody | call:Look.ExpressionNotice"
     ]
   },
   {
@@ -363,14 +69,14 @@
       "(eyes ?? mouth)!.Style.Name"
     ],
     "where": [
-      "DrawBody | call:ExpressionNotice"
+      "DrawBody | call:Look.ExpressionNotice"
     ]
   },
   {
     "en": "Lowering hands keeps your idle face.\nChoose None in Face to clear it.",
     "zh": "放下双手后，待机表情会保留。\n要清除，请在“表情”中选择“无”。",
     "where": [
-      "DrawBody | call:ExpressionNotice"
+      "DrawBody | call:Look.ExpressionNotice"
     ]
   },
   {
@@ -385,7 +91,7 @@
     "zh": "双人动作",
     "where": [
       "DrawBody | call:Toggle",
-      "DrawBody | call:ExpressionNotice"
+      "DrawBody | call:Look.ExpressionNotice"
     ]
   },
   {
@@ -399,7 +105,7 @@
     "en": "Tongue",
     "zh": "舌头",
     "where": [
-      "Group | call:PanelChoice"
+      "Group | call:Look.PanelChoice"
     ]
   },
   {
@@ -442,7 +148,7 @@
     "zh": "放下双手",
     "where": [
       "Group | tuple",
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "DrawBody | call:Look.ToolButton"
     ]
   },
   {
@@ -512,21 +218,21 @@
     "en": "Position",
     "zh": "位置",
     "where": [
-      "DrawBody | call:PanelHeading"
+      "DrawBody | call:Look.PanelHeading"
     ]
   },
   {
     "en": "Position · Custom",
     "zh": "位置 · 自定义",
     "where": [
-      "DrawBody | call:PanelHeading"
+      "DrawBody | call:Look.PanelHeading"
     ]
   },
   {
     "en": "Position · Default",
     "zh": "位置 · 默认",
     "where": [
-      "DrawBody | call:PanelHeading"
+      "DrawBody | call:Look.PanelHeading"
     ]
   },
   {
@@ -652,14 +358,14 @@
     "en": "Reset position",
     "zh": "重置位置",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "DrawBody | call:Look.ToolButton"
     ]
   },
   {
     "en": "Restore the hand positions for this gesture.",
     "zh": "恢复这个手势的手部位置。",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "DrawBody | call:Look.ToolButton"
     ]
   }
 ]

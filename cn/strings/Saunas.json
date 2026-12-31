@@ -1,0 +1,81 @@
+[
+  {
+    "en": "When I sit inside",
+    "zh": "我坐在里面时",
+    "where": [
+      "Walls | set:Walls"
+    ]
+  },
+  {
+    "en": "Always",
+    "zh": "始终",
+    "where": [
+      "Walls | set:Walls"
+    ]
+  },
+  {
+    "en": "Never",
+    "zh": "从不",
+    "where": [
+      "Walls | set:Walls"
+    ]
+  },
+  {
+    "en": "Click it to sit down in it. Right-click for steam and more.",
+    "zh": "点击即可坐进去。右键可调整蒸汽等设置。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Get up",
+    "zh": "起来",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Sit down",
+    "zh": "坐下",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Stove on",
+    "zh": "开启炉子",
+    "where": [
+      "Menu | call:ImGui.Checkbox"
+    ]
+  },
+  {
+    "en": "Sauna",
+    "zh": "桑拿房",
+    "where": [
+      "Menu | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Steam room",
+    "zh": "蒸汽房",
+    "where": [
+      "Menu | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Walls out of the way",
+    "zh": "隐藏墙壁",
+    "where": [
+      "Menu | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Water on the stones",
+    "zh": "往石头上浇水",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  }
+]

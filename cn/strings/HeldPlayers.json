@@ -1,19 +1,35 @@
 [
   {
+    "en": "set position",
+    "zh": null,
+    "where": [
+      "setPositionHook | new:",
+      "HeldSetPosition | call:Presence.OnThread"
+    ]
+  },
+  {
+    "en": "set rotation",
+    "zh": null,
+    "where": [
+      "setRotationHook | new:",
+      "HeldSetRotation | call:Presence.OnThread"
+    ]
+  },
+  {
     "en": "holding object {0} - their real character, placed by us",
     "zh": null,
     "holes": [
       "obj->ObjectIndex"
     ],
     "where": [
-      "HoldReal | call:CloneSay"
+      "HoldReal | call:say"
     ]
   },
   {
     "en": "let go of a held real character - the game has them again",
     "zh": null,
     "where": [
-      "LetGoReal | call:CloneSay"
+      "LetGoReal | call:say"
     ]
   }
 ]

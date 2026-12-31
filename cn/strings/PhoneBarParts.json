@@ -1,0 +1,156 @@
+[
+  {
+    "en": "Aspect ratio",
+    "zh": "画幅比例",
+    "where": [
+      "PhoneShapeButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Text",
+    "zh": "文字",
+    "where": [
+      "PhoneTextButton | call:PhoneLabelled"
+    ]
+  },
+  {
+    "en": "Remove text",
+    "zh": "移除文字",
+    "where": [
+      "PhoneTextButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Add text to shot",
+    "zh": "给照片添加文字",
+    "where": [
+      "PhoneTextButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "The torch didn't work. It's tried again in a moment.",
+    "zh": "补光灯未能开启，稍后会重试。",
+    "where": [
+      "DrawTorchButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Torch",
+    "zh": "补光灯",
+    "where": [
+      "DrawTorchButton | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Only you see this light in Selfie and Back modes.",
+    "zh": "在“自拍”和“后置”模式下，只有你自己能看到这道光。",
+    "where": [
+      "DrawTorchButton | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Turn off",
+    "zh": "关闭",
+    "where": [
+      "DrawTorchButton | tuple"
+    ]
+  },
+  {
+    "en": "Turn on",
+    "zh": "打开",
+    "where": [
+      "DrawTorchButton | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawTorchButton | tuple"
+    ]
+  },
+  {
+    "en": "Brightness, range and colour",
+    "zh": "亮度、范围和颜色",
+    "where": [
+      "DrawTorchButton | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DrawTorchButton | tuple"
+    ]
+  },
+  {
+    "en": "Brightness##plb",
+    "zh": "亮度##plb",
+    "where": [
+      "DrawTorchButton | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Range##plr",
+    "zh": "照射距离##plr",
+    "where": [
+      "DrawTorchButton | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "%.2f m",
+    "zh": null,
+    "where": [
+      "DrawTorchButton | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Light distance (scaled by character size).",
+    "zh": "光照距离（按角色体型缩放）。",
+    "where": [
+      "DrawTorchButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Lens offset##plo",
+    "zh": "镜头偏移##plo",
+    "where": [
+      "DrawTorchButton | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Moves the light forward from the camera (toward your face in Selfie, or outward in Back). Higher values reduce glare on your hand.",
+    "zh": "将光源从镜头处向前移动（自拍时朝向你的脸，后置时朝外）。数值越大，照在手上的反光越少。",
+    "where": [
+      "DrawTorchButton | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Colour##plc",
+    "zh": "颜色##plc",
+    "where": [
+      "DrawTorchButton | call:ImGui.ColorEdit3"
+    ]
+  },
+  {
+    "en": "Reset##plreset",
+    "zh": "重置##plreset",
+    "where": [
+      "DrawTorchButton | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Capture",
+    "zh": "拍照",
+    "where": [
+      "DrawPhotoButton | set:text"
+    ]
+  },
+  {
+    "en": "Hold Space to capture. Photos are saved and copied to clipboard.\nRight-click to open the folder.",
+    "zh": "按住空格键拍照。照片会自动保存并复制到剪贴板。\n右键打开文件夹。",
+    "where": [
+      "DrawPhotoButton | call:PluginTip.Text"
+    ]
+  }
+]

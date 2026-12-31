@@ -1,0 +1,17 @@
+[
+  {
+    "en": "flags {0}, round {1}, alpha {2}, through {3}, hidden {4}, zoom {5}",
+    "zh": null,
+    "holes": [
+      "draw->Flags:X2",
+      "(was.Round ? 1 : 0)",
+      "c->Alpha:0.00",
+      "((CharacterBase*)draw)->GetTransparency():0.00",
+      "(int)c->GameObject.RenderFlags:X",
+      "(camera != null ? *(int*)&camera->ZoomMode : -1)"
+    ],
+    "where": [
+      "RaceWatches | call:FormattableString.Invariant"
+    ]
+  }
+]

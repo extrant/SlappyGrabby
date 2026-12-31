@@ -1,0 +1,45 @@
+[
+  {
+    "en": "E8 ?? ?? ?? ?? 80 7B 3E 00 48 8D 3D",
+    "zh": null,
+    "where": [
+      "RmiWalkSignature | set:RmiWalkSignature"
+    ]
+  },
+  {
+    "en": "E8 ?? ?? ?? ?? 84 C0 75 10 38 43 3C",
+    "zh": null,
+    "where": [
+      "RmiInputEnabled1Signature | set:RmiInputEnabled1Signature"
+    ]
+  },
+  {
+    "en": "E8 ?? ?? ?? ?? 84 C0 75 03 88 47 3F",
+    "zh": null,
+    "where": [
+      "RmiInputEnabled2Signature | set:RmiInputEnabled2Signature"
+    ]
+  },
+  {
+    "en": "the movement input",
+    "zh": null,
+    "where": [
+      "walkHook | new:",
+      "WalkDetour | call:Presence.OnThread"
+    ]
+  },
+  {
+    "en": "Couldn't find the game's movement input (a game update may have moved it) - walking with a pair is off.",
+    "zh": "找不到游戏的移动输入（可能因游戏更新而改变），与配对玩家同行已关闭。",
+    "where": [
+      "Problem | return"
+    ]
+  },
+  {
+    "en": "Walking with a pair failed - tried again in a moment. See /xllog.",
+    "zh": "与配对玩家同行出错，稍后会重试。详见 /xllog。",
+    "where": [
+      "Problem | return"
+    ]
+  }
+]

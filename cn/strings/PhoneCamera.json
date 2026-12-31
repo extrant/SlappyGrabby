@@ -1,5 +1,19 @@
 [
   {
+    "en": "the phone's camera",
+    "zh": null,
+    "where": [
+      "hook | new:"
+    ]
+  },
+  {
+    "en": "the camera's position",
+    "zh": null,
+    "where": [
+      "Detour | call:Presence.OnThread"
+    ]
+  },
+  {
     "en": "Hyur",
     "zh": null,
     "where": [

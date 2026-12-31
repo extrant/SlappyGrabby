@@ -6,14 +6,14 @@
       "StuckFar:0.#"
     ],
     "where": [
-      "BreakIfStuck | call:CloneSay"
+      "BreakIfStuck | call:companions.CloneSay"
     ]
   },
   {
     "en": "back by the one who got stuck - holding their hand again",
     "zh": null,
     "where": [
-      "RetakeHands | call:CloneSay"
+      "RetakeHands | call:companions.CloneSay"
     ]
   }
 ]

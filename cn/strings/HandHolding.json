@@ -1,0 +1,16 @@
+[
+  {
+    "en": "[Slappy & Grabby] They're holding your hand - only they can change that.",
+    "zh": "[Slappy & Grabby] 是对方在牵你的手，只能由对方来更改。",
+    "where": [
+      "SetBothHands | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Your other hand is busy.",
+    "zh": "[Slappy & Grabby] 你的另一只手正忙。",
+    "where": [
+      "SetBothHands | call:Say"
+    ]
+  }
+]

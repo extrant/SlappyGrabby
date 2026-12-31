@@ -1,296 +1,274 @@
 [
   {
+    "group": "设置搜索",
     "file": "SettingsCatalog.cs",
     "why": "搜索结果的标题直接显示页面的枚举名（英文），改用页面的显示名；搜索时中英文页面名都能搜到",
-    "find": "            internal readonly string Index = $\"{Page} {Group} {Title} {Description} {Keywords} {Tip} {Warning}\";\n            internal readonly string Heading = $\"{Page}  /  {Group}\";",
-    "replace": "            internal readonly string Index = $\"{Page} {Pages[(int)Page].Label} {Group} {Title} {Description} {Keywords} {Tip} {Warning}\";\n            internal readonly string Heading = $\"{Pages[(int)Page].Label}  /  {Group}\";"
+    "find": "internal string Index { get; } = $\"{Page} {Group}",
+    "replace": "internal string Index { get; } = $\"{Page} {Pages[(int)Page].Label} {Group}"
   },
   {
+    "group": "设置搜索",
+    "file": "SettingsCatalog.cs",
+    "why": "搜索结果的标题直接显示页面的枚举名（英文），改用页面的显示名；搜索时中英文页面名都能搜到",
+    "find": "internal string Heading { get; } = $\"{Page}  /  {Group}\";",
+    "replace": "internal string Heading { get; } = $\"{Pages[(int)Page].Label}  /  {Group}\";"
+  },
+  {
+    "group": "权限图标",
     "file": "PairSettingsMenu.cs",
-    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
-    "find": "\"Hands\" =>",
-    "replace": "\"Hands\" or \"牵手\" =>"
+    "why": "权限图标按名字选：有的地方传英文编号，有的传显示名，两种都认",
+    "find": "internal static FontAwesomeIcon PermissionIcon(string name) => name switch {",
+    "replace": "internal static FontAwesomeIcon PermissionIcon(string name) => (name switch { \"牵手\" => \"Hands\", \"牵绳\" => \"Leash\", \"抱起\" => \"Carry\", \"亲吻\" => \"Kiss\", \"脱衣\" => \"Undress\", \"掐脖子\" => \"Choke\", \"双人动作\" or \"PairEmotes\" => \"Pair Emotes\", \"动画同步\" or \"AnimSync\" => \"Animation Sync\", \"触碰\" => \"Touch\", \"投掷物品\" or \"投掷\" => \"Throws\", \"18+ 体液\" or \"体液\" => \"Fluids\", _ => name }) switch {"
   },
   {
-    "file": "PairSettingsMenu.cs",
-    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
-    "find": "\"Leash\" =>",
-    "replace": "\"Leash\" or \"牵绳\" =>"
-  },
-  {
-    "file": "PairSettingsMenu.cs",
-    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
-    "find": "\"Carry\" =>",
-    "replace": "\"Carry\" or \"抱起\" =>"
-  },
-  {
-    "file": "PairSettingsMenu.cs",
-    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
-    "find": "\"Kiss\" =>",
-    "replace": "\"Kiss\" or \"亲吻\" =>"
-  },
-  {
-    "file": "PairSettingsMenu.cs",
-    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
-    "find": "\"Undress\" =>",
-    "replace": "\"Undress\" or \"脱衣\" =>"
-  },
-  {
-    "file": "PairSettingsMenu.cs",
-    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
-    "find": "\"Pair Emotes\" =>",
-    "replace": "\"Pair Emotes\" or \"PairEmotes\" or \"双人动作\" =>"
-  },
-  {
-    "file": "PairSettingsMenu.cs",
-    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
-    "find": "\"Animation Sync\" =>",
-    "replace": "\"Animation Sync\" or \"AnimSync\" or \"动画同步\" =>"
-  },
-  {
-    "file": "PairSettingsMenu.cs",
-    "why": "权限图标按名字选：设置目录传英文编号，其余地方传显示名，两种都认",
-    "find": "\"Touch\" =>",
-    "replace": "\"Touch\" or \"触碰\" =>"
-  },
-  {
+    "group": "接口键",
     "file": "IpcFields.cs",
     "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "            var name = JiggleNames[part];",
-    "replace": "            var name = JiggleNames[part];\n            var key = \"Breasts Butt Thighs Belly\".Split(' ')[part];"
+    "replace": "            var name = JiggleNames[part];\n            var key = \"Breasts Butt Thighs Belly\".Split(' ')[part];",
+    "must": true
   },
   {
+    "group": "接口键",
     "file": "IpcFields.cs",
     "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "$\"jiggle{name}\",",
-    "replace": "$\"jiggle{key}\","
+    "replace": "$\"jiggle{key}\",",
+    "must": true
   },
   {
+    "group": "接口键",
     "file": "IpcFields.cs",
     "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "$\"jiggle{name}Strength\"",
-    "replace": "$\"jiggle{key}Strength\""
+    "replace": "$\"jiggle{key}Strength\"",
+    "must": true
   },
   {
+    "group": "接口键",
     "file": "IpcFields.cs",
     "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "$\"jiggle{name}Style\"",
-    "replace": "$\"jiggle{key}Style\""
+    "replace": "$\"jiggle{key}Style\"",
+    "must": true
   },
   {
+    "group": "接口键",
     "file": "IpcFields.cs",
     "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "            var slot = System.Numerics.BitOperations.TrailingZeroCount(bit);\n            list.Add(IpcFlag<Settings>(group, $\"dangle{name}\",",
-    "replace": "            var slot = System.Numerics.BitOperations.TrailingZeroCount(bit);\n            var key = (bit switch { LooseHead => nameof(LooseHead), LooseTorso => nameof(LooseTorso), LooseHips => nameof(LooseHips), LooseArms => nameof(LooseArms), LooseHands => nameof(LooseHands), LooseFingers => nameof(LooseFingers), LooseLegs => nameof(LooseLegs), LooseFeet => nameof(LooseFeet), LooseTail => nameof(LooseTail), _ => nameof(LoosePenis) })[\"Loose\".Length..];\n            list.Add(IpcFlag<Settings>(group, $\"dangle{key}\","
+    "replace": "            var slot = System.Numerics.BitOperations.TrailingZeroCount(bit);\n            var key = (bit switch { LooseHead => nameof(LooseHead), LooseTorso => nameof(LooseTorso), LooseHips => nameof(LooseHips), LooseArms => nameof(LooseArms), LooseHands => nameof(LooseHands), LooseFingers => nameof(LooseFingers), LooseLegs => nameof(LooseLegs), LooseFeet => nameof(LooseFeet), LooseTail => nameof(LooseTail), _ => nameof(LoosePenis) })[\"Loose\".Length..];\n            list.Add(IpcFlag<Settings>(group, $\"dangle{key}\",",
+    "must": true
   },
   {
+    "group": "接口键",
     "file": "IpcFields.cs",
     "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "$\"dangle{name}Strength\"",
-    "replace": "$\"dangle{key}Strength\""
+    "replace": "$\"dangle{key}Strength\"",
+    "must": true
   },
   {
+    "group": "接口键",
     "file": "IpcFields.cs",
     "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "$\"dangle{name}Left\"",
-    "replace": "$\"dangle{key}Left\""
+    "replace": "$\"dangle{key}Left\"",
+    "must": true
   },
   {
+    "group": "接口键",
     "file": "IpcFields.cs",
     "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "$\"dangle{name}Right\"",
-    "replace": "$\"dangle{key}Right\""
+    "replace": "$\"dangle{key}Right\"",
+    "must": true
   },
   {
+    "group": "接口键",
     "file": "IpcFields.cs",
     "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "IpcNumber<Settings>(group, Key(hand) + \"Hand\"",
-    "replace": "IpcNumber<Settings>(group, (side == 0 ? \"left\" : \"right\") + \"Hand\""
+    "replace": "IpcNumber<Settings>(group, (side == 0 ? \"left\" : \"right\") + \"Hand\"",
+    "must": true
   },
   {
+    "group": "接口键",
     "file": "IpcFields.cs",
     "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "IpcChoice<Settings>(group, Key(hand) + \"Hand\"",
-    "replace": "IpcChoice<Settings>(group, (side == 0 ? \"left\" : \"right\") + \"Hand\""
+    "replace": "IpcChoice<Settings>(group, (side == 0 ? \"left\" : \"right\") + \"Hand\"",
+    "must": true
   },
   {
+    "group": "接口键",
     "file": "IpcGpose.cs",
-    "why": "同上：给别的插件的穴名保持英文",
+    "why": "部位名又当显示名又拼进 IPC 的键：键保持英文，别的插件才认得",
     "find": "w.WriteStringValue(DpsNames[i])",
-    "replace": "w.WriteStringValue(\"pussy butthole mouth\".Split(' ')[i])"
+    "replace": "w.WriteStringValue(\"pussy|butthole|mouth|left hand|right hand|breasts\".Split('|')[i])",
+    "must": true
   },
   {
+    "group": "酒单",
     "file": "RpRecipes.cs",
     "why": "酒单分类有几个直接显示枚举名",
-    "find": "Shelf.House => \"House specials\",",
-    "replace": "Shelf.House => \"House specials\", Shelf.Cocktails => \"鸡尾酒\", Shelf.Shots => \"子弹杯酒\", Shelf.Coffee => \"咖啡\", Shelf.Tea => \"茶\", Shelf.Milkshakes => \"奶昔\", Shelf.Sodas => \"汽水\","
+    "find": "_ => s.ToString() };",
+    "replace": "Shelf.Cocktails => \"鸡尾酒\", Shelf.Shots => \"子弹杯酒\", Shelf.Coffee => \"咖啡\", Shelf.Tea => \"茶\", Shelf.Milkshakes => \"奶昔\", Shelf.Sodas => \"汽水\", Shelf.Soup => \"汤\", _ => s.ToString() };"
   },
   {
+    "group": "国服物品名",
     "file": "Cages.cs",
     "why": "国服客户端没有英文物品表，按国服译名认“皇帝的新……”系列",
     "find": "Data.GetExcelSheet<Lumina.Excel.Sheets.Item>(Dalamud.Game.ClientLanguage.English)",
     "replace": "Data.GetExcelSheet<Lumina.Excel.Sheets.Item>()"
   },
   {
+    "group": "国服物品名",
     "file": "Cages.cs",
     "why": "国服客户端没有英文物品表，按国服译名认“皇帝的新……”系列",
     "find": "StartsWith(\"The Emperor's New \", StringComparison.Ordinal)",
     "replace": "StartsWith(\"皇帝的新\", StringComparison.Ordinal)"
   },
   {
-    "file": "PhonePoses.cs",
-    "why": "按名字找：中文名一两个字就够；手势也仍认英文名",
+    "group": "按名字找",
+    "file": "NamedCommands.cs",
+    "why": "中文名一两个字就够；手势也仍认英文名",
     "find": "if(found == 0 && own.StartsWith(key, StringComparison.Ordinal) && key.Length >= 3)",
     "replace": "if(found == 0 && own.StartsWith(key, StringComparison.Ordinal) && key.Length >= (key.Length > 0 && key[0] > 0x7F ? 1 : 3))"
   },
   {
-    "file": "PhonePoses.cs",
-    "why": "按名字找：中文名一两个字就够；手势也仍认英文名",
+    "group": "按名字找",
+    "file": "NamedCommands.cs",
+    "why": "中文名一两个字就够；手势也仍认英文名",
     "find": "            if(own == key) { found = kind; break; }",
-    "replace": "            if(own == key || NameKey(kind.ToString()) == key) { found = kind; break; }"
+    "replace": "            if(own == key || CommandWords.NameKey(kind.ToString()) == key) { found = kind; break; }"
   },
   {
-    "file": "PhonePoses.cs",
-    "why": "按名字找：中文名一两个字就够；手势也仍认英文名",
+    "group": "按名字找",
+    "file": "NamedCommands.cs",
+    "why": "中文名一两个字就够；手势也仍认英文名",
     "find": "if(found == Gesture.None && own.StartsWith(key, StringComparison.Ordinal) && key.Length >= 3)",
     "replace": "if(found == Gesture.None && own.StartsWith(key, StringComparison.Ordinal) && key.Length >= (key.Length > 0 && key[0] > 0x7F ? 1 : 3))"
   },
   {
-    "file": "Plugin.cs",
-    "why": "分包：启动时检查资源包",
-    "find": "        introWindow = new IntroWindow(this);\n        windows.AddWindow(introWindow);",
-    "replace": "        introWindow = new IntroWindow(this);\n        windows.AddWindow(introWindow);\n        CnPacksStart();"
+    "group": "按名字找",
+    "file": "CharacterStatus.cs",
+    "why": "中文名一两个字就够；手势也仍认英文名",
+    "find": "if(found < 0 && key.Length >= 3) {",
+    "replace": "if(found < 0 && key.Length >= (key.Length > 0 && key[0] > 0x7F ? 1 : 3)) {"
   },
   {
+    "group": "音效分包",
     "file": "Plugin.cs",
-    "why": "分包：卸载时停止下载",
-    "find": "        Step(RpDispose);",
-    "replace": "        Step(RpDispose);\n        Step(CnPacksStop);"
+    "why": "启动时检查资源包",
+    "find": "        windows.AddWindow(introWindow);\n",
+    "replace": "        windows.AddWindow(introWindow);\n        CnPacks.Start();\n"
   },
   {
-    "file": "Plugin.cs",
-    "why": "分包：每帧看下载好没有、首次进游戏弹窗",
-    "find": "        if(!GameGui.GameUiHidden) windows.Draw();",
-    "replace": "        Step(\"cn packs\", CnPacksStep);\n        if(!GameGui.GameUiHidden) windows.Draw();"
+    "group": "音效分包",
+    "file": "Unload.cs",
+    "why": "卸载时停止下载",
+    "find": "        endings.StopAll(Unloaded);\n",
+    "replace": "        endings.StopAll(Unloaded);\n        CnPacks.Stop();\n"
   },
   {
-    "file": "Plugin.cs",
-    "why": "分包：/slappy packs 打开下载窗口",
-    "find": "else if(arg.Equals(\"intro\", StringComparison.OrdinalIgnoreCase)",
-    "replace": "else if(arg.Equals(\"packs\", StringComparison.OrdinalIgnoreCase) || arg == \"分包\") cnPackWindow.Show();\n                else if(arg.Equals(\"intro\", StringComparison.OrdinalIgnoreCase)"
+    "group": "音效分包",
+    "file": "Commands.cs",
+    "why": "/slappy packs 打开下载窗口",
+    "find": "        var arg = args.Trim();\n",
+    "replace": "        var arg = args.Trim();\n        if(CnPacks.Command(arg)) return;\n"
   },
   {
+    "group": "音效分包",
     "file": "SettingsWindow.cs",
-    "why": "分包：主窗口提示没有音效、显示下载进度",
-    "find": "            // (a key being set from a button's right-click: caught here,",
-    "replace": "            plugin.CnPackNotice(layout);\n            // (a key being set from a button's right-click: caught here,"
+    "why": "主窗口提示没有音效、显示下载进度",
+    "find": "        Notices(resting);\n",
+    "replace": "        Notices(resting);\n        CnPacks.Notice();\n"
   },
   {
-    "file": "Sounds.cs",
-    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
-    "find": "        if(slapTakes >= 0) return slapTakes;\n        var names = new HashSet<string>(typeof(Plugin).Assembly.GetManifestResourceNames());",
-    "replace": "        if(slapTakes >= 0) return slapTakes;\n        if(!CnSoundsReady) return 0;\n        var names = CnSoundNames();"
+    "group": "音效分包",
+    "file": "SoundClips.cs",
+    "why": "改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "typeof(SoundClips).Assembly.GetManifestResourceNames()",
+    "replace": "CnPacks.Names()"
   },
   {
-    "file": "Sounds.cs",
-    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
-    "find": "        if(soundClips.TryGetValue(name, out var known)) return known;\n",
-    "replace": "        if(soundClips.TryGetValue(name, out var known)) return known;\n        if(!CnSoundsReady) return null;\n"
+    "group": "音效分包",
+    "file": "SoundClips.cs",
+    "why": "改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "typeof(SoundClips).Assembly.GetManifestResourceStream(",
+    "replace": "CnPacks.Open(",
+    "all": true
   },
   {
-    "file": "Sounds.cs",
-    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
-    "find": "typeof(Plugin).Assembly.GetManifestResourceStream($\"GrabbySlappy.Sounds.{name}.wav\")",
-    "replace": "CnSound($\"{name}.wav\")"
+    "group": "音效分包",
+    "file": "SoundClips.cs",
+    "why": "改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "        if(Read(name) is not { } clip) return null;",
+    "replace": "        if(!CnPacks.SoundsReady || Read(name) is not { } clip) return null;"
   },
   {
-    "file": "Sounds.cs",
-    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
-    "find": "typeof(Plugin).Assembly.GetManifestResourceStream($\"GrabbySlappy.Sounds.{name}.ogg\")",
-    "replace": "CnSound($\"{name}.ogg\")"
+    "group": "音效分包",
+    "file": "SoundClips.cs",
+    "why": "改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "        if(slapTakes >= 0) return slapTakes;",
+    "replace": "        if(slapTakes >= 0) return slapTakes;\n        if(!CnPacks.SoundsReady) return 0;"
   },
   {
+    "group": "音效分包",
+    "file": "RecordedSounds.cs",
+    "why": "改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "typeof(RecordedSounds).Assembly.GetManifestResourceStream(",
+    "replace": "CnPacks.Open(",
+    "all": true
+  },
+  {
+    "group": "音效分包",
+    "file": "RecordedSounds.cs",
+    "why": "改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "private Takes? Of(string name) => read.Of(",
+    "replace": "private Takes? Of(string name) => !CnPacks.SoundsReady ? null : read.Of("
+  },
+  {
+    "group": "音效分包",
     "file": "Plaps.cs",
-    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
-    "find": "        var names = new HashSet<string>(typeof(Plugin).Assembly.GetManifestResourceNames());",
-    "replace": "        if(!CnSoundsReady) return 0;\n        var names = CnSoundNames();"
+    "why": "改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "typeof(Plaps).Assembly.GetManifestResourceNames()",
+    "replace": "CnPacks.Names()"
   },
   {
-    "file": "Moans.cs",
-    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
-    "find": "        if(moanLevels.ContainsKey(family)) return true;",
-    "replace": "        if(moanLevels.ContainsKey(family)) return true;\n        if(!CnSoundsReady) return false;"
+    "group": "音效分包",
+    "file": "Plaps.cs",
+    "why": "改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
+    "find": "        if(takesOf.TryGetValue(family, out var known)) return known;",
+    "replace": "        if(takesOf.TryGetValue(family, out var known)) return known;\n        if(!CnPacks.SoundsReady) return 0;"
   },
   {
-    "file": "SoundDemo.cs",
-    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
-    "find": "        demoLoaded[sound.Id] = null;\n",
-    "replace": "        if(!CnSoundsReady) return null;\n        demoLoaded[sound.Id] = null;\n"
+    "group": "道具线路",
+    "file": "PropPack.cs",
+    "why": "RP 道具由插件自己从上游的 Release 逐个下载：给它测速选线，GitHub 慢或连不上时走镜像",
+    "find": "new(new SocketsHttpHandler {",
+    "replace": "new(new CnMirrorHandler(new SocketsHttpHandler {"
   },
   {
-    "file": "SoundDemo.cs",
-    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
-    "find": "typeof(Plugin).Assembly.GetManifestResourceStream($\"GrabbySlappy.Sounds.{name}.ogg\")",
-    "replace": "CnSound($\"{name}.ogg\")"
+    "group": "道具线路",
+    "file": "PropPack.cs",
+    "why": "同上",
+    "find": "PooledConnectionIdleTimeout = TimeSpan.FromSeconds(5) },",
+    "replace": "PooledConnectionIdleTimeout = TimeSpan.FromSeconds(5) }),"
   },
   {
-    "file": "SoundDemo.cs",
-    "why": "分包：改从音效包读；没有音效包时不出声，也不记成“没有这个音效”",
-    "find": "typeof(Plugin).Assembly.GetManifestResourceStream($\"GrabbySlappy.Sounds.{name}.txt\")",
-    "replace": "CnSound($\"{name}.txt\")"
+    "group": "中文名字",
+    "file": "ActorPresets.cs",
+    "why": "国服角色名是 2 到 6 个汉字，不是两段英文",
+    "find": "        return name.Length <= 21 && name.Split(' ') is [var first, var last] && Part(first) && Part(last);",
+    "replace": "        if(name.Length is >= 2 and <= 6 && name.All(c => c is >= '\\u4e00' and <= '\\u9fff' or '·')) return true;\n        return name.Length <= 21 && name.Split(' ') is [var first, var last] && Part(first) && Part(last);"
   },
   {
-    "file": "RpProps.cs",
-    "why": "分包：道具包由分包下载器解压好，这里直接用",
-    "find": "                using var packed = RpPack() ?? throw new FileNotFoundException(\"the props are missing from the plugin\");\n                var id = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(packed))[..12].ToLowerInvariant();\n                var folder = Path.Combine(root, id);\n                var done = Path.Combine(folder, \"unpacked\");\n                if(!File.Exists(done)) {\n                    if(Directory.Exists(folder)) Directory.Delete(folder, true);\n                    packed.Position = 0;\n                    using(var zip = new ZipArchive(packed, ZipArchiveMode.Read)) RpUnpack(zip, folder);\n                    File.WriteAllText(done, string.Empty);\n                }\n",
-    "replace": "                var id = CnProps.Pack.Key;\n                var folder = CnProps.Folder;\n"
-  },
-  {
-    "file": "RpProps.cs",
-    "why": "分包：道具包没下载时不去加载，下载好了再加载",
-    "find": "        if(rpLoading != null) return false;\n",
-    "replace": "        if(rpLoading != null || CnPropsMissing) return false;\n"
-  },
-  {
-    "file": "RpProps.cs",
-    "why": "分包：没有道具包也能撑扶墙面和桌椅：先用空的道具场景，道具包装好后换成真的",
-    "find": "        if(rpScene != null) return rpScene;\n",
-    "replace": "        if(rpScene != null && (rpRigs == null || !cnBareScene)) return rpScene;\n        cnBareScene = rpRigs == null;\n"
-  },
-  {
-    "file": "RpProps.cs",
-    "why": "分包：没有道具包也能撑扶墙面和桌椅：先用空的道具场景，道具包装好后换成真的",
-    "find": "new PropScene(rpRigs!)",
-    "replace": "new PropScene(rpRigs ?? CnNoProps)"
-  },
-  {
-    "file": "RpProps.cs",
-    "why": "分包：说明道具包没下载",
-    "find": "if(!RpReady()) { why = rpProblem.Length > 0 ?",
-    "replace": "if(!RpReady()) { why = CnPropsMissing ? CnPropsSay : rpProblem.Length > 0 ?"
-  },
-  {
-    "file": "QuickBarCatalog.cs",
-    "why": "分包：说明道具包没下载",
-    "find": "return new(QuickState.Unavailable, rpProblem.Length > 0 ?",
-    "replace": "return new(QuickState.Unavailable, CnPropsMissing ? CnPropsSay : rpProblem.Length > 0 ?"
-  },
-  {
-    "file": "RpWindow.cs",
-    "why": "分包：道具窗口里给出下载入口",
-    "find": "            if(!p.RpReady()) {\n",
-    "replace": "            if(!p.RpReady()) {\n                if(p.CnPropsMissing) { p.CnPropsNotice(); return; }\n"
-  },
-  {
-    "file": "SurfaceHands.cs",
-    "why": "分包：没有道具包也能撑扶墙面和桌椅",
-    "find": "|| !Root(me.Address, out var rootAt, out _, out _) || !RpReady()) return;\n        RpSceneNow();",
-    "replace": "|| !Root(me.Address, out var rootAt, out _, out _) || !RpReady() && !CnPropsMissing) return;\n        RpSceneNow();"
-  },
-  {
-    "file": "SurfaceHands.cs",
-    "why": "分包：没有道具包也能看到配对玩家撑扶墙面和桌椅",
-    "find": "                if(!RpReady()) continue;",
-    "replace": "                if(!RpReady() && !CnPropsMissing) continue;"
+    "group": "名次",
+    "file": "RaceSounds.cs",
+    "why": "中文名次不用 st、nd、rd、th",
+    "find": "internal static string RaceNth(int n) => n + (",
+    "replace": "internal static string RaceNth(int n) => true ? n.ToString() : n + ("
   }
 ]

@@ -1,0 +1,54 @@
+[
+  {
+    "en": "Auto-deal in {0}s",
+    "zh": "{0} 秒后自动发牌",
+    "holes": [
+      "i"
+    ],
+    "where": [
+      "MakeDealLabels | set:labels[i]"
+    ]
+  },
+  {
+    "en": "No time limit",
+    "zh": "不限时",
+    "where": [
+      "DealCountdown | return"
+    ]
+  },
+  {
+    "en": "Hide details",
+    "zh": "隐藏详情",
+    "where": [
+      "Draw | call:GamePanels.Tool"
+    ]
+  },
+  {
+    "en": "Show details",
+    "zh": "显示详情",
+    "where": [
+      "Draw | call:GamePanels.Tool"
+    ]
+  },
+  {
+    "en": "Seats  {0}/{1}",
+    "zh": "座位  {0}/{1}",
+    "holes": [
+      "game.Seats.Length - game.Room",
+      "game.Seats.Length"
+    ],
+    "where": [
+      "Draw | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "Min. buy-in  {0}",
+    "zh": "最低买入  {0}",
+    "holes": [
+      "CardRules.Short(game.Min)"
+    ],
+    "where": [
+      "Draw | call:GamePanels.Text"
+    ]
+  }
+]

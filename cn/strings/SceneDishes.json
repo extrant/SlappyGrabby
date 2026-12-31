@@ -1,0 +1,52 @@
+[
+  {
+    "en": "Nothing to eat with that",
+    "zh": "没有可以用它吃的东西",
+    "where": [
+      "WhyNot | return"
+    ]
+  },
+  {
+    "en": "Too far away",
+    "zh": "太远了",
+    "where": [
+      "WhyNot | return"
+    ]
+  },
+  {
+    "en": "Stand at a grill",
+    "zh": "请站到烤架旁",
+    "where": [
+      "WhyNot | return"
+    ]
+  },
+  {
+    "en": "Too far away. Step closer.",
+    "zh": "太远了，走近些。",
+    "where": [
+      "WhyNot | return"
+    ]
+  },
+  {
+    "en": "Hold a bowl, or put one down by the pot",
+    "zh": "拿一个碗，或在锅旁放一个",
+    "where": [
+      "WhyNot | return"
+    ]
+  },
+  {
+    "en": "Put a pot of soup down in reach",
+    "zh": "在够得着的地方放一锅汤",
+    "where": [
+      "WhyNot | return"
+    ]
+  },
+  {
+    "en": "nothing left",
+    "zh": null,
+    "where": [
+      "RunDine | return",
+      "RunLadle | return"
+    ]
+  }
+]

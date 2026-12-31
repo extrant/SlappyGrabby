@@ -1,0 +1,12 @@
+[
+  {
+    "en": "{0} round",
+    "zh": null,
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "LoopClip | set:round"
+    ]
+  }
+]

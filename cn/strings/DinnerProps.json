@@ -1,0 +1,39 @@
+[
+  {
+    "en": "Click it to sit down. Right-click for how many it seats.",
+    "zh": "点击即可坐下。右键可选择座位数。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Get up",
+    "zh": "起来",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Sit down",
+    "zh": "坐下",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "seats",
+    "zh": "座",
+    "where": [
+      "Menu | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Lay the table",
+    "zh": "摆好餐具",
+    "where": [
+      "Menu | call:ImGui.Checkbox"
+    ]
+  }
+]

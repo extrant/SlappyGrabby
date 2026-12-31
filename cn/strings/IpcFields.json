@@ -645,6 +645,20 @@
     ]
   },
   {
+    "en": "Both hands",
+    "zh": "双手",
+    "where": [
+      "MakeIpcProfileFields | set:group"
+    ]
+  },
+  {
+    "en": "Two hands stroking",
+    "zh": "双手撸动",
+    "where": [
+      "MakeIpcProfileFields | call:Choice"
+    ]
+  },
+  {
     "en": "Left",
     "zh": "左",
     "in": {
@@ -1494,6 +1508,26 @@
     ]
   },
   {
+    "en": "{0}Mid",
+    "zh": null,
+    "holes": [
+      "key"
+    ],
+    "where": [
+      "IpcSpotKeys | tuple"
+    ]
+  },
+  {
+    "en": "{0}Inside",
+    "zh": null,
+    "holes": [
+      "key"
+    ],
+    "where": [
+      "IpcSpotKeys | tuple"
+    ]
+  },
+  {
     "en": "By itself",
     "zh": "自动",
     "where": [
@@ -1518,15 +1552,15 @@
     "en": "Hand hold",
     "zh": "牵手",
     "where": [
-      "IpcLinkFields | call:IpcChoice<IpcLink>"
+      "IpcLinkFields | call:IpcChoice<GposeLink>"
     ]
   },
   {
     "en": "Way",
     "zh": "方式",
     "where": [
-      "IpcLinkFields | call:IpcChoice<IpcLink>",
-      "MakeIpcCarryFields | call:IpcChoice<IpcLink>"
+      "IpcLinkFields | call:IpcChoice<GposeLink>",
+      "MakeIpcCarryFields | call:IpcChoice<GposeLink>"
     ]
   },
   {
@@ -1617,84 +1651,84 @@
     "en": "String length",
     "zh": "绳子长度",
     "where": [
-      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+      "MakeIpcLeashFields | call:IpcNumber<GposeLink>"
     ]
   },
   {
     "en": "Chain length",
     "zh": "锁链长度",
     "where": [
-      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+      "MakeIpcLeashFields | call:IpcNumber<GposeLink>"
     ]
   },
   {
     "en": "Hand",
     "zh": "手",
     "where": [
-      "MakeIpcLeashFields | call:IpcChoice<IpcLink>"
+      "MakeIpcLeashFields | call:IpcChoice<GposeLink>"
     ]
   },
   {
     "en": "Left hand",
     "zh": "左手",
     "where": [
-      "MakeIpcLeashFields | call:IpcChoice<IpcLink>"
+      "MakeIpcLeashFields | call:IpcChoice<GposeLink>"
     ]
   },
   {
     "en": "Right hand",
     "zh": "右手",
     "where": [
-      "MakeIpcLeashFields | call:IpcChoice<IpcLink>"
+      "MakeIpcLeashFields | call:IpcChoice<GposeLink>"
     ]
   },
   {
     "en": "Look",
     "zh": "外观",
     "where": [
-      "MakeIpcLeashFields | call:IpcChoice<IpcLink>"
+      "MakeIpcLeashFields | call:IpcChoice<GposeLink>"
     ]
   },
   {
     "en": "clipMoved",
     "zh": null,
     "where": [
-      "MakeIpcLeashFields | call:IpcFlag<IpcLink>"
+      "MakeIpcLeashFields | call:IpcFlag<GposeLink>"
     ]
   },
   {
     "en": "Clip on the spot picked (off: back)",
     "zh": "扣在选定的位置（关闭：恢复原位）",
     "where": [
-      "MakeIpcLeashFields | call:IpcFlag<IpcLink>"
+      "MakeIpcLeashFields | call:IpcFlag<GposeLink>"
     ]
   },
   {
     "en": "chainScale",
     "zh": null,
     "where": [
-      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+      "MakeIpcLeashFields | call:IpcNumber<GposeLink>"
     ]
   },
   {
     "en": "String scale, all of them",
     "zh": "绳子缩放（全部）",
     "where": [
-      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+      "MakeIpcLeashFields | call:IpcNumber<GposeLink>"
     ]
   },
   {
     "en": "Chain scale, all of them",
     "zh": "锁链缩放（全部）",
     "where": [
-      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+      "MakeIpcLeashFields | call:IpcNumber<GposeLink>"
     ]
   },
   {
     "en": "Keeps off the body, all of them (m)",
     "zh": "与身体保持的距离（全部，m）",
     "where": [
-      "MakeIpcLeashFields | call:IpcNumber<IpcLink>"
+      "MakeIpcLeashFields | call:IpcNumber<GposeLink>"
     ]
   }
 ]

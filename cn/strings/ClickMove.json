@@ -1,0 +1,34 @@
+[
+  {
+    "en": "click-to-move: no ground under the mouse",
+    "zh": null,
+    "where": [
+      "UpdateClickMove | call:say"
+    ]
+  },
+  {
+    "en": "click-to-move: point {0} queued ({1} m away)",
+    "zh": null,
+    "holes": [
+      "clickQueue.Count",
+      "Vector3.Distance(hit, me.Position):0.0"
+    ],
+    "where": [
+      "UpdateClickMove | call:say"
+    ]
+  },
+  {
+    "en": "click-to-move: you moved yourself - stopped",
+    "zh": null,
+    "where": [
+      "UpdateClickMove | call:say"
+    ]
+  },
+  {
+    "en": "click-to-move: there",
+    "zh": null,
+    "where": [
+      "UpdateClickMove | call:say"
+    ]
+  }
+]

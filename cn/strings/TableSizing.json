@@ -1,0 +1,9 @@
+[
+  {
+    "en": "Size",
+    "zh": "大小",
+    "where": [
+      "Menu | call:ImGui.SliderFloat"
+    ]
+  }
+]

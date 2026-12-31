@@ -1,0 +1,375 @@
+[
+  {
+    "en": "It needs open sky over it.",
+    "zh": "上方必须是露天的。",
+    "where": [
+      "FireFits | set:rpSaid"
+    ]
+  },
+  {
+    "en": "They light their own.",
+    "zh": "对方要自己点。",
+    "where": [
+      "FireLight | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Too far away. Step closer.",
+    "zh": "太远了，走近些。",
+    "where": [
+      "LightsLow | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Your hands are full.",
+    "zh": "你的双手都拿着东西。",
+    "where": [
+      "LightsLow | set:rpSaid"
+    ]
+  },
+  {
+    "en": "Light it again",
+    "zh": "再点一次",
+    "where": [
+      "FireFirst | tuple",
+      "FireMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Light it",
+    "zh": "点燃",
+    "where": [
+      "FireFirst | tuple",
+      "FireMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Put a new one in",
+    "zh": "换上新的",
+    "where": [
+      "FireMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Going off...",
+    "zh": "燃放中…",
+    "where": [
+      "FireMenu | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Set it off from here",
+    "zh": "从这里引燃",
+    "where": [
+      "FireMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Change it...",
+    "zh": "更改…",
+    "where": [
+      "FireMenu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Burst",
+    "zh": "爆开样式",
+    "where": [
+      "FireMenu | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "Show",
+    "zh": "燃放样式",
+    "where": [
+      "FireMenu | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "Sparks",
+    "zh": "火花",
+    "where": [
+      "FireMenu | call:ImGui.BeginMenu",
+      "FireLooks | call:On"
+    ]
+  },
+  {
+    "en": "Any colour",
+    "zh": "任意颜色",
+    "where": [
+      "FireMenu | call:ImGui.MenuItem"
+    ]
+  },
+  {
+    "en": "And then",
+    "zh": "随后",
+    "where": [
+      "FireMenu | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "The same##then",
+    "zh": "同色##then",
+    "where": [
+      "FireMenu | call:ImGui.MenuItem"
+    ]
+  },
+  {
+    "en": "Height",
+    "zh": "高度",
+    "where": [
+      "FireMenu | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "%d m",
+    "zh": null,
+    "where": [
+      "FireMenu | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "On your screen",
+    "zh": "在你的屏幕上",
+    "where": [
+      "FireLooks | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "Light on what's around",
+    "zh": "照亮周围",
+    "where": [
+      "FireLooks | call:On"
+    ]
+  },
+  {
+    "en": "Softer flashes",
+    "zh": "闪光更柔和",
+    "where": [
+      "FireLooks | call:On"
+    ]
+  },
+  {
+    "en": "Out ahead",
+    "zh": "伸向前方",
+    "where": [
+      "RpSparkPoses | set:RpSparkPoses"
+    ]
+  },
+  {
+    "en": "Up high",
+    "zh": "高高举起",
+    "where": [
+      "RpSparkPoses | set:RpSparkPoses"
+    ]
+  },
+  {
+    "en": "Down low",
+    "zh": "低低垂下",
+    "where": [
+      "RpSparkPoses | set:RpSparkPoses"
+    ]
+  },
+  {
+    "en": "In front of you, a little to the side.",
+    "zh": "在你身前，略偏一侧。",
+    "where": [
+      "RpSparkPoses | set:RpSparkTips"
+    ]
+  },
+  {
+    "en": "Over your head.",
+    "zh": "举过头顶。",
+    "where": [
+      "RpSparkPoses | set:RpSparkTips"
+    ]
+  },
+  {
+    "en": "By your side.",
+    "zh": "垂在身侧。",
+    "where": [
+      "RpSparkPoses | set:RpSparkTips"
+    ]
+  },
+  {
+    "en": "Wire",
+    "zh": "铁丝",
+    "where": [
+      "RpSparkDyes | set:RpSparkDyes"
+    ]
+  },
+  {
+    "en": "Coating",
+    "zh": "药层",
+    "where": [
+      "RpSparkDyes | set:RpSparkDyes"
+    ]
+  },
+  {
+    "en": "Handle",
+    "zh": "握把",
+    "where": [
+      "RpSparkDyes | set:RpSparkDyes"
+    ]
+  },
+  {
+    "en": "Burnt",
+    "zh": "烧过的部分",
+    "where": [
+      "RpSparkDyes | set:RpSparkDyes"
+    ]
+  },
+  {
+    "en": "Paper",
+    "zh": "包装纸",
+    "where": [
+      "RpSparkDyes | set:RpRocketDyes",
+      "RpSparkDyes | set:RpCakeDyes"
+    ]
+  },
+  {
+    "en": "Print",
+    "zh": "印花",
+    "where": [
+      "RpSparkDyes | set:RpRocketDyes",
+      "RpSparkDyes | set:RpCakeDyes"
+    ]
+  },
+  {
+    "en": "Tip",
+    "zh": "顶端",
+    "where": [
+      "RpSparkDyes | set:RpRocketDyes"
+    ]
+  },
+  {
+    "en": "Bottle",
+    "zh": "瓶身",
+    "where": [
+      "RpSparkDyes | set:RpRocketDyes"
+    ]
+  },
+  {
+    "en": "Star",
+    "zh": "星星",
+    "where": [
+      "RpSparkDyes | set:RpCakeDyes"
+    ]
+  },
+  {
+    "en": "Top",
+    "zh": "顶部",
+    "where": [
+      "RpSparkDyes | set:RpCakeDyes"
+    ]
+  },
+  {
+    "en": "Pink handle",
+    "zh": "粉色握把",
+    "where": [
+      "RpSparkSets | tuple"
+    ]
+  },
+  {
+    "en": "Gold",
+    "zh": "金色",
+    "where": [
+      "RpSparkSets | tuple"
+    ]
+  },
+  {
+    "en": "Red",
+    "zh": "红色",
+    "where": [
+      "RpSparkSets | tuple",
+      "RpCakeSets | tuple"
+    ]
+  },
+  {
+    "en": "Blue",
+    "zh": "蓝色",
+    "where": [
+      "RpSparkSets | tuple"
+    ]
+  },
+  {
+    "en": "Lilac",
+    "zh": "丁香紫",
+    "where": [
+      "RpSparkSets | tuple",
+      "RpRocketSets | tuple"
+    ]
+  },
+  {
+    "en": "Black",
+    "zh": "黑色",
+    "where": [
+      "RpSparkSets | tuple"
+    ]
+  },
+  {
+    "en": "Red and gold",
+    "zh": "红金",
+    "where": [
+      "RpRocketSets | tuple"
+    ]
+  },
+  {
+    "en": "Black and gold",
+    "zh": "黑金",
+    "where": [
+      "RpRocketSets | tuple",
+      "RpCakeSets | tuple"
+    ]
+  },
+  {
+    "en": "Pink",
+    "zh": "粉色",
+    "where": [
+      "RpRocketSets | tuple",
+      "RpCakeSets | tuple"
+    ]
+  },
+  {
+    "en": "Blue and white",
+    "zh": "蓝白",
+    "where": [
+      "RpRocketSets | tuple"
+    ]
+  },
+  {
+    "en": "Green",
+    "zh": "绿色",
+    "where": [
+      "RpRocketSets | tuple"
+    ]
+  },
+  {
+    "en": "White and silver",
+    "zh": "白银",
+    "where": [
+      "RpRocketSets | tuple"
+    ]
+  },
+  {
+    "en": "Night blue",
+    "zh": "夜蓝",
+    "where": [
+      "RpCakeSets | tuple"
+    ]
+  },
+  {
+    "en": "Purple",
+    "zh": "紫色",
+    "where": [
+      "RpCakeSets | tuple"
+    ]
+  },
+  {
+    "en": "White and gold",
+    "zh": "白金",
+    "where": [
+      "RpCakeSets | tuple"
+    ]
+  }
+]

@@ -1,0 +1,717 @@
+[
+  {
+    "en": "Folds",
+    "zh": "弃牌",
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "Checks",
+    "zh": "过牌",
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "Calls {0}",
+    "zh": "跟注 {0}",
+    "holes": [
+      "CardRules.Short(much)"
+    ],
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "Raises to {0}",
+    "zh": "加注到 {0}",
+    "holes": [
+      "CardRules.Short(much)"
+    ],
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "All in",
+    "zh": "全下",
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "Bets {0}",
+    "zh": "下注 {0}",
+    "holes": [
+      "CardRules.Short(much)"
+    ],
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "Hit",
+    "zh": "要牌",
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "Stand",
+    "zh": "停牌",
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "Doubles",
+    "zh": "加倍",
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "Splits",
+    "zh": "分牌",
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "Wins {0}",
+    "zh": "赢得 {0}",
+    "holes": [
+      "CardRules.Short(much)"
+    ],
+    "where": [
+      "CardDid | switch",
+      "CardPlayerRows | tuple"
+    ]
+  },
+  {
+    "en": "Loses {0}",
+    "zh": "输掉 {0}",
+    "holes": [
+      "CardRules.Short(much)"
+    ],
+    "where": [
+      "CardDid | switch",
+      "CardPlayerRows | tuple"
+    ]
+  },
+  {
+    "en": "Even",
+    "zh": "持平",
+    "where": [
+      "CardDid | switch",
+      "CardUp | return",
+      "CardPlayerRows | tuple",
+      "DrawPanel | call:GamePanels.Text",
+      "CardJackRows | tuple"
+    ]
+  },
+  {
+    "en": "Gone",
+    "zh": "已离开",
+    "where": [
+      "CardDid | switch"
+    ]
+  },
+  {
+    "en": "Chips / Net",
+    "zh": "筹码 / 盈亏",
+    "where": [
+      "CardPlayers | set:what"
+    ]
+  },
+  {
+    "en": "Players",
+    "zh": "玩家",
+    "where": [
+      "CardPlayers | call:GamePanels.Heading"
+    ]
+  },
+  {
+    "en": "Chips",
+    "zh": "筹码",
+    "where": [
+      "CardPlayers | tuple"
+    ]
+  },
+  {
+    "en": "Session net",
+    "zh": "本场盈亏",
+    "where": [
+      "CardPlayers | tuple",
+      "DrawPanel | tuple"
+    ]
+  },
+  {
+    "en": "The table",
+    "zh": "牌桌",
+    "where": [
+      "CardPlayerRows | new:"
+    ]
+  },
+  {
+    "en": "Banker",
+    "zh": "庄家",
+    "where": [
+      "CardPlayerRows | new:"
+    ]
+  },
+  {
+    "en": "Dealer",
+    "zh": "庄家",
+    "where": [
+      "CardPlayerRows | new:",
+      "CardJackRows | tuple"
+    ]
+  },
+  {
+    "en": "{0}, wins ",
+    "zh": "{0}，赢得",
+    "holes": [
+      "hand"
+    ],
+    "where": [
+      "CardPlayerRows | tuple"
+    ]
+  },
+  {
+    "en": "Wins ",
+    "zh": "赢得",
+    "where": [
+      "CardPlayerRows | tuple"
+    ]
+  },
+  {
+    "en": "Deciding",
+    "zh": "思考中",
+    "where": [
+      "CardPlayerRows | tuple"
+    ]
+  },
+  {
+    "en": "Folded",
+    "zh": "已弃牌",
+    "where": [
+      "CardPlayerRows | set:says"
+    ]
+  },
+  {
+    "en": "Waiting for players",
+    "zh": "等待玩家",
+    "where": [
+      "CardPlayerRows | set:says"
+    ]
+  },
+  {
+    "en": "In the next hand",
+    "zh": "下一手加入",
+    "where": [
+      "CardPlayerRows | set:says"
+    ]
+  },
+  {
+    "en": "Bets {0}{1}",
+    "zh": "下注 {0}{1}",
+    "holes": [
+      "CardRules.Short(bet)",
+      "(g.Stage == CardStage.Bets && s.Done[0] ? \", ready\" : string.Empty)"
+    ],
+    "where": [
+      "CardPlayerRows | tuple"
+    ]
+  },
+  {
+    "en": ", ready",
+    "zh": "，已准备",
+    "where": [
+      "CardPlayerRows | tuple"
+    ]
+  },
+  {
+    "en": "Awaiting bet",
+    "zh": "等待下注",
+    "where": [
+      "CardPlayerRows | set:says",
+      "CardJackRows | tuple"
+    ]
+  },
+  {
+    "en": "No bet",
+    "zh": "未下注",
+    "where": [
+      "CardPlayerRows | set:says"
+    ]
+  },
+  {
+    "en": "Seat reserved",
+    "zh": "座位已保留",
+    "where": [
+      "CardPlayerRows | tuple"
+    ]
+  },
+  {
+    "en": "Leaving after round",
+    "zh": "本局后离开",
+    "where": [
+      "CardPlayerRows | set:says"
+    ]
+  },
+  {
+    "en": "Sitting out",
+    "zh": "暂离中",
+    "where": [
+      "CardPlayerRows | set:says",
+      "CardJackRows | tuple"
+    ]
+  },
+  {
+    "en": "Blackjack",
+    "zh": "黑杰克",
+    "where": [
+      "DrawPanel | call:GamePanels.Heading",
+      "CardComesTo | return"
+    ]
+  },
+  {
+    "en": "Flop",
+    "zh": "翻牌",
+    "where": [
+      "DrawPanel | switch"
+    ]
+  },
+  {
+    "en": "Turn",
+    "zh": "转牌",
+    "where": [
+      "DrawPanel | switch"
+    ]
+  },
+  {
+    "en": "River",
+    "zh": "河牌",
+    "where": [
+      "DrawPanel | switch"
+    ]
+  },
+  {
+    "en": "On the table",
+    "zh": "桌面",
+    "where": [
+      "DrawPanel | switch"
+    ]
+  },
+  {
+    "en": "Pot {0}",
+    "zh": "底池 {0}",
+    "holes": [
+      "CardRules.Short(g.Pot)"
+    ],
+    "where": [
+      "DrawPanel | call:GamePanels.Wide",
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "Place your bets",
+    "zh": "请下注",
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "Status",
+    "zh": "状态",
+    "where": [
+      "DrawPanel | tuple"
+    ]
+  },
+  {
+    "en": "Net {0}",
+    "zh": "盈亏 {0}",
+    "holes": [
+      "CardUp(up)"
+    ],
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "Table rules",
+    "zh": "牌桌规则",
+    "where": [
+      "DrawPanel | call:GamePanels.Heading"
+    ]
+  },
+  {
+    "en": "You have",
+    "zh": "你的牌型",
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "folded",
+    "zh": "已弃牌",
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "What it may still become",
+    "zh": "还可能凑成",
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "It hardly gets any better",
+    "zh": "几乎不会更好了",
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "Your turn",
+    "zh": "你的回合",
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "Bets close",
+    "zh": "下注截止",
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "{0} thinks",
+    "zh": "{0} 思考中",
+    "holes": [
+      "Games.Cards.CardNamed(who)"
+    ],
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "{0} s",
+    "zh": "{0} 秒",
+    "holes": [
+      "Math.Max(0, (int)MathF.Ceiling(left))"
+    ],
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "No limit",
+    "zh": "不限时",
+    "where": [
+      "DrawPanel | call:GamePanels.Text"
+    ]
+  },
+  {
+    "en": "Bet {0}",
+    "zh": "下注 {0}",
+    "holes": [
+      "CardRules.Short(s.Bets[0])"
+    ],
+    "where": [
+      "CardJackRows | tuple"
+    ]
+  },
+  {
+    "en": "You deal",
+    "zh": "你发牌",
+    "where": [
+      "CardJackRows | tuple"
+    ]
+  },
+  {
+    "en": "wins {0}",
+    "zh": "赢得 {0}",
+    "holes": [
+      "CardRules.Short(s.DidFor)"
+    ],
+    "where": [
+      "CardJackRows | tuple"
+    ]
+  },
+  {
+    "en": "loses {0}",
+    "zh": "输掉 {0}",
+    "holes": [
+      "CardRules.Short(s.DidFor)"
+    ],
+    "where": [
+      "CardJackRows | tuple"
+    ]
+  },
+  {
+    "en": "Surrendered",
+    "zh": "已投降",
+    "where": [
+      "CardJackRows | tuple"
+    ]
+  },
+  {
+    "en": "You",
+    "zh": "你",
+    "where": [
+      "CardJackRows | tuple"
+    ]
+  },
+  {
+    "en": "{0} bust",
+    "zh": "{0} 爆牌",
+    "holes": [
+      "t"
+    ],
+    "where": [
+      "CardComesTo | return"
+    ]
+  },
+  {
+    "en": "{0}, charlie",
+    "zh": "{0}，小龙",
+    "holes": [
+      "t"
+    ],
+    "where": [
+      "CardComesTo | return"
+    ]
+  },
+  {
+    "en": "{0} or {1}",
+    "zh": "{0} 或 {1}",
+    "holes": [
+      "t - 10",
+      "t"
+    ],
+    "where": [
+      "CardComesTo | return"
+    ]
+  },
+  {
+    "en": "Dealer draws to 17 · {0}{1}{2}{3}",
+    "zh": "庄家补牌到 17 点 · {0}{1}{2}{3}",
+    "holes": [
+      "(g.Splits switch { 1 => \"Split pairs only\", 2 => \"No splitting\", _ => \"Split equal values\" })",
+      "(g.Charlie > 0 ? $\". {g.Charlie} cards win\" : string.Empty)",
+      "(by?.Surrender == true ? \" \\u00b7 Surrender\" : string.Empty)",
+      "(by?.Insurance == true ? \" \\u00b7 Insurance\" : string.Empty)"
+    ],
+    "where": [
+      "CardHouse | return"
+    ]
+  },
+  {
+    "en": "Split pairs only",
+    "zh": "仅对子可分牌",
+    "where": [
+      "CardHouse | switch"
+    ]
+  },
+  {
+    "en": "No splitting",
+    "zh": "不可分牌",
+    "where": [
+      "CardHouse | switch"
+    ]
+  },
+  {
+    "en": "Split equal values",
+    "zh": "点数相同可分牌",
+    "where": [
+      "CardHouse | switch"
+    ]
+  },
+  {
+    "en": ". {0} cards win",
+    "zh": "，{0} 张牌不爆即胜",
+    "holes": [
+      "g.Charlie"
+    ],
+    "where": [
+      "CardHouse | return"
+    ]
+  },
+  {
+    "en": " · Surrender",
+    "zh": "· 投降",
+    "where": [
+      "CardHouse | return"
+    ]
+  },
+  {
+    "en": " · Insurance",
+    "zh": "· 保险",
+    "where": [
+      "CardHouse | return"
+    ]
+  },
+  {
+    "en": "You win {0}",
+    "zh": "你赢了 {0}",
+    "holes": [
+      "CardRules.Short(s!.Won)"
+    ],
+    "where": [
+      "CardResult | set:big",
+      "CardResult | tuple"
+    ]
+  },
+  {
+    "en": " and ",
+    "zh": "和",
+    "where": [
+      "CardResult | call:string.Join"
+    ]
+  },
+  {
+    "en": " win ",
+    "zh": "赢得",
+    "where": [
+      "CardResult | set:big"
+    ]
+  },
+  {
+    "en": " wins ",
+    "zh": "赢得",
+    "where": [
+      "CardResult | set:big"
+    ]
+  },
+  {
+    "en": "You lose {0}",
+    "zh": "你输了 {0}",
+    "holes": [
+      "CardRules.Short(s.DidFor)"
+    ],
+    "where": [
+      "CardResult | tuple"
+    ]
+  },
+  {
+    "en": "Push",
+    "zh": "平局",
+    "where": [
+      "CardResult | tuple"
+    ]
+  },
+  {
+    "en": "Break even",
+    "zh": "不赚不赔",
+    "where": [
+      "CardResult | tuple"
+    ]
+  },
+  {
+    "en": "Surrendered: half your bet is back",
+    "zh": "已投降：收回一半下注",
+    "where": [
+      "CardResult | set:small"
+    ]
+  },
+  {
+    "en": "Blackjack pays 3 to 2",
+    "zh": "黑杰克 3 赔 2",
+    "where": [
+      "CardResult | set:small"
+    ]
+  },
+  {
+    "en": "{0} cards and not over",
+    "zh": "{0} 张牌未爆牌",
+    "holes": [
+      "g.Charlie"
+    ],
+    "where": [
+      "CardResult | set:small"
+    ]
+  },
+  {
+    "en": "Bust",
+    "zh": "爆牌",
+    "where": [
+      "CardResult | set:small"
+    ]
+  },
+  {
+    "en": "Dealer blackjack",
+    "zh": "庄家黑杰克",
+    "where": [
+      "CardResult | set:small"
+    ]
+  },
+  {
+    "en": "Dealer busts with {0}",
+    "zh": "庄家 {0} 点爆牌",
+    "holes": [
+      "his"
+    ],
+    "where": [
+      "CardResult | set:small"
+    ]
+  },
+  {
+    "en": "Dealer total   {0}",
+    "zh": "庄家点数   {0}",
+    "holes": [
+      "his"
+    ],
+    "where": [
+      "CardResult | set:small"
+    ]
+  },
+  {
+    "en": "You  {0}    Dealer  {1}{2}",
+    "zh": "你  {0}    庄家  {1}{2}",
+    "holes": [
+      "CardRules.Total(hands[0]).Total",
+      "his",
+      "(s.Did == CardAct.Even ? \" Bet returned\" : string.Empty)"
+    ],
+    "where": [
+      "CardResult | set:small"
+    ]
+  },
+  {
+    "en": "    Bet returned",
+    "zh": "退回下注",
+    "where": [
+      "CardResult | set:small"
+    ]
+  },
+  {
+    "en": "Winning number   {0}  {1}",
+    "zh": "开奖号码   {0}  {1}",
+    "holes": [
+      "g.Table[0]",
+      "Wheel.Colour(g.Table[0])"
+    ],
+    "where": [
+      "CardResult | set:small"
+    ]
+  },
+  {
+    "en": "Hand rankings",
+    "zh": "牌型大小",
+    "where": [
+      "CardHandsShown | call:GamePanels.Heading"
+    ]
+  },
+  {
+    "en": "Your hand",
+    "zh": "你的牌型",
+    "where": [
+      "CardHandsShown | call:GamePanels.Text"
+    ]
+  }
+]

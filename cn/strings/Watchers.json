@@ -6,7 +6,7 @@
       "obj->ObjectIndex"
     ],
     "where": [
-      "WatchPlace | call:CloneSay"
+      "WatchPlace | call:companions.CloneSay"
     ]
   },
   {
@@ -16,14 +16,7 @@
       "obj->ObjectIndex"
     ],
     "where": [
-      "WatchPlace | call:CloneSay"
-    ]
-  },
-  {
-    "en": "let go key",
-    "zh": null,
-    "where": [
-      "UpdateLetGoKey | call:LetGoOfEverything"
+      "WatchPlace | call:companions.CloneSay"
     ]
   }
 ]

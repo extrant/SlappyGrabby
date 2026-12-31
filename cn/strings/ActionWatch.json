@@ -1,0 +1,13 @@
+[
+  {
+    "en": "over after {0} s: {1}",
+    "zh": null,
+    "holes": [
+      "seen.Last - seen.Since:0.0",
+      "seen.Text"
+    ],
+    "where": [
+      "End | call:FormattableString.Invariant"
+    ]
+  }
+]

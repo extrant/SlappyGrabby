@@ -1,0 +1,10 @@
+[
+  {
+    "en": "Heart.Splash",
+    "zh": null,
+    "where": [
+      "Register | call:IpcGates.Event<float, float>",
+      "Publish | call:IpcGates.Failed"
+    ]
+  }
+]

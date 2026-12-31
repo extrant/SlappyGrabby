@@ -1,0 +1,203 @@
+[
+  {
+    "en": "Race###GrabbySlappyRace",
+    "zh": "赛车###GrabbySlappyRace",
+    "where": [
+      "RaceMenuWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Race results",
+    "zh": "比赛结果",
+    "where": [
+      "Body | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Your kart",
+    "zh": "你的卡丁车",
+    "where": [
+      "Body | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": ", ready",
+    "zh": "，已准备",
+    "where": [
+      "Body | set:said"
+    ]
+  },
+  {
+    "en": "Only you so far. Others can get in while you wait.",
+    "zh": "目前只有你一个人。等待期间其他人可以加入。",
+    "where": [
+      "Body | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "{0} of you",
+    "zh": "共 {0} 人",
+    "holes": [
+      "people"
+    ],
+    "where": [
+      "Body | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "{0} of you, {1} ready",
+    "zh": "共 {0} 人，{1} 人已准备",
+    "holes": [
+      "people",
+      "ready"
+    ],
+    "where": [
+      "Body | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "The race",
+    "zh": "比赛",
+    "where": [
+      "Body | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "The race, as its owner has it",
+    "zh": "比赛设置（由主人决定）",
+    "where": [
+      "Body | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Laps",
+    "zh": "圈数",
+    "where": [
+      "Body | call:Label"
+    ]
+  },
+  {
+    "en": "Speed",
+    "zh": "速度",
+    "where": [
+      "Body | call:Label"
+    ]
+  },
+  {
+    "en": "Gentle",
+    "zh": "悠闲",
+    "where": [
+      "Body | call:Picks"
+    ]
+  },
+  {
+    "en": "Quick",
+    "zh": "快速",
+    "where": [
+      "Body | call:Picks"
+    ]
+  },
+  {
+    "en": "Mad",
+    "zh": "疯狂",
+    "where": [
+      "Body | call:Picks"
+    ]
+  },
+  {
+    "en": "Item boxes",
+    "zh": "道具箱",
+    "where": [
+      "Body | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Get out",
+    "zh": "离开",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "Starts in {0}",
+    "zh": "{0} 秒后开始",
+    "holes": [
+      "Math.Ceiling(it.Left):0"
+    ],
+    "where": [
+      "Body | set:secs"
+    ]
+  },
+  {
+    "en": "{0}. Stop",
+    "zh": "{0}，点击取消",
+    "holes": [
+      "secs"
+    ],
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Race again",
+    "zh": "再来一场",
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Start race",
+    "zh": "开始比赛",
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Start now",
+    "zh": "立即开始",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "Waiting for {0}",
+    "zh": "正在等待 {0}",
+    "holes": [
+      "races.Games.Races.Hud.RaceNamed(live, by)"
+    ],
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Waiting for the start",
+    "zh": "正在等待开始",
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Ready. Waiting for {0} more",
+    "zh": "已准备。还差 {0} 人",
+    "holes": [
+      "people - ready"
+    ],
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Starting race",
+    "zh": "即将开始",
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Ready",
+    "zh": "准备",
+    "where": [
+      "Body | call:Look.ToolButton"
+    ]
+  }
+]

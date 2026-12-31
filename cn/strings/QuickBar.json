@@ -6,42 +6,42 @@
       "MathF.Round(bar.Size * 100)"
     ],
     "where": [
-      "DrawQuickBar | call:PluginTip.Text"
+      "Draw | call:PluginTip.Text"
     ]
   },
   {
     "en": "Move",
     "zh": "移动",
     "where": [
-      "DrawQuickBar | tuple"
+      "Draw | tuple"
     ]
   },
   {
     "en": "LMB + drag",
     "zh": "左键拖动",
     "where": [
-      "DrawQuickBar | tuple"
+      "Draw | tuple"
     ]
   },
   {
     "en": "Resize",
     "zh": "调整大小",
     "where": [
-      "DrawQuickBar | tuple"
+      "Draw | tuple"
     ]
   },
   {
     "en": "Ctrl + Scroll",
     "zh": "Ctrl + 滚轮",
     "where": [
-      "DrawQuickBar | tuple"
+      "Draw | tuple"
     ]
   },
   {
     "en": "Settings",
     "zh": "设置",
     "where": [
-      "DrawQuickBar | tuple",
+      "Draw | tuple",
       "SlotTip | tuple"
     ]
   },
@@ -49,8 +49,15 @@
     "en": "RMB",
     "zh": "右键",
     "where": [
-      "DrawQuickBar | tuple",
+      "Draw | tuple",
       "SlotTip | tuple"
+    ]
+  },
+  {
+    "en": " (stop)",
+    "zh": null,
+    "where": [
+      "QuickPress | hole"
     ]
   },
   {

@@ -1,0 +1,88 @@
+[
+  {
+    "en": "props downloaded",
+    "zh": null,
+    "where": [
+      "Tick | call:Background.Run"
+    ]
+  },
+  {
+    "en": "Can't reach GitHub.",
+    "zh": "无法连接 GitHub。",
+    "where": [
+      "Get | call:LineRests"
+    ]
+  },
+  {
+    "en": "GitHub is busy.",
+    "zh": "GitHub 正忙。",
+    "where": [
+      "Get | call:LineRests"
+    ]
+  },
+  {
+    "en": "isn't on GitHub",
+    "zh": null,
+    "where": [
+      "Get | call:Rests"
+    ]
+  },
+  {
+    "en": "came broken",
+    "zh": null,
+    "where": [
+      "Get | call:Rests"
+    ]
+  },
+  {
+    "en": "has no room on the disk",
+    "zh": null,
+    "where": [
+      "Get | call:Rests"
+    ]
+  },
+  {
+    "en": "couldn't be saved",
+    "zh": null,
+    "where": [
+      "Get | call:Rests"
+    ]
+  },
+  {
+    "en": "{0} Tried again in {1} s",
+    "zh": null,
+    "holes": [
+      "said",
+      "rest:0"
+    ],
+    "where": [
+      "LineRests | call:log"
+    ]
+  },
+  {
+    "en": "No room left on the disk.",
+    "zh": "磁盘空间不足。",
+    "where": [
+      "Rests | tuple"
+    ]
+  },
+  {
+    "en": "Some props can't be had right now.",
+    "zh": "部分道具暂时无法获取。",
+    "where": [
+      "Rests | tuple"
+    ]
+  },
+  {
+    "en": "{0} {1}. Tried again in {2} s",
+    "zh": null,
+    "holes": [
+      "type",
+      "said",
+      "rest:0"
+    ],
+    "where": [
+      "Rests | call:log"
+    ]
+  }
+]

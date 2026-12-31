@@ -1,0 +1,75 @@
+[
+  {
+    "en": "Perfect start",
+    "zh": "完美起步",
+    "where": [
+      "RaceHeardOf | call:RaceSaysToYou"
+    ]
+  },
+  {
+    "en": "Good start",
+    "zh": "良好起步",
+    "where": [
+      "RaceHeardOf | call:RaceSaysToYou"
+    ]
+  },
+  {
+    "en": "Too early",
+    "zh": "抢跑了",
+    "where": [
+      "RaceHeardOf | call:RaceSaysToYou"
+    ]
+  },
+  {
+    "en": "Slipstream",
+    "zh": "尾流加速",
+    "where": [
+      "RaceHeardOf | call:RaceSaysToYou"
+    ]
+  },
+  {
+    "en": "Right on the stars",
+    "zh": "正中星星",
+    "where": [
+      "RaceHeardOf | call:RaceSaysToYou"
+    ]
+  },
+  {
+    "en": "Perfect trick",
+    "zh": "完美特技",
+    "where": [
+      "RaceHeardOf | call:RaceSaysToYou"
+    ]
+  },
+  {
+    "en": "Trick",
+    "zh": "特技",
+    "where": [
+      "RaceHeardOf | call:RaceSaysToYou"
+    ]
+  },
+  {
+    "en": "Last lap!",
+    "zh": "最后一圈！",
+    "where": [
+      "RaceHeardOf | call:RaceSaysToYou"
+    ]
+  },
+  {
+    "en": "Lap {0}",
+    "zh": "第 {0} 圈",
+    "holes": [
+      "car.Lap + 1"
+    ],
+    "where": [
+      "RaceHeardOf | call:RaceSaysToYou"
+    ]
+  },
+  {
+    "en": "Your shield took that",
+    "zh": "护盾替你挡下了",
+    "where": [
+      "RaceHeardOf | call:RaceSaysToYou"
+    ]
+  }
+]

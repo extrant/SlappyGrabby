@@ -10,7 +10,7 @@
     "en": "Face###GrabbySlappyIdleFace",
     "zh": "表情###GrabbySlappyIdleFace",
     "where": [
-      "IdleFaceWindow.ctor | new:base"
+      "IdleFaceWindow | "
     ]
   },
   {
@@ -18,146 +18,6 @@
     "zh": "启用 Slappy 后才能选择表情。",
     "where": [
       "DrawBody | call:ImGui.TextDisabled"
-    ]
-  },
-  {
-    "en": "Keep Expression",
-    "zh": "保持表情",
-    "where": [
-      "DrawBody | call:SettingsWindow.ActionButton"
-    ]
-  },
-  {
-    "en": "Restore this expression after switching Slappy back on, logging in or reloading. Applies across characters.",
-    "zh": "重新启用 Slappy、登录或重新加载后恢复这个表情。所有角色共用。",
-    "where": [
-      "DrawBody | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Combine",
-    "zh": "组合",
-    "where": [
-      "DrawBody | call:PanelChoice"
-    ]
-  },
-  {
-    "en": "Left click: select eyes\nRight click: select mouth.",
-    "zh": "左键：选择眼部\n右键：选择嘴部。",
-    "where": [
-      "DrawBody | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Save",
-    "zh": "保存",
-    "where": [
-      "DrawBody | call:SettingsWindow.ActionButton",
-      "DrawBody | call:ImGui.Button"
-    ]
-  },
-  {
-    "en": "Save this expression as a favorite.",
-    "zh": "将这个表情保存到收藏。",
-    "where": [
-      "DrawBody | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Pick an expression first.",
-    "zh": "请先选择一个表情。",
-    "where": [
-      "DrawBody | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Save as:",
-    "zh": "保存为：",
-    "where": [
-      "DrawBody | call:ImGui.TextUnformatted"
-    ]
-  },
-  {
-    "en": "Replaces the favorite of that name.",
-    "zh": "将替换同名收藏。",
-    "where": [
-      "DrawBody | call:ImGui.TextDisabled"
-    ]
-  },
-  {
-    "en": "Replace",
-    "zh": "替换",
-    "where": [
-      "DrawBody | call:ImGui.Button"
-    ]
-  },
-  {
-    "en": "Play in emotes",
-    "zh": "情感动作中也显示",
-    "where": [
-      "DrawBody | call:PanelChoice"
-    ]
-  },
-  {
-    "en": "Always on while the phone is out.",
-    "zh": "拿出手机时始终开启。",
-    "where": [
-      "DrawBody | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "On: your expression stays on through emotes and animations.\nOff: an animation that has its own expression shows that instead, and yours comes back after.",
-    "zh": "开：做情感动作和播放动画时也保持你的表情。\n关：动画自带表情时显示动画的表情，结束后恢复你的表情。",
-    "where": [
-      "DrawBody | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Pair emote: {0}",
-    "zh": "双人动作：{0}",
-    "holes": [
-      "DuoNames[(int)duo.Kind]"
-    ],
-    "where": [
-      "DrawBody | call:ExpressionNotice"
-    ]
-  },
-  {
-    "en": "This emote can change your expression.\nStop it in Signs to restore your idle face.",
-    "zh": "这个动作可能改变你的表情。\n在“手势”中停止它即可恢复待机表情。",
-    "where": [
-      "DrawBody | call:ExpressionNotice"
-    ]
-  },
-  {
-    "en": "Matching Face is off for this emote.\nResetting Face keeps the emote active.",
-    "zh": "这个动作已关闭“配套表情”。\n重置表情不会中断动作。",
-    "where": [
-      "DrawBody | call:ExpressionNotice"
-    ]
-  },
-  {
-    "en": "Sign active: {0}",
-    "zh": "手势生效中：{0}",
-    "holes": [
-      "GestureNames[(int)sign.Kind]"
-    ],
-    "where": [
-      "DrawBody | call:ExpressionNotice"
-    ]
-  },
-  {
-    "en": "This sign can override your expression.\nLower hands or disable Matching Face.",
-    "zh": "这个手势可能覆盖你的表情。\n请放下双手或关闭“配套表情”。",
-    "where": [
-      "DrawBody | call:ExpressionNotice"
-    ]
-  },
-  {
-    "en": "This sign leaves your expression alone.\nResetting Face keeps the sign active.",
-    "zh": "这个手势不影响你的表情。\n重置表情不会中断手势。",
-    "where": [
-      "DrawBody | call:ExpressionNotice"
     ]
   },
   {
@@ -171,7 +31,8 @@
     "en": "Expressions",
     "zh": "表情",
     "where": [
-      "DrawBody | call:Grid"
+      "DrawBody | call:Grid",
+      "PhoneChoice | call:ImGui.RadioButton"
     ]
   },
   {
@@ -189,17 +50,178 @@
     ]
   },
   {
+    "en": "Vanilla",
+    "zh": "原版",
+    "where": [
+      "PhoneChoice | call:ImGui.RadioButton"
+    ]
+  },
+  {
+    "en": "Clear",
+    "zh": "清除",
+    "where": [
+      "PhoneChoice | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Replay",
+    "zh": "重新播放",
+    "where": [
+      "PhoneChoice | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Keep Expression",
+    "zh": "保持表情",
+    "where": [
+      "Top | call:Look.ActionButton"
+    ]
+  },
+  {
+    "en": "Restore this expression after switching Slappy back on, logging in or reloading. Applies across characters.",
+    "zh": "重新启用 Slappy、登录或重新加载后恢复这个表情。所有角色共用。",
+    "where": [
+      "Top | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Combine",
+    "zh": "组合",
+    "where": [
+      "Top | call:Look.PanelChoice"
+    ]
+  },
+  {
+    "en": "Left click: select eyes\nRight click: select mouth.",
+    "zh": "左键：选择眼部\n右键：选择嘴部。",
+    "where": [
+      "Top | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Save",
+    "zh": "保存",
+    "where": [
+      "Top | call:Look.ActionButton",
+      "SaveAs | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Save this expression as a favorite.",
+    "zh": "将这个表情保存到收藏。",
+    "where": [
+      "Top | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Pick an expression first.",
+    "zh": "请先选择一个表情。",
+    "where": [
+      "Top | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Save as:",
+    "zh": "保存为：",
+    "where": [
+      "SaveAs | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Replaces the favorite of that name.",
+    "zh": "将替换同名收藏。",
+    "where": [
+      "SaveAs | call:ImGui.TextDisabled"
+    ]
+  },
+  {
+    "en": "Replace",
+    "zh": "替换",
+    "where": [
+      "SaveAs | call:ImGui.Button"
+    ]
+  },
+  {
+    "en": "Play in emotes",
+    "zh": "情感动作中也显示",
+    "where": [
+      "InEmotes | call:Look.PanelChoice"
+    ]
+  },
+  {
+    "en": "Always on while the phone is out.",
+    "zh": "拿出手机时始终开启。",
+    "where": [
+      "InEmotes | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "On: keep your idle expression during emotes and animations.\nOff: let animations with their own expressions play, then restore yours afterward.\nIn a DPS, On: yours is worn instead of Reactive faces. Off: only while Reactive faces are off.",
+    "zh": "开启：做情感动作和播放动画时保持你的待机表情。\n关闭：让自带表情的动画显示自己的表情，结束后恢复你的表情。\nDPS 中，开启：显示你的待机表情，而不是反应表情。关闭：只在反应表情关闭时显示。",
+    "where": [
+      "InEmotes | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Pair emote: {0}",
+    "zh": "双人动作：{0}",
+    "holes": [
+      "DuoNames[(int)duo.Kind]"
+    ],
+    "where": [
+      "Notice | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "This emote can change your expression.\nStop it in Signs to restore your idle face.",
+    "zh": "这个动作可能改变你的表情。\n在“手势”中停止它即可恢复待机表情。",
+    "where": [
+      "Notice | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "Matching Face is off for this emote.\nResetting Face keeps the emote active.",
+    "zh": "这个动作已关闭“配套表情”。\n重置表情不会中断动作。",
+    "where": [
+      "Notice | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "Sign active: {0}",
+    "zh": "手势生效中：{0}",
+    "holes": [
+      "GestureNames[(int)sign.Kind]"
+    ],
+    "where": [
+      "Notice | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "This sign can override your expression.\nLower hands or disable Matching Face.",
+    "zh": "这个手势可能覆盖你的表情。\n请放下双手或关闭“配套表情”。",
+    "where": [
+      "Notice | call:Look.ExpressionNotice"
+    ]
+  },
+  {
+    "en": "This sign leaves your expression alone.\nResetting Face keeps the sign active.",
+    "zh": "这个手势不影响你的表情。\n重置表情不会中断手势。",
+    "where": [
+      "Notice | call:Look.ExpressionNotice"
+    ]
+  },
+  {
     "en": "Favorites",
     "zh": "收藏",
     "where": [
-      "Favorites | call:PanelHeading"
+      "FavoritesList | call:Look.PanelHeading"
     ]
   },
   {
     "en": "a",
     "zh": null,
     "where": [
-      "Favorites | call:ImGui.TableSetupColumn",
+      "FavoritesList | call:ImGui.TableSetupColumn",
       "Grid | call:ImGui.TableSetupColumn"
     ]
   },
@@ -207,7 +229,7 @@
     "en": "b",
     "zh": null,
     "where": [
-      "Favorites | call:ImGui.TableSetupColumn",
+      "FavoritesList | call:ImGui.TableSetupColumn",
       "Grid | call:ImGui.TableSetupColumn"
     ]
   },
@@ -215,16 +237,16 @@
     "en": "Apply",
     "zh": "应用",
     "where": [
-      "Favorites | tuple"
+      "FavoritesList | tuple"
     ]
   },
   {
     "en": "LMB",
     "zh": "左键",
     "where": [
-      "Favorites | tuple",
+      "FavoritesList | tuple",
       "Grid | tuple",
-      "DrawBody | tuple",
+      "Drool | tuple",
       "Slider | tuple"
     ]
   },
@@ -232,16 +254,16 @@
     "en": "Delete",
     "zh": "删除",
     "where": [
-      "Favorites | tuple"
+      "FavoritesList | tuple"
     ]
   },
   {
     "en": "RMB",
     "zh": "右键",
     "where": [
-      "Favorites | tuple",
+      "FavoritesList | tuple",
       "Grid | tuple",
-      "DrawBody | tuple",
+      "Drool | tuple",
       "Slider | tuple"
     ]
   },
@@ -252,7 +274,7 @@
       "fav.Name"
     ],
     "where": [
-      "Favorites | call:ImGui.Selectable"
+      "FavoritesList | call:ImGui.Selectable"
     ]
   },
   {
@@ -313,7 +335,7 @@
     "zh": "嘴",
     "where": [
       "Grid | tuple",
-      "DrawBody | call:Slider"
+      "Blend | call:Slider"
     ]
   },
   {
@@ -327,226 +349,226 @@
     "en": "Expression blend",
     "zh": "表情混合",
     "where": [
-      "DrawBody | call:Fold"
+      "Blend | call:Fold"
     ]
   },
   {
     "en": "Face",
     "zh": "整个面部",
     "where": [
-      "DrawBody | call:Slider"
+      "Blend | call:Slider"
     ]
   },
   {
     "en": "Upper face",
     "zh": "上半脸",
     "where": [
-      "DrawBody | call:Slider"
+      "Blend | call:Slider"
     ]
   },
   {
     "en": "Cheeks",
     "zh": "脸颊",
     "where": [
-      "DrawBody | call:Slider"
+      "Blend | call:Slider"
     ]
   },
   {
-    "en": "Unchain: the upper face, mouth and cheeks each their own.",
-    "zh": "解除联动：上半脸、嘴和脸颊各自调节。",
+    "en": "Unlink: adjust upper face, mouth, and cheeks separately.",
+    "zh": "解除联动：分别调节上半脸、嘴和脸颊。",
     "where": [
-      "DrawBody | call:PluginTip.Text"
+      "Blend | call:PluginTip.Text"
     ]
   },
   {
-    "en": "Chain: one strength for the whole face.",
-    "zh": "联动：整个面部使用同一强度。",
+    "en": "Link: use one strength slider for the whole face.",
+    "zh": "联动：整张脸使用同一个强度滑块。",
     "where": [
-      "DrawBody | call:PluginTip.Text"
+      "Blend | call:PluginTip.Text"
     ]
   },
   {
     "en": "Tongue and drool",
     "zh": "舌头与口水",
     "where": [
-      "DrawBody | call:Fold"
+      "Tongue | call:Fold"
     ]
   },
   {
     "en": "Tongue: on",
     "zh": "舌头：开",
     "where": [
-      "DrawBody | call:RoundToggle"
+      "Tongue | call:RoundToggle"
     ]
   },
   {
     "en": "Tongue: off",
     "zh": "舌头：关",
     "where": [
-      "DrawBody | call:RoundToggle"
+      "Tongue | call:RoundToggle"
     ]
   },
   {
     "en": "Drool: on",
     "zh": "口水：开",
     "where": [
-      "DrawBody | call:RoundToggle"
+      "Tongue | call:RoundToggle"
     ]
   },
   {
     "en": "Drool: off",
     "zh": "口水：关",
     "where": [
-      "DrawBody | call:RoundToggle"
+      "Tongue | call:RoundToggle"
     ]
   },
   {
     "en": "Opens the mouth even on closed-lip expressions.",
     "zh": "即使是闭唇的表情也会张开嘴。",
     "where": [
-      "DrawBody | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Drool",
-    "zh": "口水",
-    "where": [
-      "DrawBody | call:SettingsWindow.ActionButton"
-    ]
-  },
-  {
-    "en": "Drips from the lips or the tip of the extended tongue.",
-    "zh": "从嘴唇或伸出的舌尖滴落。",
-    "where": [
-      "DrawBody | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Tongue drip",
-    "zh": "舌头滴落点",
-    "where": [
-      "DrawBody | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Lip drip",
-    "zh": "嘴唇滴落点",
-    "where": [
-      "DrawBody | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Click on your face to set the spot.",
-    "zh": "点击自己的面部设置位置。",
-    "where": [
-      "DrawBody | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Where it drips from - the tongue's while it's out, else the lip's.",
-    "zh": "口水滴落的位置：伸出舌头时用舌头的，否则用嘴唇的。",
-    "where": [
-      "DrawBody | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Cancel",
-    "zh": "取消",
-    "where": [
-      "DrawBody | tuple",
-      "DrawBody | call:OptionsWindow.ToolButton"
-    ]
-  },
-  {
-    "en": "Pick the spot",
-    "zh": "选取位置",
-    "where": [
-      "DrawBody | tuple"
-    ]
-  },
-  {
-    "en": "Reset the spot",
-    "zh": "重置位置",
-    "where": [
-      "DrawBody | tuple"
+      "Tongue | call:PluginTip.Text"
     ]
   },
   {
     "en": "Tongue tilt",
     "zh": "舌头俯仰",
     "where": [
-      "DrawBody | call:Slider"
+      "Tongue | call:Slider"
     ]
   },
   {
     "en": "Tongue side",
     "zh": "舌头左右",
     "where": [
-      "DrawBody | call:Slider"
+      "Tongue | call:Slider"
+    ]
+  },
+  {
+    "en": "Drool",
+    "zh": "口水",
+    "where": [
+      "Drool | call:Look.ActionButton"
+    ]
+  },
+  {
+    "en": "Drips from the lips or the tip of the extended tongue.",
+    "zh": "从嘴唇或伸出的舌尖滴落。",
+    "where": [
+      "Drool | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Tongue drip",
+    "zh": "舌头滴落点",
+    "where": [
+      "Drool | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Lip drip",
+    "zh": "嘴唇滴落点",
+    "where": [
+      "Drool | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Click on your face to set the drip point.",
+    "zh": "点击自己的面部设置滴落位置。",
+    "where": [
+      "Drool | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Sets the drip origin (tongue tip when extended, otherwise lips).",
+    "zh": "设置滴落的起点（舌头伸出时为舌尖，否则为嘴唇）。",
+    "where": [
+      "Drool | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Cancel",
+    "zh": "取消",
+    "where": [
+      "Drool | tuple",
+      "Moment | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Pick point",
+    "zh": "选取位置",
+    "where": [
+      "Drool | tuple"
+    ]
+  },
+  {
+    "en": "Reset point",
+    "zh": "重置位置",
+    "where": [
+      "Drool | tuple"
     ]
   },
   {
     "en": "Reset",
     "zh": "重置",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton",
-      "Slider | call:OptionsWindow.ToolButton"
+      "Buttons | call:Look.ToolButton",
+      "Slider | call:Look.ToolButton"
     ]
   },
   {
     "en": "Restore blend, tongue and drool settings. Keep the selected face and shared anchor points.",
     "zh": "恢复混合、舌头和口水的设置。保留所选表情和共用的定位点。",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "Buttons | call:Look.ToolButton"
     ]
   },
   {
     "en": "Restore",
     "zh": "还原",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "Buttons | call:Look.ToolButton"
     ]
   },
   {
     "en": "Clear the idle expression and restore its settings. Favorites and shared DPS anchor points are kept.",
     "zh": "清除待机表情并恢复其设置。收藏和共用的 DPS 定位点会保留。",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "Buttons | call:Look.ToolButton"
     ]
   },
   {
     "en": "Export Pose",
     "zh": "导出姿势",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "Buttons | call:Look.ToolButton"
     ]
   },
   {
     "en": "Save this face as a .pose file. In Brio or Anamnesis, load it as an expression.",
     "zh": "把这个表情保存为 .pose 文件。可在 Brio 或 Anamnesis 中作为表情载入。",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "Buttons | call:Look.ToolButton"
     ]
   },
   {
     "en": "Back##posestep",
     "zh": "后退##posestep",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "Moment | call:Look.ToolButton"
     ]
   },
   {
     "en": "Previous frame",
     "zh": "上一帧",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "Moment | call:Look.ToolButton"
     ]
   },
   {
     "en": "Bring your face into view",
     "zh": "请让面部进入画面",
     "where": [
-      "DrawBody | call:ImGui.SliderInt"
+      "Moment | call:ImGui.SliderInt"
     ]
   },
   {
@@ -556,28 +578,63 @@
       "frames"
     ],
     "where": [
-      "DrawBody | call:ImGui.SliderInt"
+      "Moment | call:ImGui.SliderInt"
     ]
   },
   {
     "en": "Next##posestep",
     "zh": "下一页##posestep",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "Moment | call:Look.ToolButton"
     ]
   },
   {
     "en": "Next frame",
     "zh": "下一帧",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "Moment | call:Look.ToolButton"
     ]
   },
   {
     "en": "Save .pose",
     "zh": "保存 .pose",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "Moment | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Above 100% exaggerates the pose and may cause clipping.",
+    "zh": "超过 100% 会使姿势夸张，可能导致穿模。",
+    "where": [
+      "Slider | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Swing the extended tongue left or right.",
+    "zh": "左右摆动伸出的舌头。",
+    "where": [
+      "Slider | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Tilt the extended tongue up or down.",
+    "zh": "上下倾斜伸出的舌头。",
+    "where": [
+      "Slider | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Adjust value",
+    "zh": "调整数值",
+    "where": [
+      "Slider | tuple"
+    ]
+  },
+  {
+    "en": "Reset to default",
+    "zh": "恢复默认",
+    "where": [
+      "Slider | tuple"
     ]
   },
   {
@@ -677,41 +734,6 @@
     "zh": "和",
     "where": [
       "Describe | call:string.Join"
-    ]
-  },
-  {
-    "en": "Above 100% exaggerates the pose and may cause clipping.",
-    "zh": "超过 100% 会使姿势夸张，可能导致穿模。",
-    "where": [
-      "Slider | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Swing the extended tongue left or right.",
-    "zh": "左右摆动伸出的舌头。",
-    "where": [
-      "Slider | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Tilt the extended tongue up or down.",
-    "zh": "上下倾斜伸出的舌头。",
-    "where": [
-      "Slider | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Adjust value",
-    "zh": "调整数值",
-    "where": [
-      "Slider | tuple"
-    ]
-  },
-  {
-    "en": "Reset to default",
-    "zh": "恢复默认",
-    "where": [
-      "Slider | tuple"
     ]
   }
 ]

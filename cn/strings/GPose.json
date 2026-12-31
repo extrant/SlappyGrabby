@@ -3,55 +3,14 @@
     "en": "GPose - you let go of their tail.",
     "zh": "进入集体动作，你松开了对方的尾巴。",
     "where": [
-      "GposeTick | call:TailDragStop"
+      "GposeEnter | call:tailDrag.Stop"
     ]
   },
   {
-    "en": "GPose",
-    "zh": "集体动作",
+    "en": "nobody's",
+    "zh": null,
     "where": [
-      "DrawGposeDrawer | call:ImGui.TextColored"
-    ]
-  },
-  {
-    "en": "Put the GPose settings away",
-    "zh": "收起集体动作设置",
-    "where": [
-      "DrawGposeDrawer | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "GPose settings: hand lock, crouch to reach, letting go, exporting a pose",
-    "zh": "集体动作设置：手部锁定、蹲下够取、松开、导出姿势",
-    "where": [
-      "DrawGposeDrawer | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Couldn't read their skeleton.",
-    "zh": "无法读取对方的骨骼。",
-    "where": [
-      "GposeExportFrame | set:exportSaid"
-    ]
-  },
-  {
-    "en": "Saved {0}",
-    "zh": "已保存 {0}",
-    "holes": [
-      "System.IO.Path.GetFileName(file)"
-    ],
-    "where": [
-      "GposeExportFrame | set:exportSaid"
-    ]
-  },
-  {
-    "en": "Couldn't save it ({0}).",
-    "zh": "无法保存（{0}）。",
-    "holes": [
-      "ex.GetType().Name"
-    ],
-    "where": [
-      "GposeExportFrame | set:exportSaid"
+      "GposeTargetTick | hole"
     ]
   },
   {
@@ -62,7 +21,145 @@
     ]
   },
   {
-    "en": "Only in GPose.",
+    "en": "[Slappy & Grabby] not in GPose",
+    "zh": "[Slappy & Grabby] 不在集体动作中",
+    "where": [
+      "GposeSettingsDebug | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "#{0} moans {1} v{2}, plap {3}, cum ({4},{5},{6}), dyn.penis {7}, jiggle {8}",
+    "zh": null,
+    "holes": [
+      "System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(s) % 10000",
+      "(s.MoanOn ? \"on\" : \"off\")",
+      "s.MoanVoice",
+      "s.PlapSound",
+      "s.CumColor.X:0.00",
+      "s.CumColor.Y:0.00",
+      "s.CumColor.Z:0.00",
+      "(s.PenisRests ? \"on\" : \"off\")",
+      "string.Join(\"\", Array.ConvertAll(s.JiggleOn ?? Array.Empty<bool>(), b => b ? \"1\" : \"0\"))"
+    ],
+    "where": [
+      "Of | return"
+    ]
+  },
+  {
+    "en": "on",
+    "zh": null,
+    "where": [
+      "Of | hole"
+    ]
+  },
+  {
+    "en": "off",
+    "zh": "关闭",
+    "where": [
+      "Of | hole"
+    ]
+  },
+  {
+    "en": "[gpose] you: {0}",
+    "zh": null,
+    "holes": [
+      "Of(config)"
+    ],
+    "where": [
+      "GposeSettingsDebug | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[gpose] editing: {0}, GPose target: {1}",
+    "zh": null,
+    "holes": [
+      "(actorSettings.EditedActor == 0 ? \"you\" : dpsActors.GposeActorName(actorSettings.EditedActor))",
+      "(target == 0 ? \"none\" : dpsActors.GposeActorName(target))"
+    ],
+    "where": [
+      "GposeSettingsDebug | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "you",
+    "zh": "你",
+    "where": [
+      "GposeSettingsDebug | hole"
+    ]
+  },
+  {
+    "en": "none",
+    "zh": "无",
+    "where": [
+      "GposeSettingsDebug | hole"
+    ]
+  },
+  {
+    "en": "no settings of its own (yours / none)",
+    "zh": null,
+    "where": [
+      "GposeSettingsDebug | set:own"
+    ]
+  },
+  {
+    "en": "[gpose] {0} {1}{2}{3}: {4}{5}",
+    "zh": null,
+    "holes": [
+      "o.ObjectIndex",
+      "dpsActors.GposeRowName(o)",
+      "(a == self ? \" (you)\" : \"\")",
+      "(a == actorSettings.EditedActor ? \" [editing]\" : \"\")",
+      "own",
+      "(actorSettings.HasStyle(a) ? \"\" : (actorSettings.HasOwn(a) ? \" - NOT APPLIED\" : \"\"))"
+    ],
+    "where": [
+      "GposeSettingsDebug | call:Chat.Print"
+    ]
+  },
+  {
+    "en": " (you)",
+    "zh": null,
+    "where": [
+      "GposeSettingsDebug | hole"
+    ]
+  },
+  {
+    "en": " [editing]",
+    "zh": null,
+    "where": [
+      "GposeSettingsDebug | hole"
+    ]
+  },
+  {
+    "en": " - NOT APPLIED",
+    "zh": null,
+    "where": [
+      "GposeSettingsDebug | hole"
+    ]
+  },
+  {
+    "en": "GPose",
+    "zh": "集体动作",
+    "where": [
+      "DrawGposeDrawer | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Hide GPose settings",
+    "zh": "隐藏集体动作设置",
+    "where": [
+      "DrawGposeDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "GPose settings: hand lock, crouch to reach, release grabs, and pose export",
+    "zh": "集体动作设置：手部锁定、蹲下够取、松开抓握、导出姿势",
+    "where": [
+      "DrawGposeDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Only available in GPose.",
     "zh": "仅在集体动作中可用。",
     "where": [
       "DrawBody | call:ImGui.TextDisabled"
@@ -83,8 +180,8 @@
     ]
   },
   {
-    "en": "DPS settings, each actor's own - and, in its pink panel, who gives and receives here.",
-    "zh": "每个角色各自的 DPS 设置，其粉色面板中可设置这里谁给予、谁接受。",
+    "en": "Open the DPS window for per-actor settings and scene pairings (pink panel).",
+    "zh": "打开 DPS 窗口，设置各个角色和场景配对（粉色面板）。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
@@ -149,7 +246,7 @@
     "en": "Grabbing and kissing as: {0}",
     "zh": "抓握和亲吻的角色：{0}",
     "holes": [
-      "plugin.NameOf(me.Address)"
+      "pairs.NameOf(me.Address)"
     ],
     "where": [
       "GrabKiss | call:ImGui.TextUnformatted"
@@ -190,10 +287,44 @@
     ]
   },
   {
-    "en": "Open the poses folder##gposefolder",
+    "en": "Open poses folder##gposefolder",
     "zh": "打开姿势文件夹##gposefolder",
     "where": [
       "GrabKiss | call:ImGui.SmallButton"
+    ]
+  },
+  {
+    "en": "They're gone.",
+    "zh": "对方已不在。",
+    "where": [
+      "Capture | call:finished.Enqueue"
+    ]
+  },
+  {
+    "en": "Couldn't read actor's skeleton.",
+    "zh": "无法读取角色的骨骼。",
+    "where": [
+      "Capture | call:finished.Enqueue"
+    ]
+  },
+  {
+    "en": "Saved {0}",
+    "zh": "已保存 {0}",
+    "holes": [
+      "System.IO.Path.GetFileName(file)"
+    ],
+    "where": [
+      "PoseWrite | return"
+    ]
+  },
+  {
+    "en": "Couldn't save pose ({0}).",
+    "zh": "无法保存姿势（{0}）。",
+    "holes": [
+      "ex.GetType().Name"
+    ],
+    "where": [
+      "PoseNotSaved | return"
     ]
   }
 ]

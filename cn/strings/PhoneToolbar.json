@@ -57,8 +57,8 @@
     ]
   },
   {
-    "en": "Drag to orbit. Scroll to bring the phone closer or further - on the stick, to change its length.{0}",
-    "zh": "拖动可环绕。滚动滚轮让手机靠近或远离；使用自拍杆时则改变杆长。{0}",
+    "en": "Drag to orbit. Scroll to adjust phone distance (or stick length).{0}",
+    "zh": "拖动可环绕。滚动滚轮调整手机距离（或自拍杆长度）。{0}",
     "holes": [
       "(config.PhoneAimKey == 0 ? \"\" : $\"\\nHold {ComboLabel(config.PhoneAimKey)} to aim or tap to center.\")"
     ],
@@ -105,7 +105,7 @@
     ]
   },
   {
-    "en": "Last camera",
+    "en": "Previous camera",
     "zh": "上一个镜头",
     "where": [
       "DrawPhoneToolbar | tuple"
@@ -126,8 +126,8 @@
     ]
   },
   {
-    "en": "People around: have them look at the camera. Only you see it.",
-    "zh": "周围的人：让他们看向镜头。只有你自己能看到。",
+    "en": "Make nearby characters look at the camera (visible only to you).",
+    "zh": "让附近的角色看向镜头（仅你自己可见）。",
     "where": [
       "DrawPhoneToolbar | call:PluginTip.Text"
     ]
@@ -140,8 +140,8 @@
     ]
   },
   {
-    "en": "Reset the camera: its angle, distance, zoom and framing.",
-    "zh": "重置镜头：角度、距离、缩放和构图。",
+    "en": "Reset camera angle, distance, zoom, and framing.",
+    "zh": "重置镜头的角度、距离、缩放和构图。",
     "where": [
       "DrawPhoneToolbar | call:PluginTip.Text"
     ]
@@ -168,8 +168,8 @@
     ]
   },
   {
-    "en": "Zoom. Right-click for 1x.",
-    "zh": "缩放。右键恢复为 1x。",
+    "en": "Zoom. Right-click to reset to 1x.",
+    "zh": "缩放。右键重置为 1x。",
     "where": [
       "DrawPhoneZoom | call:PluginTip.Text"
     ]

@@ -1,0 +1,58 @@
+[
+  {
+    "en": "Penumbra",
+    "zh": null,
+    "where": [
+      "ActorPenumbra | "
+    ]
+  },
+  {
+    "en": "what your mods make of a path couldn't be asked",
+    "zh": null,
+    "where": [
+      "Yours | call:Failed"
+    ]
+  },
+  {
+    "en": "a collection of ours couldn't be deleted",
+    "zh": null,
+    "where": [
+      "Delete | call:Failed"
+    ]
+  },
+  {
+    "en": "loading can't be listened to",
+    "zh": null,
+    "where": [
+      "Listen | call:Failed"
+    ]
+  },
+  {
+    "en": "Glamourer",
+    "zh": null,
+    "where": [
+      "ActorGlamourer | "
+    ]
+  },
+  {
+    "en": "it couldn't be told to forget a name",
+    "zh": null,
+    "where": [
+      "Forget | call:Failed"
+    ]
+  },
+  {
+    "en": "Customize+",
+    "zh": null,
+    "where": [
+      "ActorCustomize | "
+    ]
+  },
+  {
+    "en": "sizes of ours couldn't be deleted",
+    "zh": null,
+    "where": [
+      "Delete | call:Failed"
+    ]
+  }
+]

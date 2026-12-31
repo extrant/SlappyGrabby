@@ -1,0 +1,170 @@
+[
+  {
+    "en": "Fireworks###GrabbySlappyFire",
+    "zh": "烟花###GrabbySlappyFire",
+    "where": [
+      "FireMenuWindow | "
+    ]
+  },
+  {
+    "en": "Your rocket",
+    "zh": "你的火箭烟花",
+    "where": [
+      "Body | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Your battery",
+    "zh": "你的组合烟花",
+    "where": [
+      "Body | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "Sparks",
+    "zh": "火花",
+    "where": [
+      "Body | call:Sparks"
+    ]
+  },
+  {
+    "en": "Any",
+    "zh": "任意",
+    "where": [
+      "Body | call:Sparks"
+    ]
+  },
+  {
+    "en": "And then",
+    "zh": "随后",
+    "where": [
+      "Body | call:Sparks"
+    ]
+  },
+  {
+    "en": "Same",
+    "zh": "同色",
+    "where": [
+      "Body | call:Sparks"
+    ]
+  },
+  {
+    "en": "Height",
+    "zh": "高度",
+    "where": [
+      "Body | call:Label"
+    ]
+  },
+  {
+    "en": "%d m",
+    "zh": null,
+    "where": [
+      "Body | call:ImGui.SliderInt"
+    ]
+  },
+  {
+    "en": "Size",
+    "zh": "大小",
+    "where": [
+      "Body | call:Percent"
+    ]
+  },
+  {
+    "en": "Speed",
+    "zh": "速度",
+    "where": [
+      "Body | call:Percent"
+    ]
+  },
+  {
+    "en": "Shots",
+    "zh": "发数",
+    "where": [
+      "Body | call:Label"
+    ]
+  },
+  {
+    "en": "Paper",
+    "zh": "包装纸",
+    "where": [
+      "Body | call:Label"
+    ]
+  },
+  {
+    "en": "As it comes",
+    "zh": "原本的配色",
+    "where": [
+      "Body | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "Going off...",
+    "zh": "燃放中…",
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "Light it again",
+    "zh": "再点一次",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "There's a new one in it then.",
+    "zh": "会换上一个新的。",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "Put a new one in",
+    "zh": "换上新的",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "Empty: it's gone in a few seconds, unless it's lit again.",
+    "zh": "已经放完：几秒后消失，除非再次点燃。",
+    "where": [
+      "Body | call:Note"
+    ]
+  },
+  {
+    "en": "Light it",
+    "zh": "点燃",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "By hand, with a lighter. Stand close to it.",
+    "zh": "用打火机亲手点燃，要站得近些。",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "Set it off",
+    "zh": "引燃",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "From where you are.",
+    "zh": "在你所在的位置直接引燃。",
+    "where": [
+      "Body | call:Button"
+    ]
+  },
+  {
+    "en": "Shift + drag moves it. The next one comes set like this.",
+    "zh": "Shift + 拖动可移动。下一个会沿用这些设置。",
+    "where": [
+      "Body | call:Note"
+    ]
+  }
+]

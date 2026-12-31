@@ -1,0 +1,60 @@
+[
+  {
+    "en": "No more bets.",
+    "zh": "停止下注。",
+    "where": [
+      "WheelWrong | return"
+    ]
+  },
+  {
+    "en": "{0} bets at most.",
+    "zh": "最多下 {0} 注。",
+    "holes": [
+      "Wheel.SpotsEach"
+    ],
+    "where": [
+      "WheelWrong | return"
+    ]
+  },
+  {
+    "en": "That's no bet.",
+    "zh": "无效下注。",
+    "where": [
+      "WheelWrong | return"
+    ]
+  },
+  {
+    "en": "{0} at least.",
+    "zh": "至少 {0}。",
+    "holes": [
+      "CardRules.Short(g.Big)"
+    ],
+    "where": [
+      "WheelWrong | return"
+    ]
+  },
+  {
+    "en": "{0} at most on that.",
+    "zh": "该注最多 {0}。",
+    "holes": [
+      "CardRules.Short(g.MostOn(b.On))"
+    ],
+    "where": [
+      "WheelWrong | return"
+    ]
+  },
+  {
+    "en": "You don't have that much in front of you.",
+    "zh": "你面前没有那么多筹码。",
+    "where": [
+      "WheelWrong | return"
+    ]
+  },
+  {
+    "en": "The bank couldn't pay that.",
+    "zh": "庄家赔不起这一注。",
+    "where": [
+      "WheelWrong | return"
+    ]
+  }
+]

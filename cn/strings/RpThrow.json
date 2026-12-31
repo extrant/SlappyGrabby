@@ -3,14 +3,14 @@
     "en": "Finish this first.",
     "zh": "先完成这一步。",
     "where": [
-      "RpAimThrow | set:rpSaid"
+      "RpAimThrow | call:propDoings.Say"
     ]
   },
   {
     "en": "Not that one.",
     "zh": "那个不行。",
     "where": [
-      "RpAimThrow | set:rpSaid"
+      "RpAimThrow | call:propDoings.Say"
     ]
   },
   {
@@ -39,9 +39,10 @@
     "zh": "把{0}扔向 {1}",
     "holes": [
       "RpName(p.Type)",
-      "RpFirstName(them.Who)"
+      "propSharing.RpFirstName(them.Hit)"
     ],
     "where": [
+      "RpThrowAims | set:title",
       "RpThrowAims | call:PluginTip.Show"
     ]
   },

@@ -35,8 +35,8 @@
     "en": "Reset",
     "zh": "重置",
     "where": [
-      "PanelReset | call:OptionsWindow.ToolButton",
-      "ColourRow | call:OptionsWindow.ToolButton"
+      "PanelReset | call:Look.ToolButton",
+      "ColourRow | call:Look.ToolButton"
     ]
   },
   {
@@ -78,8 +78,8 @@
     ]
   },
   {
-    "en": "Turn DPS on to use toys.",
-    "zh": "开启 DPS 后才能使用玩具。",
+    "en": "Enable DPS to use toys.",
+    "zh": "启用 DPS 后才能使用玩具。",
     "where": [
       "DrawBody | call:ImGui.TextDisabled"
     ]
@@ -92,8 +92,8 @@
     ]
   },
   {
-    "en": "Pick a toy for it below.",
-    "zh": "在下方为这只手选一个玩具。",
+    "en": "Pick a toy below.",
+    "zh": "在下方选一个玩具。",
     "where": [
       "DrawBody | call:PluginTip.Show"
     ]
@@ -117,14 +117,14 @@
     "zh": "放下",
     "where": [
       "DrawBody | tuple",
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "DrawBody | call:Look.ToolButton"
     ]
   },
   {
     "en": "Toys",
     "zh": "玩具",
     "where": [
-      "DrawBody | call:PanelHeading"
+      "DrawBody | call:Look.PanelHeading"
     ]
   },
   {
@@ -142,7 +142,7 @@
     ]
   },
   {
-    "en": "Put down from the other hand",
+    "en": "Put down from other hand",
     "zh": "从另一只手放下",
     "where": [
       "DrawBody | tuple"
@@ -174,6 +174,20 @@
     "zh": "右",
     "where": [
       "DrawBody | set:label"
+    ]
+  },
+  {
+    "en": "Toy remote",
+    "zh": "玩具遥控器",
+    "where": [
+      "DrawBody | call:Look.PanelChoice"
+    ]
+  },
+  {
+    "en": "Buzz a pair's toys from your phone, or set up your own for theirs.\nAlso /slappy remote.",
+    "zh": "用你的手机让配对玩家的玩具振动，或设置自己的玩具供对方遥控。\n也可使用 /slappy remote。",
+    "where": [
+      "DrawBody | call:PluginTip.Text"
     ]
   },
   {
@@ -212,8 +226,8 @@
     ]
   },
   {
-    "en": "How hard it buzzes.",
-    "zh": "振动的强度。",
+    "en": "Vibration strength.",
+    "zh": "振动强度。",
     "where": [
       "DrawBody | call:PanelSlider"
     ]
@@ -226,8 +240,8 @@
     ]
   },
   {
-    "en": "How much your body trembles with a toy on it.\nShared with the toy remote.",
-    "zh": "玩具作用在你身上时，身体颤抖的程度。\n与玩具遥控器共用此设置。",
+    "en": "How much your body trembles from a toy.\nShared with the toy remote.",
+    "zh": "玩具让你身体颤抖的程度。\n与玩具遥控器共用此设置。",
     "where": [
       "DrawBody | call:PanelSlider"
     ]
@@ -250,33 +264,33 @@
     "en": "Motion",
     "zh": "抽动",
     "where": [
-      "DrawBody | call:PanelHeading"
+      "DrawBody | call:Look.PanelHeading"
     ]
   },
   {
     "en": "Stop",
     "zh": "停止",
     "where": [
-      "DrawBody | call:PanelChoice"
+      "DrawBody | call:Look.PanelChoice"
     ]
   },
   {
     "en": "Start",
     "zh": "开始",
     "where": [
-      "DrawBody | call:PanelChoice"
+      "DrawBody | call:Look.PanelChoice"
     ]
   },
   {
-    "en": "Strokes into the nearest spot in reach: yours, a pair's who allows it, or an NPC's.\nDrag the hand to change the angle and depth. Rotate it to bend the toy.",
-    "zh": "对可触及范围内最近的部位抽动：你自己的、允许你这样做的配对玩家的，或 NPC 的。\n拖动手可改变角度和深度。旋转手可弯曲玩具。",
+    "en": "Strokes the nearest spot in reach (yours, a consenting pair's, or an NPC's).\nDrag the hand to change angle and depth; rotate to bend the toy.",
+    "zh": "对可触及范围内最近的部位抽动（你自己的、已许可的配对玩家的，或 NPC 的）。\n拖动手可改变角度和深度，旋转可弯曲玩具。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
   },
   {
-    "en": "The wand has no strokes. Hold it against someone.",
-    "zh": "按摩棒没有抽动动作。把它贴在某人身上即可。",
+    "en": "The wand doesn't stroke. Hold it against someone.",
+    "zh": "按摩棒不会抽动。把它贴在某人身上即可。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
@@ -292,19 +306,19 @@
     "en": "Key: Toggle",
     "zh": "按键：切换",
     "where": [
-      "DrawBody | call:PanelChoice"
+      "DrawBody | call:Look.PanelChoice"
     ]
   },
   {
     "en": "Key: Hold",
     "zh": "按键：按住",
     "where": [
-      "DrawBody | call:PanelChoice"
+      "DrawBody | call:Look.PanelChoice"
     ]
   },
   {
-    "en": "Hold: on while the key's held.\nToggle: press once on, once off.",
-    "zh": "按住：按住按键期间生效。\n切换：按一次开启，再按一次关闭。",
+    "en": "Hold: active while key is held.\nToggle: press once to start, again to stop.",
+    "zh": "按住：按住按键期间生效。\n切换：按一次开始，再按一次停止。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
@@ -320,7 +334,7 @@
     "en": "Clear shortcut",
     "zh": "清除快捷键",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "DrawBody | call:Look.ToolButton"
     ]
   },
   {
@@ -349,7 +363,8 @@
     "zh": "深度",
     "where": [
       "DrawBody | call:PanelLabel",
-      "DrawBody | call:PluginTip.Show"
+      "DrawBody | call:PluginTip.Show",
+      "Handle | tuple"
     ]
   },
   {
@@ -367,8 +382,8 @@
     ]
   },
   {
-    "en": "How far out and how far in each stroke goes.\nDragging the hand closer or further moves both.",
-    "zh": "每次抽动退出和插入的程度。\n把手拉近或推远会同时改变两者。",
+    "en": "Min and max stroke depth.\nDragging the hand closer or further shifts both.",
+    "zh": "抽动的最小和最大深度。\n把手拉近或推远会同时改变两者。",
     "where": [
       "DrawBody | call:PluginTip.Show"
     ]
@@ -377,35 +392,36 @@
     "en": "LMB + drag",
     "zh": "左键拖动",
     "where": [
-      "DrawBody | tuple"
+      "DrawBody | tuple",
+      "Handle | tuple"
     ]
   },
   {
     "en": "Reset position",
     "zh": "重置位置",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "DrawBody | call:Look.ToolButton"
     ]
   },
   {
-    "en": "Put the left hand back where it comes.",
-    "zh": "把左手放回原来的位置。",
+    "en": "Reset the left hand to its default position.",
+    "zh": "将左手重置到默认位置。",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "DrawBody | call:Look.ToolButton"
     ]
   },
   {
-    "en": "Put the right hand back where it comes.",
-    "zh": "把右手放回原来的位置。",
+    "en": "Reset the right hand to its default position.",
+    "zh": "将右手重置到默认位置。",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "DrawBody | call:Look.ToolButton"
     ]
   },
   {
-    "en": "Put down what's in both hands.",
-    "zh": "放下双手拿着的东西。",
+    "en": "Put down toys in both hands.",
+    "zh": "放下双手的玩具。",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "DrawBody | call:Look.ToolButton"
     ]
   },
   {
@@ -510,7 +526,84 @@
     "en": "Reset colour",
     "zh": "重置颜色",
     "where": [
-      "ColourRow | call:OptionsWindow.ToolButton"
+      "ColourRow | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Toy hand",
+    "zh": "拿玩具的手",
+    "where": [
+      "Handle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Drag around to change angle, or closer/further to adjust depth.",
+    "zh": "绕圈拖动改变角度，拉近或推远调整深度。",
+    "where": [
+      "Handle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Bend",
+    "zh": "弯曲",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "RMB + drag",
+    "zh": "右键拖动",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Roll",
+    "zh": "翻滚",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Shift + RMB",
+    "zh": "Shift + 右键",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Push it in by hand, or start Motion.",
+    "zh": "用手推入，或启动“抽动”。",
+    "where": [
+      "Handle | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Rotate",
+    "zh": "旋转",
+    "where": [
+      "Handle | tuple"
+    ]
+  },
+  {
+    "en": "Closer or further",
+    "zh": "拉近或推远",
+    "where": [
+      "Handle | tuple"
     ]
   }
 ]

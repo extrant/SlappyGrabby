@@ -1,65 +1,65 @@
 [
   {
+    "en": "Editing Actor:",
+    "zh": "正在编辑角色：",
+    "where": [
+      "DrawGposeProfilePicker | call:ImGui.TextColored"
+    ]
+  },
+  {
+    "en": "Editing:",
+    "zh": "正在编辑：",
+    "where": [
+      "DrawGposeProfilePicker | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": " (yours)",
+    "zh": "（沿用你的设置）",
+    "where": [
+      "DrawGposeProfilePicker | call:ImGui.BeginCombo"
+    ]
+  },
+  {
+    "en": "{0}{1}  [DPS: {2}; Holes: {3}]##gposeactor{4}",
+    "zh": "{0}{1}  [DPS：{2}；穴：{3}]##gposeactor{4}",
+    "holes": [
+      "name",
+      "(actorSettings.HasOwn(its) ? \" *\" : \"\")",
+      "(dps.Length > 0 ? dps : \"none\")",
+      "(holes.Length > 0 ? holes : \"none\")",
+      "who"
+    ],
+    "where": [
+      "Entry | set:label"
+    ]
+  },
+  {
+    "en": "none",
+    "zh": "无",
+    "where": [
+      "Entry | hole"
+    ]
+  },
+  {
+    "en": "Changes made in GPose are put back when it ends.\nA preset you load or save for yourself stays; save an actor's while it's picked.",
+    "zh": "在集体动作中做的更改会在结束时还原。\n为你自己载入或保存的预设会保留；角色的设置请在选中该角色时保存。",
+    "where": [
+      "DrawGposeProfilePicker | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Whose DPS settings these are: yours, or an actor's own.\nAn actor's aren't kept - save them with the preset bar while it's picked.",
+    "zh": "这是谁的 DPS 设置：你的，或某个角色自己的。\n角色的设置不会保留，选中角色时可用预设栏保存。",
+    "where": [
+      "DrawGposeProfilePicker | call:PluginTip.Text"
+    ]
+  },
+  {
     "en": "DPS###GrabbySlappyDpsWindow",
     "zh": null,
     "where": [
       "DpsWindow.ctor | new:base"
-    ]
-  },
-  {
-    "en": "Configure Holes###GrabbySlappyDpsConfig",
-    "zh": "穴设置###GrabbySlappyDpsConfig",
-    "where": [
-      "DpsConfigWindow.ctor | new:base"
-    ]
-  },
-  {
-    "en": "Test Toy",
-    "zh": "测试玩具",
-    "where": [
-      "Draw | set:toyLabel"
-    ]
-  },
-  {
-    "en": "See-through",
-    "zh": "半透明",
-    "where": [
-      "Draw | call:ImGui.TextUnformatted"
-    ]
-  },
-  {
-    "en": "Your character drawn see-through to place the spots - on your screen only, while this window's open",
-    "zh": "半透明显示你的角色，方便设置位置。仅在你的屏幕上、且此窗口打开时有效",
-    "where": [
-      "Draw | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "holetoy",
-    "zh": null,
-    "where": [
-      "Draw | call:SettingsWindow.ToyButton"
-    ]
-  },
-  {
-    "en": "Put the test toy away",
-    "zh": "收起测试玩具",
-    "where": [
-      "Draw | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "A pink toy of your own, on your screen only, going in and out by itself - you react to it as to a pair's",
-    "zh": "你自己的粉色玩具，仅在你的屏幕上显示，会自动进出；你对它的反应与对配对玩家时相同",
-    "where": [
-      "Draw | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Test Toy###holetoysettings",
-    "zh": "测试玩具###holetoysettings",
-    "where": [
-      "Draw | call:SettingsWindow.DpsHazardHeader"
     ]
   },
   {
@@ -78,22 +78,22 @@
     ]
   },
   {
-    "en": "Moves and turns the actor whose settings are shown (none picked: you) - on top of where auto align put it, if it did.",
-    "zh": "移动和旋转当前显示其设置的角色（未选择时为你自己），在自动对位的位置（如有）基础上调整。",
+    "en": "Fine-tune the selected actor's position and rotation on top of Auto align.",
+    "zh": "在自动对齐的基础上，微调所选角色的位置和旋转。",
     "where": [
       "DrawAlignDrawer | call:PluginTip.Text"
     ]
   },
   {
-    "en": "Moves and turns you a little - on top of where auto align put you, if it did.",
-    "zh": "稍微移动和旋转你自己，在自动对位的位置（如有）基础上调整。",
+    "en": "Fine-tune your position and rotation on top of Auto align.",
+    "zh": "在自动对齐的基础上，微调你的位置和旋转。",
     "where": [
       "DrawAlignDrawer | call:PluginTip.Text"
     ]
   },
   {
-    "en": "For while you're in a DPS.",
-    "zh": "在你进行 DPS 时使用。",
+    "en": "Available while in a DPS.",
+    "zh": "仅在 DPS 中可用。",
     "where": [
       "DrawAlignDrawer | call:PluginTip.Text"
     ]
@@ -190,17 +190,73 @@
     ]
   },
   {
-    "en": "Put the align nudge away",
-    "zh": "收起对位微调",
+    "en": "Hide Align nudge",
+    "zh": "隐藏对位微调",
     "where": [
       "DrawAlignDrawer | call:PluginTip.Text"
     ]
   },
   {
-    "en": "Align nudge: move or turn yourself a little in a DPS",
-    "zh": "对位微调：在 DPS 中稍微移动或旋转你自己",
+    "en": "Align nudge: fine-tune your position and rotation during DPS",
+    "zh": "对位微调：在 DPS 中微调你的位置和旋转",
     "where": [
       "DrawAlignDrawer | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Configure Holes###GrabbySlappyDpsConfig",
+    "zh": "穴设置###GrabbySlappyDpsConfig",
+    "where": [
+      "DpsConfigWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Test Toy",
+    "zh": "测试玩具",
+    "where": [
+      "Draw | set:toyLabel"
+    ]
+  },
+  {
+    "en": "See-through",
+    "zh": "半透明",
+    "where": [
+      "Draw | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Make your character transparent to help place hole positions (only on your screen, while this window is open).",
+    "zh": "让你的角色变透明，方便放置穴的位置（仅在你的屏幕上，且仅在此窗口打开时）。",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "holetoy",
+    "zh": null,
+    "where": [
+      "Draw | call:Look.ToyButton"
+    ]
+  },
+  {
+    "en": "Hide test toy",
+    "zh": "隐藏测试玩具",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "A test toy that moves by itself, visible only to you. You react to it as to a pair's.",
+    "zh": "会自己动的测试玩具，只有你能看到。你会像对配对玩家那样对它作出反应。",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Test Toy###holetoysettings",
+    "zh": "测试玩具###holetoysettings",
+    "where": [
+      "Draw | call:Look.DpsHazardHeader"
     ]
   }
 ]

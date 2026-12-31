@@ -1,42 +1,13 @@
 [
   {
-    "en": "Both hands",
-    "zh": "双手相牵",
-    "where": [
-      "HoldName | return"
-    ]
-  },
-  {
-    "en": "Hand in hand",
-    "zh": "手牵手",
-    "where": [
-      "HoldName | return"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] they're the one holding your hand - they can change that.",
-    "zh": "[Slappy & Grabby] 是对方在牵你的手，由对方来更改。",
-    "where": [
-      "SetBothHands | call:Say",
-      "SwapHoldSlots | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] your other hand's busy.",
-    "zh": "[Slappy & Grabby] 你的另一只手正忙。",
-    "where": [
-      "SetBothHands | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] target someone within 5 m to hold hands with.",
+    "en": "[Slappy & Grabby] Target someone within 5 m to hold hands with.",
     "zh": "[Slappy & Grabby] 请选中 5 m 内的目标来牵手。",
     "where": [
       "HoldTargetWith | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] that hand's busy.",
+    "en": "[Slappy & Grabby] That hand is busy.",
     "zh": "[Slappy & Grabby] 那只手正忙。",
     "where": [
       "HoldTargetWith | call:Say",
@@ -44,34 +15,48 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] stand right by them to take their hand.",
-    "zh": "[Slappy & Grabby] 请站到对方身边再牵手。",
+    "en": "[Slappy & Grabby] Move closer to take their hand.",
+    "zh": "[Slappy & Grabby] 请走近些再牵对方的手。",
     "where": [
       "HoldTargetWith | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] asked {0} to hold hands - waiting for them to accept.",
-    "zh": "[Slappy & Grabby] 已向{0}发出牵手请求，等待对方接受。",
+    "en": "[Slappy & Grabby] Asked {0} to hold hands - waiting for them to accept.",
+    "zh": "[Slappy & Grabby] 已向 {0} 发出牵手请求，等待对方接受。",
     "holes": [
-      "NameOf(who)"
+      "partners.Pairs.NameOf(who)"
     ],
     "where": [
       "HoldTargetWith | call:Say"
     ]
   },
   {
+    "en": "[Slappy & Grabby] They're holding your hand - only they can change that.",
+    "zh": "[Slappy & Grabby] 是对方在牵你的手，只能由对方来更改。",
+    "where": [
+      "SwapHoldSlots | call:Say"
+    ]
+  },
+  {
+    "en": "you",
+    "zh": "你",
+    "where": [
+      "ReceiveHoldChain | hole"
+    ]
+  },
+  {
     "en": "Holding hands###GrabbySlappyHoldHands",
     "zh": "牵手###GrabbySlappyHoldHands",
     "where": [
-      "HoldHandsWindow.ctor | new:base"
+      "HoldHandsWindow | "
     ]
   },
   {
     "en": "holdswap",
     "zh": null,
     "where": [
-      "DrawBody | call:IconButton"
+      "DrawBody | call:Look.IconButton"
     ]
   },
   {

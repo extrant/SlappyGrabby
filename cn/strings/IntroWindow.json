@@ -87,10 +87,20 @@
     ]
   },
   {
-    "en": "A SFW and NSFW plugin that moves your character's bones live - for some silly results.",
-    "zh": "一款 SFW 与 NSFW 兼有的插件，能实时移动角色的骨骼，做出各种搞怪效果。",
+    "en": "A {0}plugin that moves your character's bones live - for some silly results.",
+    "zh": "一款{0}插件，能实时移动角色的骨骼，做出各种搞怪效果。",
+    "holes": [
+      "(adult ? \"SFW and NSFW \" : \"\")"
+    ],
     "where": [
       "About | call:Body"
+    ]
+  },
+  {
+    "en": "SFW and NSFW ",
+    "zh": "SFW 与 NSFW 兼有的",
+    "where": [
+      "About | hole"
     ]
   },
   {
@@ -122,8 +132,8 @@
     ]
   },
   {
-    "en": "Let's go through some settings. Whatever you tick here, your pairs can do to you without asking first.",
-    "zh": "来过一遍几项设置。在这里勾选的内容，你的配对玩家无需询问就可以对你做。",
+    "en": "Let's go through a few settings. Anything you enable here, your pairs can do to you without asking first.",
+    "zh": "来过一遍几项设置。在这里开启的内容，你的配对玩家无需询问就可以对你做。",
     "where": [
       "Consent | call:Body"
     ]
@@ -136,7 +146,7 @@
     ]
   },
   {
-    "en": "Leave these off unless you want every pair to be able to do it.",
+    "en": "Leave these off unless you want every pair to be able to do them.",
     "zh": "除非你希望每个配对玩家都能这样做，否则请保持关闭。",
     "where": [
       "Consent | call:ImGui.TextColored"
@@ -164,7 +174,7 @@
     ]
   },
   {
-    "en": "Like hand holding - on a leash",
+    "en": "Like hand holding, but on a leash",
     "zh": "和牵手类似，只是系着牵绳",
     "where": [
       "Consent | call:Row"
@@ -178,8 +188,8 @@
     ]
   },
   {
-    "en": "Others pick you up and carry you along - or drag you along by your tail",
-    "zh": "别人把你抱起来带着走，或拽着你的尾巴拖着走",
+    "en": "Others can pick you up and carry you, or drag you by your tail",
+    "zh": "别人可以把你抱起来带着走，或拽着你的尾巴拖着走",
     "where": [
       "Consent | call:Row"
     ]
@@ -220,6 +230,20 @@
     ]
   },
   {
+    "en": "Thrown items",
+    "zh": "投掷物品",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Things others throw can hit you",
+    "zh": "别人扔出的东西可以砸中你",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
     "en": "Undress",
     "zh": "脱衣",
     "where": [
@@ -248,15 +272,29 @@
     ]
   },
   {
-    "en": "Auto deny: their requests get a no right away, without asking you.",
-    "zh": "自动拒绝：对方的请求会立刻被拒绝，不会询问你。",
+    "en": "18+ fluids",
+    "zh": "18+ 体液",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Others' fluids can land on you",
+    "zh": "别人的体液可以落在你身上",
+    "where": [
+      "Consent | call:Row"
+    ]
+  },
+  {
+    "en": "Auto deny: requests are declined automatically without prompting you.",
+    "zh": "自动拒绝：请求会被自动拒绝，不会询问你。",
     "where": [
       "Consent | call:ImGui.TextColored"
     ]
   },
   {
-    "en": "You can change these any time in Settings, on the Consent tab.",
-    "zh": "以后随时可以在设置的“许可”页中更改。",
+    "en": "You can change these anytime under Settings > Consent.",
+    "zh": "以后随时可以在“设置 > 许可”中更改。",
     "where": [
       "Consent | call:ImGui.TextColored"
     ]
@@ -279,15 +317,32 @@
     ]
   },
   {
-    "en": "Slappy has sounds that it plays for slaps, kisses, moving chains and 18+ features - feel free to configure them:",
-    "zh": "Slappy 会为拍打、亲吻、锁链晃动和 18+ 功能播放音效，可以按喜好设置：",
+    "en": "Slappy plays sounds for slaps, kisses{0}. You can configure them here:",
+    "zh": "Slappy 会为拍打、亲吻{0}播放音效，可以在这里设置：",
+    "holes": [
+      "(AdultOptions.AdultShown(config) ? \", moving chains, and 18+ features\" : \", and moving chains\")"
+    ],
     "where": [
       "Sounds | call:Body"
     ]
   },
   {
-    "en": "Opens this menu",
-    "zh": "打开本菜单",
+    "en": ", moving chains, and 18+ features",
+    "zh": "、锁链晃动和 18+ 功能",
+    "where": [
+      "Sounds | hole"
+    ]
+  },
+  {
+    "en": ", and moving chains",
+    "zh": "和锁链晃动",
+    "where": [
+      "Sounds | hole"
+    ]
+  },
+  {
+    "en": "Opens the main window",
+    "zh": "打开主窗口",
     "where": [
       "CommandList | tuple"
     ]
@@ -363,6 +418,20 @@
     ]
   },
   {
+    "en": "/slappy games",
+    "zh": null,
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
+    "en": "Races, pool, cards, chess and more",
+    "zh": "赛车、台球、纸牌、国际象棋等",
+    "where": [
+      "CommandList | tuple"
+    ]
+  },
+  {
     "en": "/slappy fight",
     "zh": null,
     "where": [
@@ -426,8 +495,8 @@
     ]
   },
   {
-    "en": "Kiss mode - your hand kisses wherever it grabs",
-    "zh": "亲吻模式：手抓到哪里就亲到哪里",
+    "en": "Kiss mode - click to kiss instead of grabbing",
+    "zh": "亲吻模式：点击时亲吻而不是抓握",
     "where": [
       "CommandList | tuple"
     ]
@@ -454,8 +523,8 @@
     ]
   },
   {
-    "en": "Wraps your arms round your target - use it again to let go",
-    "zh": "用双臂抱住目标，再次使用则松开",
+    "en": "Wraps your arms around your target (use again to let go)",
+    "zh": "用双臂抱住目标（再次使用则松开）",
     "where": [
       "CommandList | tuple"
     ]
@@ -468,8 +537,8 @@
     ]
   },
   {
-    "en": "Syncs up the animations of everyone in a DPS",
-    "zh": "同步 DPS 中所有人的动画",
+    "en": "Syncs animations for everyone in a nearby DPS",
+    "zh": "同步附近 DPS 中所有人的动画",
     "where": [
       "CommandList | tuple"
     ]

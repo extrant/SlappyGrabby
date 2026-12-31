@@ -1,0 +1,77 @@
+[
+  {
+    "en": "TOP",
+    "zh": "攻方",
+    "where": [
+      "RoleWidth | call:ImGui.CalcTextSize",
+      "CompactRoleSwitch | set:text"
+    ]
+  },
+  {
+    "en": "BOT",
+    "zh": "受方",
+    "where": [
+      "RoleWidth | call:ImGui.CalcTextSize",
+      "CompactRoleSwitch | set:text"
+    ]
+  },
+  {
+    "en": "Receive from target",
+    "zh": "接受目标的给予",
+    "where": [
+      "CompactRoleSwitch | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Give to target",
+    "zh": "给予目标",
+    "where": [
+      "CompactRoleSwitch | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "STOP ALL",
+    "zh": "全部停止",
+    "where": [
+      "StopButton | call:draw.AddText"
+    ]
+  },
+  {
+    "en": "Discord",
+    "zh": null,
+    "where": [
+      "SplitLinks | call:Half"
+    ]
+  },
+  {
+    "en": "Join the Discord (opens in your browser)",
+    "zh": "加入 Discord（在浏览器中打开）",
+    "where": [
+      "SplitLinks | call:Half"
+    ]
+  },
+  {
+    "en": "Ko-Fi",
+    "zh": null,
+    "where": [
+      "SplitLinks | call:Half"
+    ]
+  },
+  {
+    "en": "{0}arrow",
+    "zh": null,
+    "holes": [
+      "id"
+    ],
+    "where": [
+      "PanelFold | call:ImGui.InvisibleButton"
+    ]
+  },
+  {
+    "en": "Save",
+    "zh": "保存",
+    "where": [
+      "PresetSaveWidth | call:ImGui.CalcTextSize"
+    ]
+  }
+]

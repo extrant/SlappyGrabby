@@ -1,0 +1,30 @@
+[
+  {
+    "en": "told arm's body",
+    "zh": null,
+    "where": [
+      "MakeToldBody | call:Background.Run"
+    ]
+  },
+  {
+    "en": "their arm isn't ready to be shown",
+    "zh": null,
+    "where": [
+      "PoseToldArm | tuple"
+    ]
+  },
+  {
+    "en": "their arm doesn't reach it here",
+    "zh": null,
+    "where": [
+      "PoseToldArm | set:hold.Arm.AwayWhy"
+    ]
+  },
+  {
+    "en": "no arm for it on their side",
+    "zh": null,
+    "where": [
+      "PoseToldArm | set:hold.Arm.AwayWhy"
+    ]
+  }
+]

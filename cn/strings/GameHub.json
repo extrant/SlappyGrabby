@@ -1,0 +1,9 @@
+[
+  {
+    "en": "You're sat at the table. Get up first.",
+    "zh": "你正坐在桌旁，请先起身。",
+    "where": [
+      "GameSeatHolds | call:Cards.CardWarns"
+    ]
+  }
+]

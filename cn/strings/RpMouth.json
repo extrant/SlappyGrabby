@@ -1,0 +1,27 @@
+[
+  {
+    "en": "mouth read",
+    "zh": null,
+    "where": [
+      "Wanted | call:Background.Run"
+    ]
+  },
+  {
+    "en": "no lips found",
+    "zh": null,
+    "where": [
+      "Wanted | hole"
+    ]
+  },
+  {
+    "en": "the lips meet {0} mm up, {1} ahead of their bones",
+    "zh": null,
+    "holes": [
+      "shape.Off.Y * 1000:0.0",
+      "shape.Off.Z * 1000:0.0"
+    ],
+    "where": [
+      "Wanted | hole"
+    ]
+  }
+]

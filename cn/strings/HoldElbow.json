@@ -1,16 +1,26 @@
 [
   {
-    "en": "Elbow",
-    "zh": "手肘",
+    "en": "{0} + drag",
+    "zh": "{0} + 拖动",
+    "holes": [
+      "comboLabel(input.PhoneHand != null || over == 0 ? config.LeftHandKey : config.RightHandKey)"
+    ],
     "where": [
-      "UpdateHoldElbow | call:PluginTip.Show"
+      "UpdateHoldElbow | set:swing"
     ]
   },
   {
-    "en": "The hand stays.",
-    "zh": "手保持不动。",
+    "en": "Elbow",
+    "zh": "手肘",
     "where": [
-      "UpdateHoldElbow | call:PluginTip.Show"
+      "UpdateHoldElbow | call:showTip"
+    ]
+  },
+  {
+    "en": "Keeps the hand in place.",
+    "zh": "让手保持在原位。",
+    "where": [
+      "UpdateHoldElbow | call:showTip"
     ]
   },
   {
@@ -21,14 +31,7 @@
     ]
   },
   {
-    "en": "LMB + drag",
-    "zh": "左键拖动",
-    "where": [
-      "UpdateHoldElbow | tuple"
-    ]
-  },
-  {
-    "en": "Back to automatic",
+    "en": "Reset to automatic",
     "zh": "恢复自动",
     "where": [
       "UpdateHoldElbow | tuple"
@@ -44,6 +47,13 @@
   {
     "en": "Both arms",
     "zh": "双臂",
+    "where": [
+      "UpdateHoldElbow | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
     "where": [
       "UpdateHoldElbow | tuple"
     ]

@@ -70,11 +70,18 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] can't now",
-    "zh": "[Slappy & Grabby] 现在不行",
+    "en": "[Slappy & Grabby] Can't do that right now.",
+    "zh": "[Slappy & Grabby] 现在无法这样做。",
     "where": [
       "ClimaxCommand | call:Chat.Print",
       "CumCommand | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] set up that hole first (Configure Holes)",
+    "zh": "[Slappy & Grabby] 请先设置那个穴的位置（穴设置）",
+    "where": [
+      "GposeActorPushOut | call:Say"
     ]
   }
 ]

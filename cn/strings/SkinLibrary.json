@@ -1,0 +1,26 @@
+[
+  {
+    "en": "skeleton; settings say {0}",
+    "zh": null,
+    "holes": [
+      "fromSettings:0000"
+    ],
+    "where": [
+      "DrawnRace | set:from"
+    ]
+  },
+  {
+    "en": "Nothing to read: missing models or skeleton.",
+    "zh": null,
+    "where": [
+      "BeginReading | set:cloud.Note"
+    ]
+  },
+  {
+    "en": "Couldn't start reading the skin.",
+    "zh": null,
+    "where": [
+      "BeginReading | set:cloud.Note"
+    ]
+  }
+]

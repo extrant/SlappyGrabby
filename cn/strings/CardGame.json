@@ -1,0 +1,36 @@
+[
+  {
+    "en": "It's full.",
+    "zh": "已经满了。",
+    "where": [
+      "Full | set:Full"
+    ]
+  },
+  {
+    "en": "You need at least {0}.",
+    "zh": "你至少需要 {0}。",
+    "holes": [
+      "CardRules.Short(Min)"
+    ],
+    "where": [
+      "Sit | return"
+    ]
+  },
+  {
+    "en": "{0} at most.",
+    "zh": "最多 {0}。",
+    "holes": [
+      "CardRules.Short(Most)"
+    ],
+    "where": [
+      "Sit | return"
+    ]
+  },
+  {
+    "en": "You don't have that much on you.",
+    "zh": "你身上没有那么多。",
+    "where": [
+      "Sit | return"
+    ]
+  }
+]

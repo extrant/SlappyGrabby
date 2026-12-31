@@ -1,0 +1,36 @@
+[
+  {
+    "en": "{0}: click where the pot goes.",
+    "zh": "{0}：点击放锅的位置。",
+    "holes": [
+      "o.Of.Name"
+    ],
+    "where": [
+      "Says | return"
+    ]
+  },
+  {
+    "en": "Your other hand has to be free: it ladles.",
+    "zh": "另一只手要空着，用来盛汤。",
+    "where": [
+      "Serve | call:doings.Say"
+    ]
+  },
+  {
+    "en": "Too far from the pot.",
+    "zh": "离锅太远了。",
+    "where": [
+      "Step | call:doings.Say"
+    ]
+  },
+  {
+    "en": "{0}: done.",
+    "zh": "{0}：做好了。",
+    "holes": [
+      "o.Of.Name"
+    ],
+    "where": [
+      "Step | call:doings.Say"
+    ]
+  }
+]

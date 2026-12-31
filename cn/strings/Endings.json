@@ -1,0 +1,9 @@
+[
+  {
+    "en": "[Slappy & Grabby] Disabled - all interactions stopped and Sync disconnected.",
+    "zh": "[Slappy & Grabby] 已关闭：所有互动已停止，同步已断开。",
+    "where": [
+      "TurnOffEverything | call:Say"
+    ]
+  }
+]

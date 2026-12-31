@@ -1,9 +1,26 @@
 [
   {
+    "en": "[Slappy & Grabby] You can only leash pairs.",
+    "zh": "[Slappy & Grabby] 牵绳只能系在配对玩家身上。",
+    "where": [
+      "CheckLeashTarget | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} just declined - try again in a moment.",
+    "zh": "[Slappy & Grabby] {0} 刚刚拒绝过，请稍后再试。",
+    "holes": [
+      "pairs.NameOf(actor)"
+    ],
+    "where": [
+      "CheckLeashTarget | call:Say"
+    ]
+  },
+  {
     "en": "[Slappy & Grabby] {0} accepted your leash.",
     "zh": "[Slappy & Grabby] {0} 接受了你的牵绳。",
     "holes": [
-      "NameOf(line.Actor)"
+      "pairs.NameOf(line.Actor)"
     ],
     "where": [
       "ReceiveLeashConsent | call:Say"
@@ -13,7 +30,7 @@
     "en": "[Slappy & Grabby] {0} said no to your leash.",
     "zh": "[Slappy & Grabby] {0} 拒绝了你的牵绳。",
     "holes": [
-      "NameOf(line.Actor)"
+      "pairs.NameOf(line.Actor)"
     ],
     "where": [
       "ReceiveLeashConsent | call:Say"
@@ -23,10 +40,17 @@
     "en": "[Slappy & Grabby] {0} said no to your leash a moment ago.",
     "zh": "[Slappy & Grabby] {0} 刚刚拒绝过你的牵绳。",
     "holes": [
-      "NameOf(line.Actor)"
+      "pairs.NameOf(line.Actor)"
     ],
     "where": [
       "UpdateLeashConsent | call:Say"
+    ]
+  },
+  {
+    "en": " at your crotch (18+)",
+    "zh": "（系在胯部，18+）",
+    "where": [
+      "DrawLeashPrompt | set:what"
     ]
   },
   {
@@ -47,10 +71,10 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] asked {0} - waiting for them to accept your leash.",
+    "en": "[Slappy & Grabby] Asked {0} - waiting for them to accept your leash.",
     "zh": "[Slappy & Grabby] 已向 {0} 发出请求，等待对方接受你的牵绳。",
     "holes": [
-      "NameOf(who)"
+      "pairs.NameOf(line.Actor)"
     ],
     "where": [
       "SayLeashWaiting | call:Say"

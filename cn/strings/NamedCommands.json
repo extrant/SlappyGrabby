@@ -1,0 +1,59 @@
+[
+  {
+    "en": "[Slappy & Grabby] Face: none.",
+    "zh": "[Slappy & Grabby] 表情：无。",
+    "where": [
+      "Face | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] No face named \"{0}\". Use /slappy faces to list them.",
+    "zh": "[Slappy & Grabby] 没有叫“{0}”的表情，可用 /slappy faces 查看列表。",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "Face | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Face: {0}.",
+    "zh": "[Slappy & Grabby] 表情：{0}。",
+    "holes": [
+      "IdleLooks.Value[found].Style.Name"
+    ],
+    "where": [
+      "Face | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] No sign named \"{0}\". Use /slappy signs to list them.",
+    "zh": "[Slappy & Grabby] 没有叫“{0}”的手势，可用 /slappy signs 查看列表。",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "Sign | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} requires both hands - put the phone away first.",
+    "zh": "[Slappy & Grabby] {0}需要双手，请先收起手机。",
+    "holes": [
+      "GestureNames[(int)found]"
+    ],
+    "where": [
+      "Sign | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Sign: {0}.",
+    "zh": "[Slappy & Grabby] 手势：{0}。",
+    "holes": [
+      "GestureNames[(int)found]"
+    ],
+    "where": [
+      "Sign | call:Say"
+    ]
+  }
+]

@@ -7,6 +7,13 @@
     ]
   },
   {
+    "en": "how many are online",
+    "zh": null,
+    "where": [
+      "AskOnline | call:Background.Run"
+    ]
+  },
+  {
     "en": "{0} online",
     "zh": "{0} 人在线",
     "holes": [

@@ -1,0 +1,29 @@
+[
+  {
+    "en": "{0} m short",
+    "zh": null,
+    "holes": [
+      "far.Short:0.00"
+    ],
+    "where": [
+      "LeanHover | hole"
+    ]
+  },
+  {
+    "en": "its form or grip isn't known yet",
+    "zh": null,
+    "where": [
+      "LeanHover | hole"
+    ]
+  },
+  {
+    "en": ", a bar {0} cm thick",
+    "zh": null,
+    "holes": [
+      "spot.Thick * 200:0.0"
+    ],
+    "where": [
+      "LeanHover | hole"
+    ]
+  }
+]

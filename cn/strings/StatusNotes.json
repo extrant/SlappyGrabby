@@ -94,14 +94,14 @@
     "en": "Done",
     "zh": "完成",
     "where": [
-      "MoveNotes | call:SettingsWindow.ActionTile"
+      "MoveNotes | call:Look.ActionTile"
     ]
   },
   {
     "en": "Reset position",
     "zh": "重置位置",
     "where": [
-      "MoveNotes | call:SettingsWindow.ActionTile"
+      "MoveNotes | call:Look.ActionTile"
     ]
   },
   {

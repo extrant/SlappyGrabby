@@ -1,0 +1,17 @@
+[
+  {
+    "en": "animOn",
+    "zh": null,
+    "where": [
+      "Must | set:Must"
+    ]
+  },
+  {
+    "en": "animNo",
+    "zh": null,
+    "where": [
+      "Must | set:Must",
+      "Refused | set:Refused"
+    ]
+  }
+]

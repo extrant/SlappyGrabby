@@ -1,0 +1,9 @@
+[
+  {
+    "en": "props read",
+    "zh": null,
+    "where": [
+      "Ready | call:Background.Run"
+    ]
+  }
+]

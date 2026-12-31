@@ -1,0 +1,56 @@
+[
+  {
+    "en": "[settings] still being written - what's changed since isn't yet",
+    "zh": null,
+    "where": [
+      "Flush | call:say"
+    ]
+  },
+  {
+    "en": "[settings] couldn't be saved: {0}",
+    "zh": null,
+    "holes": [
+      "trouble"
+    ],
+    "where": [
+      "Flush | call:say"
+    ]
+  },
+  {
+    "en": "[settings] still being written",
+    "zh": null,
+    "where": [
+      "Stop | call:say"
+    ]
+  },
+  {
+    "en": "[settings] couldn't keep a copy of them: {0}",
+    "zh": null,
+    "holes": [
+      "ex.Message"
+    ],
+    "where": [
+      "KeepCopy | call:say"
+    ]
+  },
+  {
+    "en": "[settings] couldn't be saved, tried again: {0}",
+    "zh": null,
+    "holes": [
+      "why"
+    ],
+    "where": [
+      "NotWritten | call:say"
+    ]
+  },
+  {
+    "en": "this character's sync file: {0}",
+    "zh": null,
+    "holes": [
+      "ex.Message"
+    ],
+    "where": [
+      "WriteBoth | set:wrong"
+    ]
+  }
+]

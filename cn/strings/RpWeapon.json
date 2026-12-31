@@ -1,119 +1,20 @@
 [
   {
-    "en": "Penumbra didn't take its pictures",
-    "zh": null,
-    "where": [
-      "LooseMake | call:LooseFails"
-    ]
-  },
-  {
-    "en": "Penumbra didn't take its files ({0})",
-    "zh": null,
-    "holes": [
-      "added"
-    ],
-    "where": [
-      "LooseMake | call:LooseFails"
-    ]
-  },
-  {
-    "en": "Penumbra doesn't give its files",
-    "zh": null,
-    "where": [
-      "LooseMake | call:LooseFails"
-    ]
-  },
-  {
-    "en": "the game made none",
-    "zh": null,
-    "where": [
-      "LooseMake | call:LooseFails"
-    ]
-  },
-  {
-    "en": "not loaded ({0})",
-    "zh": null,
-    "holes": [
-      "state"
-    ],
-    "where": [
-      "LooseArrives | set:why"
-    ]
-  },
-  {
-    "en": "came as {0}",
-    "zh": null,
-    "holes": [
-      "(file == null ? \"nothing\" : FileNameOf(file))"
-    ],
-    "where": [
-      "LooseArrives | set:why"
-    ]
-  },
-  {
-    "en": "nothing",
-    "zh": null,
-    "where": [
-      "LooseArrives | hole"
-    ]
-  },
-  {
-    "en": "came in {0}",
-    "zh": null,
-    "holes": [
-      "FileNameOf(material)"
-    ],
-    "where": [
-      "LooseArrives | set:why"
-    ]
-  },
-  {
-    "en": "none of our bones",
-    "zh": null,
-    "where": [
-      "LooseArrives | set:why"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] props, toys, leashes, liquids as {0}",
-    "zh": null,
-    "holes": [
-      "(config.RpLoose ? \"weapon models\" : \"stand-in characters\")"
-    ],
-    "where": [
-      "LooseCommand | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "weapon models",
-    "zh": null,
-    "where": [
-      "LooseCommand | hole"
-    ]
-  },
-  {
-    "en": "stand-in characters",
-    "zh": null,
-    "where": [
-      "LooseCommand | hole"
-    ]
-  },
-  {
     "en": "[Slappy & Grabby] RP props: {0}. All of ours: weapon models {1}{2}, stand-in characters {3}. {4} of {5} weapons lent, {6} made so far{7}. {8}",
     "zh": null,
     "holes": [
-      "rpItems.Count",
+      "props",
       "weapons",
       "(coming > 0 ? $\" ({coming} coming)\" : \"\")",
-      "stand",
-      "looseSlots.Count(s => s.Lent)",
-      "looseSlots.Length",
-      "looseMade",
-      "(looseBad.Count > 0 ? $\", {looseBad.Count} looks failed\" : \"\")",
-      "(!config.RpLoose ? \"Off.\" : looseWorks ? \"Penumbra gives our files.\" : \"Not checked yet, or Penumbra's default collection is None.\")"
+      "standIns.Count",
+      "looseModels.LooseLent.Count()",
+      "looseModels.LooseWeaponsAll",
+      "looseModels.LooseMade",
+      "(looseModels.LooseFailures > 0 ? $\", {looseModels.LooseFailures} looks failed\" : \"\")",
+      "(!config.RpLoose ? \"Off.\" : Works ? \"Penumbra gives our files.\" : \"Not checked yet, or Penumbra's default collection is None.\")"
     ],
     "where": [
-      "LooseCommand | call:Chat.Print"
+      "Tell | call:Chat.Print"
     ]
   },
   {
@@ -123,38 +24,161 @@
       "coming"
     ],
     "where": [
-      "LooseCommand | hole"
+      "Tell | hole"
     ]
   },
   {
     "en": ", {0} looks failed",
     "zh": null,
     "holes": [
-      "looseBad.Count"
+      "looseModels.LooseFailures"
     ],
     "where": [
-      "LooseCommand | hole"
+      "Tell | hole"
     ]
   },
   {
     "en": "Off.",
     "zh": null,
     "where": [
-      "LooseCommand | hole"
+      "Tell | hole"
     ]
   },
   {
     "en": "Penumbra gives our files.",
     "zh": null,
     "where": [
-      "LooseCommand | hole"
+      "Tell | hole"
     ]
   },
   {
     "en": "Not checked yet, or Penumbra's default collection is None.",
     "zh": null,
     "where": [
-      "LooseCommand | hole"
+      "Tell | hole"
+    ]
+  },
+  {
+    "en": "  {0}, slot {1}: {2}, {3}, asked for {4} s ago",
+    "zh": null,
+    "holes": [
+      "Whose(owner)",
+      "(slot > 0xFFFF ? $\"on {Whose(slot)}\" : slot)",
+      "look",
+      "(model != 0 ? \"there\" : \"coming\")",
+      "ago:0.0"
+    ],
+    "where": [
+      "Tell | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "on {0}",
+    "zh": null,
+    "holes": [
+      "Whose(slot)"
+    ],
+    "where": [
+      "Tell | hole"
+    ]
+  },
+  {
+    "en": "there",
+    "zh": null,
+    "where": [
+      "Tell | hole"
+    ]
+  },
+  {
+    "en": "coming",
+    "zh": null,
+    "where": [
+      "Tell | hole"
+    ]
+  },
+  {
+    "en": "object {0}",
+    "zh": null,
+    "holes": [
+      "place"
+    ],
+    "where": [
+      "Whose | return"
+    ]
+  },
+  {
+    "en": "somebody who's gone",
+    "zh": null,
+    "where": [
+      "Whose | return"
+    ]
+  },
+  {
+    "en": "Penumbra didn't take its pictures",
+    "zh": null,
+    "where": [
+      "LooseGiven | set:why"
+    ]
+  },
+  {
+    "en": "Penumbra didn't take its files ({0})",
+    "zh": null,
+    "holes": [
+      "added"
+    ],
+    "where": [
+      "LooseGiven | set:why"
+    ]
+  },
+  {
+    "en": "Penumbra doesn't give its files",
+    "zh": null,
+    "where": [
+      "LooseGiven | set:why"
+    ]
+  },
+  {
+    "en": "not loaded ({0})",
+    "zh": null,
+    "holes": [
+      "state"
+    ],
+    "where": [
+      "LooseWrong | return"
+    ]
+  },
+  {
+    "en": "came as {0}",
+    "zh": null,
+    "holes": [
+      "(file == null ? \"nothing\" : FileNameOf(file))"
+    ],
+    "where": [
+      "LooseWrong | return"
+    ]
+  },
+  {
+    "en": "nothing",
+    "zh": null,
+    "where": [
+      "LooseWrong | hole"
+    ]
+  },
+  {
+    "en": "came in {0}",
+    "zh": null,
+    "holes": [
+      "FileNameOf(material)"
+    ],
+    "where": [
+      "LooseWrong | return"
+    ]
+  },
+  {
+    "en": "none of our bones",
+    "zh": null,
+    "where": [
+      "LooseWrong | return"
     ]
   }
 ]

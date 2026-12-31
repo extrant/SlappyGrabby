@@ -1,0 +1,166 @@
+[
+  {
+    "en": "Stroking",
+    "zh": "撸动",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Plays on each stroke when a hand strokes a shaft.",
+    "zh": "手撸动茎身时，每次撸动播放。",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Fingering",
+    "zh": "指交",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Plays on each thrust during fingering.",
+    "zh": "指交时，每次抽插播放。",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Titjob",
+    "zh": "乳交",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Plays on each stroke during a titjob.",
+    "zh": "乳交时，每次抽插播放。",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Wet holes",
+    "zh": "湿润穴声",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Squelch sound on pull-back; gets louder and more frequent as wetness builds.",
+    "zh": "抽出时的咕啾声；越湿润，声音越大、越频繁。",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Cum",
+    "zh": "射精",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Plays on each throb during climax.",
+    "zh": "高潮时，每次搏动播放。",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Heartbeat",
+    "zh": "心跳",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "Your heartbeat during a climax you initiate (only audible to you).",
+    "zh": "由你发起的高潮过程中你的心跳声（只有你能听到）。",
+    "where": [
+      "Own | call:Row"
+    ]
+  },
+  {
+    "en": "%.1f m",
+    "zh": null,
+    "where": [
+      "Far | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "Volume fades with distance from your camera. Only affects what you hear.",
+    "zh": "音量随与镜头的距离减弱。只影响你听到的声音。",
+    "where": [
+      "Far | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Reset to {0} m",
+    "zh": "恢复为 {0} m",
+    "holes": [
+      "otherwise:0"
+    ],
+    "where": [
+      "Far | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "Far | tuple"
+    ]
+  },
+  {
+    "en": "Plays moans during DPS (giving or receiving), increasing with thrust intensity.\nPlays from your head; pairs can hear them.",
+    "zh": "DPS 时（给予或接受）播放呻吟，抽插越激烈越频繁。\n声音从你的头部发出，配对玩家也能听到。",
+    "where": [
+      "Moans | set:tip"
+    ]
+  },
+  {
+    "en": "Gender##moangender",
+    "zh": "性别##moangender",
+    "where": [
+      "Moans | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Voice##moanvoice",
+    "zh": "嗓音##moanvoice",
+    "where": [
+      "Moans | call:ImGui.Combo"
+    ]
+  },
+  {
+    "en": "Moan volume.",
+    "zh": "呻吟音量。",
+    "where": [
+      "Moans | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Frequency##moanrate",
+    "zh": "频率##moanrate",
+    "where": [
+      "Moans | call:ImGui.SliderFloat"
+    ]
+  },
+  {
+    "en": "50% is the default. Higher values shorten pauses. Movement and climax timing shape each reaction.",
+    "zh": "默认为 50%。数值越高，停顿越短。每次反应由动作和高潮时机决定。",
+    "where": [
+      "Moans | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Preview##moantry",
+    "zh": "预览##moantry",
+    "where": [
+      "Moans | call:ImGui.Button"
+    ]
+  }
+]

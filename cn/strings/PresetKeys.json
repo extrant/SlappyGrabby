@@ -1,0 +1,30 @@
+[
+  {
+    "en": "MCDF:",
+    "zh": null,
+    "where": [
+      "Mcdf | set:Mcdf"
+    ]
+  },
+  {
+    "en": "Clone:",
+    "zh": null,
+    "where": [
+      "Mcdf | set:Clone"
+    ]
+  },
+  {
+    "en": "CloneAddress:",
+    "zh": null,
+    "where": [
+      "Mcdf | set:CloneAddress"
+    ]
+  },
+  {
+    "en": "Preset:",
+    "zh": null,
+    "where": [
+      "Mcdf | set:Preset"
+    ]
+  }
+]

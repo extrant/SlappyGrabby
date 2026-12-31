@@ -1,0 +1,48 @@
+[
+  {
+    "en": "game's sound device",
+    "zh": null,
+    "where": [
+      "Look | call:Background.Run"
+    ]
+  },
+  {
+    "en": "couldn't look for the game's output - the default device for {0} s",
+    "zh": null,
+    "holes": [
+      "lookRest.Failed(at):0"
+    ],
+    "where": [
+      "TakeFound | call:FormattableString.Invariant"
+    ]
+  },
+  {
+    "en": "sound output",
+    "zh": null,
+    "where": [
+      "Open | call:Background.Run"
+    ]
+  },
+  {
+    "en": "no output could be opened - tried again every few seconds",
+    "zh": null,
+    "where": [
+      "Open | call:say"
+    ]
+  },
+  {
+    "en": "low-delay output couldn't open - the plain one used",
+    "zh": null,
+    "where": [
+      "Open | call:say"
+    ]
+  },
+  {
+    "en": "sound output let go of",
+    "zh": null,
+    "where": [
+      "Drop | call:Background.Surely",
+      "Stop | call:Background.Surely"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "en": "Lights in the water",
+    "zh": "水中灯光",
+    "where": [
+      "Menu | call:ImGui.Checkbox"
+    ]
+  }
+]

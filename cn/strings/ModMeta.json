@@ -1,0 +1,23 @@
+[
+  {
+    "en": "Condition",
+    "zh": null,
+    "where": [
+      "ReadModMeta | call:MetaHas"
+    ]
+  },
+  {
+    "en": "Files",
+    "zh": null,
+    "where": [
+      "ReadModMeta | call:MetaNotEmpty"
+    ]
+  },
+  {
+    "en": "Entry",
+    "zh": null,
+    "where": [
+      "ReadEdits | call:MetaFlag"
+    ]
+  }
+]

@@ -1,0 +1,677 @@
+[
+  {
+    "en": "Blinds {0} / {1}",
+    "zh": "盲注 {0} / {1}",
+    "holes": [
+      "CardRules.Short(g.Small)",
+      "CardRules.Short(g.Big)"
+    ],
+    "where": [
+      "CardStakes | return"
+    ]
+  },
+  {
+    "en": "Chip {0} · Limit {1}",
+    "zh": "筹码 {0} · 上限 {1}",
+    "holes": [
+      "CardRules.Short(g.Big)",
+      "CardRules.Short(g.Top)"
+    ],
+    "where": [
+      "CardStakes | return"
+    ]
+  },
+  {
+    "en": "Bets {0} – {1}",
+    "zh": "下注 {0} – {1}",
+    "holes": [
+      "CardRules.Short(g.Big)",
+      "CardRules.Short(g.Top)"
+    ],
+    "where": [
+      "CardStakes | return"
+    ]
+  },
+  {
+    "en": "Poker",
+    "zh": "德州扑克",
+    "where": [
+      "CardCalled | switch"
+    ]
+  },
+  {
+    "en": "Blackjack",
+    "zh": "黑杰克",
+    "where": [
+      "CardCalled | switch",
+      "Total | set:says"
+    ]
+  },
+  {
+    "en": "Roulette",
+    "zh": "轮盘",
+    "where": [
+      "CardCalled | switch"
+    ]
+  },
+  {
+    "en": "Table controls",
+    "zh": "牌桌操作",
+    "where": [
+      "CardControls | call:GamePanels.Controls"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "CardControls | tuple"
+    ]
+  },
+  {
+    "en": "Select chip / place bet",
+    "zh": "选择筹码 / 下注",
+    "where": [
+      "CardControls | tuple"
+    ]
+  },
+  {
+    "en": "Watch / leave seat",
+    "zh": "旁观 / 离座",
+    "where": [
+      "CardControls | tuple"
+    ]
+  },
+  {
+    "en": "Choose action",
+    "zh": "选择操作",
+    "where": [
+      "CardControls | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "CardControls | tuple"
+    ]
+  },
+  {
+    "en": "Remove chip",
+    "zh": "移除筹码",
+    "where": [
+      "CardControls | tuple"
+    ]
+  },
+  {
+    "en": "Scroll",
+    "zh": "滚动",
+    "where": [
+      "CardControls | tuple"
+    ]
+  },
+  {
+    "en": "Adjust bet on slider",
+    "zh": "用滑块调整下注",
+    "where": [
+      "CardControls | tuple"
+    ]
+  },
+  {
+    "en": "Options on status bar",
+    "zh": "在状态栏上打开选项",
+    "where": [
+      "CardControls | tuple"
+    ]
+  },
+  {
+    "en": "Table closed",
+    "zh": "牌桌未开放",
+    "where": [
+      "CardPillOver | set:hintText"
+    ]
+  },
+  {
+    "en": "Open table",
+    "zh": "开桌",
+    "where": [
+      "CardPillOver | set:hintText"
+    ]
+  },
+  {
+    "en": "Move closer to open",
+    "zh": "走近些才能开桌",
+    "where": [
+      "CardPillOver | set:hintText"
+    ]
+  },
+  {
+    "en": "Min. {0} · {1}/{2} seats",
+    "zh": "最低 {0} · {1}/{2} 座",
+    "holes": [
+      "CardRules.Short(g.Min)",
+      "g.Seats.Length - g.Room",
+      "g.Seats.Length"
+    ],
+    "where": [
+      "CardPillOver | set:details"
+    ]
+  },
+  {
+    "en": "Move closer to join",
+    "zh": "走近些才能加入",
+    "where": [
+      "CardPillOver | set:hint"
+    ]
+  },
+  {
+    "en": "Sit back down",
+    "zh": "坐回座位",
+    "where": [
+      "CardPillOver | set:hint"
+    ]
+  },
+  {
+    "en": "Watch from dealer seat",
+    "zh": "在庄家位旁观",
+    "where": [
+      "CardPillOver | set:hint"
+    ]
+  },
+  {
+    "en": "Table full",
+    "zh": "已满座",
+    "where": [
+      "CardPillOver | set:hint"
+    ]
+  },
+  {
+    "en": "Join table",
+    "zh": "加入牌桌",
+    "where": [
+      "CardPillOver | set:hint"
+    ]
+  },
+  {
+    "en": "Table settings",
+    "zh": "牌桌设置",
+    "where": [
+      "CardPillOver | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Stop watching",
+    "zh": "停止旁观",
+    "where": [
+      "CardPillOver | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Watch the game",
+    "zh": "旁观牌局",
+    "where": [
+      "CardPillOver | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Royal flush",
+    "zh": "皇家同花顺",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Ten to ace, one suit",
+    "zh": "同花色的 10 到 A",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Straight flush",
+    "zh": "同花顺",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Five in a row, one suit",
+    "zh": "同花色的五张连牌",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Four of a kind",
+    "zh": "四条",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Four the same",
+    "zh": "四张相同",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Full house",
+    "zh": "葫芦",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Three and a pair",
+    "zh": "三条加一对",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Flush",
+    "zh": "同花",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Five of one suit",
+    "zh": "五张同花色",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Straight",
+    "zh": "顺子",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Five in a row",
+    "zh": "五张连牌",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Three of a kind",
+    "zh": "三条",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Three the same",
+    "zh": "三张相同",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Two pair",
+    "zh": "两对",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Twice two the same",
+    "zh": "两组对子",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Pair",
+    "zh": "一对",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Two the same",
+    "zh": "两张相同",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "High card",
+    "zh": "高牌",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Nothing: the highest counts",
+    "zh": "什么都没有：比最大的牌",
+    "where": [
+      "cardHandList | tuple"
+    ]
+  },
+  {
+    "en": "Dealer",
+    "zh": "庄家",
+    "where": [
+      "CardTags | set:holds",
+      "CardStrip | set:last"
+    ]
+  },
+  {
+    "en": "Seat reserved",
+    "zh": "座位已保留",
+    "where": [
+      "CardTags | set:detail"
+    ]
+  },
+  {
+    "en": "Not back yet",
+    "zh": "尚未回来",
+    "where": [
+      "CardTags | set:detail"
+    ]
+  },
+  {
+    "en": "Back in {0} s?",
+    "zh": "{0} 秒内回来？",
+    "holes": [
+      "Math.Max(0, (int)Math.Ceiling(gone.Till - now))"
+    ],
+    "where": [
+      "CardTags | set:detail"
+    ]
+  },
+  {
+    "en": "Table bank",
+    "zh": "庄家资金",
+    "where": [
+      "CardTags | tuple"
+    ]
+  },
+  {
+    "en": "Chips",
+    "zh": "筹码",
+    "where": [
+      "CardTags | tuple"
+    ]
+  },
+  {
+    "en": "Buy-in",
+    "zh": "买入",
+    "where": [
+      "CardTags | tuple"
+    ]
+  },
+  {
+    "en": "Sitting out",
+    "zh": "暂离中",
+    "where": [
+      "CardTags | set:says"
+    ]
+  },
+  {
+    "en": "Leaving after this round",
+    "zh": "本局后离开",
+    "where": [
+      "CardTags | set:says"
+    ]
+  },
+  {
+    "en": "Pot ",
+    "zh": "底池",
+    "where": [
+      "CardTags | call:Much"
+    ]
+  },
+  {
+    "en": "{0} bust",
+    "zh": "{0} 爆牌",
+    "holes": [
+      "t"
+    ],
+    "where": [
+      "Total | set:says"
+    ]
+  },
+  {
+    "en": "Stand still to sit down",
+    "zh": "站定即可坐下",
+    "where": [
+      "CardStrip | set:says"
+    ]
+  },
+  {
+    "en": "Walking to seat",
+    "zh": "正在走向座位",
+    "where": [
+      "CardStrip | set:says"
+    ]
+  },
+  {
+    "en": "Go to your seat",
+    "zh": "请前往你的座位",
+    "where": [
+      "CardStrip | set:says"
+    ]
+  },
+  {
+    "en": "Waiting for players",
+    "zh": "等待玩家",
+    "where": [
+      "CardStrip | switch"
+    ]
+  },
+  {
+    "en": "Shuffling",
+    "zh": "洗牌中",
+    "where": [
+      "CardStrip | switch"
+    ]
+  },
+  {
+    "en": "Waiting for bets",
+    "zh": "等待下注",
+    "where": [
+      "CardStrip | switch"
+    ]
+  },
+  {
+    "en": "Leave dealer seat",
+    "zh": "离开庄家位",
+    "where": [
+      "CardStrip | set:tip"
+    ]
+  },
+  {
+    "en": "Close table and settle bets",
+    "zh": "关闭牌桌并结算",
+    "where": [
+      "CardStrip | set:tip"
+    ]
+  },
+  {
+    "en": "Leave and settle bets",
+    "zh": "离开并结算",
+    "where": [
+      "CardStrip | set:tip"
+    ]
+  },
+  {
+    "en": "Fold and leave",
+    "zh": "弃牌并离开",
+    "where": [
+      "CardStrip | set:tip"
+    ]
+  },
+  {
+    "en": "Click again to close table",
+    "zh": "再次点击以关闭牌桌",
+    "where": [
+      "CardStrip | set:tip"
+    ]
+  },
+  {
+    "en": "Click again to leave",
+    "zh": "再次点击以离开",
+    "where": [
+      "CardStrip | set:tip"
+    ]
+  },
+  {
+    "en": "Exit first person",
+    "zh": "退出第一人称",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "First person",
+    "zh": "第一人称",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Exit top-down view",
+    "zh": "退出俯视视角",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Top-down view",
+    "zh": "俯视视角",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Sit another way",
+    "zh": "换个坐姿",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Resume",
+    "zh": "回到牌局",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Sit out",
+    "zh": "暂离",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Take a break: your seat stays, this hand ends",
+    "zh": "休息一下：座位保留，这手牌作废",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Take a break: your seat stays",
+    "zh": "休息一下：座位保留",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Change the rules",
+    "zh": "更改规则",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Hide players",
+    "zh": "隐藏玩家",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Show players",
+    "zh": "显示玩家",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Hide hand rankings",
+    "zh": "隐藏牌型大小",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Show hand rankings",
+    "zh": "显示牌型大小",
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Bring {0} more",
+    "zh": "再买入 {0}",
+    "holes": [
+      "CardRules.Short(CardMoves.CardTopUp(g, s))"
+    ],
+    "where": [
+      "CardStrip | call:Games.Cards.Buttons.CardSmall"
+    ]
+  },
+  {
+    "en": "Last round verified",
+    "zh": "上一局验证通过",
+    "where": [
+      "CardStrip | call:GamePanels.Nameplate"
+    ]
+  },
+  {
+    "en": "Last round failed verification",
+    "zh": "上一局验证失败",
+    "where": [
+      "CardStrip | call:GamePanels.Nameplate"
+    ]
+  },
+  {
+    "en": "You owe {0}, get {1}",
+    "zh": "你欠 {0}，应收 {1}",
+    "holes": [
+      "CardRules.Short(mine)",
+      "CardRules.Short(theirs)"
+    ],
+    "where": [
+      "CardDebts | set:says"
+    ]
+  },
+  {
+    "en": "You owe {0}",
+    "zh": "你欠 {0}",
+    "holes": [
+      "CardRules.Short(mine)"
+    ],
+    "where": [
+      "CardDebts | set:says"
+    ]
+  },
+  {
+    "en": "You get {0}",
+    "zh": "你应收 {0}",
+    "holes": [
+      "CardRules.Short(theirs)"
+    ],
+    "where": [
+      "CardDebts | set:says"
+    ]
+  }
+]

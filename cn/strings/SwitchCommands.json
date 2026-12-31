@@ -1,0 +1,74 @@
+[
+  {
+    "en": "[Slappy & Grabby] Debug logging {0}",
+    "zh": "[Slappy & Grabby] 调试日志{0}",
+    "holes": [
+      "(config.DebugLog ? \"enabled (run /slappy debug again to disable).\" : \"disabled.\")"
+    ],
+    "where": [
+      "Debug | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "enabled (run /slappy debug again to disable).",
+    "zh": "已开启（再次使用 /slappy debug 关闭）。",
+    "where": [
+      "Debug | hole"
+    ]
+  },
+  {
+    "en": "disabled.",
+    "zh": "已关闭。",
+    "where": [
+      "Debug | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] mark {0} is in the support log.",
+    "zh": "[Slappy & Grabby] 标记 {0} 已写入支持日志。",
+    "holes": [
+      "log.Mark()"
+    ],
+    "where": [
+      "Mark | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] there's no support log right now.",
+    "zh": "[Slappy & Grabby] 现在没有支持日志。",
+    "where": [
+      "Mark | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}",
+    "zh": null,
+    "holes": [
+      "(on ? \"Enabled.\" : \"Disabled. Use /slappy on to re-enable.\")"
+    ],
+    "where": [
+      "Enabled | call:Chat.Print"
+    ]
+  },
+  {
+    "en": "Enabled.",
+    "zh": "已启用。",
+    "where": [
+      "Enabled | hole"
+    ]
+  },
+  {
+    "en": "Disabled. Use /slappy on to re-enable.",
+    "zh": "已禁用。使用 /slappy on 重新启用。",
+    "where": [
+      "Enabled | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] dev tools on (/slappy dev).",
+    "zh": "[Slappy & Grabby] 开发工具已开启（/slappy dev）。",
+    "where": [
+      "Key | call:Chat.Print"
+    ]
+  }
+]

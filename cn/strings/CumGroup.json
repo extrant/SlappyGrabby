@@ -3,51 +3,51 @@
     "en": "[Slappy & Grabby] not here.",
     "zh": "[Slappy & Grabby] 这里不能使用。",
     "where": [
-      "CumGroupToggle | call:Say"
+      "Toggle | call:Say"
     ]
   },
   {
     "en": "[Slappy & Grabby] target a pair first.",
     "zh": "[Slappy & Grabby] 请先选中一名配对玩家。",
     "where": [
-      "CumGroupToggle | call:Say"
+      "Toggle | call:Say"
     ]
   },
   {
     "en": "[Slappy & Grabby] {0} is out of your group.",
     "zh": "[Slappy & Grabby] {0}已移出你的群组。",
     "holes": [
-      "NameOf(remote.Owner)"
+      "pairs.NameOf(remote.Owner)"
     ],
     "where": [
-      "CumGroupToggle | call:Say"
+      "Toggle | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] {0} has Touch off for you - nothing of yours lands on them.",
-    "zh": "[Slappy & Grabby] {0}对你关闭了触碰，你的任何东西都不会落到对方身上。",
+    "en": "[Slappy & Grabby] {0} has 18+ fluids off for you - nothing of yours lands on them.",
+    "zh": "[Slappy & Grabby] {0}对你关闭了 18+ 体液，你的任何液体都不会落到对方身上。",
     "holes": [
-      "NameOf(remote.Owner)"
+      "pairs.NameOf(remote.Owner)"
     ],
     "where": [
-      "CumGroupToggle | call:Say"
+      "Toggle | call:Say"
     ]
   },
   {
     "en": "[Slappy & Grabby] {0} is in your group - no DPS needed: you can come on each other.",
     "zh": "[Slappy & Grabby] {0}已加入你的群组，无需 DPS：你们可以射到对方身上。",
     "holes": [
-      "NameOf(remote.Owner)"
+      "pairs.NameOf(remote.Owner)"
     ],
     "where": [
-      "CumGroupToggle | call:Say"
+      "Toggle | call:Say"
     ]
   },
   {
     "en": "[Slappy & Grabby] your group's cleared.",
     "zh": "[Slappy & Grabby] 你的群组已清空。",
     "where": [
-      "CumGroupClear | call:Say"
+      "Clear | call:Say"
     ]
   }
 ]

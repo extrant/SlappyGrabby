@@ -17,22 +17,22 @@
     "en": "Connecting...",
     "zh": "正在连接…",
     "where": [
-      "Status | set:Status",
-      "Loop | set:Status"
+      "status | set:status",
+      "Loop | set:status"
     ]
   },
   {
     "en": "Not connected - the address should look like ws://127.0.0.1:12345",
     "zh": "未连接，地址格式应类似 ws://127.0.0.1:12345",
     "where": [
-      "Loop | set:Status"
+      "Loop | set:status"
     ]
   },
   {
     "en": "Connected",
     "zh": "已连接",
     "where": [
-      "Loop | set:Status"
+      "Loop | set:status"
     ]
   },
   {
@@ -50,14 +50,14 @@
     ]
   },
   {
-    "en": "Connected - {0} toy{1}",
-    "zh": "已连接，{0} 个玩具",
+    "en": "Connected - {0} device{1}",
+    "zh": "已连接，{0} 台设备",
     "holes": [
-      "Devices.Length",
-      "(Devices.Length == 1 ? \"\" : \"s\")"
+      "devices.Length",
+      "(devices.Length == 1 ? \"\" : \"s\")"
     ],
     "where": [
-      "Loop | set:Status"
+      "Loop | set:status"
     ]
   },
   {
@@ -78,7 +78,7 @@
     "en": "Off",
     "zh": "关闭",
     "where": [
-      "Loop | set:Status"
+      "Loop | set:status"
     ]
   }
 ]

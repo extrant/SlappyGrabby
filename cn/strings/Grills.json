@@ -1,0 +1,59 @@
+[
+  {
+    "en": "Light it",
+    "zh": "点燃",
+    "where": [
+      "First | tuple",
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Put a patty on",
+    "zh": "放上肉饼",
+    "where": [
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "Turn it",
+    "zh": "翻面",
+    "where": [
+      "First | tuple"
+    ]
+  },
+  {
+    "en": "Put the coals out",
+    "zh": "熄灭炭火",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Fill it with patties",
+    "zh": "摆满肉饼",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Take a burger",
+    "zh": "拿一个汉堡",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Clear it",
+    "zh": "清空",
+    "where": [
+      "Menu | call:ImGui.Selectable"
+    ]
+  },
+  {
+    "en": "Click it to light it, then to put patties on and turn them. Shift + drag moves it.",
+    "zh": "点击它即可点火，之后点击可放上肉饼和翻面。Shift + 拖动可移动。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  }
+]

@@ -1,23 +1,21 @@
 [
   {
-    "en": "[Slappy & Grabby] Nothing in your hands to throw.",
-    "zh": "[Slappy & Grabby] 你手里没有可以投掷的东西。",
+    "en": "{0} facing {1} after {2}",
+    "zh": null,
+    "holes": [
+      "d.At:0.00",
+      "d.Normal:0.00",
+      "d.K"
+    ],
     "where": [
-      "RpThrowNow | call:Chat.Print"
+      "RpLetFly | hole"
     ]
   },
   {
-    "en": "[Slappy & Grabby] Too far away.",
-    "zh": "[Slappy & Grabby] 太远了。",
+    "en": "nothing",
+    "zh": null,
     "where": [
-      "RpThrowNow | call:Chat.Print"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] Turn to them first.",
-    "zh": "[Slappy & Grabby] 先转身面向对方。",
-    "where": [
-      "RpThrowNow | call:Chat.Print"
+      "RpLetFly | hole"
     ]
   },
   {
@@ -25,6 +23,27 @@
     "zh": null,
     "where": [
       "RpFeet | hole"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Nothing in your hands to throw.",
+    "zh": "[Slappy & Grabby] 你手里没有可以投掷的东西。",
+    "where": [
+      "RpThrowNow | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Too far away.",
+    "zh": "[Slappy & Grabby] 太远了。",
+    "where": [
+      "RpThrowNow | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Turn to them first.",
+    "zh": "[Slappy & Grabby] 先转身面向对方。",
+    "where": [
+      "RpThrowNow | call:Say"
     ]
   }
 ]

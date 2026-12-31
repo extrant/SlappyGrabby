@@ -1,0 +1,23 @@
+[
+  {
+    "en": "  mouth: shaft ",
+    "zh": null,
+    "where": [
+      "ThinIn | call:.Append"
+    ]
+  },
+  {
+    "en": " cm across, room ",
+    "zh": null,
+    "where": [
+      "ThinIn | call:.Append(\"  mouth: shaft \").Append(LogN(radius * 200f)).Append"
+    ]
+  },
+  {
+    "en": " cm, thin ",
+    "zh": null,
+    "where": [
+      "ThinIn | call:.Append(\"  mouth: shaft \").Append(LogN(radius * 200f)).Append(\" cm across, room \").Append(LogN(room * 200f)).Append"
+    ]
+  }
+]

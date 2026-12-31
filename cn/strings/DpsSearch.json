@@ -38,7 +38,7 @@
     "en": "Test Toy###dpstoysettings",
     "zh": "测试玩具###dpstoysettings",
     "where": [
-      "DpsResults | call:SettingsWindow.DpsHazardHeader"
+      "DpsResults | call:Look.DpsHazardHeader"
     ]
   },
   {

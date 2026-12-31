@@ -1,0 +1,23 @@
+[
+  {
+    "en": "slappy props 1",
+    "zh": null,
+    "where": [
+      "First | set:First"
+    ]
+  },
+  {
+    "en": "\\A[a-z0-9-]{{1,40}}\\z",
+    "zh": null,
+    "where": [
+      "PropList.ctor | call:Regex.IsMatch"
+    ]
+  },
+  {
+    "en": "\\A[a-z0-9_]{{1,60}}\\z",
+    "zh": null,
+    "where": [
+      "PropList.ctor | call:Regex.IsMatch"
+    ]
+  }
+]

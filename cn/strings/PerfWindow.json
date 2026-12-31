@@ -10,7 +10,7 @@
     "en": "performance window",
     "zh": null,
     "where": [
-      "Draw | call:plugin.Time"
+      "Draw | call:perf.Time"
     ]
   },
   {
@@ -18,7 +18,7 @@
     "zh": "{0} fps   平均帧 {1} ms   最差 {2} ms   本插件 {3} ms（{4}%）   每帧垃圾 {5} KB",
     "holes": [
       "(sum > 0 ? n * 1000 / sum : 0):0",
-      "plugin.perfTypical:0.0",
+      "perf.Typical:0.0",
       "worst:0.0",
       "ours / n:0.00",
       "(sum > 0 ? ours / sum * 100 : 0):0",

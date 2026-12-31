@@ -1,0 +1,104 @@
+name: 国服汉化版
+
+# 上游出了新版本：拉取、套上译文、编译、发版、更新库链。
+# 补了译文推到 cn 分支：同一个上游版本重新发一版（修订号加一）。
+# 没翻到的显示英文，列在 cn/待翻译.tsv：填好第二列推上来就行。
+on:
+  schedule:
+    - cron: '23 */2 * * *'
+  push:
+    branches: [cn]
+    paths: ['cn/**', '!cn/mirrors.json', '!cn/README.md', '!cn/术语表.md', '.github/workflows/cn.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cn
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: pwsh
+
+jobs:
+  release:
+    if: github.repository == 'extrant/SlappyGrabby'
+    runs-on: windows-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: cn
+
+      - name: 上游有没有新版本
+        id: look
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $have = (Get-Content cn/upstream.json -Raw | ConvertFrom-Json).version
+          $now = (gh api repos/CandyAppleUwU/SlappyGrabby/contents/version.txt -H 'Accept: application/vnd.github.raw').Trim()
+          if($LASTEXITCODE -or $now -notmatch '^\d+(\.\d+){2,3}$') { throw "看不懂上游的版本号：$now" }
+          $go = $now -ne $have -or '${{ github.event_name }}' -ne 'schedule'
+          "go=$("$go".ToLower())" >> $env:GITHUB_OUTPUT
+          "上游 $now，国服版跟到 $have" | Tee-Object -Append $env:GITHUB_STEP_SUMMARY
+
+      - uses: actions/setup-dotnet@v6.1.0
+        if: steps.look.outputs.go == 'true'
+        with:
+          dotnet-version: 10.0.x
+
+      - name: 国服 Dalamud
+        if: steps.look.outputs.go == 'true'
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $info = Invoke-RestMethod 'https://aonyx.ffxiv.wang/Dalamud/Release/VersionInfo?track=release' -MaximumRetryCount 5 -RetryIntervalSec 10
+          Invoke-WebRequest $info.downloadUrl -OutFile "$env:RUNNER_TEMP\dalamud.7z" -MaximumRetryCount 5 -RetryIntervalSec 10
+          7z x "$env:RUNNER_TEMP\dalamud.7z" "-o$env:RUNNER_TEMP\dalamud" -y | Select-Object -Last 3
+          if($LASTEXITCODE) { throw '解压失败' }
+          $dll = Get-ChildItem "$env:RUNNER_TEMP\dalamud" -Recurse -Filter Dalamud.dll | Select-Object -First 1
+          if(-not $dll) { throw '包里没有 Dalamud.dll' }
+          "DALAMUD_HOME=$($dll.DirectoryName)" >> $env:GITHUB_ENV
+          "国服 Dalamud $($info.AssemblyVersion)" | Tee-Object -Append $env:GITHUB_STEP_SUMMARY
+
+      - name: 拉取上游，更新译文表
+        if: steps.look.outputs.go == 'true'
+        run: |
+          $ErrorActionPreference = 'Stop'
+          cn/sync.ps1 -Latest
+          # 这个版本已经发过：是来补译文或改工具的，修订号加一
+          $pin = Get-Content cn/upstream.json -Raw | ConvertFrom-Json
+          $base = ($pin.version -split '\.')[0..2] -join '.'
+          $have = @(gh release list --limit 1000 --json tagName --jq '.[].tagName')
+          if($LASTEXITCODE) { throw '看不到已有的 Release' }
+          while($have -contains "v$base.$($pin.revision)") { $pin.revision++ }
+          $pin | ConvertTo-Json | Set-Content cn/upstream.json
+          cn/build.ps1 -Update
+
+      - name: 编译
+        if: steps.look.outputs.go == 'true'
+        run: cn/build.ps1 -Lenient
+
+      - name: 发版
+        if: steps.look.outputs.go == 'true'
+        run: |
+          $ErrorActionPreference = 'Stop'
+          cn/publish.ps1
+          $version = (Get-Content repo.json -Raw | ConvertFrom-Json)[0].AssemblyVersion
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add repo.json repo-mirror.json cn
+          git commit -q -m "发布 $version"
+          foreach($try in 1..3) {
+            git push origin HEAD:cn
+            if($LASTEXITCODE -eq 0) { break }
+            if($try -eq 3) { throw '推送失败' }
+            git pull -q --rebase origin cn   # 编译的时候有人推了译文
+            if($LASTEXITCODE) { throw '和刚推上来的改动冲突：重新运行一次即可' }
+          }
+          $left = @(Get-Content cn/待翻译.tsv | Select-Object -Skip 1)
+          $report = @(Get-Content upstream/source-cn/报告.txt | Where-Object { $_ -notlike '警告*' })
+          @("## 已发布 $version", '', "未翻译 $($left.Count) 句（[cn/待翻译.tsv](https://github.com/$env:GITHUB_REPOSITORY/blob/cn/cn/待翻译.tsv)）") >> $env:GITHUB_STEP_SUMMARY
+          if($report) { @('', "### 保留英文或跳过的地方：$($report.Count)", '```') + @($report | Select-Object -First 60) + '```' >> $env:GITHUB_STEP_SUMMARY }

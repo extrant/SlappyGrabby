@@ -1,24 +1,97 @@
 [
   {
-    "en": "KO",
+    "en": "[Slappy & Grabby] You're now fighting {0}! Use keys 1-5 and F, or the fight bar. Use /slappy fight leave to exit.",
+    "zh": "[Slappy & Grabby] 你正在和{0}打架！使用 1-5 和 F 键，或打架栏。输入 /slappy fight leave 可退出。",
+    "holes": [
+      "name"
+    ],
+    "where": [
+      "Accept | call:Say"
+    ]
+  },
+  {
+    "en": "  KO",
     "zh": "击倒",
     "where": [
       "DrawFightBarOver | set:tag"
     ]
   },
   {
-    "en": "Staggered",
+    "en": "  Staggered",
     "zh": "硬直",
     "where": [
       "DrawFightBarOver | set:tag"
     ]
   },
   {
+    "en": "  Block",
+    "zh": "格挡",
+    "where": [
+      "DrawFightBarOver | set:tag"
+    ]
+  },
+  {
+    "en": "F",
+    "zh": null,
+    "where": [
+      "FightKeyNames | set:FightKeyNames",
+      "DrawFight | tuple"
+    ]
+  },
+  {
     "en": "Block",
     "zh": "格挡",
     "where": [
-      "DrawFightBarOver | set:tag",
-      "FightButton | set:name"
+      "BlockLines | set:BlockLines"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "DragActions | tuple"
+    ]
+  },
+  {
+    "en": "Drag",
+    "zh": "拖动",
+    "where": [
+      "DragActions | tuple"
+    ]
+  },
+  {
+    "en": "Reset to bottom center",
+    "zh": "重置到底部中央",
+    "where": [
+      "DragActions | tuple"
+    ]
+  },
+  {
+    "en": "Double LMB",
+    "zh": "双击左键",
+    "where": [
+      "DragActions | tuple"
+    ]
+  },
+  {
+    "en": "Fight controls",
+    "zh": "打架操作",
+    "where": [
+      "DrawFight | call:GamePanels.Controls"
+    ]
+  },
+  {
+    "en": "Heal",
+    "zh": "治疗",
+    "where": [
+      "DrawFight | tuple"
+    ]
+  },
+  {
+    "en": "Hold to block",
+    "zh": "按住格挡",
+    "where": [
+      "DrawFight | tuple"
     ]
   },
   {
@@ -29,99 +102,64 @@
     ]
   },
   {
-    "en": "Move",
-    "zh": "移动",
-    "where": [
-      "DrawFightBar | tuple"
-    ]
-  },
-  {
-    "en": "Drag",
-    "zh": "拖动",
-    "where": [
-      "DrawFightBar | tuple"
-    ]
-  },
-  {
-    "en": "Reset to bottom center",
-    "zh": "重置到底部中央",
-    "where": [
-      "DrawFightBar | tuple"
-    ]
-  },
-  {
-    "en": "Double LMB",
-    "zh": "双击左键",
-    "where": [
-      "DrawFightBar | tuple"
-    ]
-  },
-  {
-    "en": "X##fightleave",
-    "zh": null,
-    "where": [
-      "DrawFightBar | call:ImGui.Button"
-    ]
-  },
-  {
-    "en": "you left the fight.",
+    "en": "You left the fight.",
     "zh": "你退出了打架。",
     "where": [
-      "DrawFightBar | call:FightEnd"
+      "DrawFightBar | call:fight.FightEnd"
     ]
   },
   {
-    "en": "Leave the fight (also: /slappy fight leave).",
-    "zh": "退出打架（也可输入 /slappy fight leave）。",
+    "en": "Leave fight",
+    "zh": "退出打架",
     "where": [
-      "DrawFightBar | call:PluginTip.Text"
+      "DrawFightBar | call:PluginTip.Action"
     ]
   },
   {
-    "en": "Heal [{0}]\n+{1} health - every {2} s.",
-    "zh": "治疗 [{0}]\n恢复 {1} 点体力，每 {2} 秒可用一次。",
+    "en": "Heal [{0}]\n+{1} HP ({2}s cooldown).",
+    "zh": "治疗 [{0}]\n恢复 {1} 点体力（冷却 {2} 秒）。",
     "holes": [
       "FightKeyNames[which]",
       "FightHealBy",
       "FightHealCooldown:0"
     ],
     "where": [
-      "FightButton | call:PluginTip.Text"
+      "FightTip | return"
     ]
   },
   {
-    "en": "Block [{0}] - hold it\nHits do much less and can't stagger you. No attacking while you block.",
-    "zh": "格挡 [{0}]：按住\n受到的伤害大幅降低，且不会陷入硬直。格挡时无法攻击。",
+    "en": "Block [{0}] (hold)\nReduces incoming damage and prevents stagger. Can't attack while blocking.",
+    "zh": "格挡 [{0}]（按住）\n减少受到的伤害并防止硬直。格挡时无法攻击。",
     "holes": [
       "FightKeyNames[which]"
     ],
     "where": [
-      "FightButton | call:PluginTip.Text"
+      "FightTip | return"
     ]
   },
   {
-    "en": "{0} [{1}]\n{2} damage - every {3} s.{4}",
-    "zh": "{0} [{1}]\n{2} 点伤害，每 {3} 秒可用一次。{4}",
+    "en": "{0} [{1}]\n{2} damage ({3}s cooldown).{4}",
+    "zh": "{0} [{1}]\n{2} 点伤害（冷却 {3} 秒）。{4}",
     "holes": [
       "move.Name",
       "FightKeyNames[which]",
       "move.Damage",
       "move.Cooldown:0.#",
-      "(move.Stagger > 0 ? $\"\\n{move.Stagger * 100:0}% to stagger: no moving or attacking for {FightStaggerTime:0} s.\" : string.Empty)"
+      "(move.Stagger > 0 ? $\"\\n{move.Stagger * 100:0}% chance to stagger (can't move or attack for {FightStaggerTime:0}s).\" : string.Empty)"
     ],
     "where": [
-      "FightButton | call:PluginTip.Text"
+      "FightTip | return"
     ]
   },
   {
-    "en": "\n{0}% to stagger: no moving or attacking for {1} s.",
-    "zh": "\n{0}% 几率造成硬直：{1} 秒内无法移动或攻击。",
+    "en": "\n{0}% chance to stagger (can't move or attack for {1}s).",
+    "zh": "\n{0}% 几率造成硬直（{1} 秒内无法移动或攻击）。",
     "holes": [
       "move.Stagger * 100:0",
       "FightStaggerTime:0"
     ],
     "where": [
-      "FightButton | call:PluginTip.Text"
+      "FightTip | return"
     ]
   },
   {
@@ -132,44 +170,34 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] you're fighting {0}! Keys 1-5 and F, or the fight bar. /slappy fight leave ends it for you.",
-    "zh": "[Slappy & Grabby] 你正在和{0}打架！使用 1-5 和 F 键，或打架栏。输入 /slappy fight leave 可退出。",
-    "holes": [
-      "name"
-    ],
+    "en": "Knocked out",
+    "zh": "被击倒",
     "where": [
-      "UpdateFightAsk | call:Say"
+      "DrawKnockedOut | call:Look.PanelHeading"
     ]
   },
   {
-    "en": "Knocked out!",
-    "zh": "被击倒了！",
-    "where": [
-      "DrawKnockedOut | call:ImGui.TextColored"
-    ]
-  },
-  {
-    "en": "Getting up ends the fight for you.",
+    "en": "Getting up ends your fight.",
     "zh": "起身后，你的打架就结束了。",
     "where": [
-      "DrawKnockedOut | call:ImGui.TextUnformatted"
+      "DrawKnockedOut | call:ImGui.TextDisabled"
     ]
   },
   {
-    "en": "Get up ({0})###fightrevive",
-    "zh": "起身（{0}）###fightrevive",
+    "en": "Get up in {0}s",
+    "zh": "{0} 秒后可起身",
     "holes": [
-      "Math.Ceiling(wait):0"
+      "Math.Ceiling(wait)"
     ],
     "where": [
-      "DrawKnockedOut | call:ImGui.Button"
+      "DrawKnockedOut | set:label"
     ]
   },
   {
-    "en": "Get up###fightrevive",
-    "zh": "起身###fightrevive",
+    "en": "Get up",
+    "zh": "起来",
     "where": [
-      "DrawKnockedOut | call:ImGui.Button"
+      "DrawKnockedOut | set:label"
     ]
   }
 ]

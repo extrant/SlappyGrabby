@@ -18,7 +18,7 @@ namespace GrabbySlappy;
 
 /// <summary>一个分包。文件名带校验值：内容没变，插件更新后也不用重新下载。</summary>
 public sealed record CnPack(string Id, string Name, string About, string File, long Size, string Sha256) {
-    /// <summary>解压到的文件夹名（与上游道具包的规则相同，装过完整版的可以直接沿用）。</summary>
+    /// <summary>解压到的文件夹名。</summary>
     public string Key => Sha256[..12];
 }
 
@@ -145,6 +145,16 @@ public sealed class CnPackStore : IDisposable {
         return picked.Count > 0 ? picked : all;
     }
 
+    /// <summary>道具下载用的线路前缀，空 = 直连。选了哪条就只用哪条。</summary>
+    internal string[] Prefixes() {
+        var all = new List<(string Name, string Prefix)>();
+        if(PrefixOf(Choices.Mirror) is { } own) all.Add((Custom, own));
+        all.Add((GitHub, string.Empty));
+        foreach(var mirror in mirrors) all.Add((NameOf(mirror), mirror));
+        var picked = all.Where(s => s.Name == Choices.Source).ToList();
+        return (picked.Count > 0 ? picked : all).Select(s => s.Prefix).ToArray();
+    }
+
     public void Download(CnPackEntry entry) {
         if(entry.Busy || entry.State == CnPackState.Ready) return;
         lock(Choices) if(!Choices.Wanted.Contains(entry.Pack.Sha256)) Choices.Wanted.Add(entry.Pack.Sha256);
@@ -207,7 +217,7 @@ public sealed class CnPackStore : IDisposable {
     private async Task Fetch(CnPackEntry entry, CancellationToken token) {
         var said = new Dictionary<string, string>();
         const int passes = 3;
-        if(Choices.Source.Length == 0) await UpdateMirrors(entry, token);
+        if(Choices.Source.Length == 0) await UpdateMirrors(() => entry.State = CnPackState.Probing, token);
         for(var pass = 0; pass < passes; pass++) {
             if(pass > 0) Measured = null;   // 刚才都没下成：重新测
             var sources = await Ranked(entry, SourcesFor(entry.Pack), token);
@@ -262,9 +272,9 @@ public sealed class CnPackStore : IDisposable {
     }
 
     /// <summary>取最新的镜像列表，直连和现有镜像一起问，用最先答对的。取不到就用手上的。取到后一小时、没取到十分钟内不再取。</summary>
-    private async Task UpdateMirrors(CnPackEntry entry, CancellationToken token) {
+    internal async Task UpdateMirrors(Action begin, CancellationToken token) {
         if(mirrorList.Length == 0 || Environment.TickCount64 < listAgain) return;
-        entry.State = CnPackState.Probing;
+        begin();
         using var stop = CancellationTokenSource.CreateLinkedTokenSource(token);
         stop.CancelAfter(ListFor);
         var prefixes = mirrors.Prepend(string.Empty);

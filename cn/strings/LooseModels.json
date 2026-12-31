@@ -1,0 +1,37 @@
+[
+  {
+    "en": "a loose model asked for",
+    "zh": null,
+    "where": [
+      "LooseWant | call:Presence.OnThread"
+    ]
+  },
+  {
+    "en": "a loose model looked up",
+    "zh": null,
+    "where": [
+      "LooseOf | call:Presence.OnThread"
+    ]
+  },
+  {
+    "en": "the game made none",
+    "zh": null,
+    "where": [
+      "LooseMake | call:LooseFails"
+    ]
+  },
+  {
+    "en": "a loose model hidden",
+    "zh": null,
+    "where": [
+      "LooseHide | call:Presence.OnThread"
+    ]
+  },
+  {
+    "en": "a loose model handed on",
+    "zh": null,
+    "where": [
+      "LooseMoves | call:Presence.OnThread"
+    ]
+  }
+]

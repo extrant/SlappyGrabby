@@ -4,42 +4,42 @@
     "zh": "已放下。",
     "where": [
       "CarryCommand | call:CarryStopOne",
-      "DrawBody | call:plugin.CarryStopOne"
+      "DrawBody | call:carrying.CarryStopOne"
     ]
   },
   {
-    "en": "[Slappy & Grabby] only someone with a body like yours can be carried.",
-    "zh": "[Slappy & Grabby] 只能抱起与你体型骨架相同的角色。",
+    "en": "[Slappy & Grabby] Only humanoid characters can be carried.",
+    "zh": "[Slappy & Grabby] 只能抱起人形角色。",
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] you got down - they can't pick you up again for 20 seconds.",
+    "en": "[Slappy & Grabby] You got down. They can't pick you up again for 20 seconds.",
     "zh": "[Slappy & Grabby] 你下来了，20 秒内对方不能再抱起你。",
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] target who to carry first.",
+    "en": "[Slappy & Grabby] Target someone to carry first.",
     "zh": "[Slappy & Grabby] 请先选中要抱起的目标。",
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] you're dragging {0} by the tail - let go of their tail first (/slappy tail on them).",
+    "en": "[Slappy & Grabby] You're dragging {0} by the tail - let go first (/slappy tail on them).",
     "zh": "[Slappy & Grabby] 你正拽着 {0} 的尾巴，请先松开（对其使用 /slappy tail）。",
     "holes": [
-      "dragging.Name"
+      "dragging"
     ],
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] you carry {0} already - put someone down first (/slappy carries).",
+    "en": "[Slappy & Grabby] You're already carrying {0} people - put someone down first (/slappy carries).",
     "zh": "[Slappy & Grabby] 你已经抱着 {0} 个人了，请先放下一个（/slappy carries）。",
     "holes": [
       "CarryMost"
@@ -49,38 +49,38 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] the plugin is off.",
+    "en": "[Slappy & Grabby] The plugin is disabled.",
     "zh": "[Slappy & Grabby] 插件已关闭。",
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] no carrying in a duty, PvP or GPose.",
+    "en": "[Slappy & Grabby] Carrying isn't available in duties, PvP, or GPose.",
     "zh": "[Slappy & Grabby] 副本、PvP 和集体动作中不能抱起。",
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] not from a mount.",
-    "zh": "[Slappy & Grabby] 骑乘坐骑时不能这样做。",
+    "en": "[Slappy & Grabby] Can't carry while mounted.",
+    "zh": "[Slappy & Grabby] 骑乘坐骑时不能抱起。",
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] too far away - stand right by them to pick them up.",
-    "zh": "[Slappy & Grabby] 太远了，请站到对方身边再抱起。",
+    "en": "[Slappy & Grabby] Too far away - move closer to pick them up.",
+    "zh": "[Slappy & Grabby] 太远了，请走近些再抱起。",
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] carrying your {0}: {1}. /slappy cpose: another way. /slappy carry on them: put down.",
-    "zh": "[Slappy & Grabby] 正抱着你的{0}：{1}。/slappy cpose：换一种抱法。再次对其使用 /slappy carry：放下。",
+    "en": "[Slappy & Grabby] Carrying your {0} ({1}). Use /slappy cpose to change pose, or /slappy carry on them to put down.",
+    "zh": "[Slappy & Grabby] 正抱着你的{0}（{1}）。使用 /slappy cpose 切换姿势，对其使用 /slappy carry 放下。",
     "holes": [
-      "(IsActor(who) ? \"actor\" : \"copy\")",
+      "(scene.IsActor(who) ? \"actor\" : \"copy\")",
       "CarryData.Names[copy.Kind]"
     ],
     "where": [
@@ -102,15 +102,15 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] that one can't be carried (it needs a person's body).",
+    "en": "[Slappy & Grabby] Can't carry this target (requires a humanoid body).",
     "zh": "[Slappy & Grabby] 无法抱起该目标（需要人形身体）。",
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] carrying {0}: {1}. /slappy cpose: another way. /slappy carry on them: put down.",
-    "zh": "[Slappy & Grabby] 正抱着 {0}：{1}。/slappy cpose：换一种抱法。再次对其使用 /slappy carry：放下。",
+    "en": "[Slappy & Grabby] Carrying {0} ({1}). Use /slappy cpose to change pose, or /slappy carry on them to put down.",
+    "zh": "[Slappy & Grabby] 正抱着 {0}（{1}）。使用 /slappy cpose 切换姿势，对其使用 /slappy carry 放下。",
     "holes": [
       "npc.Name",
       "CarryData.Names[npc.Kind]"
@@ -120,17 +120,17 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] other players: only your pairs can be carried.",
-    "zh": "[Slappy & Grabby] 对于其他玩家，只能抱起你的配对玩家。",
+    "en": "[Slappy & Grabby] Only pairs can be carried.",
+    "zh": "[Slappy & Grabby] 只能抱起配对玩家。",
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] can't carry {0}: {1}",
+    "en": "[Slappy & Grabby] Can't carry {0}: {1}",
     "zh": "[Slappy & Grabby] 无法抱起 {0}：{1}",
     "holes": [
-      "NameOf(who)",
+      "people.Pairs.NameOf(who)",
       "why"
     ],
     "where": [
@@ -138,18 +138,18 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] {0} is asking to carry you - answer that first.",
-    "zh": "[Slappy & Grabby] {0} 正在请求抱起你，请先回应。",
+    "en": "[Slappy & Grabby] {0} is asking to carry you - respond to their request first.",
+    "zh": "[Slappy & Grabby] {0} 正在请求抱起你，请先回应对方的请求。",
     "holes": [
-      "NameOf(who)"
+      "people.Pairs.NameOf(who)"
     ],
     "where": [
       "CarryCommand | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] asked {0} - once they accept you carry them. /slappy carry on them again: never mind.",
-    "zh": "[Slappy & Grabby] 已向 {0} 发出请求，对方同意后你就会抱起对方。再次对其使用 /slappy carry：取消。",
+    "en": "[Slappy & Grabby] Asked to carry {0}. Use /slappy carry on them again to cancel.",
+    "zh": "[Slappy & Grabby] 已请求抱起 {0}。再次对其使用 /slappy carry 可取消。",
     "holes": [
       "asked.Name"
     ],
@@ -169,7 +169,7 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] carrying: {0}",
+    "en": "[Slappy & Grabby] Carrying: {0}",
     "zh": "[Slappy & Grabby] 抱起：{0}",
     "holes": [
       "why"
@@ -179,8 +179,8 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] {0}: not with a Lalafell.",
-    "zh": "[Slappy & Grabby] {0}：不能用于拉拉菲尔族。",
+    "en": "[Slappy & Grabby] {0} isn't available with Lalafell.",
+    "zh": "[Slappy & Grabby] 拉拉菲尔族无法使用{0}。",
     "holes": [
       "CarryData.Names[kind]"
     ],
@@ -201,24 +201,31 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] the one carrying you picks how (/slappy carry gets you down).",
-    "zh": "[Slappy & Grabby] 抱法由抱着你的人决定（/slappy carry 可以让你下来）。",
+    "en": "[Slappy & Grabby] Only the person carrying you can change the pose (use /slappy carry to get down).",
+    "zh": "[Slappy & Grabby] 只有抱着你的人才能切换姿势（使用 /slappy carry 下来）。",
     "where": [
       "NextCarryPose | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] You aren't carrying anyone.",
+    "zh": "[Slappy & Grabby] 你没有抱着任何人。",
+    "where": [
+      "CarriesCommand | call:Say"
     ]
   },
   {
     "en": "Carrying###GrabbySlappyCarry",
     "zh": "抱着的人###GrabbySlappyCarry",
     "where": [
-      "CarryWindow.ctor | new:base"
+      "CarryWindow | "
     ]
   },
   {
     "en": "Carrying",
     "zh": "抱着的人",
     "where": [
-      "DrawBody | call:PanelHeading"
+      "DrawBody | call:Look.PanelHeading"
     ]
   },
   {
@@ -298,22 +305,22 @@
     "en": "Put everyone down",
     "zh": "放下所有人",
     "where": [
-      "DrawBody | call:OptionsWindow.ToolButton"
+      "DrawBody | call:Look.ToolButton"
     ]
   },
   {
     "en": "everyone put down.",
     "zh": "已放下所有人。",
     "where": [
-      "DrawBody | call:plugin.CarryStop",
-      "UpdateCarry | call:CarryStop"
+      "DrawBody | call:carrying.CarryStop",
+      "FindMyCarries | call:CarryStop"
     ]
   },
   {
     "en": "Position and rotation",
     "zh": "位置和旋转",
     "where": [
-      "CarryDevDraw | call:PanelHeading"
+      "CarryDevDraw | call:Look.PanelHeading"
     ]
   },
   {
@@ -324,42 +331,42 @@
     ]
   },
   {
-    "en": "left / right##carrydevx",
+    "en": "Left / right##carrydevx",
     "zh": "左右##carrydevx",
     "where": [
       "CarryDevDraw | call:Row"
     ]
   },
   {
-    "en": "tip fwd / back##carryrotx",
+    "en": "Tilt fwd / back##carryrotx",
     "zh": "前后俯仰##carryrotx",
     "where": [
       "CarryDevDraw | call:Row"
     ]
   },
   {
-    "en": "up / down##carrydevy",
+    "en": "Up / down##carrydevy",
     "zh": "上下##carrydevy",
     "where": [
       "CarryDevDraw | call:Row"
     ]
   },
   {
-    "en": "turn##carryroty",
+    "en": "Turn##carryroty",
     "zh": "水平旋转##carryroty",
     "where": [
       "CarryDevDraw | call:Row"
     ]
   },
   {
-    "en": "forward / back##carrydevz",
+    "en": "Forward / back##carrydevz",
     "zh": "前后##carrydevz",
     "where": [
       "CarryDevDraw | call:Row"
     ]
   },
   {
-    "en": "roll##carryrotz",
+    "en": "Roll##carryrotz",
     "zh": "翻滚##carryrotz",
     "where": [
       "CarryDevDraw | call:Row"
@@ -369,101 +376,80 @@
     "en": "Reset position",
     "zh": "重置位置",
     "where": [
-      "CarryDevDraw | call:OptionsWindow.ToolButton"
+      "CarryDevDraw | call:Look.ToolButton"
     ]
   },
   {
     "en": "Reset position and rotation for this slot and pose.",
     "zh": "重置该位置和姿势的位移与旋转。",
     "where": [
-      "CarryDevDraw | call:OptionsWindow.ToolButton"
+      "CarryDevDraw | call:Look.ToolButton"
     ]
   },
   {
-    "en": "gone - not carried any more.",
-    "zh": "对方不在了，不再抱着。",
+    "en": "gone - carry ended.",
+    "zh": "对方已不在，抱起结束。",
     "where": [
-      "UpdateCarry | call:CarryStopOne"
+      "FindMyCarries | call:CarryStopOne"
     ]
   },
   {
-    "en": "on a mount - put down.",
-    "zh": "有人骑上了坐骑，已放下。",
+    "en": "mounted - put down.",
+    "zh": "骑上了坐骑，已放下。",
     "where": [
-      "UpdateCarry | call:CarryStopOne"
+      "FindMyCarries | call:CarryStopOne"
     ]
   },
   {
-    "en": "too far apart - not carried any more.",
-    "zh": "距离太远，不再抱着。",
+    "en": "too far apart - carry ended.",
+    "zh": "距离太远，抱起结束。",
     "where": [
-      "UpdateCarry | call:CarryStopOne"
+      "FindMyCarries | call:CarryStopOne"
     ]
   },
   {
-    "en": "[Slappy & Grabby] {0} said yes - you carry them: {1}. /slappy cpose (them targeted) or their name in /slappy carries: another way.",
-    "zh": "[Slappy & Grabby] {0} 同意了，你抱起了对方：{1}。选中对方使用 /slappy cpose，或在 /slappy carries 中点击其名字：换一种抱法。",
+    "en": "[Slappy & Grabby] {0} accepted - now carrying them ({1}). Use /slappy cpose or click their name in /slappy carries to change pose.",
+    "zh": "[Slappy & Grabby] {0} 已接受，正抱着对方（{1}）。使用 /slappy cpose，或在 /slappy carries 中点击对方的名字切换姿势。",
     "holes": [
       "one.Name",
       "CarryData.Names[one.Kind]"
     ],
     "where": [
-      "UpdateCarry | call:Say"
+      "FindMyCarries | call:Say"
     ]
   },
   {
     "en": "got down.",
     "zh": "对方下来了。",
     "where": [
-      "UpdateCarry | call:CarryStopOne"
+      "FindMyCarries | call:CarryStopOne"
     ]
   },
   {
-    "en": "said no.",
+    "en": "declined.",
     "zh": "对方拒绝了。",
     "where": [
-      "UpdateCarry | call:CarryStopOne"
+      "FindMyCarries | call:CarryStopOne"
     ]
   },
   {
-    "en": "[Slappy & Grabby] asked {0} about that way of carrying them - as a bride till they say yes.",
+    "en": "[Slappy & Grabby] Asked {0} about that way of carrying them - as a bride till they say yes.",
     "zh": "[Slappy & Grabby] 已就这种抱法征求 {0} 的同意，对方同意前保持公主抱。",
     "holes": [
       "one.Name"
     ],
     "where": [
-      "UpdateCarry | call:Say"
+      "FindMyCarries | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] {0} carries you. /slappy carry gets you down.",
-    "zh": "[Slappy & Grabby] {0} 正抱着你。使用 /slappy carry 可以下来。",
+    "en": "[Slappy & Grabby] {0} is carrying you. Use /slappy carry to get down.",
+    "zh": "[Slappy & Grabby] {0} 正抱着你。使用 /slappy carry 下来。",
     "holes": [
-      "NameOf(remote.Owner)"
+      "people.Pairs.NameOf(remote.Owner)"
     ],
     "where": [
-      "UpdateCarry | call:Say"
-    ]
-  },
-  {
-    "en": "wants to carry you upside down (18+).",
-    "zh": "想把你倒着抱起来（18+）。",
-    "where": [
-      "DrawCarryPrompt | call:ConsentPrompt"
-    ]
-  },
-  {
-    "en": "wants to drag you along by your tail.",
-    "zh": "想拽着你的尾巴拖着你走。",
-    "where": [
-      "DrawCarryPrompt | set:message"
-    ]
-  },
-  {
-    "en": "wants to pick you up and carry you.",
-    "zh": "想把你抱起来带着走。",
-    "where": [
-      "DrawCarryPrompt | set:message"
+      "FindPairCarries | call:Say"
     ]
   }
 ]

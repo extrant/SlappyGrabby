@@ -1,0 +1,37 @@
+[
+  {
+    "en": "There's a game on at yours.",
+    "zh": "你这边正有一局在进行。",
+    "where": [
+      "Chosen | call:its.Doings.Say"
+    ]
+  },
+  {
+    "en": "Your board's set up for checkers.",
+    "zh": "你的棋盘已摆成西洋跳棋。",
+    "where": [
+      "Chosen | call:its.Doings.Say"
+    ]
+  },
+  {
+    "en": "Your board's set up for chess.",
+    "zh": "你的棋盘已摆成国际象棋。",
+    "where": [
+      "Chosen | call:its.Doings.Say"
+    ]
+  },
+  {
+    "en": "Shift + drag moves it. Click what's over it to sit down.",
+    "zh": "Shift + 拖动可移动它。点击它上方的提示即可坐下。",
+    "where": [
+      "PutUpSays | return"
+    ]
+  },
+  {
+    "en": "Board",
+    "zh": "棋盘",
+    "where": [
+      "MenuOfYours | call:TableSizing.Menu"
+    ]
+  }
+]

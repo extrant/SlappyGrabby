@@ -1,0 +1,9 @@
+[
+  {
+    "en": "Table in the middle",
+    "zh": "中间放桌子",
+    "where": [
+      "Menu | call:ImGui.Checkbox"
+    ]
+  }
+]

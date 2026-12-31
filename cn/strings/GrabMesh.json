@@ -1,0 +1,9 @@
+[
+  {
+    "en": "interaction: mesh pick",
+    "zh": null,
+    "where": [
+      "PickGrabMesh | call:perf.Time"
+    ]
+  }
+]

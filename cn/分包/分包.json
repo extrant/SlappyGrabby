@@ -2,7 +2,6 @@
   "address": "https://github.com/extrant/SlappyGrabby/releases/download/packs/",
   "mirrorList": "https://raw.githubusercontent.com/extrant/SlappyGrabby/cn/cn/mirrors.json",
   "packs": [
-    { "id": "Sounds", "name": "音效包", "about": "拍打、牵绳、亲吻、呻吟和 DPS 等全部声音。\n不下载：功能照常，但没有声音。" },
-    { "id": "RpProps", "name": "RP 道具包", "about": "酒水、香烟、球类等 RP 道具的模型和贴图。\n不下载：拿不出 RP 道具，也看不到配对玩家手里的。" }
+    { "id": "Sounds", "name": "音效包", "about": "拍打、牵绳、亲吻、呻吟和 DPS 等全部声音。\n不下载：功能照常，但没有声音。" }
   ]
 }

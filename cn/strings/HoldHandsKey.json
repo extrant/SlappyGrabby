@@ -1,27 +1,27 @@
 [
   {
-    "en": "[Slappy & Grabby] target someone within 5 m to hold hands with.",
+    "en": "[Slappy & Grabby] Target someone within 5 m to hold hands with.",
     "zh": "[Slappy & Grabby] 请选中 5 m 内的目标来牵手。",
     "where": [
       "HoldHandsTogglePress | call:Say",
-      "UpdateHoldHandsKey | call:Say"
+      "Tick | call:Say"
     ]
   },
   {
-    "en": "[Slappy & Grabby] nobody's on your leash.",
+    "en": "[Slappy & Grabby] Asked {0} to hold hands - waiting for them to accept.",
+    "zh": "[Slappy & Grabby] 已向 {0} 发出牵手请求，等待对方接受。",
+    "holes": [
+      "people.Pairs.NameOf(pick)"
+    ],
+    "where": [
+      "Tick | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Nobody is on your leash.",
     "zh": "[Slappy & Grabby] 你没有用牵绳牵着任何人。",
     "where": [
       "YankCommand | call:Say"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] asked {0} to hold hands - waiting for them to accept.",
-    "zh": "[Slappy & Grabby] 已向{0}发出牵手请求，等待对方接受。",
-    "holes": [
-      "NameOf(pick)"
-    ],
-    "where": [
-      "UpdateHoldHandsKey | call:Say"
     ]
   }
 ]

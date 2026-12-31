@@ -1,5 +1,26 @@
 [
   {
+    "en": "[Slappy & Grabby] Slipped off the leash. You can't be leashed again for 30 seconds.",
+    "zh": "[Slappy & Grabby] 你挣脱了牵绳，30 秒内不能再给你系上。",
+    "where": [
+      "UnleashCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] You aren't on anyone's leash.",
+    "zh": "[Slappy & Grabby] 你没有被任何人的牵绳牵着。",
+    "where": [
+      "UnleashCommand | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Nobody is on your leash.",
+    "zh": "[Slappy & Grabby] 你没有用牵绳牵着任何人。",
+    "where": [
+      "LeashesCommand | call:Say"
+    ]
+  },
+  {
     "en": "Brown",
     "zh": "棕色",
     "where": [
@@ -59,7 +80,7 @@
     "en": "Which leash?###GrabbySlappyLeashPick",
     "zh": "选择哪条牵绳？###GrabbySlappyLeashPick",
     "where": [
-      "LeashPickWindow.ctor | new:base"
+      "LeashPickWindow | "
     ]
   },
   {
@@ -106,27 +127,17 @@
     ]
   },
   {
-    "en": "[Slappy & Grabby] {0} is off your leash.",
-    "zh": "[Slappy & Grabby] 已解下 {0} 的牵绳。",
-    "holes": [
-      "NameOf(line.Actor)"
-    ],
-    "where": [
-      "TakeLeashOff | call:Say"
-    ]
-  },
-  {
     "en": "Balloons###GrabbySlappyBalloons",
     "zh": "气球###GrabbySlappyBalloons",
     "where": [
-      "LeashWindow.ctor | new:base"
+      "LeashWindow | "
     ]
   },
   {
     "en": "Leashes###GrabbySlappyLeashes",
     "zh": "牵绳###GrabbySlappyLeashes",
     "where": [
-      "LeashWindow.ctor | new:base"
+      "LeashWindow | "
     ]
   },
   {
@@ -200,8 +211,8 @@
     ]
   },
   {
-    "en": "A leash from the leasher's hand to the leashed one. Between the same two again: that one changed to this.",
-    "zh": "从牵绳方的手连到被牵方的牵绳。对同样两人再次添加，则把原来那条改成现在的设置。",
+    "en": "Adds a leash from the leasher's hand to the leashed character. Adding one between the same pair updates it.",
+    "zh": "添加一条从牵绳方的手连到被牵方的牵绳。对同样两人再次添加，则会更新原来那条。",
     "where": [
       "DrawPose | call:PluginTip.Text"
     ]
@@ -215,7 +226,7 @@
     ]
   },
   {
-    "en": "How much of the chain hangs between them - the rest is taken up into the hand.",
+    "en": "How much chain hangs between them; the rest is gathered in the hand.",
     "zh": "两人之间垂着的锁链长度，其余部分收在手里。",
     "where": [
       "DrawPose | call:PluginTip.Text"
@@ -230,8 +241,8 @@
     ]
   },
   {
-    "en": "Keeps off the body",
-    "zh": "与身体的间隔",
+    "en": "Body clearance",
+    "zh": "身体间距",
     "where": [
       "DrawPose | call:ImGui.SliderInt",
       "DrawBody | call:ImGui.SliderInt"
@@ -277,8 +288,8 @@
     ]
   },
   {
-    "en": "Clip back##poseleashclip{0}",
-    "zh": "扣环复位##poseleashclip{0}",
+    "en": "Reset clip##poseleashclip{0}",
+    "zh": "重置扣环##poseleashclip{0}",
     "holes": [
       "i"
     ],
@@ -287,15 +298,15 @@
     ]
   },
   {
-    "en": "The clip's on a spot you picked - this puts it back where it goes.",
-    "zh": "扣环现在位于你选的位置，点此放回原位。",
+    "en": "Resets the clip to its default position.",
+    "zh": "将扣环重置到默认位置。",
     "where": [
       "DrawPose | call:PluginTip.Text"
     ]
   },
   {
-    "en": "Ctrl + click / drag on the leashed one: where it's clipped on.\nCtrl + the mouse wheel: the clip out of their skin / in closer.",
-    "zh": "在被牵方身上 Ctrl + 点击 / 拖动：选择扣环的位置。\nCtrl + 鼠标滚轮：让扣环离皮肤更远 / 更近。",
+    "en": "Ctrl + click/drag on the leashed character: set clip position.\nCtrl + scroll: move clip closer to or away from skin.",
+    "zh": "在被牵方身上 Ctrl + 点击 / 拖动：设置扣环位置。\nCtrl + 滚轮：让扣环离皮肤更近或更远。",
     "where": [
       "DrawPose | call:ImGui.TextDisabled"
     ]
@@ -322,57 +333,57 @@
     ]
   },
   {
-    "en": "Free Mode",
+    "en": "Free mode",
     "zh": "自由模式",
     "where": [
       "DrawBody | call:ImGui.RadioButton"
     ]
   },
   {
-    "en": "Nobody's walked along, pulled or slowed down - you both move as you like.",
-    "zh": "不会带着、拉着任何人走，也不会减速，双方都可以随意移动。",
+    "en": "No one is led, pulled, or slowed down - both move freely.",
+    "zh": "不会带着、拉着任何人走，也不会减速，双方都可以自由移动。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
   },
   {
-    "en": "How much of the chain hangs between you - the rest is taken up into your hand.\nOne leash alone: the mouse wheel over them below.",
-    "zh": "你们之间垂着的锁链长度，其余部分收在你手里。\n只调一条牵绳：在下方对方的名字上滚动鼠标滚轮。",
+    "en": "How much chain hangs between you; the rest is gathered in your hand.\nScroll over a name below to adjust one leash.",
+    "zh": "你们之间垂着的锁链长度，其余部分收在你手里。\n在下方的名字上滚动滚轮可单独调节一条牵绳。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
   },
   {
-    "en": "How much of the chain hangs between you - the rest is taken up into your hand - and they walk that much closer.\nOne leash alone: the mouse wheel over them below.",
-    "zh": "你们之间垂着的锁链长度，其余部分收在你手里，对方也会相应走得更近。\n只调一条牵绳：在下方对方的名字上滚动鼠标滚轮。",
+    "en": "How much chain hangs between you (the rest is gathered in your hand), bringing them that much closer.\nScroll over a name below to adjust one leash.",
+    "zh": "你们之间垂着的锁链长度（其余部分收在你手里），对方也会相应离你更近。\n在下方的名字上滚动滚轮可单独调节一条牵绳。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
   },
   {
-    "en": "The chain's links bigger or smaller, on top of the size they already have (the handle stays as it is).\nBigger links make the same chain longer.",
-    "zh": "在原有尺寸的基础上放大或缩小链环（握把不变）。\n链环越大，同一条锁链就越长。",
+    "en": "Scales the chain links on top of their base size (handle stays the same).\nLarger links also make the chain longer.",
+    "zh": "在原有尺寸的基础上缩放链环（握把不变）。\n链环越大，锁链也越长。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
   },
   {
-    "en": "How far the chain keeps away from their chest and belly, so it doesn't hang into them.",
-    "zh": "锁链与对方胸部和腹部保持的距离，避免垂进身体里。",
+    "en": "Keeps the chain away from their chest and belly so it doesn't clip.",
+    "zh": "让锁链与对方的胸部和腹部保持距离，避免穿模。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
   },
   {
-    "en": "How far from you",
-    "zh": "与你的距离",
+    "en": "Follow distance",
+    "zh": "跟随距离",
     "where": [
       "DrawBody | call:ImGui.SliderInt"
     ]
   },
   {
-    "en": "All their spots nearer to you (100%: as set up).",
-    "zh": "让所有位置都离你更近（100%：原始设置）。",
+    "en": "Scales how far from you they walk (100% is default).",
+    "zh": "调节对方走路时离你的距离（默认 100%）。",
     "where": [
       "DrawBody | call:PluginTip.Text"
     ]
@@ -515,8 +526,8 @@
     ]
   },
   {
-    "en": "Clip back where it goes",
-    "zh": "把扣环放回原位",
+    "en": "Reset clip position",
+    "zh": "重置扣环位置",
     "where": [
       "DrawHands | call:ImGui.Selectable"
     ]
@@ -591,7 +602,7 @@
     "en": "Let go of {0} - off they float",
     "zh": "松开 {0}，让对方飘走",
     "holes": [
-      "plugin.NameOf(line.Actor)"
+      "pairs.NameOf(line.Actor)"
     ],
     "where": [
       "DrawHands | call:PluginTip.Text"
@@ -601,7 +612,7 @@
     "en": "Unleash {0}",
     "zh": "解下 {0} 的牵绳",
     "holes": [
-      "plugin.NameOf(line.Actor)"
+      "pairs.NameOf(line.Actor)"
     ],
     "where": [
       "DrawHands | call:PluginTip.Text"
@@ -622,15 +633,15 @@
     ]
   },
   {
-    "en": "Six is all your hands can hold.",
+    "en": "Your hands can hold at most six.",
     "zh": "你的双手最多只能拿六条。",
     "where": [
       "DrawHands | call:PluginTip.Text"
     ]
   },
   {
-    "en": "You've one out already - clip it on someone.",
-    "zh": "你已经拿出一条了，先给某人扣上。",
+    "en": "You already have a leash in hand - clip it onto someone first.",
+    "zh": "你手里已经有一条牵绳了，先给某人扣上。",
     "where": [
       "DrawHands | call:PluginTip.Text"
     ]
@@ -643,15 +654,15 @@
     ]
   },
   {
-    "en": "Your target made a balloon.",
+    "en": "Turn your target into a balloon.",
     "zh": "把你的目标变成气球。",
     "where": [
       "DrawHands | call:PluginTip.Text"
     ]
   },
   {
-    "en": "Take another leash out (to clip on someone).",
-    "zh": "再拿出一条牵绳（用来给某人扣上）。",
+    "en": "Take out another leash to clip onto someone.",
+    "zh": "再拿出一条牵绳，用来给某人扣上。",
     "where": [
       "DrawHands | call:PluginTip.Text"
     ]
@@ -664,8 +675,8 @@
     ]
   },
   {
-    "en": "The string thicker or thinner.",
-    "zh": "让细绳更粗或更细。",
+    "en": "Scales the balloon string thickness.",
+    "zh": "调节气球绳子的粗细。",
     "where": [
       "DrawBalloonSettings | call:PluginTip.Text"
     ]

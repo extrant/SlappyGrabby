@@ -1,0 +1,68 @@
+[
+  {
+    "en": "Too many models in the area for the game to animate another character.",
+    "zh": "周围的模型过多，游戏无法再为更多角色播放动画。",
+    "where": [
+      "Make | set:crowded"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0}",
+    "zh": null,
+    "holes": [
+      "crowded"
+    ],
+    "where": [
+      "Make | call:Say"
+    ]
+  },
+  {
+    "en": "making a character",
+    "zh": null,
+    "where": [
+      "Make | call:.Object"
+    ]
+  },
+  {
+    "en": "deleting a character",
+    "zh": null,
+    "where": [
+      "DeleteCharacter | call:.Object"
+    ]
+  },
+  {
+    "en": "making a light",
+    "zh": null,
+    "where": [
+      "MakeLight | call:.Object"
+    ]
+  },
+  {
+    "en": "making an effect",
+    "zh": null,
+    "where": [
+      "MakeEffect | call:.Object"
+    ]
+  },
+  {
+    "en": "Client.System.Scheduler.Instance.VfxObject",
+    "zh": null,
+    "where": [
+      "MakeEffect | call:VfxObject.Create"
+    ]
+  },
+  {
+    "en": "making a loose model",
+    "zh": null,
+    "where": [
+      "MakeWeapon | call:.Object"
+    ]
+  },
+  {
+    "en": "destroying a loose model or a light",
+    "zh": null,
+    "where": [
+      "LooseDestroyed | call:.Object"
+    ]
+  }
+]

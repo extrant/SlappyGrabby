@@ -3,14 +3,14 @@
     "en": "Player",
     "zh": "玩家",
     "where": [
-      "FindCrowd | set:one.Name"
+      "Find | call:one.Seen"
     ]
   },
   {
     "en": "NPC",
     "zh": null,
     "where": [
-      "FindCrowd | set:one.Name"
+      "Find | call:one.Seen"
     ]
   }
 ]

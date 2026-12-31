@@ -1,5 +1,19 @@
 [
   {
+    "en": "Both hands",
+    "zh": "双手",
+    "where": [
+      "HoldName | return"
+    ]
+  },
+  {
+    "en": "Hand in hand",
+    "zh": "手牵手",
+    "where": [
+      "HoldName | return"
+    ]
+  },
+  {
     "en": "held by the fingers",
     "zh": "牵着手指",
     "where": [
