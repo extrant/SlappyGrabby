@@ -89,5 +89,12 @@
     "where": [
       "DuoNames | set:DuoNames"
     ]
+  },
+  {
+    "en": "duoSent",
+    "zh": "",
+    "where": [
+      "ReadDuo | call:d.Says"
+    ]
   }
 ]

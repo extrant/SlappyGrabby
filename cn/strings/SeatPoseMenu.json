@@ -7,6 +7,13 @@
     ]
   },
   {
+    "en": "Ground sit",
+    "zh": "",
+    "where": [
+      "Draw | call:PanelHeading"
+    ]
+  },
+  {
     "en": "Where",
     "zh": "位置",
     "where": [
@@ -42,6 +49,14 @@
     ]
   },
   {
+    "en": "Height",
+    "zh": "高度",
+    "where": [
+      "Draw | call:PanelHeading",
+      "Moves | call:SeatPanel.Slide"
+    ]
+  },
+  {
     "en": "Hands",
     "zh": "手臂",
     "where": [
@@ -74,6 +89,48 @@
     "zh": "动画原样播放，臀部、腿和手臂都照动画来，只固定你坐的位置。",
     "where": [
       "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Your seat",
+    "zh": "",
+    "where": [
+      "Moves | call:PanelHeading"
+    ]
+  },
+  {
+    "en": "Closer",
+    "zh": "",
+    "where": [
+      "Moves | call:SeatPanel.Slide"
+    ]
+  },
+  {
+    "en": "Left",
+    "zh": "左",
+    "where": [
+      "Moves | call:SeatPanel.Slide"
+    ]
+  },
+  {
+    "en": "Turn",
+    "zh": "水平旋转",
+    "where": [
+      "Moves | call:SeatPanel.Slide"
+    ]
+  },
+  {
+    "en": "Back in place",
+    "zh": "回到原位",
+    "where": [
+      "Moves | call:ToolButton"
+    ]
+  },
+  {
+    "en": "As you first sat down.",
+    "zh": "恢复到你刚坐下时的位置。",
+    "where": [
+      "Moves | call:ToolButton"
     ]
   }
 ]

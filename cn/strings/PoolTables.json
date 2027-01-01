@@ -212,6 +212,48 @@
     ]
   },
   {
+    "en": "Easy",
+    "zh": "",
+    "where": [
+      "RpPoolLevels | tuple"
+    ]
+  },
+  {
+    "en": "Shows your aim line and where the balls will go.",
+    "zh": "",
+    "where": [
+      "RpPoolLevels | tuple"
+    ]
+  },
+  {
+    "en": "Normal",
+    "zh": "普通",
+    "where": [
+      "RpPoolLevels | tuple"
+    ]
+  },
+  {
+    "en": "Shows your aim line and where your ball will hit, not where the balls go after that.",
+    "zh": "",
+    "where": [
+      "RpPoolLevels | tuple"
+    ]
+  },
+  {
+    "en": "Hard",
+    "zh": "",
+    "where": [
+      "RpPoolLevels | tuple"
+    ]
+  },
+  {
+    "en": "No lines at all. Aim with the cue alone.",
+    "zh": "",
+    "where": [
+      "RpPoolLevels | tuple"
+    ]
+  },
+  {
     "en": "Rules",
     "zh": "规则",
     "where": [
@@ -233,17 +275,27 @@
     ]
   },
   {
-    "en": "Player",
-    "zh": "玩家",
+    "en": "Difficulty",
+    "zh": "",
     "where": [
       "PoolMenu | call:Look.PanelHeading"
     ]
   },
   {
-    "en": "Walk to shot",
-    "zh": "走到击球位",
+    "en": "{0}\nCan be changed once this game's over.",
+    "zh": "",
+    "holes": [
+      "tip"
+    ],
     "where": [
-      "PoolMenu | call:UiToggle"
+      "PoolMenu | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Player",
+    "zh": "玩家",
+    "where": [
+      "PoolMenu | call:Look.PanelHeading"
     ]
   },
   {

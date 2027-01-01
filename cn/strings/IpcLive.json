@@ -35,6 +35,14 @@
     ]
   },
   {
+    "en": "Dps.Live.Came",
+    "zh": "",
+    "where": [
+      "RegisterLiveIpc | call:IpcGates.Event<int, int, int>",
+      "IpcDpsLiveCame | call:IpcGates.Failed"
+    ]
+  },
+  {
     "en": "Dps.Speed",
     "zh": null,
     "where": [

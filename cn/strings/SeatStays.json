@@ -1,0 +1,16 @@
+[
+  {
+    "en": "You're sat down. Use its button to get up.",
+    "zh": "",
+    "where": [
+      "Holds | call:Told"
+    ]
+  },
+  {
+    "en": "Use Get out to leave the pool.",
+    "zh": "",
+    "where": [
+      "Holds | call:Told"
+    ]
+  }
+]

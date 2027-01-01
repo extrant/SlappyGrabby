@@ -106,6 +106,20 @@
     ]
   },
   {
+    "en": "animSent",
+    "zh": "",
+    "where": [
+      "ReceiveAnim | call:d.Says"
+    ]
+  },
+  {
+    "en": "animNo",
+    "zh": "",
+    "where": [
+      "ReceiveAnim | call:d.Says"
+    ]
+  },
+  {
     "en": "ended",
     "zh": "结束了",
     "where": [

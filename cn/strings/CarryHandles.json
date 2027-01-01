@@ -1,0 +1,44 @@
+[
+  {
+    "en": "Hand",
+    "zh": "手",
+    "where": [
+      "HandTip | new:"
+    ]
+  },
+  {
+    "en": "For this way of carrying.",
+    "zh": "",
+    "where": [
+      "HandTip | new:"
+    ]
+  },
+  {
+    "en": "Foot",
+    "zh": "",
+    "where": [
+      "HandTip | new:"
+    ]
+  },
+  {
+    "en": "carried foot",
+    "zh": "",
+    "where": [
+      "Hand | set:Foot"
+    ]
+  },
+  {
+    "en": "carrier foot",
+    "zh": "",
+    "where": [
+      "Hand | set:Foot"
+    ]
+  },
+  {
+    "en": "your foot",
+    "zh": "",
+    "where": [
+      "Hand | set:Foot"
+    ]
+  }
+]

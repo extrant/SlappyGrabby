@@ -1,0 +1,16 @@
+[
+  {
+    "en": "Pool###GrabbySlappyPool",
+    "zh": "",
+    "where": [
+      "PoolMenuWindow | "
+    ]
+  },
+  {
+    "en": "Done",
+    "zh": "完成",
+    "where": [
+      "Body | call:Button"
+    ]
+  }
+]

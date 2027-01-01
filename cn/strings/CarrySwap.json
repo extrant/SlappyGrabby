@@ -1,0 +1,32 @@
+[
+  {
+    "en": "[Slappy & Grabby] Asked {0} to let you carry them.",
+    "zh": "",
+    "holes": [
+      "pairs.NameOf(who)"
+    ],
+    "where": [
+      "Ask | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} hasn't said yes to being carried.",
+    "zh": "",
+    "holes": [
+      "pairs.NameOf(other.Owner)"
+    ],
+    "where": [
+      "Step | call:Say"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] {0} can't swap. They may need the newest version.",
+    "zh": "",
+    "holes": [
+      "pairs.NameOf(other.Owner)"
+    ],
+    "where": [
+      "Step | call:Say"
+    ]
+  }
+]

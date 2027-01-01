@@ -426,6 +426,7 @@ Put the left hand back where it comes.	把左手放回原来的位置。
 Put the right hand back where it comes.	把右手放回原来的位置。
 Put the test toy away	收起测试玩具
 Put this hand back where it comes for this prop.	把这只手恢复到该道具的默认位置。
+RP Props (Experimental)###GrabbySlappyRpProps	RP 道具（实验性）###GrabbySlappyRpProps
 Raise either hand or both and make a sign.  (/slappy signs - or /slappy sign <name>)	举起一只手或双手做手势。（/slappy signs 或 /slappy sign <name>）
 Reach##plr	照射距离##plr
 Reading the file...	正在读取文件…
@@ -463,6 +464,7 @@ Settings for this one	此项的设置
 Setup cages##setupcages	设置贞操锁##setupcages
 Show it##cumtip	显示##cumtip
 Show them on me##remotepreview	在我身上显示##remotepreview
+Sit another way	换个坐姿
 Six is all your hands can hold.	你的双手最多只能拿六条。
 Slappy & Grabby: {0} paired near you{1}	Slappy & Grabby：附近有 {0} 名配对玩家{1}
 Slappy has sounds that it plays for slaps, kisses, moving chains and 18+ features - feel free to configure them:	Slappy 会为拍打、亲吻、锁链晃动和 18+ 功能播放音效，可以按喜好设置：
@@ -480,6 +482,7 @@ Start (the opening)	起点（开口）
 Start everyone's DPS animations around you over together - on your screen	让你周围所有人的 DPS 动画一起重新开始，仅在你的屏幕上生效
 Stays soft always - touched, used, whatever happens.	无论被触碰还是使用，始终保持疲软。
 Still stroked, it only goes half soft - and 10-20 s after that it firms up again. /slappy soft | hard | penis 0-100 to set it yourself.	若仍在被撸动，只会半软，10-20 秒后重新变硬。可用 /slappy soft | hard | penis 0-100 自行设置。
+Stop (including auto puff)	停止（包括自动抽吸）
 Stop all toys	停止所有玩具
 Stop all toys##toysstop	停止所有玩具##toysstop
 Stop sequence	停止序列
@@ -587,6 +590,7 @@ Use what I'm wearing there##cageworn	使用该部位当前的装备##cageworn
 Uses more performance. Still in development.	会占用更多性能，仍在开发中。
 Very wobbly, the short parts most of all.	非常晃荡，短的部位尤其明显。
 Waiting for 	等待回应：
+Walk to shot	走到击球位
 Walking with a pair failed and was switched off - reload the plugin to try again. See /xllog.	与配对玩家同行出错，已被关闭。请重新加载插件再试。详见 /xllog。
 Wear the expression that comes with each sign.	使用每个手势自带的表情。
 What the hands do - Cycle: each in turn	双手的动作；“循环”：依次轮换

@@ -420,6 +420,41 @@
     ]
   },
   {
+    "en": "Performance",
+    "zh": "",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Leave out people behind walls",
+    "zh": "",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Pairs you can't see behind a wall or on another floor aren't posed.",
+    "zh": "",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "performance fps crowd hidden wall floor occlusion",
+    "zh": "",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Being tried out.",
+    "zh": "",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
     "en": "Features",
     "zh": "功能",
     "where": [
@@ -1252,6 +1287,13 @@
     ]
   },
   {
+    "en": "Hold to click props in the world. Not set: they always react to the mouse.",
+    "zh": "",
+    "where": [
+      "Catalog | call:Binding"
+    ]
+  },
+  {
     "en": "Hold to aim. Tap to face yourself.",
     "zh": "按住瞄准，轻按则转回对准自己。",
     "where": [
@@ -1921,6 +1963,34 @@
   {
     "en": "window",
     "zh": "窗口 window",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Keep DPS window closed with Plappy",
+    "zh": "",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "Don't open it by itself while Plappy plays an animation on you.",
+    "zh": "",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "plappy window hide automatically auto open",
+    "zh": "",
+    "where": [
+      "Catalog | call:Toggle"
+    ]
+  },
+  {
+    "en": "You can still open it yourself.",
+    "zh": "",
     "where": [
       "Catalog | call:Toggle"
     ]

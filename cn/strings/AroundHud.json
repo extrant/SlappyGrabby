@@ -53,6 +53,13 @@
     ]
   },
   {
+    "en": "Props",
+    "zh": "道具",
+    "where": [
+      "Draw | tuple"
+    ]
+  },
+  {
     "en": "Get out",
     "zh": "离开",
     "where": [

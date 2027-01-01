@@ -1415,20 +1415,6 @@
     ]
   },
   {
-    "en": "Eyes close when hit##cum",
-    "zh": "被射到时闭眼##cum",
-    "where": [
-      "CumSettings | call:UiToggle"
-    ]
-  },
-  {
-    "en": "Closes an eye when cum lands on or near it.",
-    "zh": "精液落在眼睛上或附近时，闭上那只眼睛。",
-    "where": [
-      "CumSettings | call:PluginTip.Text"
-    ]
-  },
-  {
     "en": "Clean up##cum",
     "zh": "清理##cum",
     "where": [

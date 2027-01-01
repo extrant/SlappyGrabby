@@ -66,7 +66,7 @@
     "en": "further than {0} m",
     "zh": null,
     "holes": [
-      "(h.On ? KeptSyncOffBeyond : KeptSyncPutWithin):0"
+      "(on ? KeptSyncOffBeyond : KeptSyncPutWithin):0"
     ],
     "where": [
       "KeptSyncPut | call:KeptSyncOff"

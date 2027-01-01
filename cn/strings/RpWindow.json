@@ -2223,8 +2223,8 @@
     ]
   },
   {
-    "en": "RP Props (Experimental)###GrabbySlappyRpProps",
-    "zh": "RP 道具（实验性）###GrabbySlappyRpProps",
+    "en": "RP Props###GrabbySlappyRpProps",
+    "zh": "",
     "where": [
       "PropsWindow | "
     ]
@@ -3146,19 +3146,20 @@
     ]
   },
   {
-    "en": "Stop (including auto puff)",
-    "zh": "停止（包括自动抽吸）",
-    "where": [
-      "Actions | call:PluginTip.Action"
-    ]
-  },
-  {
     "en": "Stop: {0}",
     "zh": "停止：{0}",
     "holes": [
       "name"
     ],
     "where": [
+      "Actions | call:PluginTip.Action"
+    ]
+  },
+  {
+    "en": "Stop auto puff",
+    "zh": "停止自动抽吸",
+    "where": [
+      "Actions | call:Look.ActionButton",
       "Actions | call:PluginTip.Action"
     ]
   },
@@ -3338,63 +3339,7 @@
     "en": "Hand",
     "zh": "手",
     "where": [
-      "PoseHandle | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Move",
-    "zh": "移动",
-    "where": [
-      "PoseHandle | tuple"
-    ]
-  },
-  {
-    "en": "LMB + drag",
-    "zh": "左键拖动",
-    "where": [
-      "PoseHandle | tuple"
-    ]
-  },
-  {
-    "en": "Rotate",
-    "zh": "旋转",
-    "where": [
-      "PoseHandle | tuple"
-    ]
-  },
-  {
-    "en": "RMB + drag",
-    "zh": "右键拖动",
-    "where": [
-      "PoseHandle | tuple"
-    ]
-  },
-  {
-    "en": "Roll",
-    "zh": "翻滚",
-    "where": [
-      "PoseHandle | tuple"
-    ]
-  },
-  {
-    "en": "Shift + RMB",
-    "zh": "Shift + 右键",
-    "where": [
-      "PoseHandle | tuple"
-    ]
-  },
-  {
-    "en": "Closer or further",
-    "zh": "拉近或推远",
-    "where": [
-      "PoseHandle | tuple"
-    ]
-  },
-  {
-    "en": "Wheel",
-    "zh": "滚轮",
-    "where": [
-      "PoseHandle | tuple"
+      "HandTip | new:"
     ]
   }
 ]

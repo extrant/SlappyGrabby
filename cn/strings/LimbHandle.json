@@ -1,0 +1,72 @@
+[
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Rotate",
+    "zh": "旋转",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "RMB + drag",
+    "zh": "右键拖动",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Roll",
+    "zh": "翻滚",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Shift + RMB",
+    "zh": "Shift + 右键",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Closer or further",
+    "zh": "拉近或推远",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Reset",
+    "zh": "重置",
+    "where": [
+      "Ways | tuple"
+    ]
+  },
+  {
+    "en": "Double-click",
+    "zh": "双击",
+    "where": [
+      "Ways | tuple"
+    ]
+  }
+]

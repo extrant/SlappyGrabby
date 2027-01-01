@@ -1,0 +1,16 @@
+[
+  {
+    "en": "Floaty in the middle",
+    "zh": "",
+    "where": [
+      "Menu | call:ImGui.BeginMenu"
+    ]
+  },
+  {
+    "en": "None",
+    "zh": "无",
+    "where": [
+      "Menu | call:ImGui.MenuItem"
+    ]
+  }
+]

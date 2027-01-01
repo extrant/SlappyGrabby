@@ -92,6 +92,14 @@
     ]
   },
   {
+    "en": "Table settings",
+    "zh": "牌桌设置",
+    "where": [
+      "PoolJoinPill | call:PoolSmall",
+      "PoolBoard | call:PoolSmall"
+    ]
+  },
+  {
     "en": "2 against 2",
     "zh": "2 对 2",
     "where": [

@@ -868,7 +868,8 @@
     "en": "Props",
     "zh": "道具",
     "where": [
-      "Rows | new:"
+      "Rows | new:",
+      "DrawKeys | call:Group"
     ]
   },
   {
@@ -1474,6 +1475,20 @@
   {
     "en": "In Selfie mode, hold while turning the camera to aim the lens without moving the phone (tilt down to look over your body).\nRelease to keep the angle, or tap to recenter on your face.",
     "zh": "自拍模式下按住并转动镜头，可在不移动手机的情况下调整镜头方向（向下倾斜可拍到身体）。\n松开后保持该角度，轻按则重新对准你的脸。",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Interact with props",
+    "zh": "",
+    "where": [
+      "DrawKeys | call:KeyRow"
+    ]
+  },
+  {
+    "en": "Hold to click, move or take props in the world. Without it held every click is the game's.\nNot set: they always react to the mouse, and players under it come first.",
+    "zh": "",
     "where": [
       "DrawKeys | call:KeyRow"
     ]

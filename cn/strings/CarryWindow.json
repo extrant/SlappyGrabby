@@ -1,0 +1,253 @@
+[
+  {
+    "en": "Carrying###GrabbySlappyCarry",
+    "zh": "",
+    "where": [
+      "CarryWindow.ctor | new:base"
+    ]
+  },
+  {
+    "en": "Swap who carries whom. Works with a pair who agreed to the carry.",
+    "zh": "",
+    "where": [
+      "Heading | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Waiting for them to swap.",
+    "zh": "",
+    "where": [
+      "Heading | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Swap who carries whom.",
+    "zh": "",
+    "where": [
+      "Heading | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Carried",
+    "zh": "",
+    "where": [
+      "DrawCarried | call:Heading"
+    ]
+  },
+  {
+    "en": "{0} is carrying you",
+    "zh": "",
+    "holes": [
+      "carrying.CarrierName"
+    ],
+    "where": [
+      "DrawCarried | call:ImGui.TextUnformatted"
+    ]
+  },
+  {
+    "en": "Get down",
+    "zh": "",
+    "where": [
+      "DrawCarried | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Reset hands and feet",
+    "zh": "",
+    "where": [
+      "DrawCarried | call:ResetLimbs"
+    ]
+  },
+  {
+    "en": "For this way of carrying.",
+    "zh": "",
+    "where": [
+      "ResetLimbs | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Carrying",
+    "zh": "",
+    "where": [
+      "DrawCarrying | call:Heading"
+    ]
+  },
+  {
+    "en": "  (asking)",
+    "zh": "  （请求中）",
+    "where": [
+      "DrawCarrying | hole"
+    ]
+  },
+  {
+    "en": "Pick up target",
+    "zh": "抱起目标",
+    "where": [
+      "DrawCarrying | hole"
+    ]
+  },
+  {
+    "en": "Stand next to your target.",
+    "zh": "请站到目标旁边。",
+    "where": [
+      "DrawCarrying | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Pick up here",
+    "zh": "从这里抱起",
+    "where": [
+      "DrawCarrying | tuple"
+    ]
+  },
+  {
+    "en": "LMB",
+    "zh": "左键",
+    "where": [
+      "DrawCarrying | tuple"
+    ]
+  },
+  {
+    "en": "Cycle poses with /slappy cpose while targeting them.",
+    "zh": "选中对方时，可用 /slappy cpose 切换姿势。",
+    "where": [
+      "DrawCarrying | call:PluginTip.Show"
+    ]
+  },
+  {
+    "en": "Next pose",
+    "zh": "下一个姿势",
+    "where": [
+      "DrawCarrying | tuple"
+    ]
+  },
+  {
+    "en": "Choose pose",
+    "zh": "选择姿势",
+    "where": [
+      "DrawCarrying | tuple"
+    ]
+  },
+  {
+    "en": "RMB",
+    "zh": "右键",
+    "where": [
+      "DrawCarrying | tuple"
+    ]
+  },
+  {
+    "en": "Put {0} down",
+    "zh": "放下 {0}",
+    "holes": [
+      "one.Name"
+    ],
+    "where": [
+      "DrawCarrying | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "put down.",
+    "zh": "已放下。",
+    "where": [
+      "DrawCarrying | call:carrying.CarryStopOne"
+    ]
+  },
+  {
+    "en": "Put everyone down",
+    "zh": "放下所有人",
+    "where": [
+      "DrawCarrying | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "everyone put down.",
+    "zh": "已放下所有人。",
+    "where": [
+      "DrawCarrying | call:carrying.CarryStop"
+    ]
+  },
+  {
+    "en": "Reset my hands",
+    "zh": "",
+    "where": [
+      "DrawCarrying | call:ResetLimbs"
+    ]
+  },
+  {
+    "en": "Reset their hands and feet",
+    "zh": "",
+    "where": [
+      "DrawCarrying | call:ResetLimbs"
+    ]
+  },
+  {
+    "en": "Position and rotation",
+    "zh": "位置和旋转",
+    "where": [
+      "DrawPosition | call:Look.PanelHeading"
+    ]
+  },
+  {
+    "en": "%.3f m",
+    "zh": null,
+    "where": [
+      "Row | call:ImGui.DragFloat"
+    ]
+  },
+  {
+    "en": "Left / right##carrydevx",
+    "zh": "左右##carrydevx",
+    "where": [
+      "DrawPosition | call:Row"
+    ]
+  },
+  {
+    "en": "Tilt fwd / back##carryrotx",
+    "zh": "前后俯仰##carryrotx",
+    "where": [
+      "DrawPosition | call:Row"
+    ]
+  },
+  {
+    "en": "Up / down##carrydevy",
+    "zh": "上下##carrydevy",
+    "where": [
+      "DrawPosition | call:Row"
+    ]
+  },
+  {
+    "en": "Turn##carryroty",
+    "zh": "水平旋转##carryroty",
+    "where": [
+      "DrawPosition | call:Row"
+    ]
+  },
+  {
+    "en": "Forward / back##carrydevz",
+    "zh": "前后##carrydevz",
+    "where": [
+      "DrawPosition | call:Row"
+    ]
+  },
+  {
+    "en": "Roll##carryrotz",
+    "zh": "翻滚##carryrotz",
+    "where": [
+      "DrawPosition | call:Row"
+    ]
+  },
+  {
+    "en": "Reset position",
+    "zh": "重置位置",
+    "where": [
+      "DrawPosition | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Reset position and rotation for this slot and pose.",
+    "zh": "重置该位置和姿势的位移与旋转。",
+    "where": [
+      "DrawPosition | call:Look.ToolButton"
+    ]
+  }
+]

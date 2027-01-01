@@ -347,6 +347,20 @@
     ]
   },
   {
+    "en": "Reset leash hand",
+    "zh": "",
+    "where": [
+      "DrawBody | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Puts the hand with the leash and its elbow back.",
+    "zh": "",
+    "where": [
+      "DrawBody | call:Look.ToolButton"
+    ]
+  },
+  {
     "en": "How much chain hangs between you; the rest is gathered in your hand.\nScroll over a name below to adjust one leash.",
     "zh": "你们之间垂着的锁链长度，其余部分收在你手里。\n在下方的名字上滚动滚轮可单独调节一条牵绳。",
     "where": [

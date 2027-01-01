@@ -129,5 +129,19 @@
     "where": [
       "DrawBody | call:ImGui.SliderFloat"
     ]
+  },
+  {
+    "en": "Reset hand pose",
+    "zh": "",
+    "where": [
+      "DrawBody | call:Look.ToolButton"
+    ]
+  },
+  {
+    "en": "Puts the hands back where this way of holding has them.",
+    "zh": "",
+    "where": [
+      "DrawBody | call:Look.ToolButton"
+    ]
   }
 ]

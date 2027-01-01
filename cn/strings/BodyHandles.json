@@ -1,0 +1,79 @@
+[
+  {
+    "en": "Held hands",
+    "zh": "",
+    "where": [
+      "HeldTip | new:"
+    ]
+  },
+  {
+    "en": "Moves both hands. Either of you can.",
+    "zh": "",
+    "where": [
+      "HeldTip | new:"
+    ]
+  },
+  {
+    "en": "Move",
+    "zh": "移动",
+    "where": [
+      "HeldTip | tuple"
+    ]
+  },
+  {
+    "en": "LMB + drag",
+    "zh": "左键拖动",
+    "where": [
+      "HeldTip | tuple"
+    ]
+  },
+  {
+    "en": "Closer or further",
+    "zh": "拉近或推远",
+    "where": [
+      "HeldTip | tuple"
+    ]
+  },
+  {
+    "en": "Wheel",
+    "zh": "滚轮",
+    "where": [
+      "HeldTip | tuple"
+    ]
+  },
+  {
+    "en": "Reset",
+    "zh": "重置",
+    "where": [
+      "HeldTip | tuple"
+    ]
+  },
+  {
+    "en": "Double-click",
+    "zh": "双击",
+    "where": [
+      "HeldTip | tuple"
+    ]
+  },
+  {
+    "en": "Hand",
+    "zh": "手",
+    "where": [
+      "HeldTip | new:"
+    ]
+  },
+  {
+    "en": "Only yours, for this pose.",
+    "zh": "",
+    "where": [
+      "HeldTip | new:"
+    ]
+  },
+  {
+    "en": "Leash hand",
+    "zh": "",
+    "where": [
+      "HeldTip | new:"
+    ]
+  }
+]

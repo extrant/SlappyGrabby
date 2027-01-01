@@ -1,0 +1,30 @@
+[
+  {
+    "en": "Stays on you through zone changes##cum",
+    "zh": "",
+    "where": [
+      "Draw | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Cum on your own body comes along to another zone or world. Your pairs see it there too.",
+    "zh": "",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  },
+  {
+    "en": "Eyes close when hit##cum",
+    "zh": "被射到时闭眼##cum",
+    "where": [
+      "Draw | call:UiToggle"
+    ]
+  },
+  {
+    "en": "Closes an eye when cum lands on or near it.",
+    "zh": "精液落在眼睛上或附近时，闭上那只眼睛。",
+    "where": [
+      "Draw | call:PluginTip.Text"
+    ]
+  }
+]

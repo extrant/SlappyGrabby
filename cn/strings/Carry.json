@@ -1,22 +1,31 @@
 [
   {
-    "en": "put down.",
-    "zh": "已放下。",
+    "en": "[Slappy & Grabby] You're carrying {0} now.",
+    "zh": "",
+    "holes": [
+      "one.Name"
+    ],
     "where": [
-      "CarryCommand | call:CarryStopOne",
-      "DrawBody | call:carrying.CarryStopOne"
-    ]
-  },
-  {
-    "en": "[Slappy & Grabby] Only humanoid characters can be carried.",
-    "zh": "[Slappy & Grabby] 只能抱起人形角色。",
-    "where": [
-      "CarryCommand | call:Say"
+      "TakeUp | call:Say"
     ]
   },
   {
     "en": "[Slappy & Grabby] You got down. They can't pick you up again for 20 seconds.",
     "zh": "[Slappy & Grabby] 你下来了，20 秒内对方不能再抱起你。",
+    "where": [
+      "GetDown | call:Say"
+    ]
+  },
+  {
+    "en": "put down.",
+    "zh": "已放下。",
+    "where": [
+      "CarryCommand | call:CarryStopOne"
+    ]
+  },
+  {
+    "en": "[Slappy & Grabby] Only humanoid characters can be carried.",
+    "zh": "[Slappy & Grabby] 只能抱起人形角色。",
     "where": [
       "CarryCommand | call:Say"
     ]
@@ -215,175 +224,10 @@
     ]
   },
   {
-    "en": "Carrying###GrabbySlappyCarry",
-    "zh": "抱着的人###GrabbySlappyCarry",
-    "where": [
-      "CarryWindow | "
-    ]
-  },
-  {
-    "en": "Carrying",
-    "zh": "抱着的人",
-    "where": [
-      "DrawBody | call:Look.PanelHeading"
-    ]
-  },
-  {
-    "en": "  (asking)",
-    "zh": "  （请求中）",
-    "where": [
-      "DrawBody | hole"
-    ]
-  },
-  {
-    "en": "Pick up target",
-    "zh": "抱起目标",
-    "where": [
-      "DrawBody | hole"
-    ]
-  },
-  {
-    "en": "Stand next to your target.",
-    "zh": "请站到目标旁边。",
-    "where": [
-      "DrawBody | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Pick up here",
-    "zh": "从这里抱起",
-    "where": [
-      "DrawBody | tuple"
-    ]
-  },
-  {
-    "en": "LMB",
-    "zh": "左键",
-    "where": [
-      "DrawBody | tuple"
-    ]
-  },
-  {
-    "en": "Cycle poses with /slappy cpose while targeting them.",
-    "zh": "选中对方时，可用 /slappy cpose 切换姿势。",
-    "where": [
-      "DrawBody | call:PluginTip.Show"
-    ]
-  },
-  {
-    "en": "Next pose",
-    "zh": "下一个姿势",
-    "where": [
-      "DrawBody | tuple"
-    ]
-  },
-  {
-    "en": "Choose pose",
-    "zh": "选择姿势",
-    "where": [
-      "DrawBody | tuple"
-    ]
-  },
-  {
-    "en": "RMB",
-    "zh": "右键",
-    "where": [
-      "DrawBody | tuple"
-    ]
-  },
-  {
-    "en": "Put {0} down",
-    "zh": "放下 {0}",
-    "holes": [
-      "one.Name"
-    ],
-    "where": [
-      "DrawBody | call:PluginTip.Text"
-    ]
-  },
-  {
-    "en": "Put everyone down",
-    "zh": "放下所有人",
-    "where": [
-      "DrawBody | call:Look.ToolButton"
-    ]
-  },
-  {
     "en": "everyone put down.",
     "zh": "已放下所有人。",
     "where": [
-      "DrawBody | call:carrying.CarryStop",
       "FindMyCarries | call:CarryStop"
-    ]
-  },
-  {
-    "en": "Position and rotation",
-    "zh": "位置和旋转",
-    "where": [
-      "CarryDevDraw | call:Look.PanelHeading"
-    ]
-  },
-  {
-    "en": "%.3f m",
-    "zh": null,
-    "where": [
-      "Row | call:ImGui.DragFloat"
-    ]
-  },
-  {
-    "en": "Left / right##carrydevx",
-    "zh": "左右##carrydevx",
-    "where": [
-      "CarryDevDraw | call:Row"
-    ]
-  },
-  {
-    "en": "Tilt fwd / back##carryrotx",
-    "zh": "前后俯仰##carryrotx",
-    "where": [
-      "CarryDevDraw | call:Row"
-    ]
-  },
-  {
-    "en": "Up / down##carrydevy",
-    "zh": "上下##carrydevy",
-    "where": [
-      "CarryDevDraw | call:Row"
-    ]
-  },
-  {
-    "en": "Turn##carryroty",
-    "zh": "水平旋转##carryroty",
-    "where": [
-      "CarryDevDraw | call:Row"
-    ]
-  },
-  {
-    "en": "Forward / back##carrydevz",
-    "zh": "前后##carrydevz",
-    "where": [
-      "CarryDevDraw | call:Row"
-    ]
-  },
-  {
-    "en": "Roll##carryrotz",
-    "zh": "翻滚##carryrotz",
-    "where": [
-      "CarryDevDraw | call:Row"
-    ]
-  },
-  {
-    "en": "Reset position",
-    "zh": "重置位置",
-    "where": [
-      "CarryDevDraw | call:Look.ToolButton"
-    ]
-  },
-  {
-    "en": "Reset position and rotation for this slot and pose.",
-    "zh": "重置该位置和姿势的位移与旋转。",
-    "where": [
-      "CarryDevDraw | call:Look.ToolButton"
     ]
   },
   {

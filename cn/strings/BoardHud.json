@@ -373,8 +373,8 @@
     ]
   },
   {
-    "en": "Sit another way",
-    "zh": "换个坐姿",
+    "en": "Pose",
+    "zh": "姿势",
     "where": [
       "BoardStrip | tuple"
     ]

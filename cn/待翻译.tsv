@@ -1,1 +1,68 @@
 # 原文	译文（填这一列；写 = 表示保留英文）	出现在	占位符
+animSent		AnimSync（ReceiveAnim | call:d.Says）	
+animNo		AnimSync（ReceiveAnim | call:d.Says）	
+Held hands		BodyHandles（HeldTip | new:）	
+Moves both hands. Either of you can.		BodyHandles（HeldTip | new:）	
+Only yours, for this pose.		BodyHandles（HeldTip | new:）	
+Leash hand		BodyHandles（HeldTip | new:）	
+[Slappy & Grabby] You're carrying {0} now.		Carry（TakeUp | call:Say）	{0}=one.Name
+For this way of carrying.		CarryHandles（HandTip | new:）、CarryWindow（ResetLimbs | call:Look.ToolButton）	
+Foot		CarryHandles（HandTip | new:）	
+carried foot		CarryHandles（Hand | set:Foot）	
+carrier foot		CarryHandles（Hand | set:Foot）	
+your foot		CarryHandles（Hand | set:Foot）	
+hands: after the carry		CarryHands（Apply | call:perf.Time）	
+[Slappy & Grabby] Asked {0} to let you carry them.		CarrySwap（Ask | call:Say）	{0}=pairs.NameOf(who)
+[Slappy & Grabby] {0} hasn't said yes to being carried.		CarrySwap（Step | call:Say）	{0}=pairs.NameOf(other.Owner)
+[Slappy & Grabby] {0} can't swap. They may need the newest version.		CarrySwap（Step | call:Say）	{0}=pairs.NameOf(other.Owner)
+Carrying###GrabbySlappyCarry		CarryWindow（CarryWindow.ctor | new:base）	
+Swap who carries whom. Works with a pair who agreed to the carry.		CarryWindow（Heading | call:PluginTip.Text）	
+Waiting for them to swap.		CarryWindow（Heading | call:PluginTip.Text）	
+Swap who carries whom.		CarryWindow（Heading | call:PluginTip.Text）	
+Carried		CarryWindow（DrawCarried | call:Heading）	
+{0} is carrying you		CarryWindow（DrawCarried | call:ImGui.TextUnformatted）	{0}=carrying.CarrierName
+Get down		CarryWindow（DrawCarried | call:Look.ToolButton）	
+Reset hands and feet		CarryWindow（DrawCarried | call:ResetLimbs）	
+Carrying		CarryWindow（DrawCarrying | call:Heading）	
+Reset my hands		CarryWindow（DrawCarrying | call:ResetLimbs）	
+Reset their hands and feet		CarryWindow（DrawCarrying | call:ResetLimbs）	
+Stays on you through zone changes##cum		CumTicks（Draw | call:UiToggle）	
+Cum on your own body comes along to another zone or world. Your pairs see it there too.		CumTicks（Draw | call:PluginTip.Text）	
+duoSent		DuoRules（ReadDuo | call:d.Says）	
+Reset hand pose		HoldHandsWindow（DrawBody | call:Look.ToolButton）	
+Puts the hands back where this way of holding has them.		HoldHandsWindow（DrawBody | call:Look.ToolButton）	
+f		HoldMoves（Way | hole）	
+s		HoldMoves（Way | hole）	
+a		HoldMoves（Way | hole）	
+Dps.Live.Came		IpcLive（RegisterLiveIpc | call:IpcGates.Event<int, int, int>）	
+Reset leash hand		LeashWindow（DrawBody | call:Look.ToolButton）	
+Puts the hand with the leash and its elbow back.		LeashWindow（DrawBody | call:Look.ToolButton）	
+a look for who's hidden		Overlay（Run | call:.Section）	
+Pool###GrabbySlappyPool		PoolMenuWindow（PoolMenuWindow | ）	
+Easy		PoolTables（RpPoolLevels | tuple）	
+Shows your aim line and where the balls will go.		PoolTables（RpPoolLevels | tuple）	
+Shows your aim line and where your ball will hit, not where the balls go after that.		PoolTables（RpPoolLevels | tuple）	
+Hard		PoolTables（RpPoolLevels | tuple）	
+No lines at all. Aim with the cue alone.		PoolTables（RpPoolLevels | tuple）	
+Difficulty		PoolTables（PoolMenu | call:Look.PanelHeading）	
+{0}\nCan be changed once this game's over.		PoolTables（PoolMenu | call:PluginTip.Text）	{0}=tip
+ab		RpHandForm（Bones | hole）	
+RP Props###GrabbySlappyRpProps		RpWindow（PropsWindow | ）	
+Ground sit		SeatPoseMenu（Draw | call:PanelHeading）	
+Your seat		SeatPoseMenu（Moves | call:PanelHeading）	
+Closer		SeatPoseMenu（Moves | call:SeatPanel.Slide）	
+You're sat down. Use its button to get up.		SeatStays（Holds | call:Told）	
+Use Get out to leave the pool.		SeatStays（Holds | call:Told）	
+Performance		SettingsCatalog（Catalog | call:Toggle）	
+Leave out people behind walls		SettingsCatalog（Catalog | call:Toggle）	
+Pairs you can't see behind a wall or on another floor aren't posed.		SettingsCatalog（Catalog | call:Toggle）	
+performance fps crowd hidden wall floor occlusion		SettingsCatalog（Catalog | call:Toggle）	
+Being tried out.		SettingsCatalog（Catalog | call:Toggle）	
+Hold to click props in the world. Not set: they always react to the mouse.		SettingsCatalog（Catalog | call:Binding）	
+Keep DPS window closed with Plappy		SettingsCatalog（Catalog | call:Toggle）	
+Don't open it by itself while Plappy plays an animation on you.		SettingsCatalog（Catalog | call:Toggle）	
+plappy window hide automatically auto open		SettingsCatalog（Catalog | call:Toggle）	
+You can still open it yourself.		SettingsCatalog（Catalog | call:Toggle）	
+Interact with props		SettingsWindow（DrawKeys | call:KeyRow）	
+Hold to click, move or take props in the world. Without it held every click is the game's.\nNot set: they always react to the mouse, and players under it come first.		SettingsWindow（DrawKeys | call:KeyRow）	
+Floaty in the middle		TubFloats（Menu | call:ImGui.BeginMenu）	
